@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-27",
+  "updated": "2026-11-28",
   "scale": {
     "Confirmed": "Announced by the company or shown in an official source.",
     "Likely": "Multiple credible outlets or hard evidence (certifications, databases, supply chain), but no official word.",
@@ -3361,7 +3361,7 @@
     {
       "status": "Active",
       "first_reported": "2026-11-10",
-      "updated": "2026-11-16",
+      "updated": "2026-11-28",
       "id": "galaxy-s27-camera-sensors",
       "title": "Galaxy S27 cameras: Ultra drops to a single 5x telephoto, S27 Pro gets a 10MP 3x zoom",
       "rating": "Rumor",
@@ -3371,8 +3371,12 @@
       ],
       "expected": "Galaxy S27 launch (early 2027)",
       "claim": "The Galaxy S27 and S27+ keep a 50MP main, 12MP ultrawide and 10MP 3x camera; the S27 Pro and Ultra share a 200MP ISOCELL HP6 main, a 50MP ultrawide and a 16MP selfie camera, but the Pro gets only a 10MP 3x telephoto and the Ultra a single 50MP 5x telephoto.",
-      "why": "From SammyGuru, relayed by Android Authority and GSMArena, with specific sensor part numbers. It fits Ice Universe's August claim that the Ultra has only three rear cameras, and on Nov 10 he said the fourth camera shown on dummy units shared by Sonny Dickson 'does not exist'. The Pro's 10MP 3x camera contradicts earlier leaks of 50MP 5x or 3.5x options. One sourced leak, Samsung has said nothing, so it is a Rumor. Update Nov 16: Ice Universe posted what he calls the '100% confirmed' final camera layout for the S27 Pro and Ultra: a wide rectangular island with two large stacked lenses and one smaller lens, which fits three rear cameras. SamMobile's summary lists the Pro's 3x zoom as 12MP rather than 10MP, so the Pro telephoto spec is still unsettled. It stays a Rumor.",
+      "why": "From SammyGuru, relayed by Android Authority and GSMArena, with specific sensor part numbers. It fits Ice Universe's August claim that the Ultra has only three rear cameras, and on Nov 10 he said the fourth camera shown on dummy units shared by Sonny Dickson 'does not exist'. The Pro's 10MP 3x camera contradicts earlier leaks of 50MP 5x or 3.5x options. One sourced leak, Samsung has said nothing, so it is a Rumor. Update Nov 16: Ice Universe posted what he calls the '100% confirmed' final camera layout for the S27 Pro and Ultra: a wide rectangular island with two large stacked lenses and one smaller lens, which fits three rear cameras. SamMobile's summary lists the Pro's 3x zoom as 12MP rather than 10MP, so the Pro telephoto spec is still unsettled. It stays a Rumor. Update Nov 28: A tipster on X says the S27 Ultra's main camera is much better for night photos and video, with no samples (GSMArena). It doesn't change the hardware claim here, which stays a Rumor.",
       "sources": [
+        {
+          "name": "GSMArena (Nov 27, night photos)",
+          "url": "https://www.gsmarena.com/galaxy_s27_ultra_tipped_to_improve_night_photography_and_video-news-75678.php"
+        },
         {
           "name": "SamMobile (Nov 16, Ice Universe design)",
           "url": "https://www.sammobile.com/news/leaker-100-percent-sure-final-galaxy-s27-pro-and-ultra-camera-design/"
@@ -3901,7 +3905,7 @@
     {
       "status": "Active",
       "first_reported": "2026-11-15",
-      "updated": "2026-11-16",
+      "updated": "2026-11-28",
       "id": "intel-razor-lake-12p-bllc",
       "title": "Intel's Razor Lake desktop line gets a 12 P-core gaming chip with big cache and no regular E-cores",
       "rating": "Rumor",
@@ -3910,8 +3914,12 @@
       ],
       "expected": "2028 (Razor Lake-S, reported)",
       "claim": "Intel's 2028 Razor Lake-S lineup includes an unlocked '12+0+4' chip with 12 P-cores, four low-power E-cores and Intel's big Last Level Cache (bLLC), built on Intel 18A-P, replacing a planned 8+0+4 part; a 6+12+4 bLLC chip moves from Nova Lake to Razor Lake.",
-      "why": "From Intel leaker Jaykihn on X, reported by TechPowerUp. He has a decent record on Intel roadmaps, and Intel has listed Razor Lake model IDs in its ISA reference, but none of these configurations are official and plans two years out often change. One source, so it is a Rumor.",
+      "why": "From Intel leaker Jaykihn on X, reported by TechPowerUp. He has a decent record on Intel roadmaps, and Intel has listed Razor Lake model IDs in its ISA reference, but none of these configurations are official and plans two years out often change. One source, so it is a Rumor. Update Nov 28: Jaykihn repeated the claim on Nov 27 with cache sizes: a 12+0+4 Razor Lake-S part with 120MB of bLLC, and an 8+16+4 part with 144MB (Wccftech). Still one leaker and Razor Lake is expected around early 2028, so it stays a Rumor.",
       "sources": [
+        {
+          "name": "Wccftech (Nov 28)",
+          "url": "https://wccftech.com/intel-razor-lake-s-could-pack-a-12-p-core-only-chip-with-120-mb-of-bllc/"
+        },
         {
           "name": "TechPowerUp",
           "url": "https://www.techpowerup.com/354867/intel-razor-lake-gets-a-12-p-core-bllc-chip-with-no-e-cores-per-leak"
@@ -4960,7 +4968,7 @@
     {
       "status": "Active",
       "first_reported": "2026-11-24",
-      "updated": "2026-11-25",
+      "updated": "2026-11-28",
       "id": "apple-product-red-homepod-airpods-max",
       "title": "Apple revives (PRODUCT)RED with a red HomePod mini 2 and AirPods Max 2",
       "rating": "Likely",
@@ -4969,8 +4977,16 @@
       ],
       "expected": "On or around Dec 1, 2026 (World AIDS Day, reported)",
       "claim": "Apple will release a HomePod mini 2 with red mesh and a silver AirPods Max 2 with white cushions and headband and a red Digital Crown, plus red AirPods Wrist Strap and Apple Watch Sport Band, tied to World AIDS Day on Dec 1.",
-      "why": "Reported by Bloomberg's Mark Gurman, who has a strong Apple record, and relayed by MacRumors and The Verge. Apple has sold no (PRODUCT)RED devices since early 2025, so this would be a revival. One source and a date that is only reported, so it is a Rumor until Apple announces it; we will check after Dec 1. Update Nov 25: Gurman added in a follow-up post that Apple will also release (PRODUCT)RED versions of the AirPods Pro Wrist Strap and the Apple Watch Sport Band, making four products (MacRumors). Still a single-source report; stays Rumor until Apple announces. Also Nov 25: Apple itself has scheduled a (RED) 20th-anniversary session at its SoHo store in New York on Dec 1 at 12 p.m. ET with marketing chief Greg Joswiak (MacRumors), which fits the reported date, and 9to5Mac separately heard of a (PRODUCT)RED AirTag. With Apple marking the day officially, this moves from Rumor to Likely; the products themselves are still unannounced.",
+      "why": "Reported by Bloomberg's Mark Gurman, who has a strong Apple record, and relayed by MacRumors and The Verge. Apple has sold no (PRODUCT)RED devices since early 2025, so this would be a revival. One source and a date that is only reported, so it is a Rumor until Apple announces it; we will check after Dec 1. Update Nov 25: Gurman added in a follow-up post that Apple will also release (PRODUCT)RED versions of the AirPods Pro Wrist Strap and the Apple Watch Sport Band, making four products (MacRumors). Still a single-source report; stays Rumor until Apple announces. Also Nov 25: Apple itself has scheduled a (RED) 20th-anniversary session at its SoHo store in New York on Dec 1 at 12 p.m. ET with marketing chief Greg Joswiak (MacRumors), which fits the reported date, and 9to5Mac separately heard of a (PRODUCT)RED AirTag. With Apple marking the day officially, this moves from Rumor to Likely; the products themselves are still unannounced. Update Nov 28: Photos of a red-mesh HomePod mini 2 in a box carrying the (RED) logo have appeared from stores ahead of any announcement (one shared on X and reposted by Gurman, one on Reddit), per MacRumors and GSMArena. That strengthens the HomePod part of the report, but Apple still hasn't announced anything, so it stays Likely until Dec 1.",
       "sources": [
+        {
+          "name": "MacRumors (Nov 27, retail photos)",
+          "url": "https://www.macrumors.com/2026/11/27/red-homepod-mini-2-seemingly-spotted/"
+        },
+        {
+          "name": "GSMArena (Nov 28)",
+          "url": "https://www.gsmarena.com/apple_homepod_mini_2_product_red_images-news-75687.php"
+        },
         {
           "name": "MacRumors (four RED products)",
           "url": "https://www.macrumors.com/2026/11/24/apple-to-release-four-red-products/"
@@ -5552,6 +5568,134 @@
         {
           "name": "VideoCardz",
           "url": "https://videocardz.com/newz/intel-razor-lake-ax-reportedly-features-two-variants-96gb-mop-and-192gb-mob"
+        }
+      ]
+    },
+    {
+      "status": "Active",
+      "first_reported": "2026-11-28",
+      "updated": "2026-11-28",
+      "id": "galaxy-s25-us-import-ban",
+      "title": "Galaxy S25 series faces a US import ban over a Maxell camera patent",
+      "rating": "Likely",
+      "categories": [
+        "samsung",
+        "android"
+      ],
+      "expected": "After the 60-day presidential review that began Nov 25, 2026 (around late January 2027)",
+      "claim": "The US ITC found Samsung infringed a Maxell camera patent (a viewfinder frame/guide feature) and issued an import ban and cease-and-desist order covering the Galaxy S25 series and some Galaxy tablets, which takes effect unless the president overturns it.",
+      "why": "This is an official ITC final ruling, reported by Bloomberg Law and Android Police, and presidential reversals are rare. But devices already sold, warranty replacements and models with Samsung's redesigned camera feature are exempt, Samsung has already shipped a workaround and could still license the patent, so the practical effect on shelves may be small. Likely that the ban stands; we will check when the review ends.",
+      "sources": [
+        {
+          "name": "Android Police",
+          "url": "https://www.androidpolice.com/samsung-galaxy-s25-ultra-could-be-banned-us-over-camera-patent-infringement/"
+        }
+      ]
+    },
+    {
+      "status": "Active",
+      "first_reported": "2026-11-28",
+      "updated": "2026-11-28",
+      "id": "oneplus-pad-go-2r-india-dec-9",
+      "title": "OnePlus Pad Go 2r tablet launches in India on Dec 9",
+      "rating": "Rumor",
+      "categories": [
+        "android"
+      ],
+      "expected": "Dec 9, 2026 (India, tipster)",
+      "claim": "OnePlus is finishing a new tablet called the OnePlus Pad Go 2r, launching in India on December 9.",
+      "why": "From a single tipster on X, relayed by GSMArena. There are no specs or prices, and OnePlus has not teased it. The name suggests a variant of the Pad Go 2 (12.1-inch 120Hz LCD, Dimensity 7300 Ultra), but whether it is a step up or down is unknown. One source, so it is a Rumor.",
+      "sources": [
+        {
+          "name": "GSMArena",
+          "url": "https://www.gsmarena.com/the_name_of_oneplus_next_tablet_leaks_along_with_its_launch_date-news-75681.php"
+        }
+      ]
+    },
+    {
+      "status": "Active",
+      "first_reported": "2026-11-28",
+      "updated": "2026-11-28",
+      "id": "realme-17-ultra-cooling-fan",
+      "title": "Realme 17 Ultra has a built-in cooling fan, 200MP camera and 9,000mAh battery",
+      "rating": "Rumor",
+      "categories": [
+        "android"
+      ],
+      "expected": "Not announced (overseas-only model, reported)",
+      "claim": "The Realme 17 Ultra (RMX5341) has a Snapdragon chip, a 6.78-inch 1.5K OLED at 165-185Hz, an active cooling fan with a light ring, a 200MP main plus 50MP 3.5x periscope camera, and a 9,000mAh battery with 100W charging, and it skips China.",
+      "why": "From tipster Abhishek Yadav on X, relayed by Gizmochina, with a model number. The refresh-rate figure differs between his post (165Hz) and Gizmochina's summary (185Hz), and Realme has confirmed nothing, including timing or price. Fans have appeared in other BBK-group leaks (Oppo K15 Turbo Pro), so it is plausible, but it is one leaker. Rumor.",
+      "sources": [
+        {
+          "name": "Gizmochina",
+          "url": "https://www.gizmochina.com/2026/11/28/realme-17-ultra-leaks-with-cooling-fan-200mp-camera-and-9000mah-battery/"
+        },
+        {
+          "name": "GSMArena (memory and colors)",
+          "url": "https://www.gsmarena.com/realme_17_ultra_ram_storage_colors_tipped-news-75669.php"
+        }
+      ]
+    },
+    {
+      "status": "Active",
+      "first_reported": "2026-11-28",
+      "updated": "2026-11-28",
+      "id": "chatgpt-android-calls-texts",
+      "title": "ChatGPT on Android gains calls, texts, media control and on-screen context",
+      "rating": "Rumor",
+      "categories": [
+        "ai",
+        "android"
+      ],
+      "expected": "Not announced (strings in app version 1.2026.328)",
+      "claim": "OpenAI is preparing the ChatGPT Android app to read contacts and call logs, place calls, read and send SMS, control playing media, use what is on screen as context, and possibly run its 'Dots' agents while locked or as the default assistant.",
+      "why": "Based on permission strings found in ChatGPT for Android 1.2026.328, reported by Android Authority and GSMArena. Code strings show work in progress, not a commitment; OpenAI has given no timing and features found this way sometimes never ship. Rumor.",
+      "sources": [
+        {
+          "name": "GSMArena",
+          "url": "https://www.gsmarena.com/chatgpt_for_android_could_soon_make_calls_and_send_texts-news-75677.php"
+        }
+      ]
+    },
+    {
+      "status": "Active",
+      "first_reported": "2026-11-28",
+      "updated": "2026-11-28",
+      "id": "samsung-camera-vision-mode",
+      "title": "Samsung's Camera app gets a Gemini-powered Vision mode and Auto portrait, likely with the Galaxy S27",
+      "rating": "Rumor",
+      "categories": [
+        "samsung",
+        "android",
+        "ai"
+      ],
+      "expected": "Galaxy S27 (early 2027), per code; not announced",
+      "claim": "One UI 9.5 code describes a new Vision camera mode with an AI scene summary, keywords, and Ask (Gemini) and Translate buttons, plus an Auto portrait feature that blurs backgrounds automatically when it sees a face or pet.",
+      "why": "Found in One UI 9.5 beta strings for the Galaxy S26 and reported by GSMArena, Android Authority and Engadget. The features don't work on the S26, and the code suggests they need hardware it lacks, so they are probably tied to the S27, but Samsung has not announced them. Code-only evidence, so Rumor.",
+      "sources": [
+        {
+          "name": "GSMArena",
+          "url": "https://www.gsmarena.com/samsung_is_working_on_vision_mode_and_auto_portrait_for_its_camera_app-news-75679.php"
+        }
+      ]
+    },
+    {
+      "status": "Active",
+      "first_reported": "2026-11-28",
+      "updated": "2026-11-28",
+      "id": "honor-magic10-pro-max-triple-200mp",
+      "title": "Honor Magic10 Pro Max is tested with three 200MP cameras, including a 200MP ultrawide",
+      "rating": "Rumor",
+      "categories": [
+        "android"
+      ],
+      "expected": "2027 (Magic9 Pro Max launched about two months ago)",
+      "claim": "Honor is evaluating the Magic10 Pro Max with three 200MP large-sensor cameras, including a 1/1.5-inch 200MP ultrawide.",
+      "why": "From Digital Chat Station on Weibo, relayed by GSMArena. DCS is a prolific and often accurate tipster, but 'being evaluated' is not a final spec and the phone is far off. Fits earlier 200MP Magic10 rumors (see the Magic10 LOFIC entry). Rumor.",
+      "sources": [
+        {
+          "name": "GSMArena",
+          "url": "https://www.gsmarena.com/honor_magic10_pro_max_could_have_three_200mp_cameras-news-75663.php"
         }
       ]
     }

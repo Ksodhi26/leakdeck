@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-27",
+  "updated": "2026-11-28",
   "items": [
     {
       "id": "gtc-berlin-2026",
@@ -5651,6 +5651,98 @@
         {
           "name": "Crunchyroll News",
           "url": "https://www.crunchyroll.com/news/latest/2026/11/26/xenoblade-chronicles-3-nintendo-switch-2-edition-overview-trailer"
+        }
+      ]
+    },
+    {
+      "id": "zeekr-7x-2027",
+      "name": "2027 Zeekr 7X (China)",
+      "brand": "Geely Zeekr",
+      "categories": [
+        "evs"
+      ],
+      "type": "Car",
+      "date": "2026-11-27",
+      "date_label": "Nov 27, 2026 (China launch at the Guangzhou Auto Show)",
+      "precision": "day",
+      "status": "Released",
+      "price": "229,800-269,800 yuan (limited-time 216,800-256,800 yuan with a deposit before Dec 31)",
+      "summary": "Zeekr launched the refreshed 7X electric SUV in China with 900V across the range and a new 85 kWh battery option, at an unchanged starting price.",
+      "details": "Launched Nov 27 at the Guangzhou Auto Show in three versions: RWD Max (75 kWh, 620 km CLTC), RWD Max+ (85 kWh, 680 km; optional 103 kWh Qilin pack for up to 802 km) and AWD Ultra (103 kWh, 715 km, 585 kW, 0-100 km/h in 2.98 s). The 75/85 kWh packs charge 10-80% in about 10.5 minutes and the 103 kWh pack in 10 minutes. It debuts Geely's G-ASD 4.1 driver assistance with a LiDAR, and active noise cancellation and electromagnetic damping are now standard. Guide prices run 229,800-269,800 yuan, unchanged at the low end. China launch only.",
+      "sources": [
+        {
+          "name": "CnEVPost (launch)",
+          "url": "https://cnevpost.com/2026/11/27/zeekr-launches-2027-7x/"
+        },
+        {
+          "name": "CnEVPost (launch date)",
+          "url": "https://cnevpost.com/2026/11/19/zeekr-sets-nov-27-launch-2027-7x/"
+        }
+      ]
+    },
+    {
+      "id": "silksong-sea-of-sorrow",
+      "name": "Hollow Knight: Silksong - Sea of Sorrow (free update)",
+      "brand": "Team Cherry",
+      "categories": [
+        "gaming"
+      ],
+      "type": "Game",
+      "date": "2026-12-11",
+      "date_label": "Dec 11, 2026",
+      "precision": "day",
+      "status": "Confirmed",
+      "price": "Free",
+      "summary": "Silksong's first content expansion, the nautical-themed Sea of Sorrow, arrives as a free update on Dec 11.",
+      "details": "Revealed in Team Cherry's 'Cherry Time!' presentation on Nov 27. Team Cherry says it adds multiple new areas, power-ups and bosses; the trailer also shows new NPCs. It is the game's first content update since launch.",
+      "sources": [
+        {
+          "name": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/action/silksong-is-getting-a-free-expansion-its-first-content-update-since-launch-in-2-weeks/"
+        }
+      ]
+    },
+    {
+      "id": "hela-of-mice-and-magic",
+      "name": "Hela: Of Mice and Magic",
+      "brand": "Xbox Game Pass",
+      "categories": [
+        "gaming"
+      ],
+      "type": "Game",
+      "date": "2026-12-01",
+      "date_label": "Dec 1, 2026 (day one on Game Pass)",
+      "precision": "day",
+      "status": "Confirmed",
+      "price": "",
+      "summary": "The cozy mouse adventure Hela launches Dec 1 on Xbox Series X|S, PC and cloud, day one on Game Pass Ultimate and PC Game Pass.",
+      "details": "Listed in Xbox Game Pass's first December wave alongside The Outlast Trials and World of Tanks Blitz (Dec 1), Freestyle Football 2 (Dec 3) and Nubby's Number Factory (Dec 14). Hela follows a group of mice helping people on behalf of a witch in a Scandinavian-inspired forest.",
+      "sources": [
+        {
+          "name": "GameSpot",
+          "url": "https://www.gamespot.com/articles/xbox-game-pass-kicks-off-december-with-horror-cozy-adventures-and-more/"
+        }
+      ]
+    },
+    {
+      "id": "hyundai-ioniq-m-china",
+      "name": "Hyundai IONIQ M (China)",
+      "brand": "Hyundai",
+      "categories": [
+        "evs"
+      ],
+      "type": "Car",
+      "date": "2027-06-01",
+      "date_label": "2027 (China; previewed by the Mercury Concept)",
+      "precision": "window",
+      "status": "Estimated",
+      "price": "",
+      "summary": "Hyundai previewed its entry-level China EV SUV with the Mercury Concept; it goes on sale as the IONIQ M in 2027.",
+      "details": "Shown at the Guangzhou Auto Show on Nov 27. Hyundai calls the B-segment SUV the most accessible IONIQ model; it is designed for China, with Zhuoyu L2++ driver assistance, ByteDance's Doubao AI in the cabin, and a CATL battery-swap version to follow. It launches in 2027 alongside an IONIQ V EREV. No battery, range or price yet (Electrek's sub-100,000-yuan figure is its own estimate).",
+      "sources": [
+        {
+          "name": "Electrek",
+          "url": "https://electrek.co/2026/11/27/hyundai-reveals-new-mercury-ev-concept-launch-as-ioniq-m-images/"
         }
       ]
     }

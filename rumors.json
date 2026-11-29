@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28",
+  "updated": "2026-11-29",
   "scale": {
     "Confirmed": "Announced by the company or shown in an official source.",
     "Likely": "Multiple credible outlets or hard evidence (certifications, databases, supply chain), but no official word.",
@@ -2522,11 +2522,15 @@
       ],
       "status": "Active",
       "first_reported": "2026-10-30",
-      "updated": "2026-11-24",
+      "updated": "2026-11-29",
       "expected": "Spring 2027 with iPhone 18 (rumored)",
       "claim": "The iPhone Air 2 launches next spring with a 6.55-inch flat 120Hz OLED, a 2nm A20-series chip, 48MP wide and 48MP ultrawide rear cameras and a bigger battery than the first Air.",
-      "why": "From tipster Digital Chat Station, relayed by GSMArena; it repeats earlier leaks of a second rear camera and a spring launch. DCS is reliable on Chinese phones but less proven on Apple, and the 5.2mm thickness and battery figures come from other, separate leaks. Apple has said nothing. Update Nov 10: tipster Smart Pikachu posted alleged iPhone Air 2 dummy units on Weibo showing two rear cameras and a slimmer body. Dummies are usually built from leaked CAD files, so they back the design but not the chip or screen specs. Update Nov 18: Korea's ETNews reports the Air 2 keeps the first Air's display specs so Apple can use existing OLED inventory, with Samsung Display the only supplier and panel production starting in late December or early January for a March launch (MacRumors). That supports the spring timing and an unchanged screen, but says nothing about the chip or cameras, so it stays a Rumor. Update Nov 20: Sonny Dickson posted new dummy units of the Air 2 and iPhone 18 showing two horizontally placed rear cameras on the Air's wide plateau (MacRumors). It is more support for the dual-camera design only; chip, screen and battery claims are unchanged, so it stays a Rumor. Update Nov 24: CAD files seen by Engadget, from a source with an accurate record on iPhone colors, show the Air 2 staying 5.6mm thick with two horizontally aligned rear lenses in a camera module that grows from 3.45mm to 3.8mm. That backs Gurman, Digital Chat Station and Jeff Pu on a second camera, but not the 48MP ultrawide resolution, chip or battery, so the full claim stays a Rumor.",
+      "why": "From tipster Digital Chat Station, relayed by GSMArena; it repeats earlier leaks of a second rear camera and a spring launch. DCS is reliable on Chinese phones but less proven on Apple, and the 5.2mm thickness and battery figures come from other, separate leaks. Apple has said nothing. Update Nov 10: tipster Smart Pikachu posted alleged iPhone Air 2 dummy units on Weibo showing two rear cameras and a slimmer body. Dummies are usually built from leaked CAD files, so they back the design but not the chip or screen specs. Update Nov 18: Korea's ETNews reports the Air 2 keeps the first Air's display specs so Apple can use existing OLED inventory, with Samsung Display the only supplier and panel production starting in late December or early January for a March launch (MacRumors). That supports the spring timing and an unchanged screen, but says nothing about the chip or cameras, so it stays a Rumor. Update Nov 20: Sonny Dickson posted new dummy units of the Air 2 and iPhone 18 showing two horizontally placed rear cameras on the Air's wide plateau (MacRumors). It is more support for the dual-camera design only; chip, screen and battery claims are unchanged, so it stays a Rumor. Update Nov 24: CAD files seen by Engadget, from a source with an accurate record on iPhone colors, show the Air 2 staying 5.6mm thick with two horizontally aligned rear lenses in a camera module that grows from 3.45mm to 3.8mm. That backs Gurman, Digital Chat Station and Jeff Pu on a second camera, but not the 48MP ultrawide resolution, chip or battery, so the full claim stays a Rumor. Update Nov 29: A South Korean tipster, relayed by GSMArena, says Apple is not adding a second speaker or making the Air 2 thinner; it keeps the current thickness but gets a bigger battery and a second (ultrawide) camera. That is consistent with the CAD leak on thickness and the dual-camera design; the chip and ultrawide resolution remain unverified, so it stays a Rumor.",
       "sources": [
+        {
+          "name": "GSMArena (Nov 29, Korean tipster)",
+          "url": "https://www.gsmarena.com/the_iphone_air_2_wont_bring_the_upgrades_everyone_is_hoping_for-news-75685.php"
+        },
         {
           "name": "Engadget (CAD leak)",
           "url": "https://www.engadget.com/2325828/new-leaks-reveal-the-iphone-18e-will-have-a-redesigned-camera-plateau/"
@@ -3361,7 +3365,7 @@
     {
       "status": "Active",
       "first_reported": "2026-11-10",
-      "updated": "2026-11-28",
+      "updated": "2026-11-29",
       "id": "galaxy-s27-camera-sensors",
       "title": "Galaxy S27 cameras: Ultra drops to a single 5x telephoto, S27 Pro gets a 10MP 3x zoom",
       "rating": "Rumor",
@@ -3371,8 +3375,12 @@
       ],
       "expected": "Galaxy S27 launch (early 2027)",
       "claim": "The Galaxy S27 and S27+ keep a 50MP main, 12MP ultrawide and 10MP 3x camera; the S27 Pro and Ultra share a 200MP ISOCELL HP6 main, a 50MP ultrawide and a 16MP selfie camera, but the Pro gets only a 10MP 3x telephoto and the Ultra a single 50MP 5x telephoto.",
-      "why": "From SammyGuru, relayed by Android Authority and GSMArena, with specific sensor part numbers. It fits Ice Universe's August claim that the Ultra has only three rear cameras, and on Nov 10 he said the fourth camera shown on dummy units shared by Sonny Dickson 'does not exist'. The Pro's 10MP 3x camera contradicts earlier leaks of 50MP 5x or 3.5x options. One sourced leak, Samsung has said nothing, so it is a Rumor. Update Nov 16: Ice Universe posted what he calls the '100% confirmed' final camera layout for the S27 Pro and Ultra: a wide rectangular island with two large stacked lenses and one smaller lens, which fits three rear cameras. SamMobile's summary lists the Pro's 3x zoom as 12MP rather than 10MP, so the Pro telephoto spec is still unsettled. It stays a Rumor. Update Nov 28: A tipster on X says the S27 Ultra's main camera is much better for night photos and video, with no samples (GSMArena). It doesn't change the hardware claim here, which stays a Rumor.",
+      "why": "From SammyGuru, relayed by Android Authority and GSMArena, with specific sensor part numbers. It fits Ice Universe's August claim that the Ultra has only three rear cameras, and on Nov 10 he said the fourth camera shown on dummy units shared by Sonny Dickson 'does not exist'. The Pro's 10MP 3x camera contradicts earlier leaks of 50MP 5x or 3.5x options. One sourced leak, Samsung has said nothing, so it is a Rumor. Update Nov 16: Ice Universe posted what he calls the '100% confirmed' final camera layout for the S27 Pro and Ultra: a wide rectangular island with two large stacked lenses and one smaller lens, which fits three rear cameras. SamMobile's summary lists the Pro's 3x zoom as 12MP rather than 10MP, so the Pro telephoto spec is still unsettled. It stays a Rumor. Update Nov 28: A tipster on X says the S27 Ultra's main camera is much better for night photos and video, with no samples (GSMArena). It doesn't change the hardware claim here, which stays a Rumor. Update Nov 29: Ice Universe posted a video of what he says is the S27 Ultra's design, showing a large camera island with two vertically stacked lenses and a third under the flash, i.e. no 3x telephoto (PhoneArena). It fits the three-camera claim but is still leaker material; stays a Rumor.",
       "sources": [
+        {
+          "name": "PhoneArena (Nov 29, Ice Universe video)",
+          "url": "https://www.phonearena.com/news/video-shows-off-new-samsung-galaxy-s27-ultra-design_id185219"
+        },
         {
           "name": "GSMArena (Nov 27, night photos)",
           "url": "https://www.gsmarena.com/galaxy_s27_ultra_tipped_to_improve_night_photography_and_video-news-75678.php"
@@ -5615,17 +5623,21 @@
     {
       "status": "Active",
       "first_reported": "2026-11-28",
-      "updated": "2026-11-28",
+      "updated": "2026-11-29",
       "id": "realme-17-ultra-cooling-fan",
       "title": "Realme 17 Ultra has a built-in cooling fan, 200MP camera and 9,000mAh battery",
       "rating": "Rumor",
       "categories": [
         "android"
       ],
-      "expected": "Not announced (overseas-only model, reported)",
+      "expected": "Q1 2027 in India (expected, per GSMArena); overseas-only model, reported",
       "claim": "The Realme 17 Ultra (RMX5341) has a Snapdragon chip, a 6.78-inch 1.5K OLED at 165-185Hz, an active cooling fan with a light ring, a 200MP main plus 50MP 3.5x periscope camera, and a 9,000mAh battery with 100W charging, and it skips China.",
-      "why": "From tipster Abhishek Yadav on X, relayed by Gizmochina, with a model number. The refresh-rate figure differs between his post (165Hz) and Gizmochina's summary (185Hz), and Realme has confirmed nothing, including timing or price. Fans have appeared in other BBK-group leaks (Oppo K15 Turbo Pro), so it is plausible, but it is one leaker. Rumor.",
+      "why": "From tipster Abhishek Yadav on X, relayed by Gizmochina, with a model number. The refresh-rate figure differs between his post (165Hz) and Gizmochina's summary (185Hz), and Realme has confirmed nothing, including timing or price. Fans have appeared in other BBK-group leaks (Oppo K15 Turbo Pro), so it is plausible, but it is one leaker. Rumor. Update Nov 29: The original tipster adds a full metal build, ColorOS 17, 120x zoom, Open Gate and log video and 4K/120fps recording, while a second source shared an image (possibly not the final design) and broadly backs the fan and RGB light ring but contradicts some details: no ultrawide camera, an 8,700mAh typical battery, and a 185Hz panel used only in supported games with the system capped at 165Hz (GSMArena). GSMArena expects an India launch in Q1 2027. Two leakers agree on the core idea but disagree on specs, so it stays a Rumor.",
       "sources": [
+        {
+          "name": "GSMArena (Nov 29, second source)",
+          "url": "https://www.gsmarena.com/realme_17_ultra_specs_design-news-75684.php"
+        },
         {
           "name": "Gizmochina",
           "url": "https://www.gizmochina.com/2026/11/28/realme-17-ultra-leaks-with-cooling-fan-200mp-camera-and-9000mah-battery/"
@@ -5696,6 +5708,27 @@
         {
           "name": "GSMArena",
           "url": "https://www.gsmarena.com/honor_magic10_pro_max_could_have_three_200mp_cameras-news-75663.php"
+        }
+      ]
+    },
+    {
+      "status": "Active",
+      "first_reported": "2026-11-29",
+      "updated": "2026-11-29",
+      "id": "galaxy-a58-exynos-1680",
+      "title": "Galaxy A58 keeps the A57's Exynos 1680, only with higher clocks",
+      "rating": "Rumor",
+      "categories": [
+        "samsung",
+        "android"
+      ],
+      "expected": "March-April 2027 (expected)",
+      "claim": "The Galaxy A58 uses the same Exynos 1680 chip as the Galaxy A57, with higher CPU clock speeds but about the same everyday performance.",
+      "why": "From an unnamed tipster on X, relayed by GSMArena. It fits an earlier leak that the A58 keeps the A57's cameras and the 3C listing showing unchanged 45W charging (see the A58 charging entry), but it is a single tipster and Samsung has announced nothing. Rumor.",
+      "sources": [
+        {
+          "name": "GSMArena",
+          "url": "https://www.gsmarena.com/samsung_galaxy_a58s_chipset_leaks-news-75680.php"
         }
       ]
     }

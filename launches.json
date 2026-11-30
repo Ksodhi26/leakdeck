@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29",
+  "updated": "2026-11-30",
   "items": [
     {
       "id": "gtc-berlin-2026",
@@ -1180,13 +1180,17 @@
       ],
       "type": "Chip",
       "date": "2027-01-06",
-      "date_label": "CES 2027 (Jan 2027), retail Q1",
+      "date_label": "CES 2027 (Jan 2027) reveal expected; retail Q1 (February reported)",
       "precision": "window",
       "status": "Estimated",
       "price": "",
       "summary": "Intel's next desktop CPUs are expected to debut at CES 2027 with first retail models in Q1 2027; Intel has not confirmed.",
-      "details": "Intel CEO Lip-Bu Tan said on the Oct 29 earnings call that Nova Lake, Intel's first 18A-P client product, is 'tracking ahead of schedule' and that Intel will share more at CES in January. He did not give a launch or retail date. Earlier leaker claims and trade-press reports point to mass production in Q4 2026 and first retail models in Q1 2027. The 52-core flagship is expected later.",
+      "details": "Intel CEO Lip-Bu Tan said on the Oct 29 earnings call that Nova Lake, Intel's first 18A-P client product, is 'tracking ahead of schedule' and that Intel will share more at CES in January. He did not give a launch or retail date. Earlier leaker claims and trade-press reports point to mass production in Q4 2026 and first retail models in Q1 2027. The 52-core flagship is expected later. Update Nov 30: a leaked qualification-sample document (VideoCardz, via Tom's Hardware, Nov 25) lists seven Core Ultra 4000-series desktop chips from 22 to 28 cores, topped by a 5.5GHz Core Ultra 9 4970K with 144MB of bLLC cache, all with DDR5-8000 support. Tom's Hardware expects motherboards at CES and the chips around February 2027; Intel has given no date.",
       "sources": [
+        {
+          "name": "Tom's Hardware (Nov 25 SKU leak)",
+          "url": "https://www.tomshardware.com/pc-components/cpus/7-new-intel-nova-lake-s-core-ultra-4000-series-cpus-detailed-in-new-leak-lineup-includes-5-5ghz-ultra-9-4970k-bfc-ahead-of-the-expected-february-2027-release"
+        },
         {
           "name": "Tom's Hardware (Intel Q3 call)",
           "url": "https://www.tomshardware.com/pc-components/cpus/intel-confirms-nova-lake-will-use-advanced-18a-p-node-more-details-at-ces-company-says-its-taking-panther-lake-capacity-offline-to-build-more-granite-rapids-data-center-cpus"
@@ -5791,6 +5795,122 @@
         {
           "name": "Nintendo Everything",
           "url": "https://nintendoeverything.com/the-eminence-in-shadow-phantom-echoes-receives-nintendo-switch-2-release-date-new-trailer/"
+        }
+      ]
+    },
+    {
+      "id": "apple-red-collection-2026",
+      "name": "Apple (RED) 20th-anniversary collection",
+      "brand": "Apple",
+      "categories": [
+        "apple"
+      ],
+      "type": "Gadget",
+      "date": "2026-11-30",
+      "date_label": "Nov 30, 2026 (orders; in stores Dec 1)",
+      "precision": "day",
+      "status": "Released",
+      "price": "HomePod mini 2 $149; Apple Watch Series 12 (RED) from $699; AirPods Pro 3 with (RED) Wrist Strap from $269; AirTag with FineWoven Key Ring $59",
+      "summary": "Apple marks 20 years with (RED) with five special editions: AirPods Max 2, HomePod mini 2, Apple Watch Series 12 Titanium, AirPods Pro 3 with Wrist Strap and AirTag with a FineWoven Key Ring.",
+      "details": "Announced Nov 30 and orderable the same day, with in-store availability from Tuesday, Dec 1 in the US and dozens of other countries (some stores offered pickup a day early). AirPods Max 2 come in 'Silver (RED)' with a white headband, red Digital Crown and red inner mesh. The red Wrist Strap, Sport Band and FineWoven Key Ring are only sold in bundles with specially engraved devices, not separately. Part of the proceeds goes to the Global Fund's HIV/AIDS work in sub-Saharan Africa.",
+      "sources": [
+        {
+          "name": "MacRumors",
+          "url": "https://www.macrumors.com/2026/11/30/apple-announces-five-new-red-products/"
+        },
+        {
+          "name": "MacRumors (bundles and prices)",
+          "url": "https://www.macrumors.com/2026/11/30/red-accessories-require-buying-devices/"
+        }
+      ]
+    },
+    {
+      "id": "rayman-legends-retold",
+      "name": "Rayman Legends Retold",
+      "brand": "Ubisoft",
+      "categories": [
+        "gaming"
+      ],
+      "type": "Game",
+      "date": "2026-12-03",
+      "date_label": "Dec 3, 2026",
+      "precision": "day",
+      "status": "Confirmed",
+      "price": "$39.99 Standard, $49.99 Deluxe (store listings)",
+      "summary": "Ubisoft's 3D reimagining of the 2013 platformer, with a new villain, a sixth realm and voiced story, launches Dec 3 on PS5, Xbox Series X|S, Switch 2 and PC.",
+      "details": "Delayed from October 1 to December 3 in September. Adds a new sixth realm, four new musical stages, dragon rides and the Cave of Trials, plus voiced cinematics; up to four-player couch co-op. The Standard Edition includes Rayman Origins: Enhanced Edition. Steam unlocks at 15:00 UTC (7 a.m. PST) on Dec 3; console listings show 05:00 UTC.",
+      "sources": [
+        {
+          "name": "Ubisoft News",
+          "url": "https://news.ubisoft.com/en-us/article/2WxMvhIp4tEdeBz8HELI15/rayman-legends-retold-launching-october-1"
+        },
+        {
+          "name": "Gematsu (delay to Dec 3)",
+          "url": "https://www.gematsu.com/2026/09/rayman-legends-retold-delayed-to-december-3"
+        },
+        {
+          "name": "Xbox Wire",
+          "url": "https://news.xbox.com/en-us/2026/11/27/next-week-on-xbox-new-games-for-november-30-to-december-4/"
+        },
+        {
+          "name": "Pixel Herald (prices, unlock times)",
+          "url": "https://pixelherald.com/rayman-legends-retold-story-trailer-new-villain-december-3/"
+        }
+      ]
+    },
+    {
+      "id": "gemini-4-argon-carbon-price-increase",
+      "name": "Gemini 4 Argon and Carbon API price increase",
+      "brand": "Google",
+      "categories": [
+        "ai"
+      ],
+      "type": "Software",
+      "date": "2026-12-01",
+      "date_label": "Dec 1, 2026 (introductory pricing ends Nov 30)",
+      "precision": "day",
+      "status": "Confirmed",
+      "price": "$2/$10 to $4/$20 per million input/output tokens",
+      "summary": "Introductory Gemini API pricing for Gemini 4 Argon and Carbon ends Nov 30; from Dec 1 both cost $4 per million input and $20 per million output tokens.",
+      "details": "Google's Carbon launch post (Nov 10) says the $2/$10 introductory price lasts until Nov 30, after which $4/$20 applies. Per Google's pricing page (via Tech Times), cached input doubles to $0.20 and Batch/Flex to $2/$10, while Gemini 4 Neon ($3/$15) and Hydrogen ($1.50/$7.50) are unchanged. Google has not said what time or time zone the change takes effect. Gemini 3.8 Flash prices double on Jan 1, 2027.",
+      "sources": [
+        {
+          "name": "Google blog (Carbon launch)",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-carbon-now-available/"
+        },
+        {
+          "name": "Tech Times",
+          "url": "https://www.techtimes.com/articles/331799/20261130/google-gemini-api-price-increase-tuesday-puts-gemini-4-argon-carbons-4-20-neon-costs-25-less.htm"
+        }
+      ]
+    },
+    {
+      "id": "dawn-of-war-4",
+      "name": "Warhammer 40,000: Dawn of War IV",
+      "brand": "KING Art Games / Deep Silver",
+      "categories": [
+        "gaming"
+      ],
+      "type": "Game",
+      "date": "2026-12-03",
+      "date_label": "Dec 3, 2026 (Commander Edition early access from Nov 30)",
+      "precision": "day",
+      "status": "Confirmed",
+      "price": "",
+      "summary": "KING Art's Warhammer 40,000 RTS launches on PC on Dec 3 at 16:00 UTC (8 a.m. PST); Commander Edition owners get a 3-day early unlock from Nov 30.",
+      "details": "Delayed in August from its earlier date to Dec 3 for optimisation, bug fixing and polish. Four factions, non-linear campaigns, multiplayer and modes such as Last Stand and Skirmish. Year One plans free updates (Crusade Mode returns, new maps, modes, Commanders and a Mission Editor) and two story expansions adding a new faction. PC only.",
+      "sources": [
+        {
+          "name": "PLAION press release",
+          "url": "https://press.plaion.com/DAWN-OF-WAR-IV-NOW-LAUNCHES-ON-DECEMBER-3"
+        },
+        {
+          "name": "Deep Silver (global release times)",
+          "url": "https://www.deepsilver.com/games/dawn-of-war-iv/news/global-release-times"
+        },
+        {
+          "name": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/strategy/dawn-of-war-4-release-date-launch-times/"
         }
       ]
     }

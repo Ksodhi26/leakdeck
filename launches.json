@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30",
+  "updated": "2026-12-01",
   "items": [
     {
       "id": "gtc-berlin-2026",
@@ -3529,8 +3529,12 @@
       "precision": "day",
       "status": "Confirmed",
       "summary": "Nothing's first AI-native product, launching Dec 8, is the Ear (note): earbuds whose charging case records and transcribes meetings and calls.",
-      "details": "Pei announced the December timing in an essay posted on X on Nov 4, with a teaser image showing only rounded corners and curved edges. Nothing has not named the product or given its form factor, price or exact date, and pitches it as a productivity tool first. Earlier reports said Nothing is working on AI wearables, including smart glasses, but that is not confirmed as this device. Update Nov 19: a photo posted by DJ Sebastian Ingrosso shows a small, screenless palm-sized device that Android Authority says its sources confirm is Nothing's AI product. It has two buttons (one for recording, one labeled 'TALK') and red and green LEDs, which hints at voice notes or meeting capture, but Nothing has not said what it does. Update Nov 20: Nothing posted on X 'Be present. It's noted. 8 December.' with a close-up of a brushed metal casing and a round button (Android Authority). The date is official; the product name, what it does, price and whether Dec 8 is a full launch or only a reveal are not. Update Nov 24: Carl Pei gave Bloomberg's Mark Gurman a first look. The product is called Ear (note): earbuds plus a charging case, with microphones on both, that record and transcribe in-person conversations (via the case) and phone calls (via the earbuds). The case has a 'Talk' button that starts recording, two status LEDs and a separate record-marked button; a companion app holds recordings, summaries and transcripts, and the earbuds can talk to AI agents. Nothing says it added privacy measures but has not given a price. Update Nov 25-26: Nothing posted official images and a short description on X. It calls Ear (note) an AI notetaker with its best in-ear audio yet; it transcribes and summarizes in-person conversations, calls, online meetings and voice notes without another device, supports Hi-Res Audio, and can brief you before meetings and suggest next steps after. The case is aluminum with squared edges and clear windows, with Walkman-inspired Talk and Record buttons. Price is still unannounced.",
+      "details": "Pei announced the December timing in an essay posted on X on Nov 4, with a teaser image showing only rounded corners and curved edges. Nothing has not named the product or given its form factor, price or exact date, and pitches it as a productivity tool first. Earlier reports said Nothing is working on AI wearables, including smart glasses, but that is not confirmed as this device. Update Nov 19: a photo posted by DJ Sebastian Ingrosso shows a small, screenless palm-sized device that Android Authority says its sources confirm is Nothing's AI product. It has two buttons (one for recording, one labeled 'TALK') and red and green LEDs, which hints at voice notes or meeting capture, but Nothing has not said what it does. Update Nov 20: Nothing posted on X 'Be present. It's noted. 8 December.' with a close-up of a brushed metal casing and a round button (Android Authority). The date is official; the product name, what it does, price and whether Dec 8 is a full launch or only a reveal are not. Update Nov 24: Carl Pei gave Bloomberg's Mark Gurman a first look. The product is called Ear (note): earbuds plus a charging case, with microphones on both, that record and transcribe in-person conversations (via the case) and phone calls (via the earbuds). The case has a 'Talk' button that starts recording, two status LEDs and a separate record-marked button; a companion app holds recordings, summaries and transcripts, and the earbuds can talk to AI agents. Nothing says it added privacy measures but has not given a price. Update Nov 25-26: Nothing posted official images and a short description on X. It calls Ear (note) an AI notetaker with its best in-ear audio yet; it transcribes and summarizes in-person conversations, calls, online meetings and voice notes without another device, supports Hi-Res Audio, and can brief you before meetings and suggest next steps after. The case is aluminum with squared edges and clear windows, with Walkman-inspired Talk and Record buttons. Price is still unannounced. Update Dec 1: Nothing detailed the companion Essential app: a 'Super Mic' mode records from up to 5 m away, transcripts identify speakers and turn into summaries, the app prepares briefs before calendar events, 'Ask Essential' searches across notes and recordings, and an MCP connector can pass notes and to-dos to assistants such as Claude or ChatGPT. Both launch Dec 8 (GSMArena).",
       "sources": [
+        {
+          "name": "GSMArena (Essential app, Dec 1)",
+          "url": "https://www.gsmarena.com/nothing_details_the_essential_app_for_the_ear_note_ai_transcription_and_an_mcp_connector-news-75716.php"
+        },
         {
           "name": "GSMArena (official images, Nov 26)",
           "url": "https://www.gsmarena.com/nothing_releases_new_images_of_the_ear_note_ai_notetaker_earbuds-news-75643.php"
@@ -5224,11 +5228,15 @@
       "status": "Expected",
       "price": "From 169,900 AED (SU7 Standard) to 375,900 AED (SU7 Ultra)",
       "summary": "Xiaomi's cars go on sale outside China for the first time, in the UAE through distributor Gargash Prime Automotive.",
-      "details": "13 variants of the SU7 sedan, YU7 SUV and Skynomad extended-range SUV are listed. First deliveries of the SU7 Standard and Ultra, YU7 Standard and Skynomad N70 Pro are scheduled for December 2026, with the remaining variants in February 2027 (CarNewsChina via Electrek). Lei Jun said at the APEC CEO Summit on Nov 17 that Xiaomi will enter Western car markets next year.",
+      "details": "13 variants of the SU7 sedan, YU7 SUV and Skynomad extended-range SUV are listed. First deliveries of the SU7 Standard and Ultra, YU7 Standard and Skynomad N70 Pro are scheduled for December 2026, with the remaining variants in February 2027 (CarNewsChina via Electrek). Lei Jun said at the APEC CEO Summit on Nov 17 that Xiaomi will enter Western car markets next year. Update Dec 1: Gargash Prime's site still lists the YU7 Standard as 'December 2026, built to order'; no deliveries have been reported yet.",
       "sources": [
         {
           "name": "Electrek",
           "url": "https://electrek.co/2026/11/21/red-wave-xiaomi-goes-global-with-first-overseas-ev-sales/"
+        },
+        {
+          "name": "Gargash Prime (YU7 listing)",
+          "url": "https://www.gargashprimeautomotive.ae/buy/yu7"
         }
       ]
     },
@@ -5284,20 +5292,24 @@
     },
     {
       "id": "iqoo-16-india",
-      "name": "iQOO 16 (India)",
+      "name": "iQOO 16 and iQOO 16s (India)",
       "brand": "iQOO",
       "categories": [
         "android"
       ],
       "type": "Phone",
       "date": "2026-12-01",
-      "date_label": "December 2026 (tipster; iQOO has confirmed India but no date)",
+      "date_label": "Late December 2026 (tipster; iQOO has confirmed India but no date)",
       "precision": "window",
       "status": "Expected",
       "price": "",
       "summary": "iQOO's Snapdragon 8 Elite Extreme Gen 6 flagship, launched in China in September, is coming to India.",
-      "details": "iQOO confirmed the India launch at India Mobile Congress 2026 without a date. An Amazon India 'coming soon' page with official images and OriginOS 7 briefly went live, and tipster PassionateGeekz says the launch is next month (Gizmochina, Nov 23). The China model has a 6.85-inch 2K 165Hz AMOLED, an 8,400mAh battery with 100W wired and 40W wireless charging and three 50MP rear cameras, from CNY 5,999. Indian pricing is not announced. Update Nov 25: iQOO made an official India microsite live, confirming Amazon as the sales channel and the same Snapdragon 8 Elite Extreme Gen 6 as the China model, with the tagline 'Built for Builders'. There is still no date; Gadgets 360 expects December, and tipster Abhishek Yadav earlier pointed to Dec 15-17 (unconfirmed).",
+      "details": "iQOO confirmed the India launch at India Mobile Congress 2026 without a date. An Amazon India 'coming soon' page with official images and OriginOS 7 briefly went live, and tipster PassionateGeekz says the launch is next month (Gizmochina, Nov 23). The China model has a 6.85-inch 2K 165Hz AMOLED, an 8,400mAh battery with 100W wired and 40W wireless charging and three 50MP rear cameras, from CNY 5,999. Indian pricing is not announced. Update Nov 25: iQOO made an official India microsite live, confirming Amazon as the sales channel and the same Snapdragon 8 Elite Extreme Gen 6 as the China model, with the tagline 'Built for Builders'. There is still no date; Gadgets 360 expects December, and tipster Abhishek Yadav earlier pointed to Dec 15-17 (unconfirmed). Update Dec 1: iQOO India CEO Nipun Marya confirmed in an interview with YouTuber Geekyranjit that the iQOO 16s launches in India alongside the iQOO 16, priced under Rs 75,000, and has started teasing the 16 (2K display, 'world's first' 5GHz phone CPU). There is still no date; tipster Gadgetsdata says late December with sales in January, and tips about Rs 1.2 lakh for the 16 (91mobiles, PCQuest). The 16 and 16s launch in Malaysia on Dec 8 first.",
       "sources": [
+        {
+          "name": "91mobiles (16s confirmed, Dec 1)",
+          "url": "https://www.91mobiles.com/hub/iqoo-16-16s-india-launch-confirmed-together/"
+        },
         {
           "name": "Gadgets 360 (official microsite, Nov 25)",
           "url": "https://www.gadgets360.com/mobiles/news/iqoo-16-india-launch-confirmed-availability-details-specifications-features-12374341"
@@ -5309,6 +5321,10 @@
         {
           "name": "Gizmochina",
           "url": "https://www.gizmochina.com/2026/11/23/iqoo-16-amazon-and-iqoo-16r-geekbench-listings-spotted-launch-fast-approaching/"
+        },
+        {
+          "name": "PCQuest (Dec 1)",
+          "url": "https://www.pcquest.com/smartphones/iqoo-16-india-launch-snapdragon-5ghz-display-price-12856798"
         }
       ]
     },
@@ -5717,14 +5733,22 @@
       "date": "2026-12-01",
       "date_label": "Dec 1, 2026 (day one on Game Pass)",
       "precision": "day",
-      "status": "Confirmed",
+      "status": "Released",
       "price": "",
       "summary": "The cozy mouse adventure Hela launches Dec 1 on Xbox Series X|S, PC and cloud, day one on Game Pass Ultimate and PC Game Pass.",
-      "details": "Listed in Xbox Game Pass's first December wave alongside The Outlast Trials and World of Tanks Blitz (Dec 1), Freestyle Football 2 (Dec 3) and Nubby's Number Factory (Dec 14). Hela follows a group of mice helping people on behalf of a witch in a Scandinavian-inspired forest.",
+      "details": "Listed in Xbox Game Pass's first December wave alongside The Outlast Trials and World of Tanks Blitz (Dec 1), Freestyle Football 2 (Dec 3) and Nubby's Number Factory (Dec 14). Hela follows a group of mice helping people on behalf of a witch in a Scandinavian-inspired forest. Update Dec 1: Knights Peak and Windup announced the game is out now on Switch 2, PS5, Xbox Series X|S and PC (digital, plus a physical Harmony Edition on Switch 2, Xbox Series X and PS5), with solo, local split-screen and up to four-player online cross-play; it is in Game Pass Ultimate and PC Game Pass from day one.",
       "sources": [
+        {
+          "name": "Business Wire (out now)",
+          "url": "https://www.businesswire.com/news/home/20261201210597/en/Knights-Peak-and-Windup-Games-Hela-of-Mice-Magic-is-Available-Now"
+        },
         {
           "name": "GameSpot",
           "url": "https://www.gamespot.com/articles/xbox-game-pass-kicks-off-december-with-horror-cozy-adventures-and-more/"
+        },
+        {
+          "name": "TrueAchievements (Game Pass today)",
+          "url": "https://www.trueachievements.com/news/hela-of-mice-and-magic-the-outlast-trials-xbox-game-pass"
         }
       ]
     },
@@ -5759,13 +5783,17 @@
       ],
       "type": "Game",
       "date": "2026-12-01",
-      "date_label": "Dec 1, 2026",
+      "date_label": "Dec 1, 2026, 8 a.m. PST (16:00 UTC)",
       "precision": "day",
       "status": "Confirmed",
       "price": "",
-      "summary": "Subnautica 2's first big content update adds the dark Tar Delta region and the Frog, a climbing mech upgrade for the Tadpole sub.",
-      "details": "Detailed by creative director Anthony Gallegos to PC Gamer. The Tar Delta is a steep, dark biome built around the Collector Leviathan, with story elements about the creature. The Frog converts the Tadpole mini-sub into a walking mech that can climb (no drill arm or grapple). Also adds creatures, resources, craftables and Subnautica 1-style rounded rooms. Price not stated; treated as a game update.",
+      "summary": "Subnautica 2's first big content update (Early Access 2.0) adds the dark Tar Delta region, the next story chapter and the FROG, a climbing mech chassis for the Tadpole sub.",
+      "details": "Detailed by creative director Anthony Gallegos to PC Gamer. The Tar Delta is a steep, dark biome built around the Collector Leviathan, with story elements about the creature. The Frog converts the Tadpole mini-sub into a walking mech that can climb (no drill arm or grapple). Also adds creatures, resources, craftables and Subnautica 1-style rounded rooms. Price not stated; treated as a game update. Update Nov 28-Dec 1: Unknown Worlds showed the trailer at its Leap Forward showcase and set the update for Dec 1 at 8 a.m. PST on Steam, Epic and Xbox, free for owners. It also adds Biomods and tools, round base rooms, and Polish and Turkish localisation.",
       "sources": [
+        {
+          "name": "Unknown Worlds (trailer and time)",
+          "url": "https://unknownworlds.com/en/news/subnautica-2-tar-trek-trailer"
+        },
         {
           "name": "PC Gamer",
           "url": "https://www.pcgamer.com/games/survival-crafting/subnautica-2s-first-major-update-surfaces-next-week-bringing-a-hulking-mech-suit-and-a-new-region-thats-home-to-the-survival-sims-scariest-creature/"
@@ -5867,13 +5895,17 @@
       ],
       "type": "Software",
       "date": "2026-12-01",
-      "date_label": "Dec 1, 2026 (introductory pricing ends Nov 30)",
+      "date_label": "Dec 1, 2026 (introductory pricing ended Nov 30)",
       "precision": "day",
-      "status": "Confirmed",
+      "status": "Released",
       "price": "$2/$10 to $4/$20 per million input/output tokens",
       "summary": "Introductory Gemini API pricing for Gemini 4 Argon and Carbon ends Nov 30; from Dec 1 both cost $4 per million input and $20 per million output tokens.",
-      "details": "Google's Carbon launch post (Nov 10) says the $2/$10 introductory price lasts until Nov 30, after which $4/$20 applies. Per Google's pricing page (via Tech Times), cached input doubles to $0.20 and Batch/Flex to $2/$10, while Gemini 4 Neon ($3/$15) and Hydrogen ($1.50/$7.50) are unchanged. Google has not said what time or time zone the change takes effect. Gemini 3.8 Flash prices double on Jan 1, 2027.",
+      "details": "Google's Carbon launch post (Nov 10) says the $2/$10 introductory price lasts until Nov 30, after which $4/$20 applies. Per Google's pricing page (via Tech Times), cached input doubles to $0.20 and Batch/Flex to $2/$10, while Gemini 4 Neon ($3/$15) and Hydrogen ($1.50/$7.50) are unchanged. Google has not said what time or time zone the change takes effect. Gemini 3.8 Flash prices double on Jan 1, 2027. Update Dec 1: Google's Gemini API pricing page now lists Gemini 4 Argon and Carbon at $4 per million input and $20 per million output tokens (thinking tokens included), so the increase is in effect.",
       "sources": [
+        {
+          "name": "Gemini API pricing",
+          "url": "https://aistudio.google.com/docs/pricing"
+        },
         {
           "name": "Google blog (Carbon launch)",
           "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-carbon-now-available/"
@@ -5911,6 +5943,128 @@
         {
           "name": "PC Gamer",
           "url": "https://www.pcgamer.com/games/strategy/dawn-of-war-4-release-date-launch-times/"
+        }
+      ]
+    },
+    {
+      "id": "tesla-annual-meeting-2026",
+      "name": "Tesla 2026 Annual Shareholder Meeting",
+      "brand": "Tesla",
+      "categories": [
+        "evs"
+      ],
+      "type": "Event",
+      "date": "2026-12-03",
+      "date_label": "Dec 3, 2026, 3 p.m. CT (Austin and livestream)",
+      "precision": "day",
+      "status": "Confirmed",
+      "price": "",
+      "summary": "Tesla's annual meeting at Gigafactory Texas, livestreamed, with votes on re-electing Elon Musk, Robyn Denholm and JB Straubel, a non-binding pay vote and auditor ratification.",
+      "details": "Tesla's meeting page sets Thursday, Dec 3 at 3 p.m. Central, with limited in-person seats by lottery and a public livestream. It is being watched for any word on the reported SpaceX-Tesla merger talks (see our rumor tracker); the WSJ said some involved had hoped for a deal by this meeting, but nothing has been announced.",
+      "sources": [
+        {
+          "name": "Tesla (meeting details)",
+          "url": "https://www.votetesla.com/annual-meeting-details/"
+        },
+        {
+          "name": "USA Today",
+          "url": "https://www.usatoday.com/story/news/state/texas/2026/11/30/elon-musk-tesla-shareholder-austin-texas-meeting-spacex-merger-rumors/93017569007/"
+        }
+      ]
+    },
+    {
+      "id": "the-game-awards-2026",
+      "name": "The Game Awards 2026",
+      "brand": "The Game Awards",
+      "categories": [
+        "gaming"
+      ],
+      "type": "Event",
+      "date": "2026-12-10",
+      "date_label": "Dec 10, 2026 (Peacock Theater, Los Angeles; livestream)",
+      "precision": "day",
+      "status": "Confirmed",
+      "price": "",
+      "summary": "Geoff Keighley's annual awards show and trailer showcase streams live from the Peacock Theater in Los Angeles on Thursday, Dec 10.",
+      "details": "Announced in August by The Game Awards. Usually the biggest night of the year for new game reveals and release dates; this year the show is also streaming on Disney+ (Variety).",
+      "sources": [
+        {
+          "name": "The Game Awards",
+          "url": "https://thegameawards.com/news/tga-returns-december-10-2026"
+        },
+        {
+          "name": "Variety",
+          "url": "https://variety.com/2026/awards/news/game-awards-disney-plus-livestream-1236946139/"
+        }
+      ]
+    },
+    {
+      "id": "huawei-pura-x-max-global",
+      "name": "Huawei Pura X Max (global launch)",
+      "brand": "Huawei",
+      "categories": [
+        "android"
+      ],
+      "type": "Phone",
+      "date": "2026-12-10",
+      "date_label": "Dec 10, 2026 (Istanbul event)",
+      "precision": "day",
+      "status": "Confirmed",
+      "price": "",
+      "summary": "Huawei takes its wide foldable, on sale in China since May, global at a 'Widen the Wow' event in Istanbul on Dec 10.",
+      "details": "Huawei Mobile announced the event on X on Nov 30. The China model has a 7.7-inch 120Hz inner screen, a 5.4-inch 120Hz cover screen, Kirin 9030 Pro, 12/16GB RAM, a 50MP main camera with OIS, a 50MP 3.5x periscope, a 12.5MP ultrawide and a 5,300mAh battery with 66W wired and 50W wireless charging. Global prices and markets are not announced; like other Huawei phones it will not have Google services.",
+      "sources": [
+        {
+          "name": "GSMArena",
+          "url": "https://www.gsmarena.com/huawei_schedules_a_global_launch_event_for_the_pura_x_max-news-75709.php"
+        }
+      ]
+    },
+    {
+      "id": "kirby-and-the-world-beyond",
+      "name": "Kirby and the World Beyond",
+      "brand": "Nintendo",
+      "categories": [
+        "gaming"
+      ],
+      "type": "Game",
+      "date": "2027-03-04",
+      "date_label": "Mar 4, 2027",
+      "precision": "day",
+      "status": "Confirmed",
+      "price": "",
+      "summary": "Nintendo's next Kirby game for Switch 2 now has a date, Mar 4, 2027, alongside special-edition Joy-Con inspired by the game.",
+      "details": "Announced by Nintendo on Dec 1 (GameSpot). Switch 2 exclusive. Price and edition details had not been reported at the time of writing.",
+      "sources": [
+        {
+          "name": "GameSpot",
+          "url": "https://www.gamespot.com/articles/kirby-and-the-world-beyond-gets-march-2027-release-date/"
+        }
+      ]
+    },
+    {
+      "id": "oneplus-turbo-7-series-china",
+      "name": "OnePlus Turbo 7 and Turbo 7 Pro (China)",
+      "brand": "OnePlus",
+      "categories": [
+        "android"
+      ],
+      "type": "Phone",
+      "date": "2026-12-15",
+      "date_label": "December 2026 (OnePlus; exact date TBA)",
+      "precision": "window",
+      "status": "Confirmed",
+      "price": "",
+      "summary": "OnePlus confirmed its China-only Turbo 7 series, now with a Pro model, for this month, teasing a purple flat-backed design with what looks like a cooling-fan vent.",
+      "details": "OnePlus announced the series on Weibo on Dec 1 (Gadgets 360, IT Home). The teaser shows a horizontal camera bar with two cameras and a vent, suggesting active cooling. Reports say the Turbo 7 uses an unreleased Snapdragon chip, a 200MP main camera and a screen up to 185Hz; OnePlus has not confirmed specs. See our rumor tracker for the Turbo 7 Pro chip leak.",
+      "sources": [
+        {
+          "name": "Gadgets 360",
+          "url": "https://www.gadgets360.com/mobiles/news/oneplus-turbo-7-pro-series-launch-confirmed-design-specifications-features-news-12401271"
+        },
+        {
+          "name": "IT Home (Chinese)",
+          "url": "https://www.ithome.com/1/034/817.htm"
         }
       ]
     }

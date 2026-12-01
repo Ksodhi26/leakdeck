@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30",
+  "updated": "2026-12-01",
   "scale": {
     "Confirmed": "Announced by the company or shown in an official source.",
     "Likely": "Multiple credible outlets or hard evidence (certifications, databases, supply chain), but no official word.",
@@ -559,11 +559,15 @@
         "gaming"
       ],
       "status": "Active",
-      "updated": "2026-10-18",
+      "updated": "2026-12-01",
       "expected": "2028",
       "claim": "The next GeForce generation will miss 2027 and reach retail in 2028; AMD will have only one RDNA 5 GPU in 2027.",
-      "why": "Based on a leaker's claims reported by Club386 and a Verge report that the lineup could miss 2027. Neither company has confirmed. On Oct 12 the same leaker, Kepler_L2, said AMD is unlikely to even announce RDNA 5 before Computex (June) 2027 and that a later 2027 reveal is more likely. AMD has published no schedule.",
+      "why": "Based on a leaker's claims reported by Club386 and a Verge report that the lineup could miss 2027. Neither company has confirmed. On Oct 12 the same leaker, Kepler_L2, said AMD is unlikely to even announce RDNA 5 before Computex (June) 2027 and that a later 2027 reveal is more likely. AMD has published no schedule. Update Dec 1: kopite7kimi, a leaker with a strong Nvidia record, posted that there are now 'some schedules' for Rubin-based GeForce cards and that he is 'optimistic', listing '2 3 4 6', read as GR202, GR203, GR204 and GR206 chips with no entry-level GR207 (PC Gamer). He gave no year, so this neither confirms nor rules out 2028; stays Rumor.",
       "sources": [
+        {
+          "name": "PC Gamer (kopite7kimi, Dec 1)",
+          "url": "https://www.pcgamer.com/hardware/graphics-cards/next-gen-geforce-cards-flicker-into-view-leaker-suggests-plans-are-afoot-for-rtx-rubin/"
+        },
         {
           "name": "Club386",
           "url": "https://www.club386.com/nvidia-geforce-rtx-60-2028/"
@@ -816,11 +820,15 @@
       ],
       "status": "Active",
       "first_reported": "2026-10-21",
-      "updated": "2026-11-18",
+      "updated": "2026-12-01",
       "expected": "December 2026 (tipster)",
       "claim": "OnePlus is developing a Turbo Pro (possibly Turbo 7 Pro) with a new 3nm Snapdragon 8 Gen 5 Pro (SM8845 Pro), a 6.78-inch 1.5K 185Hz screen, a 200MP main camera and a 9,000mAh battery, launching around the end of the year.",
-      "why": "From Digital Chat Station, a prolific Weibo tipster with a decent record, in a post he later edited; Android Authority reported it. Qualcomm has not announced a Snapdragon 8 Gen 5 Pro, and OnePlus has not mentioned the phone. The timing is vague. GSMArena adds that the tipster also mentioned a clip-on external fan accessory, and that the screen, camera and battery match the OnePlus 16; the same SM8845 Pro chip is rumored for the iQOO Z12 Turbo/iQOO 16R. Update Nov 2: another Weibo tipster says a OnePlus Turbo 7 will use the unannounced 'Snapdragon 8 Gen 6' with a 200MP main camera and a 185Hz screen, and launch by the end of the year; GSMArena notes it may be the same phone. Similar details from a second tipster, but Qualcomm and OnePlus have announced nothing, so it stays a Rumor. Update Nov 18: a OnePlus phone with model number PYP110, which Digital Chat Station says is the Turbo 7 Pro, passed China's 3C certification with 100W chargers. DCS adds a 185Hz screen (165Hz system-wide), a 200MP main camera, a battery of at least 9,000mAh, no built-in fan and a December launch; a tipster on X lists the SM8845 Pro chip and about 10,000mAh. The certification is hard evidence that the phone exists and charges at 100W, so this moves to Likely; the chip name, battery size and date are still unconfirmed.",
+      "why": "From Digital Chat Station, a prolific Weibo tipster with a decent record, in a post he later edited; Android Authority reported it. Qualcomm has not announced a Snapdragon 8 Gen 5 Pro, and OnePlus has not mentioned the phone. The timing is vague. GSMArena adds that the tipster also mentioned a clip-on external fan accessory, and that the screen, camera and battery match the OnePlus 16; the same SM8845 Pro chip is rumored for the iQOO Z12 Turbo/iQOO 16R. Update Nov 2: another Weibo tipster says a OnePlus Turbo 7 will use the unannounced 'Snapdragon 8 Gen 6' with a 200MP main camera and a 185Hz screen, and launch by the end of the year; GSMArena notes it may be the same phone. Similar details from a second tipster, but Qualcomm and OnePlus have announced nothing, so it stays a Rumor. Update Nov 18: a OnePlus phone with model number PYP110, which Digital Chat Station says is the Turbo 7 Pro, passed China's 3C certification with 100W chargers. DCS adds a 185Hz screen (165Hz system-wide), a 200MP main camera, a battery of at least 9,000mAh, no built-in fan and a December launch; a tipster on X lists the SM8845 Pro chip and about 10,000mAh. The certification is hard evidence that the phone exists and charges at 100W, so this moves to Likely; the chip name, battery size and date are still unconfirmed. Update Dec 1: OnePlus officially confirmed the Turbo 7 series, including a Turbo 7 Pro, for a China launch this month, and its teaser shows a vent that suggests a built-in cooling fan (Gadgets 360), which contradicts DCS's 'no built-in fan'. The phone and timing are now confirmed; the chip, battery and screen specs are not, so it stays Likely.",
       "sources": [
+        {
+          "name": "Gadgets 360 (OnePlus confirms Turbo 7 series)",
+          "url": "https://www.gadgets360.com/mobiles/news/oneplus-turbo-7-pro-series-launch-confirmed-design-specifications-features-news-12401271"
+        },
         {
           "name": "GSMArena (Nov 18, 3C certification)",
           "url": "https://www.gsmarena.com/oneplus_turbo_7_pro_gets_certified_ahead_of_launch_more_specs_leak-news-75524.php"
@@ -2338,11 +2346,19 @@
       ],
       "status": "Active",
       "first_reported": "2026-10-27",
-      "updated": "2026-11-15",
+      "updated": "2026-12-01",
       "expected": "Spring 2027 (expected)",
       "claim": "The iPhone 18e will have a 6.12-inch 60Hz LTPS OLED screen, the 2nm A20 chip, a single 48MP rear camera and maybe a 24MP front camera.",
-      "why": "From Weibo tipster Digital Chat Station, relayed by MacRumors and Android Authority. The 60Hz display repeats this leaker's earlier claim and fits Apple's pattern for the 16e and 17e, and the A20 matches what is expected for the standard iPhone 18. The leaker hedged on the front camera, and MacRumors notes 24MP may be a mix-up with the 18MP Center Stage camera. Apple has not announced the phone. Update Nov 4: a second Weibo leaker, Fixed Focus Digital, says a new chip is the only upgrade they can confirm so far and hints the notch may stay. That agrees on the chip but adds nothing on the screen or cameras. Update Nov 15: Fixed Focus Digital now says (Nov 9, via GSMArena and 91mobiles) the 18e gets a 6.3-inch 60Hz OLED, the same size as the iPhone 18, plus the same 4,430 mAh battery and a single 48MP camera. That directly contradicts Digital Chat Station's 6.12-inch claim, so this is re-rated Shaky until the screen size settles; the 60Hz panel, A20-class chip and single 48MP camera are where the leakers agree.",
+      "why": "From Weibo tipster Digital Chat Station, relayed by MacRumors and Android Authority. The 60Hz display repeats this leaker's earlier claim and fits Apple's pattern for the 16e and 17e, and the A20 matches what is expected for the standard iPhone 18. The leaker hedged on the front camera, and MacRumors notes 24MP may be a mix-up with the 18MP Center Stage camera. Apple has not announced the phone. Update Nov 4: a second Weibo leaker, Fixed Focus Digital, says a new chip is the only upgrade they can confirm so far and hints the notch may stay. That agrees on the chip but adds nothing on the screen or cameras. Update Nov 15: Fixed Focus Digital now says (Nov 9, via GSMArena and 91mobiles) the 18e gets a 6.3-inch 60Hz OLED, the same size as the iPhone 18, plus the same 4,430 mAh battery and a single 48MP camera. That directly contradicts Digital Chat Station's 6.12-inch claim, so this is re-rated Shaky until the screen size settles; the 60Hz panel, A20-class chip and single 48MP camera are where the leakers agree. Update Dec 1: Fixed Focus Digital adds that the iPhone 18 and 18e both pair the A20 with 9GB of RAM (MacRumors), and Sonny Dickson posted a dummy unit he says shows the 18e swapping the notch for a Dynamic Island, with the 17e's camera layout (9to5Mac). Dummies are often built from leaked drawings and other reports expected the notch to stay, so the details remain contested; stays Shaky.",
       "sources": [
+        {
+          "name": "9to5Mac (Dynamic Island dummy, Dec 1)",
+          "url": "https://9to5mac.com/2026/12/01/leaker-claims-iphone-18e-will-have-a-dynamic-island-but-reports-differ/"
+        },
+        {
+          "name": "MacRumors (A20 and 9GB RAM, Dec 1)",
+          "url": "https://www.macrumors.com/2026/12/01/iphone-18-and-iphone-18e-to-share-9gb-ram/"
+        },
         {
           "name": "GSMArena (Nov 9, 6.3-inch claim)",
           "url": "https://www.gsmarena.com/iphone_18_and_18e_to_feature_same_sized_screens_and_batteries__-news-75403.php"
@@ -2417,18 +2433,22 @@
     },
     {
       "id": "vivo-x500s-screen",
-      "title": "vivo is testing an X500s with a 6.85-inch flat 2K 144Hz screen",
+      "title": "vivo is testing an X500s with a 6.85-inch flat 2K 144Hz screen and a 64MP periscope",
       "rating": "Rumor",
       "categories": [
         "android"
       ],
       "status": "Active",
       "first_reported": "2026-10-28",
-      "updated": "2026-10-28",
+      "updated": "2026-12-01",
       "expected": "Possibly with the X500 Ultra, rumored for Mar-Apr 2027 (China)",
       "claim": "vivo has a 'small s iteration' of the X500 series in testing with a 6.85-inch flat screen, 2K+ resolution, 144Hz and equal bezels, likely the X500s.",
-      "why": "Weibo tipster Digital Chat Station, who has a good record on Chinese phones, described the engineering sample but did not name it; the X500s label is readers' and GSMArena's inference. The X300s launched with the X300 Ultra in March, so a spring 2027 debut alongside the X500 Ultra is a guess based on that pattern.",
+      "why": "Weibo tipster Digital Chat Station, who has a good record on Chinese phones, described the engineering sample but did not name it; the X500s label is readers' and GSMArena's inference. The X300s launched with the X300 Ultra in March, so a spring 2027 debut alongside the X500 Ultra is a guess based on that pattern. Update Dec 1: Digital Chat Station now says the X500s prototype has a 50MP Sony LYT828 main camera (1/1.28-inch), a 50MP Samsung JN1 ultrawide and a 64MP Sony LYT610 periscope, with telephoto macro and teleconverter support; an earlier leak pointed to a Dimensity 9600 Pro (GSMArena). Still one leaker with no vivo comment; stays Rumor.",
       "sources": [
+        {
+          "name": "GSMArena (camera specs, Dec 1)",
+          "url": "https://www.gsmarena.com/leak_reveals_the_camera_specs_of_the_vivo_x500s-news-75715.php"
+        },
         {
           "name": "GSMArena",
           "url": "https://www.gsmarena.com/vivo_x500s_screen_details_leak_testing_is_already_underway-news-75234.php"
@@ -3477,9 +3497,9 @@
       ]
     },
     {
-      "status": "Active",
+      "status": "Resolved",
       "first_reported": "2026-11-10",
-      "updated": "2026-11-14",
+      "updated": "2026-12-01",
       "id": "xiaomi-18-pro-india-december",
       "title": "Xiaomi 18 Pro reaches India in December, but the 18 Pro Max skips India",
       "rating": "Shaky",
@@ -3488,8 +3508,12 @@
       ],
       "expected": "December 2026 or early January 2027 (conflicting leaks; India model BIS-certified)",
       "claim": "After the Nov 17 global launch, only the Xiaomi 18 Pro comes to India, in December; the 18 Pro Max will not be sold there. The same tipster lists Xiaomi 18T specs (Dimensity 8600, 1.5K 165-185Hz OLED, IP69, 200MP main camera).",
-      "why": "From a single tipster on X, relayed by GSMArena. It fits earlier reports that India may get only the 18 Pro, but Xiaomi has not announced Indian plans. The 18T specs have no timing; the 17T launched in May. Update Nov 13-14: the Indian Xiaomi 18 Pro (2609BPN61I) passed BIS certification (GSMArena), which supports an India launch. But tipster Abhishek Yadav (via The Tech Outlook) now says it launches in India in the first week of January 2027, with sales the following week, contradicting the December timing. With the leaks conflicting on the month this drops to Shaky; the 18 Pro Max skipping India is still uncontested but unconfirmed.",
+      "why": "From a single tipster on X, relayed by GSMArena. It fits earlier reports that India may get only the 18 Pro, but Xiaomi has not announced Indian plans. The 18T specs have no timing; the 17T launched in May. Update Nov 13-14: the Indian Xiaomi 18 Pro (2609BPN61I) passed BIS certification (GSMArena), which supports an India launch. But tipster Abhishek Yadav (via The Tech Outlook) now says it launches in India in the first week of January 2027, with sales the following week, contradicting the December timing. With the leaks conflicting on the month this drops to Shaky; the 18 Pro Max skipping India is still uncontested but unconfirmed. Update Dec 1: Xiaomi India posted that the 18 Pro is 'coming 2027'; see outcome.",
       "sources": [
+        {
+          "name": "GSMArena (Xiaomi India: coming 2027)",
+          "url": "https://www.gsmarena.com/xiaomi_18_pro_india_launch_2027-news-75713.php"
+        },
         {
           "name": "GSMArena (Nov 13, BIS)",
           "url": "https://www.gsmarena.com/xiaomi_18_pro_gets_one_step_closer_to_launching_in_india-news-75472.php"
@@ -3502,7 +3526,8 @@
           "name": "GSMArena",
           "url": "https://www.gsmarena.com/xiaomi_18_pro_india_launch_month_leaks_along_with_xiaomi_18t_specs-news-75414.php"
         }
-      ]
+      ],
+      "outcome": "Wrong on timing. Xiaomi India confirmed on X on Dec 1 that the Xiaomi 18 Pro arrives in India in 2027, not December, which fits the later tip of early January. The India launch itself is real, and Xiaomi said nothing about the 18 Pro Max, so the claim that it skips India is still open."
     },
     {
       "status": "Resolved",
@@ -4346,7 +4371,7 @@
     {
       "status": "Active",
       "first_reported": "2026-11-19",
-      "updated": "2026-11-24",
+      "updated": "2026-12-01",
       "id": "honor-magic-v7-wide-foldable",
       "title": "Honor Magic V7 is a wide foldable, with no regular-shaped Magic V model next year",
       "rating": "Likely",
@@ -4355,8 +4380,12 @@
       ],
       "expected": "March 2027 (Honor CEO, reported)",
       "claim": "Honor's next book-style foldable, the Magic V7, uses a wide form factor, and Honor won't release a conventional tall foldable alongside it.",
-      "why": "From a tipster on X, reported by GSMArena. An earlier leak described an Honor wide foldable with a Snapdragon 8 Elite Gen 6, a 7.6-inch inner screen, a 5.5-inch cover screen and over 7,000mAh from CNY 9,999, but it did not name the model. Honor has not announced anything. Update Nov 21: Digital Chat Station says Honor's wide foldable, which he links to the Magic V7 name only via earlier rumors, will most likely launch after Chinese New Year in early February, and that a non-folding wide phone is tentatively planned for the first half of 2027 (GSMArena). A second leaker supports a wide foldable existing, but the name is still unconfirmed. Stays Rumor. Update Nov 24 (re-rated Rumor -> Likely): at the Honor 700 launch, CEO Li Jian reportedly said Honor's first wide foldable will debut in March 2027 with a crease-free display, and urged buyers considering the iPhone Duo to wait (GSMArena). A company statement that a wide foldable is coming makes the core claim Likely. The Magic V7 name and the claim that no conventional foldable comes alongside are still unconfirmed, and March is later than the 'early February' leak.",
+      "why": "From a tipster on X, reported by GSMArena. An earlier leak described an Honor wide foldable with a Snapdragon 8 Elite Gen 6, a 7.6-inch inner screen, a 5.5-inch cover screen and over 7,000mAh from CNY 9,999, but it did not name the model. Honor has not announced anything. Update Nov 21: Digital Chat Station says Honor's wide foldable, which he links to the Magic V7 name only via earlier rumors, will most likely launch after Chinese New Year in early February, and that a non-folding wide phone is tentatively planned for the first half of 2027 (GSMArena). A second leaker supports a wide foldable existing, but the name is still unconfirmed. Stays Rumor. Update Nov 24 (re-rated Rumor -> Likely): at the Honor 700 launch, CEO Li Jian reportedly said Honor's first wide foldable will debut in March 2027 with a crease-free display, and urged buyers considering the iPhone Duo to wait (GSMArena). A company statement that a wide foldable is coming makes the core claim Likely. The Magic V7 name and the claim that no conventional foldable comes alongside are still unconfirmed, and March is later than the 'early February' leak. Update Dec 1: a Weibo tipster says Honor is testing a variable-aperture main camera on a Magic V7 prototype, with the Magic10 series to follow later in 2027 (GSMArena). That uses the Magic V7 name for the March foldable again but is not confirmation from Honor; the rating stays Likely.",
       "sources": [
+        {
+          "name": "GSMArena (variable aperture, Dec 1)",
+          "url": "https://www.gsmarena.com/honor_is_bringing_back_the_variable_aperture_to_upcoming_magic_v7_before_the_magic10_series-news-75694.php"
+        },
         {
           "name": "GSMArena (CEO: March 2027)",
           "url": "https://www.gsmarena.com/honors_first_wide_foldable_set_to_arrive_in_march_2027_with_zerocrease_display-news-75603.php"
@@ -4374,7 +4403,7 @@
     {
       "status": "Active",
       "first_reported": "2026-11-19",
-      "updated": "2026-11-21",
+      "updated": "2026-12-01",
       "id": "razr-flex-2027-snapdragon-8-gen-5-pro",
       "title": "Motorola Razr Flex 2027 uses an unreleased Snapdragon 8 Gen 5 Pro",
       "rating": "Likely",
@@ -4384,8 +4413,12 @@
       ],
       "expected": "2027 (no date)",
       "claim": "The Razr Flex 2027 (XT2761, codename Parker), a compact wide foldable, runs Android 17 on Qualcomm's unannounced SM8845 Pro chip, with an under-display fingerprint reader and Bluetooth 6.0.",
-      "why": "Android Authority cites a security certification document for the XT2761, a model number already tied to the Razr Flex 27 in UAE filings, and the phone appeared on Motorola's own website earlier this month. A certification listing is good evidence for the chip; the 'Snapdragon 8 Gen 5 Pro' name is the expected branding, not confirmed. A rear photo from Reddit is unverified, and the in-display fingerprint contradicts earlier leaks. Update Nov 20: GSMArena also reports the TrustCB listing (SM8845 Pro, Bluetooth 6.0, face unlock, under-display fingerprint) and notes a tipster says the same chip may be branded Snapdragon 8 Gen 6 in the OnePlus Turbo 7 Pro, so the final name is still open. It expects a mid-December launch. Stays Likely. Update Nov 21: New renders show the Razr Flex in two Pantone finishes (green fabric-like and beige leather-like backs), and their source claims a US price around $1,700. Earlier leaks pointed to mid-December, but a test version of Motorola's Australian support site hinted at a 2027 debut (GSMArena). The price and timing are unverified; the chip claim stays Likely.",
+      "why": "Android Authority cites a security certification document for the XT2761, a model number already tied to the Razr Flex 27 in UAE filings, and the phone appeared on Motorola's own website earlier this month. A certification listing is good evidence for the chip; the 'Snapdragon 8 Gen 5 Pro' name is the expected branding, not confirmed. A rear photo from Reddit is unverified, and the in-display fingerprint contradicts earlier leaks. Update Nov 20: GSMArena also reports the TrustCB listing (SM8845 Pro, Bluetooth 6.0, face unlock, under-display fingerprint) and notes a tipster says the same chip may be branded Snapdragon 8 Gen 6 in the OnePlus Turbo 7 Pro, so the final name is still open. It expects a mid-December launch. Stays Likely. Update Nov 21: New renders show the Razr Flex in two Pantone finishes (green fabric-like and beige leather-like backs), and their source claims a US price around $1,700. Earlier leaks pointed to mid-December, but a test version of Motorola's Australian support site hinted at a 2027 debut (GSMArena). The price and timing are unverified; the chip claim stays Likely. Update Dec 1: alleged real-life photos show the Razr Flex in Pantone Coriander with a pill-shaped two-camera bar, a curved cover screen and a barely visible inner crease; GSMArena now expects an unveiling at CES 2027 and lists rumored specs (6.92-inch inner and 4.97-inch cover screens, 5,000mAh, 50MP main and ultrawide). The photos are unverified and add nothing on the chip; stays Likely.",
       "sources": [
+        {
+          "name": "GSMArena (live images, Dec 1)",
+          "url": "https://www.gsmarena.com/reallife_images_of_the_motorola_razr_flex_have_leaked-news-75711.php"
+        },
         {
           "name": "Android Authority",
           "url": "https://www.androidauthority.com/motorola-razr-flex-2027-snapdragon-chip-design-leak-3737039/"
@@ -5640,17 +5673,21 @@
     {
       "status": "Active",
       "first_reported": "2026-11-28",
-      "updated": "2026-11-28",
+      "updated": "2026-12-01",
       "id": "oneplus-pad-go-2r-india-dec-9",
-      "title": "OnePlus Pad Go 2r tablet launches in India on Dec 9",
+      "title": "OnePlus Pad Go 2r (and a Lite Edition) launch in India on Dec 9",
       "rating": "Rumor",
       "categories": [
         "android"
       ],
       "expected": "Dec 9, 2026 (India, tipster)",
       "claim": "OnePlus is finishing a new tablet called the OnePlus Pad Go 2r, launching in India on December 9.",
-      "why": "From a single tipster on X, relayed by GSMArena. There are no specs or prices, and OnePlus has not teased it. The name suggests a variant of the Pad Go 2 (12.1-inch 120Hz LCD, Dimensity 7300 Ultra), but whether it is a step up or down is unknown. One source, so it is a Rumor.",
+      "why": "From a single tipster on X, relayed by GSMArena. There are no specs or prices, and OnePlus has not teased it. The name suggests a variant of the Pad Go 2 (12.1-inch 120Hz LCD, Dimensity 7300 Ultra), but whether it is a step up or down is unknown. One source, so it is a Rumor. Update Dec 1: Google Play's supported-devices list now names the OnePlus Pad Go 2r (OPD2607, OPD2608) and a Pad Go 2r Lite Edition (OPD2621), model numbers already seen in India's BIS database (GSMArena). That confirms the tablets and their names, but the Dec 9 date still rests on one tipster and there are no specs or prices, so it stays a Rumor.",
       "sources": [
+        {
+          "name": "GSMArena (Google Play listing, Dec 1)",
+          "url": "https://www.gsmarena.com/google_confirms_the_upcoming_oneplus_pad_go_2r_and_pad_go_2r_lite_edition-news-75707.php"
+        },
         {
           "name": "GSMArena",
           "url": "https://www.gsmarena.com/the_name_of_oneplus_next_tablet_leaks_along_with_its_launch_date-news-75681.php"
@@ -5792,7 +5829,7 @@
     {
       "status": "Active",
       "first_reported": "2026-11-30",
-      "updated": "2026-11-30",
+      "updated": "2026-12-01",
       "id": "snapdragon-sm8a75-no-lpddr6",
       "title": "Qualcomm's next flagship Snapdragon (SM8A75) drops LPDDR6 support",
       "rating": "Rumor",
@@ -5802,27 +5839,31 @@
       ],
       "expected": "Late 2027 (next Snapdragon flagship; reported)",
       "claim": "Qualcomm's next flagship chip, SM8A75, supports only LPDDR5X at 5.3GHz, dropping the LPDDR6 option offered on the Snapdragon 8 Elite Extreme Gen 6, which would cap memory bandwidth around 85GB/s unless the bus is widened.",
-      "why": "From an anonymous tip to Notebookcheck, corroborated by Digital Chat Station on Weibo, who adds the chip stays on 2nm; relayed by Android Authority. Two sources, but one is anonymous and Qualcomm will not detail the chip until next fall, and DRAM costs make the claim plausible. Rumor.",
+      "why": "From an anonymous tip to Notebookcheck, corroborated by Digital Chat Station on Weibo, who adds the chip stays on 2nm; relayed by Android Authority. Two sources, but one is anonymous and Qualcomm will not detail the chip until next fall, and DRAM costs make the claim plausible. Rumor. Update Dec 1: SamMobile notes that if this holds, the Galaxy S28 Ultra's Snapdragon models would have to use LPDDR5X across the board, while the S27 Ultra is rumored to use LPDDR6 on its 512GB and 1TB versions. Analysis, not new sourcing; stays Rumor.",
       "sources": [
         {
           "name": "Android Authority",
           "url": "https://www.androidauthority.com/qualcomm-drop-lpddr6-support-next-snapdragon-chip-3741227/"
+        },
+        {
+          "name": "SamMobile (S28 Ultra impact)",
+          "url": "https://www.sammobile.com/news/galaxy-s28-ultra-could-bring-rare-memory-chip-downgrade/"
         }
       ]
     },
     {
-      "status": "Active",
+      "status": "Resolved",
       "first_reported": "2026-11-30",
-      "updated": "2026-11-30",
+      "updated": "2026-12-01",
       "id": "oneplus-nord-6-india-price-hike-dec-1",
       "title": "OnePlus raises Nord 6, Nord CE 6 and CE 6 Lite prices in India from Dec 1",
-      "rating": "Likely",
+      "rating": "Confirmed",
       "categories": [
         "android"
       ],
       "expected": "Dec 1, 2026 (India, reported)",
       "claim": "From Dec 1 OnePlus raises Indian prices by Rs 2,000-3,000 on some variants: Nord 6 8/256GB to Rs 48,999, Nord CE 6 to Rs 38,999 (8/128GB) and Rs 42,999 (8/256GB), and Nord CE 6 Lite 8GB models to Rs 32,999 and Rs 36,999.",
-      "why": "Based on an internal memo seen by India Today Tech and reported in the same terms by Moneycontrol, Beebom and 91mobiles. It fits the memory-cost price hikes across phones this year. OnePlus has not confirmed publicly, so Likely until the new prices show up in stores; we will check after Dec 1.",
+      "why": "Based on an internal memo seen by India Today Tech and reported in the same terms by Moneycontrol, Beebom and 91mobiles. It fits the memory-cost price hikes across phones this year. OnePlus has not confirmed publicly, so Likely until the new prices show up in stores; we will check after Dec 1. Update Dec 1: the new prices are live; see outcome.",
       "sources": [
         {
           "name": "India Today",
@@ -5835,6 +5876,56 @@
         {
           "name": "Beebom",
           "url": "https://gadgets.beebom.com/news/oneplus-nord-6-ce-6-price-hike-india-december-2026"
+        },
+        {
+          "name": "Smartprix (Nord 6 listing)",
+          "url": "https://www.smartprix.com/mobiles/oneplus-nord-6-5g-12gb-ram-256gb-ppd1z00p8zn9"
+        },
+        {
+          "name": "Times of India Gadgets Now (Dec 1)",
+          "url": "https://gadgetsnow.indiatimes.com/mobiles/oneplus-nord-6-nord-ce-6-and-ce-6-lite-prices-hiked-by-up-to-rs-2000-in-india-check-new-prices/articleshow/136320201.cms"
+        }
+      ],
+      "outcome": "Correct. From Dec 1 the official OnePlus India store lists the Nord 6 8/256GB at Rs 48,999 and the Nord CE 6 Lite 8GB models at Rs 32,999 and Rs 36,999, matching the memo; reports put the Nord CE 6 at Rs 38,999 and Rs 42,999 as claimed. The Nord 6 12/256GB stays at Rs 52,999. OnePlus made no announcement; the prices simply changed."
+    },
+    {
+      "status": "Active",
+      "first_reported": "2026-12-01",
+      "updated": "2026-12-01",
+      "id": "galaxy-s27-colors-trade-records",
+      "title": "Galaxy S27 and S27+ come in Black, Blue, Light Pink and White",
+      "rating": "Likely",
+      "categories": [
+        "samsung",
+        "android"
+      ],
+      "expected": "Early 2027 (Galaxy S27 launch)",
+      "claim": "Customs trade records list the US Galaxy S27 (SM-S952U) in at least four colors: Black, Blue, Light Pink and White; the S27+ is expected to share them.",
+      "why": "Trade records are usually reliable for colors that ship in volume, and the palette matches an October tipster claim for the S27 Ultra (plus a Violet). Samsung often adds online-exclusive colors that do not show up in these records, so the list may be incomplete, and the S27+ part is an inference. Likely.",
+      "sources": [
+        {
+          "name": "GSMArena",
+          "url": "https://www.gsmarena.com/samsung_galaxy_s27_and_s27_color_options_leak-news-75710.php"
+        }
+      ]
+    },
+    {
+      "status": "Active",
+      "first_reported": "2026-12-01",
+      "updated": "2026-12-01",
+      "id": "iphone-air-2-a20-pro-12gb",
+      "title": "iPhone Air 2 gets the A20 Pro and 12GB of RAM; iPhone 18 and 18e get 9GB",
+      "rating": "Likely",
+      "categories": [
+        "apple"
+      ],
+      "expected": "Spring 2027 (expected, alongside iPhone 18 and 18e)",
+      "claim": "The iPhone Air 2 uses the A20 Pro with 12GB of RAM like the iPhone 18 Pro and iPhone Duo, while the iPhone 18 and iPhone 18e share the A20 with 9GB.",
+      "why": "Weibo leaker Fixed Focus Digital, relayed by MacRumors. The Air 2 part matches earlier reports from analysts Jeff Pu (July) and Ming-Chi Kuo (June), so three sources agree there; the 9GB figure for the 18 and 18e is newer and rests on this leaker alone. Apple has not announced the phones.",
+      "sources": [
+        {
+          "name": "MacRumors",
+          "url": "https://www.macrumors.com/2026/12/01/iphone-18-and-iphone-18e-to-share-9gb-ram/"
         }
       ]
     }

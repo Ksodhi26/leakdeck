@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01",
+  "updated": "2026-12-02",
   "scale": {
     "Confirmed": "Announced by the company or shown in an official source.",
     "Likely": "Multiple credible outlets or hard evidence (certifications, databases, supply chain), but no official word.",
@@ -67,20 +67,24 @@
     {
       "id": "windows-11-27h2-os-swap",
       "title": "Windows 11 27H2 is a 'full OS swap', not Windows 12",
-      "rating": "Rumor",
+      "rating": "Likely",
       "categories": [
         "chips"
       ],
       "status": "Active",
       "first_reported": "2026-11-06",
-      "updated": "2026-11-07",
+      "updated": "2026-12-02",
       "expected": "Second half of 2027; Insider testing earlier than June",
       "claim": "Microsoft's 2027 Windows update, 27H2, is a major platform-level release focused on quality, with a new default wallpaper, Insider testing starting well before June, and the Windows 11 name kept.",
-      "why": "Reported by The Verge from unnamed sources and relayed by TechRadar. One report, though The Verge's Windows sourcing is usually solid. Naming is reportedly not fully final, and Microsoft has not announced 27H2.",
+      "why": "Reported by The Verge from unnamed sources and relayed by TechRadar. One report, though The Verge's Windows sourcing is usually solid. Naming is reportedly not fully final, and Microsoft has not announced 27H2. Update Dec 2: Windows Central, via XDA, now independently reports that 27H2 is a big release: PowerShell 7 out of the box, native NVMe, post-quantum Secure Boot, Intel APX support and a visual refresh with more consistent WinUI and new default wallpapers. With a second well-sourced outlet describing the same major 27H2 release, this moves from Rumor to Likely. Microsoft has not announced it, and the name is still open.",
       "sources": [
         {
           "name": "TechRadar (citing The Verge)",
           "url": "https://www.techradar.com/computing/windows/were-not-getting-windows-12-next-year-but-windows-11-27h2-is-rumored-to-be-a-huge-change-and-its-an-update-microsoft-just-cant-afford-to-mess-up"
+        },
+        {
+          "name": "XDA (Windows Central report)",
+          "url": "https://www.xda-developers.com/windows-11-could-get-more-consistent-ui-27h2/"
         }
       ]
     },
@@ -142,10 +146,10 @@
       ],
       "status": "Active",
       "first_reported": "2026-11-07",
-      "updated": "2026-11-20",
-      "expected": "December 2026 (China, reported)",
+      "updated": "2026-12-02",
+      "expected": "December 2026 (China; Dec 10 reported, not official)",
       "claim": "A standard Xiaomi 18 is still coming this year, around December in China, with 100W wired charging, the Snapdragon 8 Elite Gen 6, a 200MP main camera and a 7,200mAh battery.",
-      "why": "A new 3C certification (via GSMArena) lists a Xiaomi phone with 100W charging that is believed, not confirmed, to be the Xiaomi 18. The December timing and other specs come from earlier leaks. Certification is hard evidence that a device exists, but its identity is inferred and Xiaomi has not mentioned the base model. Update Nov 12: a dealer poster on Weibo shows offline retailers in China taking refundable blind deposits for the standard Xiaomi 18 (GSMArena, Gizmochina), and Digital Chat Station tips a 2nm mid-size model with up to 16GB/1TB. Dealer pre-orders plus the 3C listing are hard signs of a near launch, so this moves to Likely; Xiaomi itself has not confirmed a date or specs. Update Nov 17: XiaomiTime reports a Xiaomi Weibo poster announcing blind bookings for the 'Xiaomi 18 Standard Edition', and Lei Jun was photographed with a white phone believed to be the Xiaomi 18 at the APEC CEO Summit (Gizmochina). The phone is now effectively official, but Xiaomi has not given a date or confirmed the 100W and battery specs, so it stays Likely. Update Nov 18: tipster Debayan Roy (Gadgetsdata) posted a purported live image of a white Xiaomi 18 with a metal frame, a three-camera square island and no rear screen, and lists 100W wired charging, the Snapdragon 8 Elite Gen 6 and a 200MP main camera, but a battery of about 7,000mAh (not 7,200mAh) and a 50MP telephoto instead of the 200MP periscope from earlier leaks (GSMArena, Gadgets360). The 100W and chip details agree; the exact battery size is now disputed. Stays Likely. Update Nov 20: Xiaomi's own online store in China now takes blind pre-reservations for the Xiaomi 18, still without a date, design or specs (GSMArena). That makes a near launch even more certain, but the 100W and battery details remain leaks, so it stays Likely.",
+      "why": "A new 3C certification (via GSMArena) lists a Xiaomi phone with 100W charging that is believed, not confirmed, to be the Xiaomi 18. The December timing and other specs come from earlier leaks. Certification is hard evidence that a device exists, but its identity is inferred and Xiaomi has not mentioned the base model. Update Nov 12: a dealer poster on Weibo shows offline retailers in China taking refundable blind deposits for the standard Xiaomi 18 (GSMArena, Gizmochina), and Digital Chat Station tips a 2nm mid-size model with up to 16GB/1TB. Dealer pre-orders plus the 3C listing are hard signs of a near launch, so this moves to Likely; Xiaomi itself has not confirmed a date or specs. Update Nov 17: XiaomiTime reports a Xiaomi Weibo poster announcing blind bookings for the 'Xiaomi 18 Standard Edition', and Lei Jun was photographed with a white phone believed to be the Xiaomi 18 at the APEC CEO Summit (Gizmochina). The phone is now effectively official, but Xiaomi has not given a date or confirmed the 100W and battery specs, so it stays Likely. Update Nov 18: tipster Debayan Roy (Gadgetsdata) posted a purported live image of a white Xiaomi 18 with a metal frame, a three-camera square island and no rear screen, and lists 100W wired charging, the Snapdragon 8 Elite Gen 6 and a 200MP main camera, but a battery of about 7,000mAh (not 7,200mAh) and a 50MP telephoto instead of the 200MP periscope from earlier leaks (GSMArena, Gadgets360). The 100W and chip details agree; the exact battery size is now disputed. Stays Likely. Update Nov 20: Xiaomi's own online store in China now takes blind pre-reservations for the Xiaomi 18, still without a date, design or specs (GSMArena). That makes a near launch even more certain, but the 100W and battery details remain leaks, so it stays Likely. Update Dec 2: Xiaomi is recruiting 500 fans for a Beijing 'technology event'. Registration closes Dec 8, and MyDrivers expects the Xiaomi 18 launch on Thursday, Dec 10. Lu Weibing said on Dec 1 that the phone is 'coming soon' (XiaomiHive). The date is not official and the specs are still leaks, so it stays Likely.",
       "sources": [
         {
           "name": "GSMArena (Nov 20, Xiaomi store reservations)",
@@ -178,6 +182,10 @@
         {
           "name": "XiaomiTime (blind booking poster)",
           "url": "https://ximitime.com/xiaomi-18-standard-edition-officially-teased-for-december-launch-101752/"
+        },
+        {
+          "name": "XiaomiHive (Dec 10 event)",
+          "url": "https://xiaomihive.com/news/xiaomi-18-launch-december-10-fan-event-beijing/"
         }
       ]
     },
@@ -591,10 +599,10 @@
         "chips"
       ],
       "status": "Active",
-      "updated": "2026-11-30",
+      "updated": "2026-12-02",
       "expected": "Jan 2027",
       "claim": "Intel will launch Core Ultra 400 'Nova Lake-S' desktop chips at CES 2027, with first retail models in Q1 2027.",
-      "why": "Several outlets reported a CES 2027 debut and Q4 2026 mass production, based on leakers and supply-chain reports. Update Oct 30: on Intel's Oct 29 earnings call, CEO Lip-Bu Tan said Nova Lake is 'tracking ahead of schedule' and Intel will 'share more at CES in January', which supports the CES timing. He did not promise a CES launch or Q1 retail availability, so we keep this at Likely until Intel gives dates. Update Nov 30: a leaked qualification-sample spec sheet for seven Nova Lake-S desktop chips surfaced (VideoCardz via Tom's Hardware, Nov 25); Tom's Hardware expects motherboards at CES and the CPUs around February. That fits a CES reveal with retail a little later; stays Likely.",
+      "why": "Several outlets reported a CES 2027 debut and Q4 2026 mass production, based on leakers and supply-chain reports. Update Oct 30: on Intel's Oct 29 earnings call, CEO Lip-Bu Tan said Nova Lake is 'tracking ahead of schedule' and Intel will 'share more at CES in January', which supports the CES timing. He did not promise a CES launch or Q1 retail availability, so we keep this at Likely until Intel gives dates. Update Nov 30: a leaked qualification-sample spec sheet for seven Nova Lake-S desktop chips surfaced (VideoCardz via Tom's Hardware, Nov 25); Tom's Hardware expects motherboards at CES and the CPUs around February. That fits a CES reveal with retail a little later; stays Likely. Update Dec 2: Intel's X account posted 'Intel Core Ultra Series 4 arriving soon' on Dec 1. Intel has a CES flagship event on Jan 5, and MSI is teasing Z990 boards for CES (PC Gamer). That strongly supports a CES reveal, but Intel has not said that desktop chips launch there or when they reach stores, so it stays Likely.",
       "sources": [
         {
           "name": "Tom's Hardware (Nov 25)",
@@ -615,6 +623,10 @@
         {
           "name": "Tom's Hardware",
           "url": "https://www.tomshardware.com/pc-components/cpus/amd-zen-6-and-intel-nova-lake-cpus-reportedly-arriving-late-delayed-to-ces-2027-next-gen-chips-rocked-by-industry-turmoil"
+        },
+        {
+          "name": "PC Gamer (Series 4 teaser)",
+          "url": "https://www.pcgamer.com/hardware/processors/finally-some-cpu-action-intel-drops-core-ultra-series-4-teaser-for-nova-lake-cpus-more-to-come-at-ces-27/"
         }
       ],
       "first_reported": null
@@ -2764,10 +2776,10 @@
       ],
       "status": "Active",
       "first_reported": "2026-11-01",
-      "updated": "2026-11-23",
+      "updated": "2026-12-02",
       "expected": "First half of 2027 (reported)",
       "claim": "Apple will release three iPads in the first half of 2027: an iPad Air with an OLED screen, an iPad Pro with a new chip and vapor-chamber cooling, and a base iPad with the A19, 8GB of RAM (enabling Apple Intelligence), the N1 wireless chip and the C1X modem.",
-      "why": "From Bloomberg's Mark Gurman (Power On, Nov 1), who called this autumn's MacBook Pro, iPad mini and iMac line-up correctly. Chip choices beyond the base iPad's A19 (M5 for the Air, M6 or later for the Pro) are outlets' expectations, not part of the report. One strong source and no supply-chain confirmation yet, so it stays a Rumor. Update Nov 6: Korean industry sources (via GSMArena and SamMobile) independently put the first OLED iPad Air in the first half of 2027, with Samsung Display supplying most panels alongside BOE and 4-5 million Air units forecast for 2027. Supply-chain backing for the headline OLED Air moves this to Likely; the iPad Pro and base iPad details are still Gurman-only. Update Nov 10: DigiTimes (via MacRumors) also says both iPad Air sizes move to OLED in the first half of 2027, using the iPad mini's single-stack LTPS panel design (earlier DigiTimes reporting said it stays at 60Hz), with Samsung Display the main supplier and BOE still qualifying. Another supply-chain source for the OLED Air; stays Likely. Update Nov 22: Gurman says the low-end iPad (A19, 8GB of RAM, N1 wireless chip, optional C1X modem) and the OLED iPad Air are aimed at the iOS 27.4 cycle in February-March, with new M6 iPad Pros later in the first half (GSMArena, 9to5Mac). More detail from the same reporter; stays Likely.",
+      "why": "From Bloomberg's Mark Gurman (Power On, Nov 1), who called this autumn's MacBook Pro, iPad mini and iMac line-up correctly. Chip choices beyond the base iPad's A19 (M5 for the Air, M6 or later for the Pro) are outlets' expectations, not part of the report. One strong source and no supply-chain confirmation yet, so it stays a Rumor. Update Nov 6: Korean industry sources (via GSMArena and SamMobile) independently put the first OLED iPad Air in the first half of 2027, with Samsung Display supplying most panels alongside BOE and 4-5 million Air units forecast for 2027. Supply-chain backing for the headline OLED Air moves this to Likely; the iPad Pro and base iPad details are still Gurman-only. Update Nov 10: DigiTimes (via MacRumors) also says both iPad Air sizes move to OLED in the first half of 2027, using the iPad mini's single-stack LTPS panel design (earlier DigiTimes reporting said it stays at 60Hz), with Samsung Display the main supplier and BOE still qualifying. Another supply-chain source for the OLED Air; stays Likely. Update Nov 22: Gurman says the low-end iPad (A19, 8GB of RAM, N1 wireless chip, optional C1X modem) and the OLED iPad Air are aimed at the iOS 27.4 cycle in February-March, with new M6 iPad Pros later in the first half (GSMArena, 9to5Mac). More detail from the same reporter; stays Likely. Update Dec 2: The Elec, via MacRumors, says BOE started 'risk production' of 11-inch iPad Air OLED panels in October at its B12 Chongqing fab, aiming for a January shipment before it has Apple's approval. Samsung Display remains the main approved supplier. This is more supply-chain evidence of an OLED Air in the first half of 2027; stays Likely.",
       "sources": [
         {
           "name": "GSMArena (Nov 23, Gurman)",
@@ -2796,6 +2808,10 @@
         {
           "name": "Engadget",
           "url": "https://www.engadget.com/2303590/apple-is-reportedly-launching-three-new-ipads-early-next-year/"
+        },
+        {
+          "name": "MacRumors (BOE iPad Air OLED)",
+          "url": "https://www.macrumors.com/2026/12/02/apple-oled-ipad-air-supply-race-heats-up/"
         }
       ]
     },
@@ -5926,6 +5942,112 @@
         {
           "name": "MacRumors",
           "url": "https://www.macrumors.com/2026/12/01/iphone-18-and-iphone-18e-to-share-9gb-ram/"
+        }
+      ]
+    },
+    {
+      "status": "Active",
+      "first_reported": "2026-12-02",
+      "updated": "2026-12-02",
+      "id": "iphone-20-pro-not-bezel-free",
+      "title": "20th-anniversary iPhone stops short of bezel-free and keeps a smaller Dynamic Island",
+      "rating": "Rumor",
+      "categories": [
+        "apple"
+      ],
+      "expected": "Fall 2027 (20th-anniversary iPhones)",
+      "claim": "Because of cost and yields, Apple's 2027 anniversary iPhone will not be truly bezel-free and will probably keep a smaller Dynamic Island instead of an under-display camera, although the display still curves on all four sides.",
+      "why": "Posted on Naver by the Korean leaker yeux1122, citing sources at Korean suppliers, and relayed by MacRumors. It fits Ross Young's view that a smaller Dynamic Island lasts through 2027, Gurman's report that Apple dropped a more ambitious glass design, and Ice Universe's claim of about 1mm bezels. yeux1122 has a mixed record, so this is a Rumor until better sources agree. See also our curved-glass rumor.",
+      "sources": [
+        {
+          "name": "MacRumors",
+          "url": "https://www.macrumors.com/2026/12/02/iphone-20-pro-redesign-less-radical-than-expected/"
+        }
+      ]
+    },
+    {
+      "status": "Active",
+      "first_reported": "2026-12-02",
+      "updated": "2026-12-02",
+      "id": "gemini-android-bubbles-offline-chats",
+      "title": "Gemini on Android gets chat bubbles, offline chat history and queued voice prompts",
+      "rating": "Rumor",
+      "categories": [
+        "ai",
+        "android"
+      ],
+      "expected": "Not announced (code in Google app 17.80.13)",
+      "claim": "Gemini will be able to show finished answers as Android chat bubbles that open in a floating window, save recent chats and images for offline viewing, and let you record voice prompts offline that send when you are back online.",
+      "why": "Android Authority found and partly enabled these features in work-in-progress code in Google app version 17.80.13. Teardowns show what Google is building, not what will ship or when. Google has not announced any of it, so it is a Rumor.",
+      "sources": [
+        {
+          "name": "Android Authority (chat bubbles)",
+          "url": "https://www.androidauthority.com/gemini-responses-floating-chat-bubbles-apk-teardown-3741987/"
+        },
+        {
+          "name": "Android Authority (offline chats, voice prompts)",
+          "url": "https://www.androidauthority.com/gemini-offline-chats-voice-prompts-apk-teardown-3741996/"
+        }
+      ]
+    },
+    {
+      "status": "Active",
+      "first_reported": "2026-12-02",
+      "updated": "2026-12-02",
+      "id": "redmi-pad-3-certified",
+      "title": "Redmi Pad 3 is close to launch with a 10,000mAh battery and a 4G option",
+      "rating": "Likely",
+      "categories": [
+        "android"
+      ],
+      "expected": "Soon (no date; Redmi Pad 2 launched June 2025)",
+      "claim": "The Redmi Pad 3 comes in Wi-Fi and 4G versions with a 10,000mAh battery, 18W charging, IP52, and 4/128GB, 6/128GB and 8/256GB configurations, with a 15W charger in the box in India.",
+      "why": "Certifications from India's BIS, Indonesia's SDPPI, the UAE's TDRA, Thailand's NBTC and TUV (GSMArena) show the tablet exists and is near launch. The memory configurations and charger details come from reports rather than Xiaomi, and there is no date or price, so it is Likely rather than Confirmed.",
+      "sources": [
+        {
+          "name": "GSMArena",
+          "url": "https://www.gsmarena.com/redmi_pad_3_gets_certified_on_its_way_to_launch-news-75724.php"
+        }
+      ]
+    },
+    {
+      "status": "Active",
+      "first_reported": "2026-12-02",
+      "updated": "2026-12-02",
+      "id": "honda-iphone-car-keys",
+      "title": "Honda cars are getting iPhone and Apple Watch car keys",
+      "rating": "Rumor",
+      "categories": [
+        "apple",
+        "evs"
+      ],
+      "expected": "No timeframe (found in code)",
+      "claim": "Honda will support Apple Wallet digital car keys, so owners can lock, unlock and start their cars with an iPhone or Apple Watch.",
+      "why": "MacRumors contributor Aaron Perris found Honda newly listed as a digital car key partner in Apple's code, with no launch timing. Apple named Honda's Acura brand as a planned partner at WWDC 2025, which makes this plausible. Neither company has announced Honda support, so it is a Rumor.",
+      "sources": [
+        {
+          "name": "MacRumors",
+          "url": "https://www.macrumors.com/2026/12/01/honda-iphone-car-keys/"
+        }
+      ]
+    },
+    {
+      "status": "Active",
+      "first_reported": "2026-12-02",
+      "updated": "2026-12-02",
+      "id": "google-search-personal-knowledge-agent",
+      "title": "Google plans to turn Search into a 'personal knowledge agent' from 2027",
+      "rating": "Likely",
+      "categories": [
+        "ai"
+      ],
+      "expected": "2027 and beyond (internal roadmap)",
+      "claim": "An internal Google roadmap for 2027 and beyond aims to turn Search into a personal agent that learns your interests, subscriptions, apps and projects and acts for you, with an AI-driven Discover feed.",
+      "why": "Business Insider saw the document, which quotes Search head Liz Reid; The Verge relayed it. A seen document is strong evidence of intent and matches Google's AI Mode and homepage changes, so it is Likely. Roadmaps change, though, and Google has not announced specific products or dates.",
+      "sources": [
+        {
+          "name": "The Verge (Business Insider report)",
+          "url": "https://www.theverge.com/tech/1048395/google-ai-search-roadmap-report"
         }
       ]
     }

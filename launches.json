@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01",
+  "updated": "2026-12-02",
   "items": [
     {
       "id": "gtc-berlin-2026",
@@ -1185,7 +1185,7 @@
       "status": "Estimated",
       "price": "",
       "summary": "Intel's next desktop CPUs are expected to debut at CES 2027 with first retail models in Q1 2027; Intel has not confirmed.",
-      "details": "Intel CEO Lip-Bu Tan said on the Oct 29 earnings call that Nova Lake, Intel's first 18A-P client product, is 'tracking ahead of schedule' and that Intel will share more at CES in January. He did not give a launch or retail date. Earlier leaker claims and trade-press reports point to mass production in Q4 2026 and first retail models in Q1 2027. The 52-core flagship is expected later. Update Nov 30: a leaked qualification-sample document (VideoCardz, via Tom's Hardware, Nov 25) lists seven Core Ultra 4000-series desktop chips from 22 to 28 cores, topped by a 5.5GHz Core Ultra 9 4970K with 144MB of bLLC cache, all with DDR5-8000 support. Tom's Hardware expects motherboards at CES and the chips around February 2027; Intel has given no date.",
+      "details": "Intel CEO Lip-Bu Tan said on the Oct 29 earnings call that Nova Lake, Intel's first 18A-P client product, is 'tracking ahead of schedule' and that Intel will share more at CES in January. He did not give a launch or retail date. Earlier leaker claims and trade-press reports point to mass production in Q4 2026 and first retail models in Q1 2027. The 52-core flagship is expected later. Update Nov 30: a leaked qualification-sample document (VideoCardz, via Tom's Hardware, Nov 25) lists seven Core Ultra 4000-series desktop chips from 22 to 28 cores, topped by a 5.5GHz Core Ultra 9 4970K with 144MB of bLLC cache, all with DDR5-8000 support. Tom's Hardware expects motherboards at CES and the chips around February 2027; Intel has given no date. Update Dec 2: Intel posted a countdown teaser on X on Dec 1 that says 'Intel Core Ultra Series 4 arriving soon', confirming the branding. Intel will hold a CES flagship event on Jan 5, and MSI is teasing Z990 motherboards ahead of a CES reveal (PC Gamer). There is still no retail date.",
       "sources": [
         {
           "name": "Tom's Hardware (Nov 25 SKU leak)",
@@ -1206,6 +1206,10 @@
         {
           "name": "Tom's Hardware",
           "url": "https://www.tomshardware.com/pc-components/cpus/amd-zen-6-and-intel-nova-lake-cpus-reportedly-arriving-late-delayed-to-ces-2027-next-gen-chips-rocked-by-industry-turmoil"
+        },
+        {
+          "name": "PC Gamer (Series 4 teaser)",
+          "url": "https://www.pcgamer.com/hardware/processors/finally-some-cpu-action-intel-drops-core-ultra-series-4-teaser-for-nova-lake-cpus-more-to-come-at-ces-27/"
         }
       ]
     },
@@ -3703,13 +3707,13 @@
         "android"
       ],
       "type": "Gadget",
-      "date": "2026-12-04",
+      "date": "2026-12-03",
       "date_label": "Early December 2026 (Europe, per Dutch and Swedish reports) (some markets: Moto Buds Ultra 27)",
       "precision": "window",
       "status": "Expected",
       "price": "€199 (~$223)",
       "summary": "Motorola's Bose-tuned Moto Buds 2 Ultra earbuds were announced Nov 5 for €199, arriving in the coming weeks.",
-      "details": "11mm drivers with Bose SoundDesign tuning and Bose QuietControl ANC, Transparency Mode, Dolby Atmos with head tracking, AI live translation on compatible Moto phones, IP57, and up to 8 hours per charge (37 hours with the case). Same regional rollout as the Watch 2 Fit; some markets call them Moto Buds Ultra 27. Update Nov 19: Dutch site Want and Swedish site Mobil.se both say sales start in early December; Motorola has not given an exact date.",
+      "details": "11mm drivers with Bose SoundDesign tuning and Bose QuietControl ANC, Transparency Mode, Dolby Atmos with head tracking, AI live translation on compatible Moto phones, IP57, and up to 8 hours per charge (37 hours with the case). Same regional rollout as the Watch 2 Fit; some markets call them Moto Buds Ultra 27. Update Nov 19: Dutch site Want and Swedish site Mobil.se both say sales start in early December; Motorola has not given an exact date. Update Dec 2: Portuguese site TecheNet says sales in Portugal start Dec 3 at a recommended EUR 199, through Motorola's site and its usual retailers. Other markets still have no exact date.",
       "sources": [
         {
           "name": "Android Authority",
@@ -3726,6 +3730,10 @@
         {
           "name": "Mobil.se (early December)",
           "url": "https://www.mobil.se/nyheter/motorola-lanserar-horlurarna-moto-buds-2-ultra-med-ljud-fran-bose-och-klockan-moto-watch-2-fit/1706175"
+        },
+        {
+          "name": "TecheNet (Portugal, Dec 3)",
+          "url": "https://www.techenet.com/2026/11/motorola-moto-buds-2-ultra-preco-portugal/"
         }
       ]
     },
@@ -5637,11 +5645,23 @@
       "date": "2026-12-02",
       "date_label": "Dec 2, 2026 (China launch; deliveries from launch)",
       "precision": "day",
-      "status": "Confirmed",
-      "price": "",
+      "status": "Released",
+      "price": "216,800 yuan (~$32,300), one trim",
       "summary": "BYD's Shark plug-in hybrid pickup, sold abroad since 2024, launches in China under Fang Cheng Bao on Dec 2 after its Guangzhou show debut.",
-      "details": "The Shark first launched in Mexico in May 2024 and has sold 38,367 units overseas in the first 10 months of 2026 (CnEVPost). It made its China public debut at the Guangzhou Auto Show on Nov 27; reports say deliveries start at launch. China pricing is not yet announced.",
+      "details": "The Shark first launched in Mexico in May 2024 and has sold 38,367 units overseas in the first 10 months of 2026 (CnEVPost). It made its China public debut at the Guangzhou Auto Show on Nov 27; reports say deliveries start at launch. Update Dec 2: Fang Cheng Bao launched the Shark in China at an event in Chengdu. There is one configuration at an official guide price of 216,800 yuan (about $32,300), plus six factory customization packages for camping, overlanding and touring, and factory mounting points for modifications, towing and cargo (CnEVPost, CarNewsChina). It uses the DMO plug-in hybrid off-road platform with a 1.5T engine and is rated to tow 2.5 tonnes (NBD).",
       "sources": [
+        {
+          "name": "CnEVPost (launch)",
+          "url": "https://cnevpost.com/2026/12/02/byd-fang-cheng-bao-brings-shark-pickup-home-to-china/"
+        },
+        {
+          "name": "CarNewsChina (launch)",
+          "url": "https://carnewschina.com/2026/12/02/byd-brings-shark-pickup-home-fang-cheng-bao-shark-launches-in-china-at-32400-usd/"
+        },
+        {
+          "name": "NBD (Chinese)",
+          "url": "https://www.nbd.com.cn/articles/2026-12-02/4666162.html"
+        },
         {
           "name": "CnEVPost",
           "url": "https://cnevpost.com/2026/11/24/byd-fang-cheng-bao-shark-launch-china-dec-2/"
@@ -5785,11 +5805,15 @@
       "date": "2026-12-01",
       "date_label": "Dec 1, 2026, 8 a.m. PST (16:00 UTC)",
       "precision": "day",
-      "status": "Confirmed",
+      "status": "Released",
       "price": "",
       "summary": "Subnautica 2's first big content update (Early Access 2.0) adds the dark Tar Delta region, the next story chapter and the FROG, a climbing mech chassis for the Tadpole sub.",
-      "details": "Detailed by creative director Anthony Gallegos to PC Gamer. The Tar Delta is a steep, dark biome built around the Collector Leviathan, with story elements about the creature. The Frog converts the Tadpole mini-sub into a walking mech that can climb (no drill arm or grapple). Also adds creatures, resources, craftables and Subnautica 1-style rounded rooms. Price not stated; treated as a game update. Update Nov 28-Dec 1: Unknown Worlds showed the trailer at its Leap Forward showcase and set the update for Dec 1 at 8 a.m. PST on Steam, Epic and Xbox, free for owners. It also adds Biomods and tools, round base rooms, and Polish and Turkish localisation.",
+      "details": "Detailed by creative director Anthony Gallegos to PC Gamer. The Tar Delta is a steep, dark biome built around the Collector Leviathan, with story elements about the creature. The Frog converts the Tadpole mini-sub into a walking mech that can climb (no drill arm or grapple). Also adds creatures, resources, craftables and Subnautica 1-style rounded rooms. Price not stated; treated as a game update. Update Nov 28-Dec 1: Unknown Worlds showed the trailer at its Leap Forward showcase and set the update for Dec 1 at 8 a.m. PST on Steam, Epic and Xbox, free for owners. It also adds Biomods and tools, round base rooms, and Polish and Turkish localisation. Update Dec 2: Tar Trek went live on Dec 1 as a free update. Unknown Worlds' patch notes list the Tar Delta region with five biomes, the FROG chassis (Scout Ray, Haul and FROG chassis can now fold up), the Resource Crusher and Alterra EMT, an overhauled Collector Leviathan, Round Rooms, three new Biomods (Hard Skull, Bubble Trail, Porpoising) and improved character customization.",
       "sources": [
+        {
+          "name": "Unknown Worlds (patch notes)",
+          "url": "https://www.unknownworlds.com/en/news/subnautica-2-tar-trek-update"
+        },
         {
           "name": "Unknown Worlds (trailer and time)",
           "url": "https://unknownworlds.com/en/news/subnautica-2-tar-trek-trailer"
@@ -5797,6 +5821,10 @@
         {
           "name": "PC Gamer",
           "url": "https://www.pcgamer.com/games/survival-crafting/subnautica-2s-first-major-update-surfaces-next-week-bringing-a-hulking-mech-suit-and-a-new-region-thats-home-to-the-survival-sims-scariest-creature/"
+        },
+        {
+          "name": "Destructoid (now live)",
+          "url": "https://www.destructoid.com/subnautica-2-tar-trek-update-patch-notes/"
         }
       ]
     },
@@ -6065,6 +6093,80 @@
         {
           "name": "IT Home (Chinese)",
           "url": "https://www.ithome.com/1/034/817.htm"
+        }
+      ]
+    },
+    {
+      "id": "outer-worlds-2-side-effects-guaranteed",
+      "name": "The Outer Worlds 2: Side Effects Guaranteed (DLC)",
+      "brand": "Obsidian / Xbox",
+      "categories": [
+        "gaming"
+      ],
+      "type": "Game",
+      "date": "2026-12-02",
+      "date_label": "Dec 2, 2026 (PC, PS5, Xbox Series X|S)",
+      "precision": "day",
+      "status": "Released",
+      "price": "$14.99 (included in Premium Edition)",
+      "summary": "The first of two story DLCs for The Outer Worlds 2 adds the Elysium Valley region and raises the level cap from 30 to 36.",
+      "details": "Announced on Xbox Wire and the PlayStation Blog for Dec 2. The story sends you to Elysium Valley on Eden to find a cure for a Sub Rosa crew in suspended animation. It also adds new enemies, 15 new perks, four new flaws, new weapons, armor and companion outfits, a radio station with 20 songs, and a new-game option that starts at the DLC. The second part is due in spring 2027, and choices carry over.",
+      "sources": [
+        {
+          "name": "Xbox Wire",
+          "url": "https://news.xbox.com/en-us/2026/11/10/side-effects-guaranteed-the-outer-worlds-2-dlc/"
+        },
+        {
+          "name": "PlayStation Blog",
+          "url": "https://blog.playstation.com/2026/11/10/the-outer-worlds-2s-first-dlc-arrives-december-2/"
+        },
+        {
+          "name": "Steam",
+          "url": "https://store.steampowered.com/app/4465910/The_Outer_Worlds_2_Side_Effects_Guaranteed/"
+        }
+      ]
+    },
+    {
+      "id": "panzer-dragoon-zwei-remake",
+      "name": "Panzer Dragoon Zwei: Remake",
+      "brand": "Forever Entertainment",
+      "categories": [
+        "gaming"
+      ],
+      "type": "Game",
+      "date": "2027-01-21",
+      "date_label": "Jan 21, 2027 (Switch 2, digital)",
+      "precision": "day",
+      "status": "Confirmed",
+      "price": "$24.99",
+      "summary": "The remake of the classic rail shooter is moving from Switch to Switch 2 and now has a release date and price.",
+      "details": "Forever Entertainment announced the date with a new trailer on Dec 2 (Nintendo Everything). It launches digitally only. Features include Lagi the dragon evolving with your play style, branching routes, a choice of classic or modern controls, the original or a remastered soundtrack, and the unlockable Pandra's Box options.",
+      "sources": [
+        {
+          "name": "Nintendo Everything",
+          "url": "https://nintendoeverything.com/panzer-dragoon-zwei-remake-moves-from-nintendo-switch-to-switch-2-reveals-release-date-and-new-trailer/"
+        }
+      ]
+    },
+    {
+      "id": "leapmotor-b03-europe",
+      "name": "Leapmotor B03 (Europe orders open)",
+      "brand": "Leapmotor / Stellantis",
+      "categories": [
+        "evs"
+      ],
+      "type": "Car",
+      "date": "2026-12-02",
+      "date_label": "Dec 2, 2026 (orders open in Europe)",
+      "precision": "day",
+      "status": "Released",
+      "price": "From EUR 23,400",
+      "summary": "Stellantis opened European orders for Leapmotor's compact electric hatchback, built in Spain, with 300-390 km of WLTP range.",
+      "details": "It comes in two versions, each tied to a trim: Look with a 39.8 kWh battery (130 kW, up to 300 km WLTP, 100 kW DC charging) and Design with a 53 kWh LFP pack (145 kW, up to 390 km, 133 kW DC). Both charge from 10 to 80% in 21 minutes and support vehicle-to-load. It has a 14.6-inch touchscreen with CarPlay and Android Auto. The car is built at Figueruelas near Zaragoza alongside the B03X and B10 (electrive). It debuted at the Paris Motor Show in October.",
+      "sources": [
+        {
+          "name": "electrive",
+          "url": "https://www.electrive.com/2026/12/02/leapmotor-b03-launches-in-europe-from-e23400/"
         }
       ]
     }

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02",
+  "updated": "2026-12-03",
   "scale": {
     "Confirmed": "Announced by the company or shown in an official source.",
     "Likely": "Multiple credible outlets or hard evidence (certifications, databases, supply chain), but no official word.",
@@ -146,10 +146,10 @@
       ],
       "status": "Active",
       "first_reported": "2026-11-07",
-      "updated": "2026-12-02",
-      "expected": "December 2026 (China; Dec 10 reported, not official)",
+      "updated": "2026-12-03",
+      "expected": "December 2026 (China; launch month confirmed by Xiaomi, Dec 10 reported)",
       "claim": "A standard Xiaomi 18 is still coming this year, around December in China, with 100W wired charging, the Snapdragon 8 Elite Gen 6, a 200MP main camera and a 7,200mAh battery.",
-      "why": "A new 3C certification (via GSMArena) lists a Xiaomi phone with 100W charging that is believed, not confirmed, to be the Xiaomi 18. The December timing and other specs come from earlier leaks. Certification is hard evidence that a device exists, but its identity is inferred and Xiaomi has not mentioned the base model. Update Nov 12: a dealer poster on Weibo shows offline retailers in China taking refundable blind deposits for the standard Xiaomi 18 (GSMArena, Gizmochina), and Digital Chat Station tips a 2nm mid-size model with up to 16GB/1TB. Dealer pre-orders plus the 3C listing are hard signs of a near launch, so this moves to Likely; Xiaomi itself has not confirmed a date or specs. Update Nov 17: XiaomiTime reports a Xiaomi Weibo poster announcing blind bookings for the 'Xiaomi 18 Standard Edition', and Lei Jun was photographed with a white phone believed to be the Xiaomi 18 at the APEC CEO Summit (Gizmochina). The phone is now effectively official, but Xiaomi has not given a date or confirmed the 100W and battery specs, so it stays Likely. Update Nov 18: tipster Debayan Roy (Gadgetsdata) posted a purported live image of a white Xiaomi 18 with a metal frame, a three-camera square island and no rear screen, and lists 100W wired charging, the Snapdragon 8 Elite Gen 6 and a 200MP main camera, but a battery of about 7,000mAh (not 7,200mAh) and a 50MP telephoto instead of the 200MP periscope from earlier leaks (GSMArena, Gadgets360). The 100W and chip details agree; the exact battery size is now disputed. Stays Likely. Update Nov 20: Xiaomi's own online store in China now takes blind pre-reservations for the Xiaomi 18, still without a date, design or specs (GSMArena). That makes a near launch even more certain, but the 100W and battery details remain leaks, so it stays Likely. Update Dec 2: Xiaomi is recruiting 500 fans for a Beijing 'technology event'. Registration closes Dec 8, and MyDrivers expects the Xiaomi 18 launch on Thursday, Dec 10. Lu Weibing said on Dec 1 that the phone is 'coming soon' (XiaomiHive). The date is not official and the specs are still leaks, so it stays Likely.",
+      "why": "A new 3C certification (via GSMArena) lists a Xiaomi phone with 100W charging that is believed, not confirmed, to be the Xiaomi 18. The December timing and other specs come from earlier leaks. Certification is hard evidence that a device exists, but its identity is inferred and Xiaomi has not mentioned the base model. Update Nov 12: a dealer poster on Weibo shows offline retailers in China taking refundable blind deposits for the standard Xiaomi 18 (GSMArena, Gizmochina), and Digital Chat Station tips a 2nm mid-size model with up to 16GB/1TB. Dealer pre-orders plus the 3C listing are hard signs of a near launch, so this moves to Likely; Xiaomi itself has not confirmed a date or specs. Update Nov 17: XiaomiTime reports a Xiaomi Weibo poster announcing blind bookings for the 'Xiaomi 18 Standard Edition', and Lei Jun was photographed with a white phone believed to be the Xiaomi 18 at the APEC CEO Summit (Gizmochina). The phone is now effectively official, but Xiaomi has not given a date or confirmed the 100W and battery specs, so it stays Likely. Update Nov 18: tipster Debayan Roy (Gadgetsdata) posted a purported live image of a white Xiaomi 18 with a metal frame, a three-camera square island and no rear screen, and lists 100W wired charging, the Snapdragon 8 Elite Gen 6 and a 200MP main camera, but a battery of about 7,000mAh (not 7,200mAh) and a 50MP telephoto instead of the 200MP periscope from earlier leaks (GSMArena, Gadgets360). The 100W and chip details agree; the exact battery size is now disputed. Stays Likely. Update Nov 20: Xiaomi's own online store in China now takes blind pre-reservations for the Xiaomi 18, still without a date, design or specs (GSMArena). That makes a near launch even more certain, but the 100W and battery details remain leaks, so it stays Likely. Update Dec 2: Xiaomi is recruiting 500 fans for a Beijing 'technology event'. Registration closes Dec 8, and MyDrivers expects the Xiaomi 18 launch on Thursday, Dec 10. Lu Weibing said on Dec 1 that the phone is 'coming soon' (XiaomiHive). The date is not official and the specs are still leaks, so it stays Likely. Update Dec 3: Xiaomi confirmed on Weibo that the Xiaomi 18 launches in China later this month and that it has two 200MP cameras, a main and a periscope telephoto, using the Light Hunter 960 sensor (Android Authority). That confirms the December timing and the 200MP main camera, but not the 100W charging, chip or battery, so the full claim stays Likely. See the launch calendar entry.",
       "sources": [
         {
           "name": "GSMArena (Nov 20, Xiaomi store reservations)",
@@ -186,6 +186,10 @@
         {
           "name": "XiaomiHive (Dec 10 event)",
           "url": "https://xiaomihive.com/news/xiaomi-18-launch-december-10-fan-event-beijing/"
+        },
+        {
+          "name": "Android Authority (Dec 3, official)",
+          "url": "https://www.androidauthority.com/xiaomi-18-launch-camera-details-3742507/"
         }
       ]
     },
@@ -2752,10 +2756,10 @@
       ],
       "status": "Active",
       "first_reported": "2026-11-02",
-      "updated": "2026-11-02",
+      "updated": "2026-12-03",
       "expected": "Galaxy S27 launch (early 2027)",
       "claim": "Samsung will put an improved version of the S26 Ultra's Privacy Display, plus brighter screens, on both the Galaxy S27 Pro and S27 Ultra, while the S27 and S27+ go without.",
-      "why": "A SamMobile exclusive; SamMobile has good Samsung sourcing but this is one report with no detail on what the upgrade is. It would be the first time the feature reaches a non-Ultra model, and it fits other reports that the S27 Pro shares Ultra hardware (200MP main camera, 50MP ultrawide). The S27 Pro itself is still unannounced (see our four-model rumor, rated Likely).",
+      "why": "A SamMobile exclusive; SamMobile has good Samsung sourcing but this is one report with no detail on what the upgrade is. It would be the first time the feature reaches a non-Ultra model, and it fits other reports that the S27 Pro shares Ultra hardware (200MP main camera, 50MP ultrawide). The S27 Pro itself is still unannounced (see our four-model rumor, rated Likely). Update Dec 3: Korean leaker Lanzuk (yeux1122) cites a source saying the two phones get different versions: the Pro a 'nearly identical or slightly improved' copy of the S26 Ultra's Privacy Display, the Ultra a 'hardware-improved' version that fixes current issues. He rates his own confidence at 60% (Android Authority). It agrees that both get the feature but adds a split, so the claim stays a Rumor.",
       "sources": [
         {
           "name": "SamMobile",
@@ -2764,6 +2768,10 @@
         {
           "name": "Android Headlines",
           "url": "https://www.androidheadlines.com/2026/11/improved-privacy-display-coming-to-two-galaxy-s27-phones.html"
+        },
+        {
+          "name": "Android Authority (Lanzuk, Dec 3)",
+          "url": "https://www.androidauthority.com/samsung-galaxy-s27-ultra-pro-privacy-display-leak-3742553/"
         }
       ]
     },
@@ -3413,17 +3421,17 @@
     {
       "status": "Active",
       "first_reported": "2026-11-10",
-      "updated": "2026-11-30",
+      "updated": "2026-12-03",
       "id": "galaxy-s27-camera-sensors",
       "title": "Galaxy S27 cameras: Ultra drops to a single 5x telephoto, S27 Pro gets a 10MP 3x zoom",
-      "rating": "Rumor",
+      "rating": "Likely",
       "categories": [
         "samsung",
         "android"
       ],
       "expected": "Galaxy S27 launch (early 2027)",
       "claim": "The Galaxy S27 and S27+ keep a 50MP main, 12MP ultrawide and 10MP 3x camera; the S27 Pro and Ultra share a 200MP ISOCELL HP6 main, a 50MP ultrawide and a 16MP selfie camera, but the Pro gets only a 10MP 3x telephoto and the Ultra a single 50MP 5x telephoto.",
-      "why": "From SammyGuru, relayed by Android Authority and GSMArena, with specific sensor part numbers. It fits Ice Universe's August claim that the Ultra has only three rear cameras, and on Nov 10 he said the fourth camera shown on dummy units shared by Sonny Dickson 'does not exist'. The Pro's 10MP 3x camera contradicts earlier leaks of 50MP 5x or 3.5x options. One sourced leak, Samsung has said nothing, so it is a Rumor. Update Nov 16: Ice Universe posted what he calls the '100% confirmed' final camera layout for the S27 Pro and Ultra: a wide rectangular island with two large stacked lenses and one smaller lens, which fits three rear cameras. SamMobile's summary lists the Pro's 3x zoom as 12MP rather than 10MP, so the Pro telephoto spec is still unsettled. It stays a Rumor. Update Nov 28: A tipster on X says the S27 Ultra's main camera is much better for night photos and video, with no samples (GSMArena). It doesn't change the hardware claim here, which stays a Rumor. Update Nov 29: Ice Universe posted a video of what he says is the S27 Ultra's design, showing a large camera island with two vertically stacked lenses and a third under the flash, i.e. no 3x telephoto (PhoneArena). It fits the three-camera claim but is still leaker material; stays a Rumor. Update Nov 30: Ice Universe says One UI 9.5's Camera app has a 4640x3480 (about 16MP) front-camera mode for the S27 Pro and Ultra, falling back to 12MP, and that on a real unit the 5x telephoto and flash are recessed with no raised rings (SamMobile, Sammy Fans). Still leaker and code material; stays a Rumor.",
+      "why": "From SammyGuru, relayed by Android Authority and GSMArena, with specific sensor part numbers. It fits Ice Universe's August claim that the Ultra has only three rear cameras, and on Nov 10 he said the fourth camera shown on dummy units shared by Sonny Dickson 'does not exist'. The Pro's 10MP 3x camera contradicts earlier leaks of 50MP 5x or 3.5x options. One sourced leak, Samsung has said nothing, so it is a Rumor. Update Nov 16: Ice Universe posted what he calls the '100% confirmed' final camera layout for the S27 Pro and Ultra: a wide rectangular island with two large stacked lenses and one smaller lens, which fits three rear cameras. SamMobile's summary lists the Pro's 3x zoom as 12MP rather than 10MP, so the Pro telephoto spec is still unsettled. It stays a Rumor. Update Nov 28: A tipster on X says the S27 Ultra's main camera is much better for night photos and video, with no samples (GSMArena). It doesn't change the hardware claim here, which stays a Rumor. Update Nov 29: Ice Universe posted a video of what he says is the S27 Ultra's design, showing a large camera island with two vertically stacked lenses and a third under the flash, i.e. no 3x telephoto (PhoneArena). It fits the three-camera claim but is still leaker material; stays a Rumor. Update Nov 30: Ice Universe says One UI 9.5's Camera app has a 4640x3480 (about 16MP) front-camera mode for the S27 Pro and Ultra, falling back to 12MP, and that on a real unit the 5x telephoto and flash are recessed with no raised rings (SamMobile, Sammy Fans). Still leaker and code material; stays a Rumor. Update Dec 3: GalaxyClub, which has a good Samsung record, says the S27 Pro's 3x camera uses Samsung's 12MP S5K3LD sensor run as a 10MP camera, the same setup Samsung markets as 10MP on the S26 Ultra and S27/S27+, which reconciles the 10MP and 12MP reports (SamMobile, Android Authority). Separately, Ice Universe says One UI 9.5 Beta 2 code shows the S27 Ultra offering 3x as an in-sensor crop from the 200MP main camera, which fits the Ultra having no dedicated 3x lens (GSMArena). With a second credible outlet matching the layout, this moves from Rumor to Likely; Samsung has said nothing.",
       "sources": [
         {
           "name": "SamMobile (Nov 30)",
@@ -3456,6 +3464,18 @@
         {
           "name": "Android Authority (dummy units)",
           "url": "https://www.androidauthority.com/samsung-galaxy-s27-pro-ultra-plus-dummy-units-leak-3733332/"
+        },
+        {
+          "name": "SamMobile (GalaxyClub, Dec 3)",
+          "url": "https://www.sammobile.com/news/galaxy-s27-pro-camera-no-ultra-grade-telephoto/"
+        },
+        {
+          "name": "Android Authority (10MP vs 12MP)",
+          "url": "https://www.androidauthority.com/samsung-galaxy-s27-pro-10mp-12mp-3x-camera-3742577/"
+        },
+        {
+          "name": "GSMArena (Ultra 3x in-sensor crop)",
+          "url": "https://www.gsmarena.com/galaxy_s27_ultra_could_use_insensor_crop_for_3x_zoom-news-75749.php"
         }
       ]
     },
@@ -4518,18 +4538,18 @@
       ]
     },
     {
-      "status": "Active",
+      "status": "Resolved",
       "first_reported": "2026-11-20",
-      "updated": "2026-11-20",
+      "updated": "2026-12-03",
       "id": "meta-muse-charm-300-verizon",
       "title": "Meta's Muse Charm costs $300 and includes free Verizon 5G",
-      "rating": "Rumor",
+      "rating": "Confirmed",
       "categories": [
         "ai"
       ],
-      "expected": "Holiday 2026 (Meta's stated window); price unconfirmed",
+      "expected": "On sale Dec 1, 2026 (US, $299)",
       "claim": "Meta will sell the Muse Charm, its keychain-sized gadget for talking to the Muse AI agent, for $300 with up to 12 months of free Verizon 5G data, and it uses a fingerprint reader to verify the user.",
-      "why": "Reported by The Information and relayed by Engadget and The Verge; Meta did not comment. The device itself is official (shown at Connect in September for the holidays), but the price and Verizon deal come from one outlet's sources. The Information is usually well sourced, so this is a solid Rumor until Meta prices it.",
+      "why": "Reported by The Information and relayed by Engadget and The Verge; Meta did not comment. The device itself is official (shown at Connect in September for the holidays), but the price and Verizon deal come from one outlet's sources. The Information is usually well sourced, so this is a solid Rumor until Meta prices it. Update Dec 1-3: Meta priced it at $299 with 12 months of Verizon 5G and a fingerprint sensor; see outcome.",
       "sources": [
         {
           "name": "Engadget",
@@ -4538,8 +4558,17 @@
         {
           "name": "The Verge",
           "url": "https://www.theverge.com/tech/1038087/meta-muse-charm-ai-price"
+        },
+        {
+          "name": "Meta Newsroom (Dec 3)",
+          "url": "https://about.fb.com/news/2026/12/meet-muse-charm-the-on-the-go-device-made-just-for-your-muse/"
+        },
+        {
+          "name": "CNBC (price)",
+          "url": "https://www.cnbc.com/2026/12/01/meta-muse-charm-ai-agent-hardware.html"
         }
-      ]
+      ],
+      "outcome": "Correct. Meta announced on Dec 1 that Muse Charm costs $299 (the reported 'about $300') and includes 12 months of Verizon 5G service in the US, with a fingerprint sensor built into the button, exactly as The Information reported. Orders opened through the Muse app on Dec 1 and Meta Lab stores began selling it on Dec 3. A paid plan is required after the first year."
     },
     {
       "status": "Active",
@@ -5689,7 +5718,7 @@
     {
       "status": "Active",
       "first_reported": "2026-11-28",
-      "updated": "2026-12-01",
+      "updated": "2026-12-03",
       "id": "oneplus-pad-go-2r-india-dec-9",
       "title": "OnePlus Pad Go 2r (and a Lite Edition) launch in India on Dec 9",
       "rating": "Rumor",
@@ -5698,7 +5727,7 @@
       ],
       "expected": "Dec 9, 2026 (India, tipster)",
       "claim": "OnePlus is finishing a new tablet called the OnePlus Pad Go 2r, launching in India on December 9.",
-      "why": "From a single tipster on X, relayed by GSMArena. There are no specs or prices, and OnePlus has not teased it. The name suggests a variant of the Pad Go 2 (12.1-inch 120Hz LCD, Dimensity 7300 Ultra), but whether it is a step up or down is unknown. One source, so it is a Rumor. Update Dec 1: Google Play's supported-devices list now names the OnePlus Pad Go 2r (OPD2607, OPD2608) and a Pad Go 2r Lite Edition (OPD2621), model numbers already seen in India's BIS database (GSMArena). That confirms the tablets and their names, but the Dec 9 date still rests on one tipster and there are no specs or prices, so it stays a Rumor.",
+      "why": "From a single tipster on X, relayed by GSMArena. There are no specs or prices, and OnePlus has not teased it. The name suggests a variant of the Pad Go 2 (12.1-inch 120Hz LCD, Dimensity 7300 Ultra), but whether it is a step up or down is unknown. One source, so it is a Rumor. Update Dec 1: Google Play's supported-devices list now names the OnePlus Pad Go 2r (OPD2607, OPD2608) and a Pad Go 2r Lite Edition (OPD2621), model numbers already seen in India's BIS database (GSMArena). That confirms the tablets and their names, but the Dec 9 date still rests on one tipster and there are no specs or prices, so it stays a Rumor. Update Dec 3: a Google Play Console listing for the same OPD2608 model shows 8GB of RAM (Geekbench showed 6GB, so likely two configurations), a 1600x2400 (3:2) screen, the Helio G99 and Android 17 (GSMArena). That firms up the device, not the Dec 9 date, which is still a tipster claim, so it stays a Rumor.",
       "sources": [
         {
           "name": "GSMArena (Google Play listing, Dec 1)",
@@ -5707,6 +5736,10 @@
         {
           "name": "GSMArena",
           "url": "https://www.gsmarena.com/the_name_of_oneplus_next_tablet_leaks_along_with_its_launch_date-news-75681.php"
+        },
+        {
+          "name": "GSMArena (Play Console, Dec 3)",
+          "url": "https://www.gsmarena.com/more_oneplus_pad_go_2r_specs_appear_in_a_google_play_console_listing-news-75742.php"
         }
       ]
     },
@@ -6048,6 +6081,115 @@
         {
           "name": "The Verge (Business Insider report)",
           "url": "https://www.theverge.com/tech/1048395/google-ai-search-roadmap-report"
+        }
+      ]
+    },
+    {
+      "status": "Active",
+      "first_reported": "2026-12-03",
+      "updated": "2026-12-03",
+      "id": "google-home-premium-lite",
+      "title": "Google adds a cheaper 'Lite' tier to Google Home Premium",
+      "rating": "Rumor",
+      "categories": [
+        "android",
+        "ai"
+      ],
+      "expected": "Not announced (found in Google Home app 4.41 code)",
+      "claim": "Google is preparing a third, cheaper Google Home Premium plan called Lite, below the current Standard ($10/month) and Advanced ($20/month) tiers.",
+      "why": "Android Authority's APK teardown of Google Home 4.41.28.1 found a 'Lite' tier name next to Standard and Advanced. That is real code, but it is only a label: there are no features or prices, and the outlet notes 'Lite' could simply rename the free no-subscription state. It fits Google's other Lite plans (YouTube Premium Lite, AI Plus). A Rumor until more appears.",
+      "sources": [
+        {
+          "name": "Android Authority",
+          "url": "https://www.androidauthority.com/google-home-premium-lite-3742371/"
+        }
+      ]
+    },
+    {
+      "status": "Active",
+      "first_reported": "2026-12-03",
+      "updated": "2026-12-03",
+      "id": "google-messages-web-redesign-rcs-groups",
+      "title": "Google Messages for web gets a redesign, RCS group controls, @mentions and emoji shortcuts",
+      "rating": "Likely",
+      "categories": [
+        "android"
+      ],
+      "expected": "Not announced (hidden in current code)",
+      "claim": "Google Messages on the web will get a rounded, more colorful UI plus the ability to remove people from and rename RCS groups, colon emoji shortcuts and @mentions in group chats.",
+      "why": "Android Authority enabled the new web UI itself and published screenshots of the group features from X user @LinkofHyrule89. Working, hidden features are strong evidence Google is building them, so this is Likely, but nothing has rolled out and Google has given no timing; features in testing can still be cut.",
+      "sources": [
+        {
+          "name": "Android Authority",
+          "url": "https://www.androidauthority.com/google-messages-web-new-ui-rcs-group-controls-3742511/"
+        }
+      ]
+    },
+    {
+      "status": "Active",
+      "first_reported": "2026-12-03",
+      "updated": "2026-12-03",
+      "id": "vivo-v80-fe-india-december",
+      "title": "vivo V80 FE launches in India in the third week of December, with a new Canyon Red color",
+      "rating": "Rumor",
+      "categories": [
+        "android"
+      ],
+      "expected": "Third week of December 2026 (India, leak)",
+      "claim": "The vivo V80 FE, already out in the Philippines, comes to India in the third week of December in Canyon Red, Mist Green and Space Black.",
+      "why": "A single leak relayed by GSMArena; vivo India has not teased the phone yet. The phone itself is real (launched in the Philippines with a Dimensity 7400-Turbo, 7,000mAh battery and 90W charging), and an India launch is routine for vivo's V series, so the timing is plausible but unconfirmed.",
+      "sources": [
+        {
+          "name": "GSMArena (India leak)",
+          "url": "https://www.gsmarena.com/vivo_v80_fe_tipped_to_launch_in_india_in_new_canyon_red_color-news-75739.php"
+        },
+        {
+          "name": "GSMArena (Philippines launch)",
+          "url": "https://www.gsmarena.com/vivo_v80_fe_goes_official_with_5050mp_cameras_and_7000mah_battery-news-75732.php"
+        }
+      ]
+    },
+    {
+      "status": "Active",
+      "first_reported": "2026-12-03",
+      "updated": "2026-12-03",
+      "id": "nothing-phone-5a-bis-batteries",
+      "title": "Nothing's NT09 and NT09A batteries are for the Phone (5a) series",
+      "rating": "Shaky",
+      "categories": [
+        "android"
+      ],
+      "expected": "Not announced (BIS battery listings, India)",
+      "claim": "Two new Nothing batteries certified in India, NT09 and NT09A, belong to the next phones, most likely the Phone (5a) and (5a) Pro, with one version for India and one for global units.",
+      "why": "The BIS listings are real, but they show no capacities and name no phone. The link to the Phone (5a) comes from GSMArena decoding Nothing's battery naming, which it admits is a guess, and the batteries could belong to another model. Certification hints at new hardware; which one is speculation, hence Shaky.",
+      "sources": [
+        {
+          "name": "GSMArena",
+          "url": "https://www.gsmarena.com/bis_battery_listing_hints_at_upcoming_nothing_phone_5_models-news-75737.php"
+        }
+      ]
+    },
+    {
+      "status": "Active",
+      "first_reported": "2026-12-03",
+      "updated": "2026-12-03",
+      "id": "amd-ryzen-8000-95-refresh-pricing",
+      "title": "AMD's new Ryzen 8000 '95' chips cost less than the 2024 originals",
+      "rating": "Rumor",
+      "categories": [
+        "chips"
+      ],
+      "expected": "Not announced (AMD has posted product pages, no price or date)",
+      "claim": "AMD's seven quietly listed Ryzen 8000 '95' desktop chips (e.g. Ryzen 7 8695G, 8695F, Ryzen 5 8395F), each 100 MHz slower than the originals, will sell for less, with the 8395F at about $155 and the 8695F at $217-240.",
+      "why": "The chips are real: AMD added product pages for seven Zen 4 'Phoenix' parts plus PRO versions (Ars Technica, via Wccftech). The prices come from retail listings reported by TechPowerUp, which can be placeholders, and AMD has given no price or availability. Plausible, but a Rumor until they hit shelves.",
+      "sources": [
+        {
+          "name": "Ars Technica",
+          "url": "https://arstechnica.com/gadgets/2026/12/amd-gives-ryzen-8000-lineup-a-second-run-with-seven-new-variants/"
+        },
+        {
+          "name": "Tom's Hardware",
+          "url": "https://www.tomshardware.com/pc-components/cpus/amd-launches-new-ryzen-8000-apus-for-the-am5-socket-ryzen-7-8695g-includes-eight-zen-4-cores-radeon-780m-igpu-and-npu"
         }
       ]
     }

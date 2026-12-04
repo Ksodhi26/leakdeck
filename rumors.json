@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03",
+  "updated": "2026-12-04",
   "scale": {
     "Confirmed": "Announced by the company or shown in an official source.",
     "Likely": "Multiple credible outlets or hard evidence (certifications, databases, supply chain), but no official word.",
@@ -481,10 +481,10 @@
         "android"
       ],
       "status": "Active",
-      "updated": "2026-10-19",
+      "updated": "2026-12-04",
       "expected": "Jan-Feb 2027",
       "claim": "Samsung will hold its Galaxy S27 Unpacked in late February 2027, possibly on Feb 24.",
-      "why": "This is an estimate extrapolated from past schedules (Jan 17, 2024; Jan 22, 2025; Feb 25, 2026) and early One UI 9.5 firmware testing, not a leak from Samsung. Samsung usually sends invitations about two weeks before the show. Re-rated Shaky on Oct 19: Korean tipster Lanzuk, who has a solid Samsung record, now says Samsung is aiming for early January 2027, which contradicts the late-February guess.",
+      "why": "This is an estimate extrapolated from past schedules (Jan 17, 2024; Jan 22, 2025; Feb 25, 2026) and early One UI 9.5 firmware testing, not a leak from Samsung. Samsung usually sends invitations about two weeks before the show. Re-rated Shaky on Oct 19: Korean tipster Lanzuk, who has a solid Samsung record, now says Samsung is aiming for early January 2027, which contradicts the late-February guess. Update Dec 4: a Greek price leak (via GSMArena) now says a February announcement with sales at month's end, which fits this window, but it gives no exact date and other leaks say January. Stays Shaky.",
       "sources": [
         {
           "name": "WhenCount",
@@ -501,6 +501,10 @@
         {
           "name": "SamMobile (citing Lanzuk)",
           "url": "https://www.sammobile.com/news/galaxy-s27-series-launch-earlier/"
+        },
+        {
+          "name": "GSMArena (Dec 4)",
+          "url": "https://www.gsmarena.com/samsung_galaxy_s27_series_specs_and_pricing_details_leak-news-75764.php"
         }
       ],
       "first_reported": null
@@ -1168,10 +1172,10 @@
         "gaming"
       ],
       "status": "Active",
-      "updated": "2026-11-19",
+      "updated": "2026-12-04",
       "expected": "Jan-Mar 2027 (reported)",
       "claim": "Rockstar plans to release the PC version of Grand Theft Auto VI in the first quarter of 2027, a few months after the Nov 19 console launch.",
-      "why": "GamesBeat reports this from four anonymous industry sources; The Verge, Polygon and others relayed it, but nobody has independent confirmation. Rockstar did not comment, and its store page still lists only PS5 and Xbox Series X|S. It would be a much shorter gap than GTA V's 19-month wait for PC. Update Nov 19: the console version launched on Nov 19 and Rockstar has still not announced a PC version or date, so the Q1 2027 report remains unconfirmed.",
+      "why": "GamesBeat reports this from four anonymous industry sources; The Verge, Polygon and others relayed it, but nobody has independent confirmation. Rockstar did not comment, and its store page still lists only PS5 and Xbox Series X|S. It would be a much shorter gap than GTA V's 19-month wait for PC. Update Nov 19: the console version launched on Nov 19 and Rockstar has still not announced a PC version or date, so the Q1 2027 report remains unconfirmed. Update Dec 4: Take-Two's DMCA notices against GitHub projects recompiling the leaked console builds say they create a PC build 'prior to Take-Two's commercial release', the first official acknowledgment that a PC version is coming (PC Gamer). It says nothing about timing, so the Q1 2027 claim stays a Rumor.",
       "sources": [
         {
           "name": "GamesBeat",
@@ -1184,6 +1188,10 @@
         {
           "name": "Polygon",
           "url": "https://www.polygon.com/gta-6-pc-release-q1-2027-rumor/"
+        },
+        {
+          "name": "PC Gamer (Take-Two DMCA)",
+          "url": "https://www.pcgamer.com/games/grand-theft-auto/while-issuing-takedowns-against-thousands-of-unofficial-gta-6-port-projects-online-take-two-casually-confirmed-its-own-commercial-release-of-gta-6-on-pc/"
         }
       ],
       "first_reported": "2026-10-13"
@@ -1306,17 +1314,17 @@
     {
       "id": "galaxy-s27-early-january",
       "title": "Galaxy S27 series launches in early January 2027",
-      "rating": "Rumor",
+      "rating": "Shaky",
       "categories": [
         "samsung",
         "android"
       ],
       "status": "Active",
       "first_reported": "2026-10-19",
-      "updated": "2026-10-19",
+      "updated": "2026-12-04",
       "expected": "Early Jan 2027 (leak)",
       "claim": "Samsung plans to launch the Galaxy S27, S27+, S27 Pro and S27 Ultra in early January 2027, a few weeks earlier than the S25 and S26.",
-      "why": "From Korean tipster Lanzuk on Naver, who has a solid track record on Samsung, relayed by SamMobile and GSMArena. The leak says major hardware is finalized but Samsung is still deciding whether the Pro and Ultra get LPDDR6 and UFS 5.0 because of memory prices. GSMArena reads it more loosely as a return to the usual January-February window. Samsung has not announced anything.",
+      "why": "From Korean tipster Lanzuk on Naver, who has a solid track record on Samsung, relayed by SamMobile and GSMArena. The leak says major hardware is finalized but Samsung is still deciding whether the Pro and Ultra get LPDDR6 and UFS 5.0 because of memory prices. GSMArena reads it more loosely as a return to the usual January-February window. Samsung has not announced anything. Update Dec 4: newer leaks disagree. A Greek leak with full European prices (via GSMArena) says the S27 series is announced in February and goes on sale at the end of that month, like the S26. Tipster Abhishek Yadav says 'by the end of January', but SamMobile's owner disputed that and Yadav conceded his source was unsure (Android Authority). Conflicting reports, so re-rated Rumor to Shaky.",
       "sources": [
         {
           "name": "SamMobile",
@@ -1325,6 +1333,14 @@
         {
           "name": "GSMArena",
           "url": "https://www.gsmarena.com/samsung_may_launch_galaxy_s27_series_earlier_than_expected_but_memory_questions_still_linger-news-75106.php"
+        },
+        {
+          "name": "GSMArena (February, Dec 4)",
+          "url": "https://www.gsmarena.com/samsung_galaxy_s27_series_specs_and_pricing_details_leak-news-75764.php"
+        },
+        {
+          "name": "Android Authority (Dec 4)",
+          "url": "https://www.androidauthority.com/samsung-galaxy-s27-a18-5g-launch-rumor-3742875/"
         }
       ]
     },
@@ -1964,10 +1980,10 @@
       ],
       "status": "Active",
       "first_reported": "2026-10-24",
-      "updated": "2026-11-22",
+      "updated": "2026-12-04",
       "expected": "Not announced (China; S70 and S70 Pro reportedly together)",
       "claim": "vivo's next S-series phone, the S70, has a 64MP Sony LYT-610 periscope telephoto with support for a 200mm teleconverter, a 6.59-inch 1.5K LTPS OLED screen and the Snapdragon 8s Gen 4.",
-      "why": "From tipster Digital Chat Station on Weibo, relayed by GSMArena; he says it is based on an engineering sample and that vivo tested, then dropped, a rear screen. DCS has a good record on Chinese phones, but this is a single source and vivo has said nothing. The S60 launched in May, so a late-2026 successor fits vivo's cadence. Update Oct 30: DCS added more detail, relayed by Gizmochina: the Snapdragon 8s Gen 4, a 50MP main, 8MP ultrawide and 50MP selfie camera, and support for a 200mm teleconverter. It is still the same single tipster, and reports point to a November launch in China. Update Nov 9: Digital Chat Station's latest leak (via 91mobiles and My Mobile India) adds an S70 Pro alongside the S70: both reportedly use the Snapdragon 8s Gen 4 and a 6.59-inch 1.5K 144Hz OLED, the S70 with up to an 8,000mAh battery and the Pro with a 200MP main camera, 64MP periscope and 7,000mAh-plus battery, both with 90W charging. 91mobiles says the Pro may go global as the V90 Pro. Still one tipster and no word from vivo, so it stays a Rumor. Update Nov 22: a new leak with a purported live photo of the S70 Pro (via GSMArena) repeats 200mm teleconverter support, a 200MP main, 64MP LYT-610 OIS telephoto, 8MP ultrawide and 50MP selfie camera, a 6.59-inch 1.5K LTPS OLED, Snapdragon 8s Gen 4, 7,000mAh-plus battery with about 90W charging, a metal frame and IP69. It matches earlier details; vivo still hasn't announced a date, so it stays a Rumor.",
+      "why": "From tipster Digital Chat Station on Weibo, relayed by GSMArena; he says it is based on an engineering sample and that vivo tested, then dropped, a rear screen. DCS has a good record on Chinese phones, but this is a single source and vivo has said nothing. The S60 launched in May, so a late-2026 successor fits vivo's cadence. Update Oct 30: DCS added more detail, relayed by Gizmochina: the Snapdragon 8s Gen 4, a 50MP main, 8MP ultrawide and 50MP selfie camera, and support for a 200mm teleconverter. It is still the same single tipster, and reports point to a November launch in China. Update Nov 9: Digital Chat Station's latest leak (via 91mobiles and My Mobile India) adds an S70 Pro alongside the S70: both reportedly use the Snapdragon 8s Gen 4 and a 6.59-inch 1.5K 144Hz OLED, the S70 with up to an 8,000mAh battery and the Pro with a 200MP main camera, 64MP periscope and 7,000mAh-plus battery, both with 90W charging. 91mobiles says the Pro may go global as the V90 Pro. Still one tipster and no word from vivo, so it stays a Rumor. Update Nov 22: a new leak with a purported live photo of the S70 Pro (via GSMArena) repeats 200mm teleconverter support, a 200MP main, 64MP LYT-610 OIS telephoto, 8MP ultrawide and 50MP selfie camera, a 6.59-inch 1.5K LTPS OLED, Snapdragon 8s Gen 4, 7,000mAh-plus battery with about 90W charging, a metal frame and IP69. It matches earlier details; vivo still hasn't announced a date, so it stays a Rumor. Update Dec 4: vivo confirmed on Weibo that the S70 series launches in China on Dec 14, apparently as an S70 and S70 Flagship Edition, but has not confirmed any specs (GSMArena). The specs stay a Rumor until launch day.",
       "sources": [
         {
           "name": "GSMArena (Nov 22, S70 Pro live photo)",
@@ -1988,6 +2004,10 @@
         {
           "name": "My Mobile India",
           "url": "https://www.mymobileindia.com/vivo-s70-s70-pro-specifications-leaked-200mp-camera-snapdragon-8s-gen-4-and-8000mah-battery-expected/"
+        },
+        {
+          "name": "GSMArena (Dec 14 date)",
+          "url": "https://www.gsmarena.com/vivo_s70_series_launch_date_is_now_official-news-75774.php"
         }
       ]
     },
@@ -3741,16 +3761,16 @@
     {
       "status": "Active",
       "first_reported": "2026-11-12",
-      "updated": "2026-11-30",
+      "updated": "2026-12-04",
       "id": "spacex-tesla-merger-december",
       "title": "SpaceX and Tesla could announce a merger as soon as December",
-      "rating": "Likely",
+      "rating": "Rumor",
       "categories": [
         "evs"
       ],
       "expected": "December 2026, or early 2027 (reported)",
       "claim": "SpaceX and Tesla are progressing toward a merger that could be announced as soon as December 2026, though it may slip into early 2027.",
-      "why": "Reported by Bloomberg, citing unnamed people familiar with the talks, and relayed by The Verge, Electrek and Quartz. The people say the boards and advisers are still negotiating terms, governance and the share exchange, and that keeping Tesla's China business apart from SpaceX's defense contracts is a complication. Bloomberg has a strong record, but this is one outlet's anonymous sourcing on a deal neither company has announced, and the reported deal values differ between outlets. Update Nov 25: the Financial Times reports the two sides are working toward a year-end deadline, before the new Congress sits on Jan 3, though people involved say a deal is not close; it names the negotiating committees (Tesla: Robyn Denholm, Kathleen Wilson-Thompson, Jack Hartung) and says any deal needs a majority of all outstanding Tesla votes (via Electrek). A second outlet now reports active talks, but 'not close' means no change to the rating. Update Nov 30: The Wall Street Journal reports the talks are advancing toward a possible all-stock agreement by year-end, with the exchange ratio and premium for Tesla holders still unresolved; some people involved had hoped for a deal by Tesla's annual meeting this Thursday (via Yahoo Finance). With Bloomberg, the FT and now the WSJ all reporting active talks aimed at a year-end deal, this moves from Rumor to Likely. Neither company has confirmed, and any deal still needs Tesla shareholder approval.",
+      "why": "Reported by Bloomberg, citing unnamed people familiar with the talks, and relayed by The Verge, Electrek and Quartz. The people say the boards and advisers are still negotiating terms, governance and the share exchange, and that keeping Tesla's China business apart from SpaceX's defense contracts is a complication. Bloomberg has a strong record, but this is one outlet's anonymous sourcing on a deal neither company has announced, and the reported deal values differ between outlets. Update Nov 25: the Financial Times reports the two sides are working toward a year-end deadline, before the new Congress sits on Jan 3, though people involved say a deal is not close; it names the negotiating committees (Tesla: Robyn Denholm, Kathleen Wilson-Thompson, Jack Hartung) and says any deal needs a majority of all outstanding Tesla votes (via Electrek). A second outlet now reports active talks, but 'not close' means no change to the rating. Update Nov 30: The Wall Street Journal reports the talks are advancing toward a possible all-stock agreement by year-end, with the exchange ratio and premium for Tesla holders still unresolved; some people involved had hoped for a deal by Tesla's annual meeting this Thursday (via Yahoo Finance). With Bloomberg, the FT and now the WSJ all reporting active talks aimed at a year-end deal, this moves from Rumor to Likely. Neither company has confirmed, and any deal still needs Tesla shareholder approval. Update Dec 4: at Tesla's Dec 3 shareholder meeting, chair Robyn Denholm, who leads Tesla's merger committee, said: 'While we are making progress, we have not yet reached agreement, and we cannot guarantee that we will', and the topic was kept off the agenda (TechCrunch, The Verge). The talks are real, but with no agreement and the company itself hedging, a December announcement looks less likely. Re-rated Likely to Rumor.",
       "sources": [
         {
           "name": "Yahoo Finance (WSJ report, Nov 30)",
@@ -3771,6 +3791,14 @@
         {
           "name": "Electrek",
           "url": "https://electrek.co/2026/11/12/spacex-tesla-merger-announcement-december-report/"
+        },
+        {
+          "name": "TechCrunch (Denholm, Dec 3)",
+          "url": "https://techcrunch.com/2026/12/03/tesla-and-spacex-arent-merging-yet-we-cannot-guarantee-that-we-will/"
+        },
+        {
+          "name": "The Verge (meeting)",
+          "url": "https://www.theverge.com/transportation/1049833/tesla-shareholder-meeting-spacex-merger-silence"
         }
       ]
     },
@@ -4439,7 +4467,7 @@
     {
       "status": "Active",
       "first_reported": "2026-11-19",
-      "updated": "2026-12-01",
+      "updated": "2026-12-04",
       "id": "razr-flex-2027-snapdragon-8-gen-5-pro",
       "title": "Motorola Razr Flex 2027 uses an unreleased Snapdragon 8 Gen 5 Pro",
       "rating": "Likely",
@@ -4449,7 +4477,7 @@
       ],
       "expected": "2027 (no date)",
       "claim": "The Razr Flex 2027 (XT2761, codename Parker), a compact wide foldable, runs Android 17 on Qualcomm's unannounced SM8845 Pro chip, with an under-display fingerprint reader and Bluetooth 6.0.",
-      "why": "Android Authority cites a security certification document for the XT2761, a model number already tied to the Razr Flex 27 in UAE filings, and the phone appeared on Motorola's own website earlier this month. A certification listing is good evidence for the chip; the 'Snapdragon 8 Gen 5 Pro' name is the expected branding, not confirmed. A rear photo from Reddit is unverified, and the in-display fingerprint contradicts earlier leaks. Update Nov 20: GSMArena also reports the TrustCB listing (SM8845 Pro, Bluetooth 6.0, face unlock, under-display fingerprint) and notes a tipster says the same chip may be branded Snapdragon 8 Gen 6 in the OnePlus Turbo 7 Pro, so the final name is still open. It expects a mid-December launch. Stays Likely. Update Nov 21: New renders show the Razr Flex in two Pantone finishes (green fabric-like and beige leather-like backs), and their source claims a US price around $1,700. Earlier leaks pointed to mid-December, but a test version of Motorola's Australian support site hinted at a 2027 debut (GSMArena). The price and timing are unverified; the chip claim stays Likely. Update Dec 1: alleged real-life photos show the Razr Flex in Pantone Coriander with a pill-shaped two-camera bar, a curved cover screen and a barely visible inner crease; GSMArena now expects an unveiling at CES 2027 and lists rumored specs (6.92-inch inner and 4.97-inch cover screens, 5,000mAh, 50MP main and ultrawide). The photos are unverified and add nothing on the chip; stays Likely.",
+      "why": "Android Authority cites a security certification document for the XT2761, a model number already tied to the Razr Flex 27 in UAE filings, and the phone appeared on Motorola's own website earlier this month. A certification listing is good evidence for the chip; the 'Snapdragon 8 Gen 5 Pro' name is the expected branding, not confirmed. A rear photo from Reddit is unverified, and the in-display fingerprint contradicts earlier leaks. Update Nov 20: GSMArena also reports the TrustCB listing (SM8845 Pro, Bluetooth 6.0, face unlock, under-display fingerprint) and notes a tipster says the same chip may be branded Snapdragon 8 Gen 6 in the OnePlus Turbo 7 Pro, so the final name is still open. It expects a mid-December launch. Stays Likely. Update Nov 21: New renders show the Razr Flex in two Pantone finishes (green fabric-like and beige leather-like backs), and their source claims a US price around $1,700. Earlier leaks pointed to mid-December, but a test version of Motorola's Australian support site hinted at a 2027 debut (GSMArena). The price and timing are unverified; the chip claim stays Likely. Update Dec 1: alleged real-life photos show the Razr Flex in Pantone Coriander with a pill-shaped two-camera bar, a curved cover screen and a barely visible inner crease; GSMArena now expects an unveiling at CES 2027 and lists rumored specs (6.92-inch inner and 4.97-inch cover screens, 5,000mAh, 50MP main and ultrawide). The photos are unverified and add nothing on the chip; stays Likely. Update Dec 4: official-looking renders from Android Headlines show the name 'Razr Flex 27', a blue 'Pantone Botanical Garden' and a white version with textured backs, and an extra button on top, possibly an AI key (9to5Google, GSMArena). Nothing new on the chip; stays Likely.",
       "sources": [
         {
           "name": "GSMArena (live images, Dec 1)",
@@ -4466,13 +4494,17 @@
         {
           "name": "GSMArena (renders)",
           "url": "https://www.gsmarena.com/motorolas_wide_razr_flex_now_leaks_in_two_colors_showing_off_a_lot_of_angles-news-75578.php"
+        },
+        {
+          "name": "9to5Google (renders)",
+          "url": "https://9to5google.com/2026/12/03/motorola-razr-flex-best-renders-leak/"
         }
       ]
     },
     {
       "status": "Active",
       "first_reported": "2026-11-19",
-      "updated": "2026-11-27",
+      "updated": "2026-12-04",
       "id": "iphone-20-pro-titanium-frame",
       "title": "iPhone 20 Pro brings back a titanium frame",
       "rating": "Rumor",
@@ -4481,7 +4513,7 @@
       ],
       "expected": "Fall 2027 (20th-anniversary iPhones)",
       "claim": "Apple has started early engineering work on a titanium frame for the curved 2027 iPhone 20 Pro, similar to the iPhone Air's but more rounded, ending two generations of aluminum Pro frames.",
-      "why": "From Weibo tipster Fixed Focus Digital, relayed by GSMArena; the same tipster is behind our iPhone 20 Pro curved-glass rumor. 'Early-stage engineering work' does not mean Apple has decided, and Apple has said nothing. One leaker, so it is a Rumor. Update Nov 27: the same tipster now says parts of the mid-frame will be 3D-printed from titanium powder, the process Apple already uses for Apple Watch Ultra 4 and titanium Series 12 cases (MacRumors). It is plausible given Apple's existing use, but it is still one Weibo leaker; stays Rumor.",
+      "why": "From Weibo tipster Fixed Focus Digital, relayed by GSMArena; the same tipster is behind our iPhone 20 Pro curved-glass rumor. 'Early-stage engineering work' does not mean Apple has decided, and Apple has said nothing. One leaker, so it is a Rumor. Update Nov 27: the same tipster now says parts of the mid-frame will be 3D-printed from titanium powder, the process Apple already uses for Apple Watch Ultra 4 and titanium Series 12 cases (MacRumors). It is plausible given Apple's existing use, but it is still one Weibo leaker; stays Rumor. Update Dec 4: the same Weibo tipster says orders of titanium powder for 2027 delivery have risen significantly, with Apple's anniversary phones named as one expected use, and guesses the top three phone makers are all testing it (GSMArena). Supporting chatter from the same single source; stays Rumor.",
       "sources": [
         {
           "name": "MacRumors (Nov 27, 3D-printed frame)",
@@ -4490,6 +4522,10 @@
         {
           "name": "GSMArena",
           "url": "https://www.gsmarena.com/iphone_20_pro_may_bring_back_titanium-news-75535.php"
+        },
+        {
+          "name": "GSMArena (Dec 4)",
+          "url": "https://www.gsmarena.com/iphone_20_pro_may_get_a_3dprinted_titanium_midframe-news-75768.php"
         }
       ]
     },
@@ -5568,7 +5604,7 @@
     {
       "status": "Active",
       "first_reported": "2026-11-27",
-      "updated": "2026-11-27",
+      "updated": "2026-12-04",
       "id": "iphone-18-mass-production-january",
       "title": "iPhone 18 and iPhone 18e mass production slips to around New Year's Day",
       "rating": "Rumor",
@@ -5577,11 +5613,15 @@
       ],
       "expected": "Around Jan 1, 2027 (production start, reported); launch expected Feb-Mar 2027",
       "claim": "Neither the iPhone 18 nor the iPhone 18e has entered mass production; the start has moved from late October to around New Year's Day 2027.",
-      "why": "From Weibo leaker Fixed Focus Digital via MacRumors. The same source earlier gave a different (late November) target, so its timing claims have shifted. A January start would leave little time to build stock before Gurman's February-March launch window. One leaker, unconfirmed; Rumor.",
+      "why": "From Weibo leaker Fixed Focus Digital via MacRumors. The same source earlier gave a different (late November) target, so its timing claims have shifted. A January start would leave little time to build stock before Gurman's February-March launch window. One leaker, unconfirmed; Rumor. Update Dec 4: in a follow-up, Fixed Focus Digital says memory prices and decisions by CEO John Ternus hit the standard iPhone 18 harder than expected, and that supply chain information on it is unusually scarce (MacRumors). No details on the decisions; MacRumors notes iPhone 18 dummy molds have already circulated. Still one leaker; stays Rumor.",
       "sources": [
         {
           "name": "MacRumors",
           "url": "https://www.macrumors.com/2026/11/27/iphone-18-production-delay/"
+        },
+        {
+          "name": "MacRumors (Dec 4)",
+          "url": "https://www.macrumors.com/2026/12/04/iphone-18-delays-memory-costs-ternus-decisions/"
         }
       ]
     },
@@ -6190,6 +6230,113 @@
         {
           "name": "Tom's Hardware",
           "url": "https://www.tomshardware.com/pc-components/cpus/amd-launches-new-ryzen-8000-apus-for-the-am5-socket-ryzen-7-8695g-includes-eight-zen-4-cores-radeon-780m-igpu-and-npu"
+        }
+      ]
+    },
+    {
+      "status": "Active",
+      "first_reported": "2026-12-04",
+      "updated": "2026-12-04",
+      "id": "galaxy-s27-europe-prices",
+      "title": "Galaxy S27 Ultra starts at about EUR 1,650 in Greece, with the S27 Pro EUR 100 below it",
+      "rating": "Rumor",
+      "categories": [
+        "samsung",
+        "android"
+      ],
+      "expected": "February 2027 announcement, sales end of February (leak)",
+      "claim": "Greek prices for 256GB models: Galaxy S27 Ultra about EUR 1,650, S27 Pro about EUR 1,550 (every Pro configuration EUR 100 under the matching Ultra), S27 EUR 1,149 and S27+ EUR 1,399, which is EUR 50 above current S26 and S26+ prices. The leak also lists a 5,700mAh Ultra and 5,250mAh Pro battery, both at 60W.",
+      "why": "A single leak of one country's prices, relayed by GSMArena and Android Police. Price leaks this far out are often placeholders, and Greek prices don't translate directly to other markets. The specs fit other reports we track (Snapdragon 8 Elite Extreme Gen 6 on the Pro and Ultra, Exynos 2700 on the S27 and S27+, no 3x camera on the Ultra), but Samsung has said nothing. Rumor.",
+      "sources": [
+        {
+          "name": "GSMArena",
+          "url": "https://www.gsmarena.com/samsung_galaxy_s27_series_specs_and_pricing_details_leak-news-75764.php"
+        }
+      ]
+    },
+    {
+      "status": "Active",
+      "first_reported": "2026-12-04",
+      "updated": "2026-12-04",
+      "id": "meta-muse-phone-watch",
+      "title": "Meta weighs a phone-like Muse device and revives its smartwatch plans",
+      "rating": "Rumor",
+      "categories": [
+        "ai"
+      ],
+      "expected": "No timeline (Meta's 2027 priorities memo is 'It's All About Muse')",
+      "claim": "After the Muse Charm, Meta is open to a larger, phone-like device with its Muse AI agent at the center, and shelved products such as a smartwatch and home devices are back on the calendar.",
+      "why": "From Bloomberg's Mark Gurman interviewing Meta CTO Andrew Bosworth, relayed by GSMArena and 9to5Google. Bosworth said only 'I'd consider it' about a phone-like device, though he said unreleased products were put back on the calendar once Muse came into focus and that a Portal-style home device 'would be perfect for Muse'. An executive musing, not an announced product, so it is a Rumor.",
+      "sources": [
+        {
+          "name": "GSMArena",
+          "url": "https://www.gsmarena.com/meta_is_considering_a_smartphone_as_part_of_its_muse_hardware_plans-news-75767.php"
+        },
+        {
+          "name": "9to5Google",
+          "url": "https://9to5google.com/2026/12/03/metas-muse-charm-is-so-popular-its-reportedly-reviving-the-companys-smartphone-and-smartwatch-plans/"
+        }
+      ]
+    },
+    {
+      "status": "Active",
+      "first_reported": "2026-12-04",
+      "updated": "2026-12-04",
+      "id": "oneplus-turbo-7-dimensity-7500",
+      "title": "The standard OnePlus Turbo 7 steps down to a Dimensity 7500",
+      "rating": "Rumor",
+      "categories": [
+        "android",
+        "chips"
+      ],
+      "expected": "December 2026 (China; OnePlus has confirmed the series for this month)",
+      "claim": "The base OnePlus Turbo 7 (model PYN110) uses MediaTek's midrange Dimensity 7500 with 12GB of RAM and 80W charging, a big step down from the Turbo 6's Snapdragon 8s Gen 4, while the Turbo 7 Pro keeps a flagship-class Snapdragon.",
+      "why": "Two Geekbench runs show PYN110 with an MT6881 (Dimensity 7500) and Android 17, and the same model number passed 3C with 80W charging (GSMArena). Database entries are hard evidence for the chip, but linking PYN110 to the 'Turbo 7' name is GSMArena's inference and OnePlus has not confirmed. Rumor until the launch.",
+      "sources": [
+        {
+          "name": "GSMArena",
+          "url": "https://www.gsmarena.com/alleged_oneplus_turbo_7_appears_on_geekbench_reveals_its_chipset-news-75760.php"
+        }
+      ]
+    },
+    {
+      "status": "Active",
+      "first_reported": "2026-12-04",
+      "updated": "2026-12-04",
+      "id": "xiaomi-18-skips-india",
+      "title": "The standard Xiaomi 18 won't launch in India",
+      "rating": "Rumor",
+      "categories": [
+        "android"
+      ],
+      "expected": "Not announced (Xiaomi India says the 18 Pro is 'coming 2027')",
+      "claim": "Xiaomi will not sell the standard Xiaomi 18 in India; the Xiaomi 18 Pro will be the only model of the family offered there.",
+      "why": "From a tipster on X, relayed by GSMArena, with no reason given. It fits earlier reports that the 18 Pro Max skips India and Xiaomi India's teaser naming only the 18 Pro. Xiaomi has not commented on the base model. One tipster; Rumor.",
+      "sources": [
+        {
+          "name": "GSMArena",
+          "url": "https://www.gsmarena.com/xiaomi_18_reportedly_isnt_coming_to_india-news-75769.php"
+        }
+      ]
+    },
+    {
+      "status": "Active",
+      "first_reported": "2026-12-04",
+      "updated": "2026-12-04",
+      "id": "tesla-ai4-5-cancelled",
+      "title": "Tesla cancels its AI4.5 car computer",
+      "rating": "Rumor",
+      "categories": [
+        "evs",
+        "chips"
+      ],
+      "expected": "Not announced (report Dec 2-3, 2026)",
+      "claim": "Tesla has scrapped AI4.5, the planned AI4 successor for its cars, after the board ran into memory bandwidth problems with its switch to LPDDR5X, leaving cars on AI4 with no next-generation computer on the roadmap.",
+      "why": "Reported by The Information from two people familiar with the matter, relayed by Electrek. It fits Musk's own recent posts: he cut AI4.5's RAM from 32GB to 24GB on Nov 22, citing memory costs and bandwidth limits, and said the AI5 chip is 'going to Optimus' while 'cars will remain at AI4'. Tesla has not commented and Musk has not confirmed the cancellation. One outlet's anonymous sourcing, so a Rumor.",
+      "sources": [
+        {
+          "name": "Electrek (citing The Information)",
+          "url": "https://electrek.co/2026/12/03/tesla-ai4-5-chip-cancelled-no-next-car-computer/"
         }
       ]
     }

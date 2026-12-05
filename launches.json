@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04",
+  "updated": "2026-12-05",
   "items": [
     {
       "id": "gtc-berlin-2026",
@@ -3701,13 +3701,13 @@
         "android"
       ],
       "type": "Wearable",
-      "date": "2026-12-04",
-      "date_label": "Early December 2026 (Europe, per Dutch and Swedish reports) (some markets: Moto Watch Fit 27)",
-      "precision": "window",
-      "status": "Expected",
-      "price": "From €119 (~$133)",
-      "summary": "Motorola's Polar-powered Moto Watch 2 Fit fitness watch was announced Nov 5 and arrives in the coming weeks from €119.",
-      "details": "Announced alongside the Signature 27 ecosystem push. 1.85-inch always-on OLED (1,500 nits, 60Hz), Gorilla Glass 3, IP68 and 5ATM, up to 12 days of battery, and Polar features such as Running Index, Nightly Recharge and Daily Activity Score. Colors: Stratified Sea, Pigeon and Ballerina. Selling in Europe, Middle East, Latin America, North America and Asia-Pacific; some markets use the name Moto Watch Fit 27. An Ask Anything / 'Hey Qira' AI coach is promised later. Update Nov 19: Dutch site Want and Swedish site Mobil.se both say sales start in early December; Motorola has not given an exact date.",
+      "date": "2026-12-03",
+      "date_label": "Dec 3, 2026 (on sale in Portugal; rolling out across Europe) (some markets: Moto Watch Fit 27)",
+      "precision": "day",
+      "status": "Released",
+      "price": "€99 in Portugal; €119 in most other European reports",
+      "summary": "Motorola's Polar-powered Moto Watch 2 Fit fitness watch went on sale in Europe from Dec 3, priced at €99 in Portugal.",
+      "details": "Announced alongside the Signature 27 ecosystem push. 1.85-inch always-on OLED (1,500 nits, 60Hz), Gorilla Glass 3, IP68 and 5ATM, up to 12 days of battery, and Polar features such as Running Index, Nightly Recharge and Daily Activity Score. Colors: Stratified Sea, Pigeon and Ballerina. Selling in Europe, Middle East, Latin America, North America and Asia-Pacific; some markets use the name Moto Watch Fit 27. An Ask Anything / 'Hey Qira' AI coach is promised later. Update Nov 19: Dutch site Want and Swedish site Mobil.se both say sales start in early December; Motorola has not given an exact date. Update Dec 5: Portuguese site 4gnews reports the watch is available from Dec 3 for €99 in Portugal; other European prices vary (most launch reports said €119, UK £99.99 per the5krunner). No US price yet.",
       "sources": [
         {
           "name": "Android Authority",
@@ -3724,6 +3724,10 @@
         {
           "name": "Mobil.se (early December)",
           "url": "https://www.mobil.se/nyheter/motorola-lanserar-horlurarna-moto-buds-2-ultra-med-ljud-fran-bose-och-klockan-moto-watch-2-fit/1706175"
+        },
+        {
+          "name": "4gnews (Portugal, Dec 3, €99)",
+          "url": "https://4gnews.pt/novo-smartwatch-acessivel-da-motorola-chega-a-portugal-e-tem-tecnologia-polar/"
         }
       ]
     },
@@ -4575,7 +4579,7 @@
       "status": "Confirmed",
       "price": "$199.95 (Indoor Cam), $299.95 (Outdoor Cam), $249.95 (Video Doorbell)",
       "summary": "The first three HomeView-compatible Apple Home Collection accessories, all LG security devices, opened for orders Nov 13 and ship in mid-December.",
-      "details": "Apple opened orders on Nov 13 for the LG Indoor Cam, LG Outdoor Cam and LG Video Doorbell, with delivery dates of Dec 14-18 listed at launch. The doorbell and outdoor camera come in Essence Silver and Essence Graphite; the indoor camera only in white. The rest of the Apple Home Collection from LG and Schneider Home rolls out from December into early 2027.",
+      "details": "Apple opened orders on Nov 13 for the LG Indoor Cam, LG Outdoor Cam and LG Video Doorbell, with delivery dates of Dec 14-18 listed at launch. The doorbell and outdoor camera come in Essence Silver and Essence Graphite; the indoor camera only in white. The rest of the Apple Home Collection from LG and Schneider Home rolls out from December into early 2027. Update Dec 5: a second group (LG Smart Thermostat, Floodlight Cam and Temperature Sensor) opened for orders on Dec 4; see its own entry.",
       "sources": [
         {
           "name": "MacRumors",
@@ -6106,7 +6110,7 @@
       "status": "Confirmed",
       "price": "",
       "summary": "Geoff Keighley's annual awards show and trailer showcase streams live from the Peacock Theater in Los Angeles on Thursday, Dec 10.",
-      "details": "Announced in August by The Game Awards. Usually the biggest night of the year for new game reveals and release dates; this year the show is also streaming on Disney+ (Variety).",
+      "details": "Announced in August by The Game Awards. Usually the biggest night of the year for new game reveals and release dates; this year the show is also streaming on Disney+ (Variety). Update Dec 5: Keighley teased that a new technology that will 'literally change your future' will be revealed at the show; the graphic shows a 'Soul' logo and a small 'c' mark, and nothing else is known (PC Gamer).",
       "sources": [
         {
           "name": "The Game Awards",
@@ -6115,6 +6119,10 @@
         {
           "name": "Variety",
           "url": "https://variety.com/2026/awards/news/game-awards-disney-plus-livestream-1236946139/"
+        },
+        {
+          "name": "PC Gamer (Dec 4, 'Soul' tease)",
+          "url": "https://www.pcgamer.com/gaming-industry/events-conferences/a-new-technology-that-will-literally-change-your-future-will-be-revealed-at-the-game-awards-says-geoff-keighley/"
         }
       ]
     },
@@ -6496,6 +6504,88 @@
         {
           "name": "Electrek",
           "url": "https://electrek.co/2026/12/03/chevys-newest-ev-entry-level-hatch-called-joy-images/"
+        }
+      ]
+    },
+    {
+      "id": "apple-home-collection-lg-thermostat-floodlight",
+      "name": "Apple Home Collection: LG Smart Thermostat, Floodlight Cam and Temperature Sensor",
+      "brand": "Apple / LG",
+      "categories": [
+        "apple"
+      ],
+      "type": "Gadget",
+      "date": "2026-12-14",
+      "date_label": "Ships Dec 14-18, 2026 (orders opened Dec 4, US)",
+      "precision": "window",
+      "status": "Confirmed",
+      "price": "$199.95 (Smart Thermostat), $399.95 (Floodlight Cam), $39.95 (Temperature Sensor)",
+      "summary": "The second wave of Apple Home Collection accessories, LG's Smart Thermostat, Floodlight Cam and Temperature Sensor, opened for orders Dec 4 with mid-December delivery.",
+      "details": "Apple's US store started taking orders on Dec 4, with delivery estimates of Dec 14-18. The thermostat supports the Home app's Adaptive Temperature (it uses your iPhone to preheat or precool before you get home) and Clean Energy Guidance. The hardwired Floodlight Cam has two motion-activated floodlights, 2.5K video, color night vision and HomeKit Secure Video, in Essence Graphite or Essence Silver; Apple recommends an electrician to install it. The Temperature Sensor pairs with the thermostat to balance other rooms. Still not orderable: the LG Smart Deadbolt Lock and Schneider Home's thermostat and room sensor.",
+      "sources": [
+        {
+          "name": "9to5Mac",
+          "url": "https://9to5mac.com/2026/12/04/three-new-apple-home-collection-accessories-now-available-to-order/"
+        },
+        {
+          "name": "iClarified (prices)",
+          "url": "https://www.iclarified.com/104103/three-more-apple-home-collection-accessories-now-available-to-order"
+        }
+      ]
+    },
+    {
+      "id": "android-18-stable",
+      "name": "Android 18 (stable release)",
+      "brand": "Google",
+      "categories": [
+        "android"
+      ],
+      "type": "Software",
+      "date": "2027-06-01",
+      "date_label": "Q2 2027 (Google's plan); Beta 1 out Dec 4, 2026; Platform Stability February 2027",
+      "precision": "window",
+      "status": "Expected",
+      "price": "Free",
+      "summary": "Google surprised Pixel owners with Android 18 Beta 1 on Dec 4, about two months earlier than last year, and plans the stable release for Q2 2027.",
+      "details": "Android 18 (API level 38) Beta 1 rolled out on Dec 4 for the Pixel 7 and newer; it is the first major release to drop the Pixel 6a. Betas now come roughly every two weeks instead of monthly milestones, running alongside the last Android 17 QPR3 betas. Google targets Platform Stability (final SDK/NDK APIs) in February 2027 and says the Q2 release is the only one in the cycle with planned app-breaking behavior changes. Android 17 entered beta in mid-February 2026 and reached Pixels on June 16. The date here is a placeholder within Q2; Google has not named a day.",
+      "sources": [
+        {
+          "name": "9to5Google (Beta 1)",
+          "url": "https://9to5google.com/2026/12/04/android-18-beta-1-pixel/"
+        },
+        {
+          "name": "Android Authority (timeline)",
+          "url": "https://www.androidauthority.com/android-18-release-schedule-timeline-3743208/"
+        },
+        {
+          "name": "Android Police",
+          "url": "https://www.androidpolice.com/android-18-beta-1-rolls-out-to-pixel/"
+        }
+      ]
+    },
+    {
+      "id": "commodore-callback-8020",
+      "name": "Commodore Callback 8020 flip phone",
+      "brand": "Commodore",
+      "categories": [
+        "android"
+      ],
+      "type": "Phone",
+      "date": "2026-12-04",
+      "date_label": "Dec 4, 2026 (shipping began; first deliveries by Dec 8, US/UK/EU)",
+      "precision": "day",
+      "status": "Released",
+      "price": "Phone price on Commodore's store; Commodore Mobile plans from $10/month for Callback owners",
+      "summary": "Commodore started shipping its distraction-free Callback 8020 flip phone on Dec 4 and launched its own Commodore Mobile cell service in the US and UK.",
+      "details": "The Callback 8020 runs a Linux OS built on Jolla's Sailfish OS that can run some Android apps (Signal, WhatsApp, Spotify, ride-hailing) but blocks browsers and mainstream social apps at the system level. It has a 48MP camera usable as main or selfie camera, swappable covers, a user-replaceable battery and LED notifications instead of pop-ups. Commodore says first deliveries should arrive by Dec 8. Commodore Mobile, available from Dec 4 in the US and UK (Germany and France in Q1 2027), starts at $10/month for Callback users and also works with other unlocked phones; a free first month is bundled with the phone for a limited time.",
+      "sources": [
+        {
+          "name": "Commodore press release (Dec 4)",
+          "url": "https://commodore.net/commodore-launches-commodore-mobile-cellular-service-as-its-callback-8020-flip-phone-starts-to-ship-in-select-territories/"
+        },
+        {
+          "name": "Engadget",
+          "url": "https://www.engadget.com/2336387/commodore-yes-that-one-just-launched-an-old-school-flip-phone-and-a-cellular-service-plan/"
         }
       ]
     }

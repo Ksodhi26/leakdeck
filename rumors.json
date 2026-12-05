@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04",
+  "updated": "2026-12-05",
   "scale": {
     "Confirmed": "Announced by the company or shown in an official source.",
     "Likely": "Multiple credible outlets or hard evidence (certifications, databases, supply chain), but no official word.",
@@ -146,10 +146,10 @@
       ],
       "status": "Active",
       "first_reported": "2026-11-07",
-      "updated": "2026-12-03",
+      "updated": "2026-12-05",
       "expected": "December 2026 (China; launch month confirmed by Xiaomi, Dec 10 reported)",
       "claim": "A standard Xiaomi 18 is still coming this year, around December in China, with 100W wired charging, the Snapdragon 8 Elite Gen 6, a 200MP main camera and a 7,200mAh battery.",
-      "why": "A new 3C certification (via GSMArena) lists a Xiaomi phone with 100W charging that is believed, not confirmed, to be the Xiaomi 18. The December timing and other specs come from earlier leaks. Certification is hard evidence that a device exists, but its identity is inferred and Xiaomi has not mentioned the base model. Update Nov 12: a dealer poster on Weibo shows offline retailers in China taking refundable blind deposits for the standard Xiaomi 18 (GSMArena, Gizmochina), and Digital Chat Station tips a 2nm mid-size model with up to 16GB/1TB. Dealer pre-orders plus the 3C listing are hard signs of a near launch, so this moves to Likely; Xiaomi itself has not confirmed a date or specs. Update Nov 17: XiaomiTime reports a Xiaomi Weibo poster announcing blind bookings for the 'Xiaomi 18 Standard Edition', and Lei Jun was photographed with a white phone believed to be the Xiaomi 18 at the APEC CEO Summit (Gizmochina). The phone is now effectively official, but Xiaomi has not given a date or confirmed the 100W and battery specs, so it stays Likely. Update Nov 18: tipster Debayan Roy (Gadgetsdata) posted a purported live image of a white Xiaomi 18 with a metal frame, a three-camera square island and no rear screen, and lists 100W wired charging, the Snapdragon 8 Elite Gen 6 and a 200MP main camera, but a battery of about 7,000mAh (not 7,200mAh) and a 50MP telephoto instead of the 200MP periscope from earlier leaks (GSMArena, Gadgets360). The 100W and chip details agree; the exact battery size is now disputed. Stays Likely. Update Nov 20: Xiaomi's own online store in China now takes blind pre-reservations for the Xiaomi 18, still without a date, design or specs (GSMArena). That makes a near launch even more certain, but the 100W and battery details remain leaks, so it stays Likely. Update Dec 2: Xiaomi is recruiting 500 fans for a Beijing 'technology event'. Registration closes Dec 8, and MyDrivers expects the Xiaomi 18 launch on Thursday, Dec 10. Lu Weibing said on Dec 1 that the phone is 'coming soon' (XiaomiHive). The date is not official and the specs are still leaks, so it stays Likely. Update Dec 3: Xiaomi confirmed on Weibo that the Xiaomi 18 launches in China later this month and that it has two 200MP cameras, a main and a periscope telephoto, using the Light Hunter 960 sensor (Android Authority). That confirms the December timing and the 200MP main camera, but not the 100W charging, chip or battery, so the full claim stays Likely. See the launch calendar entry.",
+      "why": "A new 3C certification (via GSMArena) lists a Xiaomi phone with 100W charging that is believed, not confirmed, to be the Xiaomi 18. The December timing and other specs come from earlier leaks. Certification is hard evidence that a device exists, but its identity is inferred and Xiaomi has not mentioned the base model. Update Nov 12: a dealer poster on Weibo shows offline retailers in China taking refundable blind deposits for the standard Xiaomi 18 (GSMArena, Gizmochina), and Digital Chat Station tips a 2nm mid-size model with up to 16GB/1TB. Dealer pre-orders plus the 3C listing are hard signs of a near launch, so this moves to Likely; Xiaomi itself has not confirmed a date or specs. Update Nov 17: XiaomiTime reports a Xiaomi Weibo poster announcing blind bookings for the 'Xiaomi 18 Standard Edition', and Lei Jun was photographed with a white phone believed to be the Xiaomi 18 at the APEC CEO Summit (Gizmochina). The phone is now effectively official, but Xiaomi has not given a date or confirmed the 100W and battery specs, so it stays Likely. Update Nov 18: tipster Debayan Roy (Gadgetsdata) posted a purported live image of a white Xiaomi 18 with a metal frame, a three-camera square island and no rear screen, and lists 100W wired charging, the Snapdragon 8 Elite Gen 6 and a 200MP main camera, but a battery of about 7,000mAh (not 7,200mAh) and a 50MP telephoto instead of the 200MP periscope from earlier leaks (GSMArena, Gadgets360). The 100W and chip details agree; the exact battery size is now disputed. Stays Likely. Update Nov 20: Xiaomi's own online store in China now takes blind pre-reservations for the Xiaomi 18, still without a date, design or specs (GSMArena). That makes a near launch even more certain, but the 100W and battery details remain leaks, so it stays Likely. Update Dec 2: Xiaomi is recruiting 500 fans for a Beijing 'technology event'. Registration closes Dec 8, and MyDrivers expects the Xiaomi 18 launch on Thursday, Dec 10. Lu Weibing said on Dec 1 that the phone is 'coming soon' (XiaomiHive). The date is not official and the specs are still leaks, so it stays Likely. Update Dec 3: Xiaomi confirmed on Weibo that the Xiaomi 18 launches in China later this month and that it has two 200MP cameras, a main and a periscope telephoto, using the Light Hunter 960 sensor (Android Authority). That confirms the December timing and the 200MP main camera, but not the 100W charging, chip or battery, so the full claim stays Likely. See the launch calendar entry. Update Dec 5: a device numbered M261DB, believed to be the Xiaomi 18, appeared twice on Geekbench 7 with the Snapdragon 8 Elite Gen 6, 16GB of RAM and Android 17 (about 3,265 single-core, 10,400-10,560 multi-core) (GSMArena, Notebookcheck). That backs the chip claim; 100W and the battery size are still unconfirmed by Xiaomi, so it stays Likely.",
       "sources": [
         {
           "name": "GSMArena (Nov 20, Xiaomi store reservations)",
@@ -190,6 +190,14 @@
         {
           "name": "Android Authority (Dec 3, official)",
           "url": "https://www.androidauthority.com/xiaomi-18-launch-camera-details-3742507/"
+        },
+        {
+          "name": "GSMArena (Dec 4, Geekbench)",
+          "url": "https://www.gsmarena.com/xiaomi_18_seemingly_shows_up_on_geekbench_confirming_its_chipset-news-75773.php"
+        },
+        {
+          "name": "Notebookcheck (Geekbench, hands-on)",
+          "url": "https://www.notebookcheck.net/Xiaomi-18-flagship-shows-up-in-benchmark-leaks-first-hands-on-images-and-professional-Leica-portrait-photos.1467928.0.html"
         }
       ]
     },
@@ -6337,6 +6345,116 @@
         {
           "name": "Electrek (citing The Information)",
           "url": "https://electrek.co/2026/12/03/tesla-ai4-5-chip-cancelled-no-next-car-computer/"
+        }
+      ]
+    },
+    {
+      "status": "Active",
+      "first_reported": "2026-12-05",
+      "updated": "2026-12-05",
+      "id": "huawei-pura-100-pro-max-wide-dual-periscope",
+      "title": "Huawei's Pura 100 Pro Max goes wide with two periscope cameras and 10x optical zoom",
+      "rating": "Rumor",
+      "categories": [
+        "android"
+      ],
+      "expected": "First half of 2027 (China, reported)",
+      "claim": "The Pura 90 Pro Max successor, called Pura 100 Pro Max, gets a wide-aspect display like the Pura X View and a quad rear camera with two periscope telephotos, one of them a 50MP sensor reaching 10x optical zoom, plus a Kirin 9050 Pro chip.",
+      "why": "The camera details come from tipster Digital Chat Station on Weibo, relayed by GSMArena; the wide display and chip come from other recent tipster claims. DCS has a decent record on Chinese phones, but this is early, single-source and the name itself is unconfirmed. Huawei has said nothing.",
+      "sources": [
+        {
+          "name": "GSMArena (citing Digital Chat Station)",
+          "url": "https://www.gsmarena.com/huaweis_wide_pura_flagship_said_to_feature_dual_periscope_cameras-news-75780.php"
+        }
+      ]
+    },
+    {
+      "status": "Active",
+      "first_reported": "2026-12-05",
+      "updated": "2026-12-05",
+      "id": "tesla-phone-screen-mirroring",
+      "title": "Tesla adds phone and laptop screen mirroring to its cars",
+      "rating": "Likely",
+      "categories": [
+        "evs"
+      ],
+      "expected": "No date (Musk, Dec 3 shareholder meeting)",
+      "claim": "Tesla will let owners easily project a phone or laptop screen onto the car's center display, though not necessarily through Apple CarPlay or Android Auto.",
+      "why": "Musk said at the Dec 3 shareholder meeting that Tesla will 'definitely' make this easy, while also saying there are no current plans for a third-party app store (Not a Tesla App, autoevolution). It is the CEO's own statement, so more than a rumor, but he gave no date, protocol or device list and did not mention CarPlay by name; Tesla has worked with Apple on AirPlay before. Musk timelines often slip, so Likely rather than Confirmed.",
+      "sources": [
+        {
+          "name": "Not a Tesla App",
+          "url": "https://www.notateslaapp.com/news/5127/elon-musk-talks-about-making-a-tesla-app-store"
+        },
+        {
+          "name": "autoevolution",
+          "url": "https://www.autoevolution.com/news/elon-musk-hints-at-phone-projection-support-in-tesla-evs-but-doesn-t-mention-carplay-by-name-279447.html"
+        },
+        {
+          "name": "InsideEVs",
+          "url": "https://insideevs.com/news/817848/tesla-carplay-screen-mirroring-feature/"
+        }
+      ]
+    },
+    {
+      "status": "Active",
+      "first_reported": "2026-12-05",
+      "updated": "2026-12-05",
+      "id": "amazon-trainium4-samsung-skhynix-hbm4",
+      "title": "Amazon's Trainium4 AI chip uses HBM4 and HBM4E from Samsung and SK Hynix",
+      "rating": "Likely",
+      "categories": [
+        "chips",
+        "ai"
+      ],
+      "expected": "Trainium4: second half of 2027 (Amazon)",
+      "claim": "Amazon will put Samsung and SK Hynix HBM4 and HBM4E memory on Trainium4, which it says is on track for 10x the compute, 5x the memory bandwidth and 2x the memory capacity of Trainium3.",
+      "why": "Amazon's VP of semiconductor design Nafea Bshara told The Korea Economic Daily at re:Invent that Amazon is in talks with both memory makers and working with their top leadership (via GSMArena). Trainium4's H2 2027 timing and the performance targets are Amazon's own. 'In talks' is not a signed supply deal, so Likely.",
+      "sources": [
+        {
+          "name": "GSMArena (citing The Korea Economic Daily)",
+          "url": "https://www.gsmarena.com/amazons_next_ai_chip_is_set_to_use_samsung_and_sk_hynix_hbm_memory-news-75781.php"
+        }
+      ]
+    },
+    {
+      "status": "Active",
+      "first_reported": "2026-12-05",
+      "updated": "2026-12-05",
+      "id": "galaxy-a18-5g-colors-us",
+      "title": "Galaxy A18 5G comes in Silver, Black and Blue and heads to the US",
+      "rating": "Rumor",
+      "categories": [
+        "samsung",
+        "android"
+      ],
+      "expected": "January 2027 (reported)",
+      "claim": "Samsung's Galaxy A18 5G arrives next month in Silver, Black and Blue, keeps most of the A18 4G's hardware (6.7-inch AMOLED, 50MP camera, 5,000mAh) with a different chip, and is expected to be sold in the US, unlike the 4G model.",
+      "why": "The colors come from SamMobile, relayed by Android Authority; the rest is inferred from certifications and the 4G model. SamMobile is usually reliable on Samsung, but Samsung has not announced the phone, and the chip (earlier tipped as Qualcomm) is still unclear.",
+      "sources": [
+        {
+          "name": "Android Authority (citing SamMobile)",
+          "url": "https://www.androidauthority.com/samsung-galaxy-a18-5g-colors-leak-3743063/"
+        }
+      ]
+    },
+    {
+      "status": "Active",
+      "first_reported": "2026-12-05",
+      "updated": "2026-12-05",
+      "id": "airpods-pro-4-h3-ir-cameras-2027",
+      "title": "AirPods Pro 4 arrive in 2027 with an H3 chip and infrared cameras",
+      "rating": "Rumor",
+      "categories": [
+        "apple"
+      ],
+      "expected": "2027 (reported; no month)",
+      "claim": "Apple's next AirPods Pro use a new H3 chip for better audio and lower lag, and add infrared cameras in the earbuds to power visual intelligence features with Siri.",
+      "why": "9to5Mac's roundup draws mainly on Bloomberg's Mark Gurman, who reported the H3 goals and that Apple shelved a camera-equipped AirPods Pro 3 over software delays, making the Pro 4 the first with cameras. Gurman is a strong source on Apple, but the timing has already slipped once and Apple has not commented.",
+      "sources": [
+        {
+          "name": "9to5Mac",
+          "url": "https://9to5mac.com/2026/12/04/airpods-pro-4-four-new-features-coming-next-year/"
         }
       ]
     }

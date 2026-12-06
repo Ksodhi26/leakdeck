@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05",
+  "updated": "2026-12-06",
   "scale": {
     "Confirmed": "Announced by the company or shown in an official source.",
     "Likely": "Multiple credible outlets or hard evidence (certifications, databases, supply chain), but no official word.",
@@ -848,11 +848,15 @@
       ],
       "status": "Active",
       "first_reported": "2026-10-21",
-      "updated": "2026-12-01",
+      "updated": "2026-12-06",
       "expected": "December 2026 (tipster)",
       "claim": "OnePlus is developing a Turbo Pro (possibly Turbo 7 Pro) with a new 3nm Snapdragon 8 Gen 5 Pro (SM8845 Pro), a 6.78-inch 1.5K 185Hz screen, a 200MP main camera and a 9,000mAh battery, launching around the end of the year.",
-      "why": "From Digital Chat Station, a prolific Weibo tipster with a decent record, in a post he later edited; Android Authority reported it. Qualcomm has not announced a Snapdragon 8 Gen 5 Pro, and OnePlus has not mentioned the phone. The timing is vague. GSMArena adds that the tipster also mentioned a clip-on external fan accessory, and that the screen, camera and battery match the OnePlus 16; the same SM8845 Pro chip is rumored for the iQOO Z12 Turbo/iQOO 16R. Update Nov 2: another Weibo tipster says a OnePlus Turbo 7 will use the unannounced 'Snapdragon 8 Gen 6' with a 200MP main camera and a 185Hz screen, and launch by the end of the year; GSMArena notes it may be the same phone. Similar details from a second tipster, but Qualcomm and OnePlus have announced nothing, so it stays a Rumor. Update Nov 18: a OnePlus phone with model number PYP110, which Digital Chat Station says is the Turbo 7 Pro, passed China's 3C certification with 100W chargers. DCS adds a 185Hz screen (165Hz system-wide), a 200MP main camera, a battery of at least 9,000mAh, no built-in fan and a December launch; a tipster on X lists the SM8845 Pro chip and about 10,000mAh. The certification is hard evidence that the phone exists and charges at 100W, so this moves to Likely; the chip name, battery size and date are still unconfirmed. Update Dec 1: OnePlus officially confirmed the Turbo 7 series, including a Turbo 7 Pro, for a China launch this month, and its teaser shows a vent that suggests a built-in cooling fan (Gadgets 360), which contradicts DCS's 'no built-in fan'. The phone and timing are now confirmed; the chip, battery and screen specs are not, so it stays Likely.",
+      "why": "From Digital Chat Station, a prolific Weibo tipster with a decent record, in a post he later edited; Android Authority reported it. Qualcomm has not announced a Snapdragon 8 Gen 5 Pro, and OnePlus has not mentioned the phone. The timing is vague. GSMArena adds that the tipster also mentioned a clip-on external fan accessory, and that the screen, camera and battery match the OnePlus 16; the same SM8845 Pro chip is rumored for the iQOO Z12 Turbo/iQOO 16R. Update Nov 2: another Weibo tipster says a OnePlus Turbo 7 will use the unannounced 'Snapdragon 8 Gen 6' with a 200MP main camera and a 185Hz screen, and launch by the end of the year; GSMArena notes it may be the same phone. Similar details from a second tipster, but Qualcomm and OnePlus have announced nothing, so it stays a Rumor. Update Nov 18: a OnePlus phone with model number PYP110, which Digital Chat Station says is the Turbo 7 Pro, passed China's 3C certification with 100W chargers. DCS adds a 185Hz screen (165Hz system-wide), a 200MP main camera, a battery of at least 9,000mAh, no built-in fan and a December launch; a tipster on X lists the SM8845 Pro chip and about 10,000mAh. The certification is hard evidence that the phone exists and charges at 100W, so this moves to Likely; the chip name, battery size and date are still unconfirmed. Update Dec 1: OnePlus officially confirmed the Turbo 7 series, including a Turbo 7 Pro, for a China launch this month, and its teaser shows a vent that suggests a built-in cooling fan (Gadgets 360), which contradicts DCS's 'no built-in fan'. The phone and timing are now confirmed; the chip, battery and screen specs are not, so it stays Likely. Update Dec 6: the PYP110 showed up on Geekbench with CPU clocks (2x 3.80GHz + 6x 3.32GHz) that match the standard Snapdragon 8 Gen 5 rather than an unreleased 'Pro' chip, plus 12GB RAM and Android 17 (Gizmochina). That undercuts the SM8845 Pro part of the claim, though pre-release listings can differ from final hardware. The phone, 100W charging and December launch are solid, so the overall rumor stays Likely, but treat the 'Pro' chip as doubtful.",
       "sources": [
+        {
+          "name": "Gizmochina (Geekbench, Dec 4)",
+          "url": "https://www.gizmochina.com/2026/12/04/oneplus-upcoming-sub-flagship-spotted-running-last-years-snapdragon-chip/"
+        },
         {
           "name": "Gadgets 360 (OnePlus confirms Turbo 7 series)",
           "url": "https://www.gadgets360.com/mobiles/news/oneplus-turbo-7-pro-series-launch-confirmed-design-specifications-features-news-12401271"
@@ -6455,6 +6459,51 @@
         {
           "name": "9to5Mac",
           "url": "https://9to5mac.com/2026/12/04/airpods-pro-4-four-new-features-coming-next-year/"
+        }
+      ]
+    },
+    {
+      "status": "Active",
+      "first_reported": "2026-12-06",
+      "updated": "2026-12-06",
+      "id": "galaxy-s27-ultra-3000-nits",
+      "title": "Galaxy S27 Ultra reaches 3,000 nits peak brightness with new M16 OLED panels",
+      "rating": "Rumor",
+      "categories": [
+        "samsung",
+        "android"
+      ],
+      "expected": "Galaxy S27 launch (early 2027)",
+      "claim": "The Galaxy S27 Ultra's screen hits 3,000 nits peak, up from 2,600 nits on the S26 series, and the S27 Pro and Ultra move to Samsung Display's newer M16 OLED materials while the S27 and S27+ use M14.",
+      "why": "SamMobile and Android Police report the brightness figure from a new rumor without naming a strong source. It is plausible: the Galaxy Z Fold 8 and Fold 8 Ultra already reach 3,000 nits on their inner screens. Samsung has said nothing, and the panel-material split is a separate, earlier claim. Rumor.",
+      "sources": [
+        {
+          "name": "SamMobile",
+          "url": "https://www.sammobile.com/news/samsung-galaxy-s27-ultra-3000-nits-brightness-rumor/"
+        }
+      ]
+    },
+    {
+      "status": "Active",
+      "first_reported": "2026-12-06",
+      "updated": "2026-12-06",
+      "id": "honor-x10-note-7-5-inch",
+      "title": "Honor X10 Note: a 7.5-inch 16:9 phone with an 8,800mAh battery, launching in December",
+      "rating": "Likely",
+      "categories": [
+        "android"
+      ],
+      "expected": "December 2026 (China, tipster)",
+      "claim": "Honor will launch the X10 Note in China this month: a wide 7.5-inch 1080p LTPS LCD phone (16:9, centered punch-hole) with an entry-level 5G Snapdragon chip, SIM support, a 50MP rear camera and an 8,800mAh battery.",
+      "why": "Photos of the device on a store display appeared on Weibo on Dec 5, and Honor's general manager for tablets and IoT reshared them and replied that 'it is a phone itself', which confirms the product is real. The specs and December timing come from tipster Digital Chat Station (Gizmochina, IT Home). Honor has not announced it or a price, so Likely rather than Confirmed.",
+      "sources": [
+        {
+          "name": "Gizmochina",
+          "url": "https://www.gizmochina.com/2026/12/05/honor-x10-note-7-5-inch-phablet-8800mah-battery-specs-image-leak/"
+        },
+        {
+          "name": "IT Home (Chinese)",
+          "url": "https://www.ithome.com/1/037/459.htm"
         }
       ]
     }

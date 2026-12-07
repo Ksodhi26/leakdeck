@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06",
+  "updated": "2026-12-07",
   "items": [
     {
       "id": "gtc-berlin-2026",
@@ -6352,12 +6352,12 @@
       ],
       "type": "Phone",
       "date": "2026-12-10",
-      "date_label": "December 2026 (China; Xiaomi says 'later this month', Dec 10 reported)",
-      "precision": "window",
+      "date_label": "Dec 10, 2026, 7 PM China time (China launch)",
+      "precision": "day",
       "status": "Confirmed",
       "price": "",
       "summary": "Xiaomi confirmed the standard Xiaomi 18 launches in China later in December with two 200MP cameras, a main and a periscope telephoto.",
-      "details": "Xiaomi's Weibo teaser shows a phone without the Pro models' rear screen, a square camera island and a black glass back, and names the Light Hunter 960 sensor (1/1.28-inch). Digital Chat Station says the periscope is a 75mm 1/1.56-inch sensor. Xiaomi has not given a date; MyDrivers expects Dec 10, tied to a Beijing fan event. Charging, chip and battery specs are still leaks (see our rumor tracker). No word on a global release. Update Dec 4: a tipster says the standard Xiaomi 18 will not be sold in India (GSMArena); see our rumor tracker.",
+      "details": "Xiaomi's Weibo teaser shows a phone without the Pro models' rear screen, a square camera island and a black glass back, and names the Light Hunter 960 sensor (1/1.28-inch). Digital Chat Station says the periscope is a 75mm 1/1.56-inch sensor. Xiaomi has not given a date; MyDrivers expects Dec 10, tied to a Beijing fan event. Charging, chip and battery specs are still leaks (see our rumor tracker). No word on a global release. Update Dec 4: a tipster says the standard Xiaomi 18 will not be sold in India (GSMArena); see our rumor tracker. Update Dec 7: Xiaomi confirmed on Weibo that the Xiaomi 18 launches in China on Dec 10 at 7 PM local time, with full specs and pricing then. It has a 6.4-inch flat display with 0.99mm bezels and comes in white, black and a new Crushed Ice Purple. Lu Weibing called it Xiaomi's last flagship of 2026 and said memory prices have risen about 400% this year and phone prices will keep going up. Pre-orders are open in China; still no global launch confirmed.",
       "sources": [
         {
           "name": "Android Authority",
@@ -6366,6 +6366,14 @@
         {
           "name": "GSMArena (India)",
           "url": "https://www.gsmarena.com/xiaomi_18_reportedly_isnt_coming_to_india-news-75769.php"
+        },
+        {
+          "name": "GSMArena (Dec 7)",
+          "url": "https://www.gsmarena.com/xiaomi_18_to_debut_on_december_10_new_color_option_revealed-news-75794.php"
+        },
+        {
+          "name": "Beebom (Dec 7)",
+          "url": "https://gadgets.beebom.com/news/xiaomi-18-launch-date-china-confirmed"
         }
       ]
     },
@@ -6457,11 +6465,15 @@
       "status": "Confirmed",
       "price": "",
       "summary": "vivo confirmed its S70 series launches in China on Dec 14; its post points to a standard S70 and an S70 Flagship Edition.",
-      "details": "vivo announced the date on Weibo after opening blind pre-orders late last month, with a teaser showing one phone with a portrait light accessory that has its own flash. vivo has not shown the designs or given specs. Leaks say the Flagship Edition has a 6.59-inch LTPS screen, a Snapdragon 8s Gen 4, a 7,000mAh battery, a 64MP periscope with 200mm teleconverter support and a 50MP selfie camera; those are unconfirmed (see our rumor tracker).",
+      "details": "vivo announced the date on Weibo after opening blind pre-orders late last month, with a teaser showing one phone with a portrait light accessory that has its own flash. vivo has not shown the designs or given specs. Leaks say the Flagship Edition has a 6.59-inch LTPS screen, a Snapdragon 8s Gen 4, a 7,000mAh battery, a 64MP periscope with 200mm teleconverter support and a 50MP selfie camera; those are unconfirmed (see our rumor tracker). Update Dec 7: vivo posted the first official look on Weibo: a design close to the S60 with a wide horizontal camera island, three colors (a patterned white, light blue and gray) and pre-orders on vivo's China store. Tipster Digital Chat Station says the S70 uses the Dimensity 8450 and the S70 Flagship Edition the Snapdragon 8s Gen 4; those chips are not confirmed.",
       "sources": [
         {
           "name": "GSMArena",
           "url": "https://www.gsmarena.com/vivo_s70_series_launch_date_is_now_official-news-75774.php"
+        },
+        {
+          "name": "GSMArena (Dec 7)",
+          "url": "https://www.gsmarena.com/heres_your_first_look_at_the_upcoming_vivo_s70_lineup-news-75795.php"
         }
       ]
     },
@@ -6674,6 +6686,76 @@
         {
           "name": "TechRadar",
           "url": "https://www.techradar.com/pro/nvidia-reveals-an-all-new-space-data-center-ai-system-launching-with-spacex"
+        }
+      ]
+    },
+    {
+      "id": "lava-bold-n4-india",
+      "name": "Lava Bold N4 5G and Bold N4 Pro 4G (India)",
+      "brand": "Lava",
+      "categories": [
+        "android"
+      ],
+      "type": "Phone",
+      "date": "2026-12-09",
+      "date_label": "Dec 9, 2026 (India, Amazon)",
+      "precision": "day",
+      "status": "Confirmed",
+      "price": "",
+      "summary": "Lava's two budget big-battery phones launch in India on Dec 9 and sell through Amazon.",
+      "details": "The Bold N4 5G has a 6,000mAh battery, 4GB of RAM and 64GB of storage, a 3.5mm headphone jack and Lava's NEO UI with the Vayu AI assistant; its chip, display and cameras are not yet announced. The Bold N4 Pro 4G has a 7,000mAh battery with an 18W charger in the box and a 6.75-inch HD+ 120Hz display with a waterdrop notch, also with 4GB/64GB. Prices are not announced; Beebom expects the 5G model under Rs 20,000.",
+      "sources": [
+        {
+          "name": "Beebom",
+          "url": "https://gadgets.beebom.com/news/all-upcoming-phones-launching-this-week-december-7-december-13"
+        }
+      ]
+    },
+    {
+      "id": "oneplus-pad-go-2r-india",
+      "name": "OnePlus Pad Go 2r (India)",
+      "brand": "OnePlus",
+      "categories": [
+        "android"
+      ],
+      "type": "Tablet",
+      "date": "2026-12-09",
+      "date_label": "Dec 9, 2026 (India)",
+      "precision": "day",
+      "status": "Confirmed",
+      "price": "",
+      "summary": "OnePlus's budget 12.61-inch tablet with an 11,000mAh battery and a bundled stylus launches in India on Dec 9.",
+      "details": "OnePlus has confirmed a 12.61-inch 2.4K LCD (3:2, 90Hz, up to 700 nits in high-brightness mode), an 11,000mAh battery with 45W wired charging and up to 14.1 hours of YouTube playback, a 6.52mm body under 600g, gray and silver colors, ColorOS 17 on Android 17 and a Smart Stylus in the box. Earlier Google Play Console and Geekbench listings point to the Helio G99 with 6GB or 8GB of RAM, but OnePlus has not named the chip. It appears to sit below last year's Pad Go 2. Price will be announced at launch.",
+      "sources": [
+        {
+          "name": "GSMArena",
+          "url": "https://www.gsmarena.com/this_is_when_the_oneplus_pad_go_2r_is_launching_in_india-news-75796.php"
+        },
+        {
+          "name": "GSMArena (Play Console)",
+          "url": "https://www.gsmarena.com/more_oneplus_pad_go_2r_specs_appear_in_a_google_play_console_listing-news-75742.php"
+        }
+      ]
+    },
+    {
+      "id": "apple-iphone-managed-financing",
+      "name": "iPhone Managed Financing (South Africa first)",
+      "brand": "Apple",
+      "categories": [
+        "apple"
+      ],
+      "type": "Service",
+      "date": "2026-12-07",
+      "date_label": "Dec 7, 2026 (South Africa; more countries in coming months)",
+      "precision": "day",
+      "status": "Released",
+      "price": "Set by participating resellers and lenders",
+      "summary": "Apple now lets participating resellers finance iPhone 15 and later through lenders, with a Restricted Mode that can lock some features if payments are missed.",
+      "details": "Per a new Apple support document, a reseller working with an approved lender enrolls the iPhone in Managed Financing before setup, and it stays enrolled for the length of the contract. If a payment is missed, the lender can restrict some apps and features; Phone, Messages, Settings, App Store, Apple Support, Clock, Health, Home, Magnifier, Passwords and Wallet stay available. The restriction tools are removed once the contract is paid off. It launched in South Africa first, with a wider rollout expected over the coming months (9to5Mac).",
+      "sources": [
+        {
+          "name": "9to5Mac",
+          "url": "https://9to5mac.com/2026/12/07/apple-launches-new-way-to-buy-iphone-with-managed-financing/"
         }
       ]
     }

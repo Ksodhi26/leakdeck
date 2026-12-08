@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07",
+  "updated": "2026-12-08",
   "items": [
     {
       "id": "gtc-berlin-2026",
@@ -1240,7 +1240,7 @@
       "status": "Estimated",
       "price": "",
       "summary": "Samsung has not announced it, but its past Galaxy S launches point to a Jan-Feb 2027 Unpacked with sales about two weeks later.",
-      "details": "Past Unpacked dates: Jan 17, 2024; Jan 22, 2025; Feb 25, 2026. Four models are expected: S27, S27+, S27 Pro and S27 Ultra. On Oct 19 Korean tipster Lanzuk said Samsung plans an early January 2027 launch, earlier than the S25 and S26; see the rumor tracker. Update Dec 4: the leaks now conflict. A Greek leak relayed by GSMArena says Samsung announces the series in February with sales at the end of that month; tipster Abhishek Yadav says by the end of January, which SamMobile's owner disputed and Yadav admitted his source was unsure of (Android Authority). Samsung's own First Look TV event is Jan 4, before CES.",
+      "details": "Past Unpacked dates: Jan 17, 2024; Jan 22, 2025; Feb 25, 2026. Four models are expected: S27, S27+, S27 Pro and S27 Ultra. On Oct 19 Korean tipster Lanzuk said Samsung plans an early January 2027 launch, earlier than the S25 and S26; see the rumor tracker. Update Dec 4: the leaks now conflict. A Greek leak relayed by GSMArena says Samsung announces the series in February with sales at the end of that month; tipster Abhishek Yadav says by the end of January, which SamMobile's owner disputed and Yadav admitted his source was unsure of (Android Authority). Samsung's own First Look TV event is Jan 4, before CES. Update Dec 8: the S27 (SM-S952B), S27+ (SM-S956U), S27 Pro (SM-S957U) and S27 Ultra (SM-S958B/U) have all passed the FCC, listing Wi-Fi 7, Bluetooth 6.0, 5G, NFC and satellite support; only the Pro and Ultra list UWB, and both get Qi2 and reverse wireless charging (GSMArena). GSMArena expects an early-February launch.",
       "sources": [
         {
           "name": "PhoneArena",
@@ -1265,6 +1265,10 @@
         {
           "name": "Android Authority (January claim)",
           "url": "https://www.androidauthority.com/samsung-galaxy-s27-a18-5g-launch-rumor-3742875/"
+        },
+        {
+          "name": "GSMArena (FCC, Dec 8)",
+          "url": "https://www.gsmarena.com/samsung_galaxy_s27_series_clears_fcc_certification-news-75811.php"
         }
       ]
     },
@@ -3043,12 +3047,12 @@
       ],
       "type": "Software",
       "date": "2026-12-15",
-      "date_label": "December 2026 (developer beta 1 out Nov 3)",
+      "date_label": "Mid-December 2026 (release candidate out Dec 7)",
       "precision": "window",
       "status": "Confirmed",
       "price": "Free",
       "summary": "Apple says iOS 27.3 ships to the public in December, bringing the first Apple Intelligence features to iPhones in China; developer beta 1 arrived Nov 3.",
-      "details": "Apple confirmed the timing in an Oct 30-31 China Newsroom release, an unusual step for a point update. The beta starts Nov 4 China time (likely Nov 3 in the US, per MacRumors). Apple gave no exact December day. The China features exclude Siri AI and Image Playground; other iOS 27.3 changes have not been detailed. Update Nov 3: as of early morning Pacific time Apple had not yet posted the iOS 27.3 beta (Apple's developer releases page still tops out at iOS 27.2); MacRumors expects it later on Nov 3. Separately, Apple is testing a bug-fix iOS 27.2.1. Update Nov 4: Apple seeded iOS 27.3 beta 1 (plus iPadOS, macOS Golden Gate, watchOS, tvOS and visionOS 27.3 betas) on Nov 3. Besides Apple Intelligence in China, early hands-on reports list more Siri AI capabilities and new Siri AI languages, a redesigned Health app, Vertical Tabs and an adaptive dark mode in Safari, the iPhone Duo's StandBy design on iPhone 11 and later, Reachability for iPhone Duo, and Fitness+ Gym Strength plans. Features can still change before release. Update Nov 25: Apple has said iOS 27.3 ships to everyone in December after beta testing. Based on past x.2-style December releases (Dec 11-12 in recent years), 9to5Mac expects it between the week of Dec 7 and Monday, Dec 14 at the latest; that is an estimate, not an Apple date.",
+      "details": "Apple confirmed the timing in an Oct 30-31 China Newsroom release, an unusual step for a point update. The beta starts Nov 4 China time (likely Nov 3 in the US, per MacRumors). Apple gave no exact December day. The China features exclude Siri AI and Image Playground; other iOS 27.3 changes have not been detailed. Update Nov 3: as of early morning Pacific time Apple had not yet posted the iOS 27.3 beta (Apple's developer releases page still tops out at iOS 27.2); MacRumors expects it later on Nov 3. Separately, Apple is testing a bug-fix iOS 27.2.1. Update Nov 4: Apple seeded iOS 27.3 beta 1 (plus iPadOS, macOS Golden Gate, watchOS, tvOS and visionOS 27.3 betas) on Nov 3. Besides Apple Intelligence in China, early hands-on reports list more Siri AI capabilities and new Siri AI languages, a redesigned Health app, Vertical Tabs and an adaptive dark mode in Safari, the iPhone Duo's StandBy design on iPhone 11 and later, Reachability for iPhone Duo, and Fitness+ Gym Strength plans. Features can still change before release. Update Nov 25: Apple has said iOS 27.3 ships to everyone in December after beta testing. Based on past x.2-style December releases (Dec 11-12 in recent years), 9to5Mac expects it between the week of Dec 7 and Monday, Dec 14 at the latest; that is an estimate, not an Apple date. Update Dec 7: Apple seeded the iOS 27.3 and iPadOS 27.3 release candidates, plus RCs of macOS 27.3, watchOS 27.3, tvOS 27.3 and visionOS 27.3. An RC is normally the build that ships about a week later, so a public release next week is likely; Apple has not given a date (MacRumors). The RC also enables third-party conversational AI apps for HomeView and adds a 'Soundscapes' icon for a redesigned Ambient Sounds feature (9to5Mac).",
       "sources": [
         {
           "name": "9to5Mac (release timing)",
@@ -3077,6 +3081,10 @@
         {
           "name": "9to5Mac (what's new)",
           "url": "https://9to5mac.com/2026/11/03/everything-new-in-ios-27-3-beta-1-so-far/"
+        },
+        {
+          "name": "MacRumors (RC, Dec 7)",
+          "url": "https://www.macrumors.com/2026/12/07/apple-seeds-ios-27-3-rc/"
         }
       ]
     },
@@ -3561,7 +3569,7 @@
       "precision": "day",
       "status": "Confirmed",
       "summary": "Nothing's first AI-native product, launching Dec 8, is the Ear (note): earbuds whose charging case records and transcribes meetings and calls.",
-      "details": "Pei announced the December timing in an essay posted on X on Nov 4, with a teaser image showing only rounded corners and curved edges. Nothing has not named the product or given its form factor, price or exact date, and pitches it as a productivity tool first. Earlier reports said Nothing is working on AI wearables, including smart glasses, but that is not confirmed as this device. Update Nov 19: a photo posted by DJ Sebastian Ingrosso shows a small, screenless palm-sized device that Android Authority says its sources confirm is Nothing's AI product. It has two buttons (one for recording, one labeled 'TALK') and red and green LEDs, which hints at voice notes or meeting capture, but Nothing has not said what it does. Update Nov 20: Nothing posted on X 'Be present. It's noted. 8 December.' with a close-up of a brushed metal casing and a round button (Android Authority). The date is official; the product name, what it does, price and whether Dec 8 is a full launch or only a reveal are not. Update Nov 24: Carl Pei gave Bloomberg's Mark Gurman a first look. The product is called Ear (note): earbuds plus a charging case, with microphones on both, that record and transcribe in-person conversations (via the case) and phone calls (via the earbuds). The case has a 'Talk' button that starts recording, two status LEDs and a separate record-marked button; a companion app holds recordings, summaries and transcripts, and the earbuds can talk to AI agents. Nothing says it added privacy measures but has not given a price. Update Nov 25-26: Nothing posted official images and a short description on X. It calls Ear (note) an AI notetaker with its best in-ear audio yet; it transcribes and summarizes in-person conversations, calls, online meetings and voice notes without another device, supports Hi-Res Audio, and can brief you before meetings and suggest next steps after. The case is aluminum with squared edges and clear windows, with Walkman-inspired Talk and Record buttons. Price is still unannounced. Update Dec 1: Nothing detailed the companion Essential app: a 'Super Mic' mode records from up to 5 m away, transcripts identify speakers and turn into summaries, the app prepares briefs before calendar events, 'Ask Essential' searches across notes and recordings, and an MCP connector can pass notes and to-dos to assistants such as Claude or ChatGPT. Both launch Dec 8 (GSMArena).",
+      "details": "Pei announced the December timing in an essay posted on X on Nov 4, with a teaser image showing only rounded corners and curved edges. Nothing has not named the product or given its form factor, price or exact date, and pitches it as a productivity tool first. Earlier reports said Nothing is working on AI wearables, including smart glasses, but that is not confirmed as this device. Update Nov 19: a photo posted by DJ Sebastian Ingrosso shows a small, screenless palm-sized device that Android Authority says its sources confirm is Nothing's AI product. It has two buttons (one for recording, one labeled 'TALK') and red and green LEDs, which hints at voice notes or meeting capture, but Nothing has not said what it does. Update Nov 20: Nothing posted on X 'Be present. It's noted. 8 December.' with a close-up of a brushed metal casing and a round button (Android Authority). The date is official; the product name, what it does, price and whether Dec 8 is a full launch or only a reveal are not. Update Nov 24: Carl Pei gave Bloomberg's Mark Gurman a first look. The product is called Ear (note): earbuds plus a charging case, with microphones on both, that record and transcribe in-person conversations (via the case) and phone calls (via the earbuds). The case has a 'Talk' button that starts recording, two status LEDs and a separate record-marked button; a companion app holds recordings, summaries and transcripts, and the earbuds can talk to AI agents. Nothing says it added privacy measures but has not given a price. Update Nov 25-26: Nothing posted official images and a short description on X. It calls Ear (note) an AI notetaker with its best in-ear audio yet; it transcribes and summarizes in-person conversations, calls, online meetings and voice notes without another device, supports Hi-Res Audio, and can brief you before meetings and suggest next steps after. The case is aluminum with squared edges and clear windows, with Walkman-inspired Talk and Record buttons. Price is still unannounced. Update Dec 1: Nothing detailed the companion Essential app: a 'Super Mic' mode records from up to 5 m away, transcripts identify speakers and turn into summaries, the app prepares briefs before calendar events, 'Ask Essential' searches across notes and recordings, and an MCP connector can pass notes and to-dos to assistants such as Claude or ChatGPT. Both launch Dec 8 (GSMArena). Update Dec 8 (morning, US Pacific): the reveal is today as a global online event. As of this update Nothing has not given a start time, price or sale date; we will mark it Released once it is available to buy.",
       "sources": [
         {
           "name": "GSMArena (Essential app, Dec 1)",
@@ -5346,13 +5354,13 @@
         "android"
       ],
       "type": "Phone",
-      "date": "2026-12-01",
-      "date_label": "Late December 2026 (tipster; iQOO has confirmed India but no date)",
-      "precision": "window",
-      "status": "Expected",
+      "date": "2027-01-07",
+      "date_label": "Jan 7, 2027 (India; confirmed by iQOO India CEO)",
+      "precision": "day",
+      "status": "Confirmed",
       "price": "",
-      "summary": "iQOO's Snapdragon 8 Elite Extreme Gen 6 flagship, launched in China in September, is coming to India.",
-      "details": "iQOO confirmed the India launch at India Mobile Congress 2026 without a date. An Amazon India 'coming soon' page with official images and OriginOS 7 briefly went live, and tipster PassionateGeekz says the launch is next month (Gizmochina, Nov 23). The China model has a 6.85-inch 2K 165Hz AMOLED, an 8,400mAh battery with 100W wired and 40W wireless charging and three 50MP rear cameras, from CNY 5,999. Indian pricing is not announced. Update Nov 25: iQOO made an official India microsite live, confirming Amazon as the sales channel and the same Snapdragon 8 Elite Extreme Gen 6 as the China model, with the tagline 'Built for Builders'. There is still no date; Gadgets 360 expects December, and tipster Abhishek Yadav earlier pointed to Dec 15-17 (unconfirmed). Update Dec 1: iQOO India CEO Nipun Marya confirmed in an interview with YouTuber Geekyranjit that the iQOO 16s launches in India alongside the iQOO 16, priced under Rs 75,000, and has started teasing the 16 (2K display, 'world's first' 5GHz phone CPU). There is still no date; tipster Gadgetsdata says late December with sales in January, and tips about Rs 1.2 lakh for the 16 (91mobiles, PCQuest). The 16 and 16s launch in Malaysia on Dec 8 first. Update Dec 6: iQOO has started teasing the 16s design for India and Gadgets 360 lists both phones among December launches, but there is still no official date; the Dec 15-17 window remains a tipster claim.",
+      "summary": "iQOO's Snapdragon 8 Elite Extreme Gen 6 flagship and the cheaper iQOO 16s launch in India on Jan 7, 2027.",
+      "details": "iQOO confirmed the India launch at India Mobile Congress 2026 without a date. An Amazon India 'coming soon' page with official images and OriginOS 7 briefly went live, and tipster PassionateGeekz says the launch is next month (Gizmochina, Nov 23). The China model has a 6.85-inch 2K 165Hz AMOLED, an 8,400mAh battery with 100W wired and 40W wireless charging and three 50MP rear cameras, from CNY 5,999. Indian pricing is not announced. Update Nov 25: iQOO made an official India microsite live, confirming Amazon as the sales channel and the same Snapdragon 8 Elite Extreme Gen 6 as the China model, with the tagline 'Built for Builders'. There is still no date; Gadgets 360 expects December, and tipster Abhishek Yadav earlier pointed to Dec 15-17 (unconfirmed). Update Dec 1: iQOO India CEO Nipun Marya confirmed in an interview with YouTuber Geekyranjit that the iQOO 16s launches in India alongside the iQOO 16, priced under Rs 75,000, and has started teasing the 16 (2K display, 'world's first' 5GHz phone CPU). There is still no date; tipster Gadgetsdata says late December with sales in January, and tips about Rs 1.2 lakh for the 16 (91mobiles, PCQuest). The 16 and 16s launch in Malaysia on Dec 8 first. Update Dec 6: iQOO has started teasing the 16s design for India and Gadgets 360 lists both phones among December launches, but there is still no official date; the Dec 15-17 window remains a tipster claim. Update Dec 8: iQOO India CEO Nipun Marya confirmed on X that the iQOO 16 and iQOO 16s launch in India on Jan 7, 2027, later than the late-December tips; both will sell through Amazon. Marya has said the 16s will cost under Rs 75,000; the iQOO 16's Indian price is not announced (Moneycontrol, Beebom). The Malaysian models launched Dec 8; see that entry for specs.",
       "sources": [
         {
           "name": "91mobiles (16s confirmed, Dec 1)",
@@ -5373,6 +5381,14 @@
         {
           "name": "PCQuest (Dec 1)",
           "url": "https://www.pcquest.com/smartphones/iqoo-16-india-launch-snapdragon-5ghz-display-price-12856798"
+        },
+        {
+          "name": "Moneycontrol (Dec 8)",
+          "url": "https://www.moneycontrol.com/technology/iqoo-16-and-iqoo-16s-india-launch-set-for-january-7-ceo-nipun-marya-confirms-article-14099007.html"
+        },
+        {
+          "name": "Beebom (Dec 8)",
+          "url": "https://gadgets.beebom.com/news/iqoo-16-and-iqoo-16s-india-launch-date-revealed"
         }
       ]
     },
@@ -5512,12 +5528,12 @@
       ],
       "type": "Game",
       "date": "2026-12-08",
-      "date_label": "Dec 8, 2026",
+      "date_label": "Dec 8, 2026, 10 AM PT",
       "precision": "day",
       "status": "Confirmed",
       "price": "",
       "summary": "Bungie's Symbiosis update for Marathon arrives Dec 8 with Bishop, a jet-boosted melee runner shell.",
-      "details": "Bungie's press release sets Symbiosis for Dec 8. Bishop is a close-range 'hunter killer' shell with leg-mounted thrusters, an extendable blade and throwable hacking knives, shown in a cinematic trailer on Nov 24 after a first gameplay trailer earlier in November. See Bungie's roadmap for the rest of the update's contents.",
+      "details": "Bungie's press release sets Symbiosis for Dec 8. Bishop is a close-range 'hunter killer' shell with leg-mounted thrusters, an extendable blade and throwable hacking knives, shown in a cinematic trailer on Nov 24 after a first gameplay trailer earlier in November. See Bungie's roadmap for the rest of the update's contents. Update Dec 8: Bungie's latest Future of Marathon post sets Symbiosis for 10 AM PT on Dec 8, alongside a free Open Play Week from Dec 8 to Dec 15; players who buy afterwards keep their progress. Symbiosis adds the PvE Expedition mode (phase 1), a 3v3 Deathmatch beta, the Limbo social space, a reworked Perimeter zone and new weapons.",
       "sources": [
         {
           "name": "Bungie Press Room",
@@ -5530,6 +5546,14 @@
         {
           "name": "PC Gamer (Bishop trailer)",
           "url": "https://www.pcgamer.com/games/fps/marathons-new-runner-shell-is-a-jet-propelled-robot-samurai-who-wants-to-hurt-you/"
+        },
+        {
+          "name": "PlayStation Blog (DE)",
+          "url": "https://blog.de.playstation.com/2026/11/10/marathon-symbiosis-update-startet-am-8-dezember/"
+        },
+        {
+          "name": "Steam (Symbiosis preview)",
+          "url": "https://store.steampowered.com/news/app/3065800/view/710041502255942318"
         }
       ]
     },
@@ -5542,16 +5566,24 @@
       ],
       "type": "Phone",
       "date": "2026-12-08",
-      "date_label": "Dec 8, 2026 (Malaysia)",
+      "date_label": "Dec 8, 2026 (Malaysia; on sale)",
       "precision": "day",
-      "status": "Confirmed",
-      "price": "Pre-booking RM 1; prices not announced",
-      "summary": "iQOO launches the iQOO 16 in Malaysia on Dec 8 and will unveil the new iQOO 16s alongside it.",
-      "details": "iQOO has shown the 16s in Vector Grey and Shadow Black with a metal frame, a flat back and a three-camera island marked for 100x digital zoom; the spec sheet is not out. The 16s carries model code I2606, which has been certified in some markets as the iQOO 16R. Both phones can be pre-booked for RM 1 on vivo Malaysia's site; the iQOO 16 comes in Matrix and Alpha colors there. The iQOO 16's India launch is a separate entry.",
+      "status": "Released",
+      "price": "iQOO 16 from RM5,799; iQOO 16s from RM3,199 (launch prices RM200/RM100 lower until Dec 17)",
+      "summary": "iQOO launched the iQOO 16 and the new, cheaper iQOO 16s in Malaysia on Dec 8, the series' first market outside China.",
+      "details": "iQOO has shown the 16s in Vector Grey and Shadow Black with a metal frame, a flat back and a three-camera island marked for 100x digital zoom; the spec sheet is not out. The 16s carries model code I2606, which has been certified in some markets as the iQOO 16R. Both phones can be pre-booked for RM 1 on vivo Malaysia's site; the iQOO 16 comes in Matrix and Alpha colors there. The iQOO 16's India launch is a separate entry. Update Dec 8: both phones launched and went on sale in Malaysia through vivo's e-store, Shopee, Lazada, TikTok Shop and retailers. The iQOO 16 (Snapdragon 8 Elite Extreme Gen 6, 6.85-inch 2K 165Hz AMOLED, three 50MP rear cameras, 100W wired and 40W wireless charging) has an 8,300mAh battery in Malaysia versus 8,400mAh in China, and costs RM5,799 (12/256GB), RM6,199 (12/512GB) and RM6,599 (16/512GB). The iQOO 16s has a Snapdragon 8s Gen 4, a 6.59-inch 1.5K 144Hz AMOLED, a 50MP main camera, a 50MP 3x periscope and an 8MP ultrawide, a 7,650mAh battery with 90W wired charging (no wireless) and IP68/IP69, at RM3,199 (8/256GB) and RM3,499 (12/256GB). Until Dec 17 the iQOO 16 is RM200 off and the 16s RM100 off, with bundled extras (The Star, GSMArena).",
       "sources": [
         {
           "name": "GSMArena",
           "url": "https://www.gsmarena.com/iqoo_16s_design_colors-news-75626.php"
+        },
+        {
+          "name": "The Star (Dec 8)",
+          "url": "https://www.thestar.com.my/tech/tech-news/2026/12/08/iqoo-16-series-launches-from-rm3199-features-50-megapixel-cameras"
+        },
+        {
+          "name": "GSMArena (Dec 8)",
+          "url": "https://www.gsmarena.com/iqoo_16s_is_official_with_a_7650mah_battery_coming_to_india_next_month_alongside_the_iqoo_16-news-75810.php"
         }
       ]
     },
@@ -6114,7 +6146,7 @@
       "status": "Confirmed",
       "price": "",
       "summary": "Geoff Keighley's annual awards show and trailer showcase streams live from the Peacock Theater in Los Angeles on Thursday, Dec 10.",
-      "details": "Announced in August by The Game Awards. Usually the biggest night of the year for new game reveals and release dates; this year the show is also streaming on Disney+ (Variety). Update Dec 5: Keighley teased that a new technology that will 'literally change your future' will be revealed at the show; the graphic shows a 'Soul' logo and a small 'c' mark, and nothing else is known (PC Gamer).",
+      "details": "Announced in August by The Game Awards. Usually the biggest night of the year for new game reveals and release dates; this year the show is also streaming on Disney+ (Variety). Update Dec 5: Keighley teased that a new technology that will 'literally change your future' will be revealed at the show; the graphic shows a 'Soul' logo and a small 'c' mark, and nothing else is known (PC Gamer). Update Dec 7-8: Keighley confirmed Resident Evil Veronica (Capcom's Code Veronica remake, due 2027) will be shown, joining The Witcher 4, Vindictus: Defying Fate and Exodus (Push Square). A leak says FromSoftware will reveal a new game called Ghostlights; see the rumor tracker.",
       "sources": [
         {
           "name": "The Game Awards",
@@ -6127,6 +6159,10 @@
         {
           "name": "PC Gamer (Dec 4, 'Soul' tease)",
           "url": "https://www.pcgamer.com/gaming-industry/events-conferences/a-new-technology-that-will-literally-change-your-future-will-be-revealed-at-the-game-awards-says-geoff-keighley/"
+        },
+        {
+          "name": "Push Square (Dec 7)",
+          "url": "https://www.pushsquare.com/news/2026/12/capcoms-bringing-resident-evil-veronica-to-the-game-awards"
         }
       ]
     },
@@ -6188,7 +6224,7 @@
       "status": "Confirmed",
       "price": "",
       "summary": "OnePlus confirmed its China-only Turbo 7 series, now with a Pro model, for this month, teasing a purple flat-backed design with what looks like a cooling-fan vent.",
-      "details": "OnePlus announced the series on Weibo on Dec 1 (Gadgets 360, IT Home). The teaser shows a horizontal camera bar with two cameras and a vent, suggesting active cooling. Reports say the Turbo 7 uses an unreleased Snapdragon chip, a 200MP main camera and a screen up to 185Hz; OnePlus has not confirmed specs. See our rumor tracker for the Turbo 7 Pro chip leak. Update Dec 4: a OnePlus PYN110, believed to be the standard Turbo 7, appeared on Geekbench with a MediaTek MT6881 (Dimensity 7500), 12GB RAM and Android 17, a big step down from the Turbo 6's Snapdragon 8s Gen 4; the same model passed 3C with 80W charging (GSMArena). OnePlus has not confirmed the chip; see our rumor tracker. Update Dec 6: the Turbo 7 Pro (PYP110) appeared on Geekbench with the standard Snapdragon 8 Gen 5 (2x 3.80GHz + 6x 3.32GHz), 12GB RAM and Android 17, scoring 2,321 single-core and 9,103 multi-core; OnePlus China president Li Jie has confirmed the high-refresh display (Gizmochina). Still no date or price.",
+      "details": "OnePlus announced the series on Weibo on Dec 1 (Gadgets 360, IT Home). The teaser shows a horizontal camera bar with two cameras and a vent, suggesting active cooling. Reports say the Turbo 7 uses an unreleased Snapdragon chip, a 200MP main camera and a screen up to 185Hz; OnePlus has not confirmed specs. See our rumor tracker for the Turbo 7 Pro chip leak. Update Dec 4: a OnePlus PYN110, believed to be the standard Turbo 7, appeared on Geekbench with a MediaTek MT6881 (Dimensity 7500), 12GB RAM and Android 17, a big step down from the Turbo 6's Snapdragon 8s Gen 4; the same model passed 3C with 80W charging (GSMArena). OnePlus has not confirmed the chip; see our rumor tracker. Update Dec 6: the Turbo 7 Pro (PYP110) appeared on Geekbench with the standard Snapdragon 8 Gen 5 (2x 3.80GHz + 6x 3.32GHz), 12GB RAM and Android 17, scoring 2,321 single-core and 9,103 multi-core; OnePlus China president Li Jie has confirmed the high-refresh display (Gizmochina). Still no date or price. Update Dec 8: Digital Chat Station says the Turbo 7 will be OnePlus's first phone with a 10,000mAh battery, using a single cell rather than a split design (Android Authority). Not confirmed; see the rumor tracker.",
       "sources": [
         {
           "name": "Gadgets 360",
@@ -6205,6 +6241,10 @@
         {
           "name": "Gizmochina (Turbo 7 Pro Geekbench)",
           "url": "https://www.gizmochina.com/2026/12/04/oneplus-upcoming-sub-flagship-spotted-running-last-years-snapdragon-chip/"
+        },
+        {
+          "name": "Android Authority (Dec 8)",
+          "url": "https://www.androidauthority.com/oneplus-turbo-7-10000-mah-battery-3743898/"
         }
       ]
     },
@@ -6756,6 +6796,50 @@
         {
           "name": "9to5Mac",
           "url": "https://9to5mac.com/2026/12/07/apple-launches-new-way-to-buy-iphone-with-managed-financing/"
+        }
+      ]
+    },
+    {
+      "id": "apple-pay-pakistan",
+      "name": "Apple Pay in Pakistan",
+      "brand": "Apple",
+      "categories": [
+        "apple"
+      ],
+      "type": "Service",
+      "date": "2026-12-08",
+      "date_label": "Week of Dec 7, 2026 (Pakistan)",
+      "precision": "day",
+      "status": "Released",
+      "price": "Free",
+      "summary": "Apple Pay is now live in Pakistan, starting with UBL, Allied Bank, Meezan Bank and the JazzCash wallet.",
+      "details": "Pakistan's technology minister Shaza Fatima Khawaja announced the launch this week. At launch United Bank (UBL), Allied Bank (ABL), Meezan Bank and the JazzCash digital wallet support Apple Pay. Apple Music and Apple TV launched in Pakistan a few months earlier (MacRumors).",
+      "sources": [
+        {
+          "name": "MacRumors (Dec 8)",
+          "url": "https://www.macrumors.com/2026/12/08/apple-pay-in-pakistan/"
+        }
+      ]
+    },
+    {
+      "id": "xbox-sign-in-apple-google",
+      "name": "Create an Xbox account with an Apple or Google account",
+      "brand": "Microsoft",
+      "categories": [
+        "gaming"
+      ],
+      "type": "Software",
+      "date": "2026-12-07",
+      "date_label": "Rolling out from the week of Dec 7, 2026 (all new accounts in early 2027)",
+      "precision": "day",
+      "status": "Released",
+      "price": "Free",
+      "summary": "Eligible adults can now create and sign in to an Xbox account with an existing Apple or Google account.",
+      "details": "Xbox CTO Scott Van Vliet announced that, from this week, eligible adults can create an Xbox account with 'Continue with Apple' or 'Continue with Google'. It works on console, PC, web and mobile, including Minecraft on PC and console, and rolls out gradually, reaching all new accounts in early 2027. Microsoft did not list the eligibility rules. Nintendo is going the other way and drops Apple and Google sign-in on Jan 26, 2027 (9to5Mac).",
+      "sources": [
+        {
+          "name": "9to5Mac (Dec 7)",
+          "url": "https://9to5mac.com/2026/12/07/xbox-announces-apple-account-support-for-new-account-sign-ups/"
         }
       ]
     }

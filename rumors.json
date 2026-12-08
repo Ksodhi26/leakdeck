@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07",
+  "updated": "2026-12-08",
   "scale": {
     "Confirmed": "Announced by the company or shown in an official source.",
     "Likely": "Multiple credible outlets or hard evidence (certifications, databases, supply chain), but no official word.",
@@ -448,10 +448,10 @@
         "android"
       ],
       "status": "Active",
-      "updated": "2026-11-26",
+      "updated": "2026-12-08",
       "expected": "Early 2027",
       "claim": "Samsung will release the Galaxy S27, S27+, S27 Pro and S27 Ultra.",
-      "why": "Model numbers for all four (SM-S952U, SM-S956U, SM-S958U and a global dual-SIM SM-S957B/DS) appeared in the GSMA IMEI database, which is strong evidence a phone exists but does not confirm names, specs or launch dates. On Oct 16, two more model numbers (SM-S9570 and SM-S9580, believed to be the Pro and Ultra) appeared in China's MIIT certification database. On Oct 20 leaked third-party screen protectors showed only the S27, S27+ and S27 Ultra (6.27, 6.66 and 6.89 inches), without the Pro. Accessory leaks are less reliable than certification databases, so we keep this at Likely for now. On Oct 22-23, batteries for the S27 Pro (EB-BS957CBY) and S27 Ultra (EB-BS958DBY) passed Safety Korea certification, another regulatory sign that a Pro model exists. Update Nov 4: import-export records on the NBD trade platform list European versions of all four (SM-S952B, S956B, S957B and S958B), with chips and screen sizes (6.3, 6.7, 6.5 and 6.9 inches). More evidence for a four-model lineup, still not official. Update Nov 25-26: case maker Thinborne posted a hands-on video of its cases for all four models (S27, S27+, S27 Pro, S27 Ultra), and YouTuber Jam Ancheta showed S27 Pro and Ultra dummy units with the redesigned camera island (GSMArena, Android Authority). Accessory and dummy leaks add weight but are not official, so it stays Likely.",
+      "why": "Model numbers for all four (SM-S952U, SM-S956U, SM-S958U and a global dual-SIM SM-S957B/DS) appeared in the GSMA IMEI database, which is strong evidence a phone exists but does not confirm names, specs or launch dates. On Oct 16, two more model numbers (SM-S9570 and SM-S9580, believed to be the Pro and Ultra) appeared in China's MIIT certification database. On Oct 20 leaked third-party screen protectors showed only the S27, S27+ and S27 Ultra (6.27, 6.66 and 6.89 inches), without the Pro. Accessory leaks are less reliable than certification databases, so we keep this at Likely for now. On Oct 22-23, batteries for the S27 Pro (EB-BS957CBY) and S27 Ultra (EB-BS958DBY) passed Safety Korea certification, another regulatory sign that a Pro model exists. Update Nov 4: import-export records on the NBD trade platform list European versions of all four (SM-S952B, S956B, S957B and S958B), with chips and screen sizes (6.3, 6.7, 6.5 and 6.9 inches). More evidence for a four-model lineup, still not official. Update Nov 25-26: case maker Thinborne posted a hands-on video of its cases for all four models (S27, S27+, S27 Pro, S27 Ultra), and YouTuber Jam Ancheta showed S27 Pro and Ultra dummy units with the redesigned camera island (GSMArena, Android Authority). Accessory and dummy leaks add weight but are not official, so it stays Likely. Update Dec 8: all four models (S27, S27+, S27 Pro, S27 Ultra) have now passed the FCC under separate model numbers (GSMArena). That is about as strong as evidence gets short of Samsung's announcement; stays Likely only because Samsung has not named them.",
       "sources": [
         {
           "name": "GSMArena (Thinborne cases, Nov 25)",
@@ -484,6 +484,10 @@
         {
           "name": "SamMobile (Safety Korea batteries)",
           "url": "https://www.sammobile.com/news/galaxy-s27-pro-ultra-batteries-seen-first-time/"
+        },
+        {
+          "name": "GSMArena (FCC, Dec 8)",
+          "url": "https://www.gsmarena.com/samsung_galaxy_s27_series_clears_fcc_certification-news-75811.php"
         }
       ],
       "first_reported": "2026-06-25"
@@ -623,10 +627,10 @@
         "chips"
       ],
       "status": "Active",
-      "updated": "2026-12-02",
+      "updated": "2026-12-08",
       "expected": "Jan 2027",
       "claim": "Intel will launch Core Ultra 400 'Nova Lake-S' desktop chips at CES 2027, with first retail models in Q1 2027.",
-      "why": "Several outlets reported a CES 2027 debut and Q4 2026 mass production, based on leakers and supply-chain reports. Update Oct 30: on Intel's Oct 29 earnings call, CEO Lip-Bu Tan said Nova Lake is 'tracking ahead of schedule' and Intel will 'share more at CES in January', which supports the CES timing. He did not promise a CES launch or Q1 retail availability, so we keep this at Likely until Intel gives dates. Update Nov 30: a leaked qualification-sample spec sheet for seven Nova Lake-S desktop chips surfaced (VideoCardz via Tom's Hardware, Nov 25); Tom's Hardware expects motherboards at CES and the CPUs around February. That fits a CES reveal with retail a little later; stays Likely. Update Dec 2: Intel's X account posted 'Intel Core Ultra Series 4 arriving soon' on Dec 1. Intel has a CES flagship event on Jan 5, and MSI is teasing Z990 boards for CES (PC Gamer). That strongly supports a CES reveal, but Intel has not said that desktop chips launch there or when they reach stores, so it stays Likely.",
+      "why": "Several outlets reported a CES 2027 debut and Q4 2026 mass production, based on leakers and supply-chain reports. Update Oct 30: on Intel's Oct 29 earnings call, CEO Lip-Bu Tan said Nova Lake is 'tracking ahead of schedule' and Intel will 'share more at CES in January', which supports the CES timing. He did not promise a CES launch or Q1 retail availability, so we keep this at Likely until Intel gives dates. Update Nov 30: a leaked qualification-sample spec sheet for seven Nova Lake-S desktop chips surfaced (VideoCardz via Tom's Hardware, Nov 25); Tom's Hardware expects motherboards at CES and the CPUs around February. That fits a CES reveal with retail a little later; stays Likely. Update Dec 2: Intel's X account posted 'Intel Core Ultra Series 4 arriving soon' on Dec 1. Intel has a CES flagship event on Jan 5, and MSI is teasing Z990 boards for CES (PC Gamer). That strongly supports a CES reveal, but Intel has not said that desktop chips launch there or when they reach stores, so it stays Likely. Update Dec 8: leaker OneRaichu posted two flagship names, Core Ultra 4990X BFC and 4980X BFC, which Engadget says match the rumored dual-tile chips with up to 52 cores (two tiles of 8 P-cores and 16 E-cores plus four LP cores) and 288MB of cache. Names and core counts are leaks, not Intel's; the CES timing still rests on the evidence above, so it stays Likely.",
       "sources": [
         {
           "name": "Tom's Hardware (Nov 25)",
@@ -651,6 +655,10 @@
         {
           "name": "PC Gamer (Series 4 teaser)",
           "url": "https://www.pcgamer.com/hardware/processors/finally-some-cpu-action-intel-drops-core-ultra-series-4-teaser-for-nova-lake-cpus-more-to-come-at-ces-27/"
+        },
+        {
+          "name": "Engadget (Dec 8)",
+          "url": "https://www.engadget.com/2338132/intel-new-rumored-52-core-cpu-beat-amd/"
         }
       ],
       "first_reported": null
@@ -1087,17 +1095,17 @@
     {
       "id": "galaxy-s27-plus-no-uwb",
       "title": "Galaxy S27+ drops ultra-wideband (UWB)",
-      "rating": "Rumor",
+      "rating": "Likely",
       "categories": [
         "samsung",
         "android"
       ],
       "status": "Active",
       "first_reported": "2026-10-16",
-      "updated": "2026-10-17",
+      "updated": "2026-12-08",
       "expected": "Early 2027",
       "claim": "The Galaxy S27+ may lose UWB, a feature Samsung has offered for years.",
-      "why": "Leaker Abhishek Yadav found two S27 models (SM-S9570 and SM-S9580, believed to be the Pro and Ultra) in China's MIIT certification database with UWB listed, and says the S27 and S27+ lack it; SammyFans reported precise tracking may be Pro/Ultra-only. The certification is real evidence for the two higher models, but the S27+ losing UWB is an inference from what is missing. Samsung has not commented.",
+      "why": "Leaker Abhishek Yadav found two S27 models (SM-S9570 and SM-S9580, believed to be the Pro and Ultra) in China's MIIT certification database with UWB listed, and says the S27 and S27+ lack it; SammyFans reported precise tracking may be Pro/Ultra-only. The certification is real evidence for the two higher models, but the S27+ losing UWB is an inference from what is missing. Samsung has not commented. Update Dec 8: the S27+'s FCC filing (SM-S956U) lists Wi-Fi 7, NFC and satellite support but no UWB, while the S27 Pro and Ultra filings do list it (GSMArena, Android Authority). FCC grants can come in stages, so a separate UWB filing is still possible, but a regulatory filing is much stronger than a missing database entry. Upgraded to Likely.",
       "sources": [
         {
           "name": "GSMArena",
@@ -1114,6 +1122,14 @@
         {
           "name": "Android Headlines",
           "url": "https://www.androidheadlines.com/2026/10/samsung-is-taking-a-key-feature-away-from-the-galaxy-s27-plus.html"
+        },
+        {
+          "name": "GSMArena (FCC, Dec 8)",
+          "url": "https://www.gsmarena.com/samsung_galaxy_s27_series_clears_fcc_certification-news-75811.php"
+        },
+        {
+          "name": "Android Authority (Dec 8)",
+          "url": "https://www.androidauthority.com/samsung-galaxy-s27-series-fcc-3743812/"
         }
       ]
     },
@@ -3252,7 +3268,7 @@
     {
       "status": "Active",
       "first_reported": "2026-11-05",
-      "updated": "2026-11-09",
+      "updated": "2026-12-08",
       "id": "homeview-third-party-ai-chatbots",
       "title": "Apple's HomeView will run third-party AI chatbots like ChatGPT and Claude",
       "rating": "Likely",
@@ -3260,9 +3276,9 @@
         "apple",
         "ai"
       ],
-      "expected": "Not announced (code is in iOS 27.3 beta 1, not yet active)",
+      "expected": "With HomeView software 27.3, expected alongside iOS 27.3 in mid-December (reported)",
       "claim": "Apple's HomeView hub will allow third-party conversational AI apps such as ChatGPT and Claude.",
-      "why": "Leaker pdfu found an unused ConversationalApps flag earlier this month and says iOS 27.3 beta 1 adds a Conversational Apps category to PebblePlay, HomeView's CarPlay-style app bridge, along with two-way audio routing and session handling (reported by 9to5Mac). Apple uses these category flags to decide which third-party apps can run, so this is hard evidence of intent. It is still 'not fully wired up', and Apple has not named any apps or a date. Update Nov 8: The Verge also covered the iOS 27.3 code and adds that the same beta brings anti-spoofing protection for HomeView: after three failed attempts the user must authenticate on an iPhone, with lockouts that grow from one hour to eight. Apple still has not announced either feature, so this stays Likely.",
+      "why": "Leaker pdfu found an unused ConversationalApps flag earlier this month and says iOS 27.3 beta 1 adds a Conversational Apps category to PebblePlay, HomeView's CarPlay-style app bridge, along with two-way audio routing and session handling (reported by 9to5Mac). Apple uses these category flags to decide which third-party apps can run, so this is hard evidence of intent. It is still 'not fully wired up', and Apple has not named any apps or a date. Update Nov 8: The Verge also covered the iOS 27.3 code and adds that the same beta brings anti-spoofing protection for HomeView: after three failed attempts the user must authenticate on an iPhone, with lockouts that grow from one hour to eight. Apple still has not announced either feature, so this stays Likely. Update Dec 7: leaker pdfu found the 'Conversational Apps' feature flag is switched on in the iOS 27.3 release candidate, so ChatGPT, Claude and the other AI apps already in CarPlay should appear on HomeView once HomeView 27.3 ships (9to5Mac). There is no HomeView beta to test it and Apple has not announced it, so this stays Likely until it ships.",
       "sources": [
         {
           "name": "9to5Mac",
@@ -3271,6 +3287,10 @@
         {
           "name": "The Verge",
           "url": "https://www.theverge.com/tech/1029526/chatbots-might-be-coming-to-apples-homeview"
+        },
+        {
+          "name": "9to5Mac (Dec 7)",
+          "url": "https://9to5mac.com/2026/12/07/ios-27-3-to-add-chatgpt-claude-more-to-apple-homeview-per-leak/"
         }
       ]
     },
@@ -4549,7 +4569,7 @@
     {
       "status": "Active",
       "first_reported": "2026-11-19",
-      "updated": "2026-12-04",
+      "updated": "2026-12-08",
       "id": "iphone-20-pro-titanium-frame",
       "title": "iPhone 20 Pro brings back a titanium frame",
       "rating": "Rumor",
@@ -4558,7 +4578,7 @@
       ],
       "expected": "Fall 2027 (20th-anniversary iPhones)",
       "claim": "Apple has started early engineering work on a titanium frame for the curved 2027 iPhone 20 Pro, similar to the iPhone Air's but more rounded, ending two generations of aluminum Pro frames.",
-      "why": "From Weibo tipster Fixed Focus Digital, relayed by GSMArena; the same tipster is behind our iPhone 20 Pro curved-glass rumor. 'Early-stage engineering work' does not mean Apple has decided, and Apple has said nothing. One leaker, so it is a Rumor. Update Nov 27: the same tipster now says parts of the mid-frame will be 3D-printed from titanium powder, the process Apple already uses for Apple Watch Ultra 4 and titanium Series 12 cases (MacRumors). It is plausible given Apple's existing use, but it is still one Weibo leaker; stays Rumor. Update Dec 4: the same Weibo tipster says orders of titanium powder for 2027 delivery have risen significantly, with Apple's anniversary phones named as one expected use, and guesses the top three phone makers are all testing it (GSMArena). Supporting chatter from the same single source; stays Rumor.",
+      "why": "From Weibo tipster Fixed Focus Digital, relayed by GSMArena; the same tipster is behind our iPhone 20 Pro curved-glass rumor. 'Early-stage engineering work' does not mean Apple has decided, and Apple has said nothing. One leaker, so it is a Rumor. Update Nov 27: the same tipster now says parts of the mid-frame will be 3D-printed from titanium powder, the process Apple already uses for Apple Watch Ultra 4 and titanium Series 12 cases (MacRumors). It is plausible given Apple's existing use, but it is still one Weibo leaker; stays Rumor. Update Dec 4: the same Weibo tipster says orders of titanium powder for 2027 delivery have risen significantly, with Apple's anniversary phones named as one expected use, and guesses the top three phone makers are all testing it (GSMArena). Supporting chatter from the same single source; stays Rumor. Update Dec 7: Fixed Focus Digital adds that preliminary data shows the 3D-printed titanium raising frame rigidity by over 30% and impact resistance of core parts by 80% (MacRumors). Still one Weibo source; stays Rumor.",
       "sources": [
         {
           "name": "MacRumors (Nov 27, 3D-printed frame)",
@@ -4571,6 +4591,10 @@
         {
           "name": "GSMArena (Dec 4)",
           "url": "https://www.gsmarena.com/iphone_20_pro_may_get_a_3dprinted_titanium_midframe-news-75768.php"
+        },
+        {
+          "name": "MacRumors (Dec 7)",
+          "url": "https://www.macrumors.com/2026/12/07/iphone-20-pro-durability-improvements/"
         }
       ]
     },
@@ -4699,7 +4723,7 @@
     {
       "status": "Active",
       "first_reported": "2026-11-21",
-      "updated": "2026-11-22",
+      "updated": "2026-12-08",
       "id": "galaxy-s27-now-bar-dynamic-island",
       "title": "Galaxy S27 moves the Now Bar to a centered, Dynamic Island-style pill",
       "rating": "Likely",
@@ -4709,7 +4733,7 @@
       ],
       "expected": "Galaxy S27 launch, then One UI 9.5 stable for older phones (2027)",
       "claim": "Samsung will move Now Bar live notifications from beside the clock to the top center around the selfie camera, switch between activities with sideways swipes, and add a 'Moment effects' page (Sports first).",
-      "why": "SamMobile says it tested the new layout itself in early Galaxy S27 software, which is stronger than a tipster claim. But SamMobile stresses the changes are still in development and could be revised, and the timing (S27 first, then One UI 9.5 for existing devices) is its expectation, not Samsung's. Likely. Update Nov 22: GSMArena reports Samsung is testing the centered, sideways-swipe Live Notifications layout in One UI 9.5 (in beta on the Galaxy S26), and also expects a debut with the S27. That relays the same finding rather than adding a new source, so it stays Likely.",
+      "why": "SamMobile says it tested the new layout itself in early Galaxy S27 software, which is stronger than a tipster claim. But SamMobile stresses the changes are still in development and could be revised, and the timing (S27 first, then One UI 9.5 for existing devices) is its expectation, not Samsung's. Likely. Update Nov 22: GSMArena reports Samsung is testing the centered, sideways-swipe Live Notifications layout in One UI 9.5 (in beta on the Galaxy S26), and also expects a debut with the S27. That relays the same finding rather than adding a new source, so it stays Likely. Update Dec 8: Ice Universe manually enabled the feature in the One UI 9.5 beta and posted a video of centered, pill-shaped live notifications that swipe sideways like a carousel and expand on tap; he says there is no user setting to go back to the old style (Android Authority). It is real code, but hidden and unannounced; stays Likely.",
       "sources": [
         {
           "name": "GSMArena",
@@ -4718,6 +4742,10 @@
         {
           "name": "SamMobile (exclusive)",
           "url": "https://www.sammobile.com/news/samsung-now-bar-dynamic-island-style-redesign-galaxy-s27/"
+        },
+        {
+          "name": "Android Authority (Dec 8)",
+          "url": "https://www.androidauthority.com/samsung-one-ui-9-5-beta-apple-dynamic-island-3743963/"
         }
       ]
     },
@@ -5014,18 +5042,18 @@
       ]
     },
     {
-      "status": "Active",
+      "status": "Resolved",
       "first_reported": "2026-11-23",
-      "updated": "2026-11-23",
+      "updated": "2026-12-08",
       "id": "iqoo-16r-snapdragon-8s-gen-4",
       "title": "iQOO 16R (or 16s) uses the Snapdragon 8s Gen 4",
-      "rating": "Likely",
+      "rating": "Confirmed",
       "categories": [
         "android"
       ],
-      "expected": "Not announced (India BIS-certified)",
+      "expected": "Launched Dec 8, 2026 as the iQOO 16s (Malaysia)",
       "claim": "The vivo I2606, believed to be the iQOO 16R or iQOO 16s, runs a Snapdragon 8s Gen 4 with 12GB of RAM on Android 17, a step down from the iQOO 15R's Snapdragon 8 Gen 5.",
-      "why": "A Geekbench listing for the I2606 shows the SM8735 (Snapdragon 8s Gen 4), 12GB of RAM and Android 17 (GSMArena, Gizmochina). The model has passed India's BIS, Malaysia's SIRIM and Indonesia's SDPPI, with the IMEI database calling it the 16R and SIRIM/SDPPI the 16s. The chip is hard evidence; the final name and other specs are not. Likely.",
+      "why": "A Geekbench listing for the I2606 shows the SM8735 (Snapdragon 8s Gen 4), 12GB of RAM and Android 17 (GSMArena, Gizmochina). The model has passed India's BIS, Malaysia's SIRIM and Indonesia's SDPPI, with the IMEI database calling it the 16R and SIRIM/SDPPI the 16s. The chip is hard evidence; the final name and other specs are not. Likely. Update Dec 8: the phone launched in Malaysia as the iQOO 16s; see outcome.",
       "sources": [
         {
           "name": "GSMArena",
@@ -5034,8 +5062,13 @@
         {
           "name": "Gizmochina",
           "url": "https://www.gizmochina.com/2026/11/23/iqoo-16-amazon-and-iqoo-16r-geekbench-listings-spotted-launch-fast-approaching/"
+        },
+        {
+          "name": "GSMArena (Dec 8)",
+          "url": "https://www.gsmarena.com/iqoo_16s_is_official_with_a_7650mah_battery_coming_to_india_next_month_alongside_the_iqoo_16-news-75810.php"
         }
-      ]
+      ],
+      "outcome": "Correct. The I2606 launched on Dec 8 in Malaysia as the iQOO 16s with the Snapdragon 8s Gen 4, up to 12GB of RAM and Android 17-based OriginOS 7, exactly as the Geekbench listing showed. The final name is 16s rather than 16R; it reaches India on Jan 7, 2027."
     },
     {
       "status": "Active",
@@ -5839,7 +5872,7 @@
     {
       "status": "Active",
       "first_reported": "2026-11-28",
-      "updated": "2026-11-29",
+      "updated": "2026-12-08",
       "id": "realme-17-ultra-cooling-fan",
       "title": "Realme 17 Ultra has a built-in cooling fan, 200MP camera and 9,000mAh battery",
       "rating": "Rumor",
@@ -5848,7 +5881,7 @@
       ],
       "expected": "Q1 2027 in India (expected, per GSMArena); overseas-only model, reported",
       "claim": "The Realme 17 Ultra (RMX5341) has a Snapdragon chip, a 6.78-inch 1.5K OLED at 165-185Hz, an active cooling fan with a light ring, a 200MP main plus 50MP 3.5x periscope camera, and a 9,000mAh battery with 100W charging, and it skips China.",
-      "why": "From tipster Abhishek Yadav on X, relayed by Gizmochina, with a model number. The refresh-rate figure differs between his post (165Hz) and Gizmochina's summary (185Hz), and Realme has confirmed nothing, including timing or price. Fans have appeared in other BBK-group leaks (Oppo K15 Turbo Pro), so it is plausible, but it is one leaker. Rumor. Update Nov 29: The original tipster adds a full metal build, ColorOS 17, 120x zoom, Open Gate and log video and 4K/120fps recording, while a second source shared an image (possibly not the final design) and broadly backs the fan and RGB light ring but contradicts some details: no ultrawide camera, an 8,700mAh typical battery, and a 185Hz panel used only in supported games with the system capped at 165Hz (GSMArena). GSMArena expects an India launch in Q1 2027. Two leakers agree on the core idea but disagree on specs, so it stays a Rumor.",
+      "why": "From tipster Abhishek Yadav on X, relayed by Gizmochina, with a model number. The refresh-rate figure differs between his post (165Hz) and Gizmochina's summary (185Hz), and Realme has confirmed nothing, including timing or price. Fans have appeared in other BBK-group leaks (Oppo K15 Turbo Pro), so it is plausible, but it is one leaker. Rumor. Update Nov 29: The original tipster adds a full metal build, ColorOS 17, 120x zoom, Open Gate and log video and 4K/120fps recording, while a second source shared an image (possibly not the final design) and broadly backs the fan and RGB light ring but contradicts some details: no ultrawide camera, an 8,700mAh typical battery, and a 185Hz panel used only in supported games with the system capped at 165Hz (GSMArena). GSMArena expects an India launch in Q1 2027. Two leakers agree on the core idea but disagree on specs, so it stays a Rumor. Update Dec 8: Realme officially confirmed the Realme 17 Ultra, 'coming soon' to India, as the first phone under its new 'Own Your Game' slogan, but gave no specs (GSMArena). The name and the gaming focus are now official; the fan, cameras and battery are still leaks, so it stays a Rumor.",
       "sources": [
         {
           "name": "GSMArena (Nov 29, second source)",
@@ -5861,6 +5894,10 @@
         {
           "name": "GSMArena (memory and colors)",
           "url": "https://www.gsmarena.com/realme_17_ultra_ram_storage_colors_tipped-news-75669.php"
+        },
+        {
+          "name": "GSMArena (Dec 8)",
+          "url": "https://www.gsmarena.com/realme_17_ultra_new_brand_slogan-news-75809.php"
         }
       ]
     },
@@ -6510,21 +6547,25 @@
     {
       "status": "Active",
       "first_reported": "2026-12-06",
-      "updated": "2026-12-06",
+      "updated": "2026-12-08",
       "id": "galaxy-s27-ultra-3000-nits",
       "title": "Galaxy S27 Ultra reaches 3,000 nits peak brightness with new M16 OLED panels",
-      "rating": "Rumor",
+      "rating": "Likely",
       "categories": [
         "samsung",
         "android"
       ],
       "expected": "Galaxy S27 launch (early 2027)",
       "claim": "The Galaxy S27 Ultra's screen hits 3,000 nits peak, up from 2,600 nits on the S26 series, and the S27 Pro and Ultra move to Samsung Display's newer M16 OLED materials while the S27 and S27+ use M14.",
-      "why": "SamMobile and Android Police report the brightness figure from a new rumor without naming a strong source. It is plausible: the Galaxy Z Fold 8 and Fold 8 Ultra already reach 3,000 nits on their inner screens. Samsung has said nothing, and the panel-material split is a separate, earlier claim. Rumor.",
+      "why": "SamMobile and Android Police report the brightness figure from a new rumor without naming a strong source. It is plausible: the Galaxy Z Fold 8 and Fold 8 Ultra already reach 3,000 nits on their inner screens. Samsung has said nothing, and the panel-material split is a separate, earlier claim. Rumor. Update Dec 8: Ice Universe, who has a strong record on Samsung displays, now independently gives the same figure: a 3,000-nit global peak, 400 nits above the S26 Ultra, on the M16 panel shared with the S27 Pro (GSMArena). Two sources, one of them reliable on this topic; upgraded to Likely.",
       "sources": [
         {
           "name": "SamMobile",
           "url": "https://www.sammobile.com/news/samsung-galaxy-s27-ultra-3000-nits-brightness-rumor/"
+        },
+        {
+          "name": "GSMArena (Ice Universe, Dec 8)",
+          "url": "https://www.gsmarena.com/galaxy_s27_ultra_tipped_to_get_a_brighter_screen_but_not_by_much-news-75804.php"
         }
       ]
     },
@@ -6618,6 +6659,152 @@
         {
           "name": "GSMArena",
           "url": "https://www.gsmarena.com/the_name_of_oppos_next_flagship_lineup_might_surprise_you-news-75798.php"
+        }
+      ]
+    },
+    {
+      "status": "Active",
+      "first_reported": "2026-12-08",
+      "updated": "2026-12-08",
+      "id": "oneplus-turbo-7-10000mah",
+      "title": "OnePlus Turbo 7 is OnePlus's first phone with a 10,000mAh battery",
+      "rating": "Rumor",
+      "categories": [
+        "android"
+      ],
+      "expected": "December 2026 (China; OnePlus has confirmed the Turbo 7 series for this month)",
+      "claim": "The OnePlus Turbo 7 packs a single-cell 10,000mAh battery, a first for OnePlus, using an OPPO power-management chip for low-voltage discharge.",
+      "why": "From Weibo leaker Digital Chat Station, who is often right on Chinese phones, relayed by Android Authority. The Turbo 6 already had a 9,000mAh silicon-carbon battery, so it is plausible, but OnePlus has not confirmed the capacity and this is one source. Rumor until the launch.",
+      "sources": [
+        {
+          "name": "Android Authority",
+          "url": "https://www.androidauthority.com/oneplus-turbo-7-10000-mah-battery-3743898/"
+        }
+      ]
+    },
+    {
+      "status": "Active",
+      "first_reported": "2026-12-08",
+      "updated": "2026-12-08",
+      "id": "fromsoftware-ghostlights-tga",
+      "title": "FromSoftware reveals 'Ghostlights', a Souls-style mech game, at The Game Awards",
+      "rating": "Rumor",
+      "categories": [
+        "gaming"
+      ],
+      "expected": "The Game Awards, Dec 10, 2026 (claimed); game in late 2027 or early 2028",
+      "claim": "FromSoftware's next game is a new single-player IP called Ghostlights, mixing Elden Ring-style combat on foot with mech armor found in the world, directed by Armored Core VI's Masaru Yamamura, and it will be revealed at The Game Awards for release in late 2027 or early 2028.",
+      "why": "The leak comes from a Chinese insider who reportedly shared pre-release Elden Ring details, via an unverified Bilibili post that spread on Reddit (VICE, TheGamer). Neither FromSoftware nor Keighley has hinted at it. The Game Awards on Dec 10 will settle the reveal part; Rumor until then.",
+      "sources": [
+        {
+          "name": "VICE",
+          "url": "https://www.vice.com/en/article/fromsoftware-ghostlights-game-awards-rumor/"
+        },
+        {
+          "name": "TheGamer",
+          "url": "https://www.thegamer.com/the-game-awards-leak-fromsoftware-soulslike-singe-player-mech-game/"
+        }
+      ]
+    },
+    {
+      "status": "Active",
+      "first_reported": "2026-12-08",
+      "updated": "2026-12-08",
+      "id": "lenovo-thinkbook-14-vertiflex-ces-2027",
+      "title": "Lenovo launches the ThinkBook 14 VertiFlex, with a screen that rotates to portrait, at CES 2027",
+      "rating": "Likely",
+      "categories": [
+        "chips"
+      ],
+      "expected": "CES 2027 (early January, reported)",
+      "claim": "The rotating-screen ThinkBook concept from IFA 2025 becomes a product, the ThinkBook 14 VertiFlex: a 14-inch OLED touchscreen that pivots 90 degrees into portrait, a new grip to turn it, Intel Core Ultra Series 4 (Nova Lake) with a 60+ TOPS NPU, two USB-C and two USB-A ports and HDMI.",
+      "why": "Windows Latest obtained leaked screenshots showing the final design, relayed by TechRadar. Lenovo already showed the concept and regularly turns ThinkBook concepts into CES products, so the launch is likely, but price, weight and dates are unknown and Lenovo has not announced it. Likely.",
+      "sources": [
+        {
+          "name": "TechRadar",
+          "url": "https://www.techradar.com/computing/laptops/bored-with-vanilla-laptop-designs-lenovo-has-a-very-different-new-thinkbook-14-with-a-seriously-slick-rotating-screen-rumored-for-ces-2027"
+        }
+      ]
+    },
+    {
+      "status": "Active",
+      "first_reported": "2026-12-08",
+      "updated": "2026-12-08",
+      "id": "intel-core-2000-raptor-lake-next",
+      "title": "Intel's Core 2000 'Raptor Lake Next' chips are rebadged Raptor Lake, launching Jan 22",
+      "rating": "Likely",
+      "categories": [
+        "chips"
+      ],
+      "expected": "Jan 22, 2027 (reported)",
+      "claim": "Intel will sell a 'Raptor Lake Next' Core 2000 range, four desktop and three mobile chips (such as the Core 9 2800HX), with nearly the same specs as 13th and 14th-gen Raptor Lake, as cheaper DDR4-compatible options next to Nova Lake, from Jan 22.",
+      "why": "SKU lists come from leaker jaykihn0, who has a good record on Intel, relayed by Tom's Hardware, which says Intel references Raptor Lake Next in drivers and has released a new cooler design for it. Intel has not announced the range, so Likely.",
+      "sources": [
+        {
+          "name": "Tom's Hardware",
+          "url": "https://www.tomshardware.com/pc-components/cpus/intel-core-2000-raptor-lake-next-desktop-and-mobile-sku-leak-reveals-almost-identical-specs-to-older-raptor-lake-cpus-chips-said-to-offer-affordable-ddr4-compatible-alternatives-to-nova-lake-chips"
+        }
+      ]
+    },
+    {
+      "status": "Active",
+      "first_reported": "2026-12-08",
+      "updated": "2026-12-08",
+      "id": "samsung-2027-foldable-production",
+      "title": "Samsung plans 8.2 million foldables in 2027, led by 3 million wide Galaxy Z Fold 9s",
+      "rating": "Rumor",
+      "categories": [
+        "samsung",
+        "android"
+      ],
+      "expected": "2027 production plan (reported)",
+      "claim": "Samsung aims to build 8.2 million foldables in 2027 (6.8 million of them new models), with the wide Galaxy Z Fold 9 at about 3 million units, twice the Fold 9 Ultra, only about 40,000 Galaxy Z TriFold 2 units, and a sliding phone no earlier than 2028.",
+      "why": "Reported by ZDNet Korea and relayed by Android Authority. It fits the Fold 8's demand-driven production increases this year, but internal targets change often and Samsung does not publish them. Rumor.",
+      "sources": [
+        {
+          "name": "Android Authority",
+          "url": "https://www.androidauthority.com/samsung-galaxy-z-fold-9-trifold-2-production-plans-3743967/"
+        }
+      ]
+    },
+    {
+      "status": "Active",
+      "first_reported": "2026-12-08",
+      "updated": "2026-12-08",
+      "id": "hmd-xr30-rugged",
+      "title": "HMD readies the rugged XR30 with a Snapdragon 6s Gen 4 and 6,200mAh battery",
+      "rating": "Rumor",
+      "categories": [
+        "android"
+      ],
+      "expected": "Soon (no date)",
+      "claim": "The HMD XR30 is IP68/IP69K and MIL-STD-810H rated, with a 6.58-inch 1080p 120Hz LCD, Snapdragon 6s Gen 4, 8GB/256GB, a 6,200mAh battery with 33W wired and 15W wireless charging, 50MP main and 13MP second cameras, a 16MP selfie camera and a steel frame in a recycled-plastic shell.",
+      "why": "Full specs from NokiaPowerUser, relayed by GSMArena. HMD has made rugged XR phones before, so it is plausible, but this is one site's report with no certification or official word yet. Rumor.",
+      "sources": [
+        {
+          "name": "GSMArena",
+          "url": "https://www.gsmarena.com/rugged_hmd_xr30_leaks_with_120hz_lcd_6200mah_battery_sd_6s_gen_4_chip-news-75812.php"
+        }
+      ]
+    },
+    {
+      "status": "Active",
+      "first_reported": "2026-12-08",
+      "updated": "2026-12-08",
+      "id": "galaxy-a58-drops-key-island",
+      "title": "Galaxy A58 drops the 'Key Island' and gets slightly thicker",
+      "rating": "Rumor",
+      "categories": [
+        "samsung",
+        "android"
+      ],
+      "expected": "March-April 2027 (expected)",
+      "claim": "CAD-based renders show the Galaxy A58 with a flat frame instead of the raised 'Key Island' around the buttons that Samsung has used since the A55, a tweaked oval camera island and a 161.7 x 77 x 7.64mm body, about half a millimeter thicker than the A57.",
+      "why": "CAD renders relayed by GSMArena; such renders usually come from case makers and are often accurate on design, but Samsung has shown nothing. The extra thickness would fit an earlier, separate rumor of a 6,000mAh battery. Rumor.",
+      "sources": [
+        {
+          "name": "GSMArena",
+          "url": "https://www.gsmarena.com/samsung_galaxy_a58_renders_leak-news-75808.php"
         }
       ]
     }

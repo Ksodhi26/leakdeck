@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08",
+  "updated": "2026-12-09",
   "items": [
     {
       "id": "gtc-berlin-2026",
@@ -3565,11 +3565,11 @@
       ],
       "type": "Gadget",
       "date": "2026-12-08",
-      "date_label": "Dec 8, 2026 (announcement)",
+      "date_label": "Dec 8, 2026 (announced; sales from Dec 15 in the US and UK)",
       "precision": "day",
-      "status": "Confirmed",
-      "summary": "Nothing's first AI-native product, launching Dec 8, is the Ear (note): earbuds whose charging case records and transcribes meetings and calls.",
-      "details": "Pei announced the December timing in an essay posted on X on Nov 4, with a teaser image showing only rounded corners and curved edges. Nothing has not named the product or given its form factor, price or exact date, and pitches it as a productivity tool first. Earlier reports said Nothing is working on AI wearables, including smart glasses, but that is not confirmed as this device. Update Nov 19: a photo posted by DJ Sebastian Ingrosso shows a small, screenless palm-sized device that Android Authority says its sources confirm is Nothing's AI product. It has two buttons (one for recording, one labeled 'TALK') and red and green LEDs, which hints at voice notes or meeting capture, but Nothing has not said what it does. Update Nov 20: Nothing posted on X 'Be present. It's noted. 8 December.' with a close-up of a brushed metal casing and a round button (Android Authority). The date is official; the product name, what it does, price and whether Dec 8 is a full launch or only a reveal are not. Update Nov 24: Carl Pei gave Bloomberg's Mark Gurman a first look. The product is called Ear (note): earbuds plus a charging case, with microphones on both, that record and transcribe in-person conversations (via the case) and phone calls (via the earbuds). The case has a 'Talk' button that starts recording, two status LEDs and a separate record-marked button; a companion app holds recordings, summaries and transcripts, and the earbuds can talk to AI agents. Nothing says it added privacy measures but has not given a price. Update Nov 25-26: Nothing posted official images and a short description on X. It calls Ear (note) an AI notetaker with its best in-ear audio yet; it transcribes and summarizes in-person conversations, calls, online meetings and voice notes without another device, supports Hi-Res Audio, and can brief you before meetings and suggest next steps after. The case is aluminum with squared edges and clear windows, with Walkman-inspired Talk and Record buttons. Price is still unannounced. Update Dec 1: Nothing detailed the companion Essential app: a 'Super Mic' mode records from up to 5 m away, transcripts identify speakers and turn into summaries, the app prepares briefs before calendar events, 'Ask Essential' searches across notes and recordings, and an MCP connector can pass notes and to-dos to assistants such as Claude or ChatGPT. Both launch Dec 8 (GSMArena). Update Dec 8 (morning, US Pacific): the reveal is today as a global online event. As of this update Nothing has not given a start time, price or sale date; we will mark it Released once it is available to buy.",
+      "status": "Released",
+      "summary": "Nothing's Ear (note) earbuds pair a recording case with its Essential AI app for meeting and call transcripts; $199, on sale Dec 15.",
+      "details": "Pei announced the December timing in an essay posted on X on Nov 4, with a teaser image showing only rounded corners and curved edges. Nothing has not named the product or given its form factor, price or exact date, and pitches it as a productivity tool first. Earlier reports said Nothing is working on AI wearables, including smart glasses, but that is not confirmed as this device. Update Nov 19: a photo posted by DJ Sebastian Ingrosso shows a small, screenless palm-sized device that Android Authority says its sources confirm is Nothing's AI product. It has two buttons (one for recording, one labeled 'TALK') and red and green LEDs, which hints at voice notes or meeting capture, but Nothing has not said what it does. Update Nov 20: Nothing posted on X 'Be present. It's noted. 8 December.' with a close-up of a brushed metal casing and a round button (Android Authority). The date is official; the product name, what it does, price and whether Dec 8 is a full launch or only a reveal are not. Update Nov 24: Carl Pei gave Bloomberg's Mark Gurman a first look. The product is called Ear (note): earbuds plus a charging case, with microphones on both, that record and transcribe in-person conversations (via the case) and phone calls (via the earbuds). The case has a 'Talk' button that starts recording, two status LEDs and a separate record-marked button; a companion app holds recordings, summaries and transcripts, and the earbuds can talk to AI agents. Nothing says it added privacy measures but has not given a price. Update Nov 25-26: Nothing posted official images and a short description on X. It calls Ear (note) an AI notetaker with its best in-ear audio yet; it transcribes and summarizes in-person conversations, calls, online meetings and voice notes without another device, supports Hi-Res Audio, and can brief you before meetings and suggest next steps after. The case is aluminum with squared edges and clear windows, with Walkman-inspired Talk and Record buttons. Price is still unannounced. Update Dec 1: Nothing detailed the companion Essential app: a 'Super Mic' mode records from up to 5 m away, transcripts identify speakers and turn into summaries, the app prepares briefs before calendar events, 'Ask Essential' searches across notes and recordings, and an MCP connector can pass notes and to-dos to assistants such as Claude or ChatGPT. Both launch Dec 8 (GSMArena). Update Dec 8 (morning, US Pacific): the reveal is today as a global online event. As of this update Nothing has not given a start time, price or sale date; we will mark it Released once it is available to buy. Update Dec 8: Nothing launched the Ear (note) at $199 in the US and £179 in the UK, including 12 months of its Essential Unlimited plan; the same bundle is listed at $249 (£229) after the launch offer. Sales open on Dec 15 through Nothing's store, in the US and UK first, with other countries later. The aluminum case has RECORD and TALK buttons, a 'Super Mic' that picks up speech up to about 16 feet (5 m) away, 512MB of storage (about 53 hours of audio) and up to 28 hours of recording per charge; the earbuds record calls and play a notice when they do. Recordings go to the Essential app (iOS, Android, Mac, web), which turns them into transcripts, summaries and tasks in over 90 languages. Free accounts get 300 transcription minutes a month; Pro is $9.99 a month or $69.99 a year (1,200 minutes) and Unlimited $16.99 a month or $149.99 a year. Audio: an 11mm dynamic driver plus a 4mm balanced armature, LDAC and ANC up to 45dB (TechCrunch, 9to5Google, GSMArena).",
       "sources": [
         {
           "name": "GSMArena (Essential app, Dec 1)",
@@ -3606,8 +3606,21 @@
         {
           "name": "The Verge",
           "url": "https://www.theverge.com/ai-artificial-intelligence/1026586/nothing-screen-free-ai-device-carl-pei"
+        },
+        {
+          "name": "TechCrunch (Dec 8)",
+          "url": "https://techcrunch.com/2026/12/08/nothings-199-notetaking-earbuds-are-the-companys-first-bet-at-ai-productivity/"
+        },
+        {
+          "name": "9to5Google (Dec 8)",
+          "url": "https://9to5google.com/2026/12/08/nothing-ear-note-and-essential-pair-high-quality-earbuds-with-an-ai-pin-like-device-starts-at-199/"
+        },
+        {
+          "name": "GSMArena (Dec 8)",
+          "url": "https://www.gsmarena.com/nothing_launches_ear_note_recording_earbuds_with_the_essential_ai_app-news-75820.php"
         }
-      ]
+      ],
+      "price": "$199 / £179 with a year of Essential Unlimited (bundle later $249 / £229)"
     },
     {
       "id": "gemini-omni-1-2-flash",
@@ -3847,7 +3860,7 @@
       "status": "Confirmed",
       "price": "",
       "summary": "Path of Exile 2 leaves early access on Dec 11 with its finished six-act campaign, two new classes and a new league.",
-      "details": "Grinding Gear Games' 1.0 update adds the Shadow (daggers, traps, stealth) and Duelist (swords, stances) classes, Acts 5 and 6, the base-building 'Conquerors of Wraeclast' league with faction battles over castles on the Atlas, 25+ new maps, a trimmed atlas passive tree (about 70 nodes instead of 300+), reworked support gems and jewel sockets, and about 40 new uniques, per PC Gamer's breakdown of the reveal.",
+      "details": "Grinding Gear Games' 1.0 update adds the Shadow (daggers, traps, stealth) and Duelist (swords, stances) classes, Acts 5 and 6, the base-building 'Conquerors of Wraeclast' league with faction battles over castles on the Atlas, 25+ new maps, a trimmed atlas passive tree (about 70 nodes instead of 300+), reworked support gems and jewel sockets, and about 40 new uniques, per PC Gamer's breakdown of the reveal. Update Dec 8: Grinding Gear Games published the 1.0 patch notes ahead of the Dec 11 launch; PC Gamer counts about 36,000 words of changes.",
       "sources": [
         {
           "name": "PC Gamer",
@@ -3856,6 +3869,10 @@
         {
           "name": "PC Gamer (Shadow class)",
           "url": "https://www.pcgamer.com/games/rpg/path-of-exile-2-announces-a-second-new-class-the-shadow-for-its-december-1-0-release/"
+        },
+        {
+          "name": "PC Gamer (Dec 8)",
+          "url": "https://www.pcgamer.com/games/rpg/path-of-exile-2s-1-0-patch-notes-are-36-000-words-long-heres-what-you-need-to-know-before-launch/"
         }
       ]
     },
@@ -5306,16 +5323,28 @@
       ],
       "type": "Event",
       "date": "2026-12-09",
-      "date_label": "Dec 9, 2026 (livestream)",
+      "date_label": "Dec 9, 2026, 10 AM PT (livestream; Palo Alto)",
       "precision": "day",
       "status": "Confirmed",
       "price": "",
       "summary": "Rivian's second Autonomy & AI Day, livestreamed on YouTube, to show progress on its self-driving and AI roadmap.",
-      "details": "Rivian announced the date in a Nov 18 media advisory and will stream the event on its YouTube channel. It has not listed the announcements; coverage expects driver-assistance updates such as point-to-point driving, but those are expectations, not Rivian's word.",
+      "details": "Rivian announced the date in a Nov 18 media advisory and will stream the event on its YouTube channel. It has not listed the announcements; coverage expects driver-assistance updates such as point-to-point driving, but those are expectations, not Rivian's word. Update Dec 9 (morning, US Pacific): ahead of the 10 AM PT stream, Rivian announced its hands-free Point to Point driver assistance, rolling out to select owners from next week as part of Autonomy+ ($2,500 or $49.99 a month), and unveiled the D2, an R2-based robotaxi for Uber due in San Francisco and Miami in 2028; see those entries. Rivian says Point to Point testing hit the second milestone in its Uber deal (TechCrunch). We will mark the event Released after the stream.",
       "sources": [
         {
           "name": "Rivian newsroom",
           "url": "https://rivian.com/newsroom/article/2026-rivian-to-host-autonomy-and-ai-day-on-december-9"
+        },
+        {
+          "name": "CNBC (Dec 9)",
+          "url": "https://www.cnbc.com/2026/12/09/rivian-autonomy-ai-day.html"
+        },
+        {
+          "name": "The Verge (Dec 9)",
+          "url": "https://www.theverge.com/transportation/1052513/rivian-d2-robotaxi-uber-r2-autonomous-suv"
+        },
+        {
+          "name": "TechCrunch (Dec 9)",
+          "url": "https://techcrunch.com/2026/12/09/rivians-answer-to-tesla-fsd-unlocks-an-investment-from-uber/"
         }
       ]
     },
@@ -5401,16 +5430,24 @@
       ],
       "type": "Phone",
       "date": "2026-12-09",
-      "date_label": "Dec 9, 2026 (India launch)",
+      "date_label": "Dec 9, 2026 (India launch; sales from Dec 16)",
       "precision": "day",
-      "status": "Confirmed",
-      "price": "",
-      "summary": "Motorola India says the Signature 27 flagship launches in India on Dec 9, later than the 'this November' its site first promised.",
-      "details": "Motorola will sell it through its own website and leading retail stores. GSMArena reports two Indian configurations, 12GB/256GB and 16GB/512GB. It is the same phone already on sale in Europe (from Nov 16, RRP EUR 1,899) and launching in the US at $1,599.99: a 6.78-inch 1.5K 120Hz tandem AMOLED, Snapdragon 8 Elite Extreme Gen 6, 50MP Lytia 910 main, 200MP 3x periscope and 50MP ultrawide cameras, a 50MP selfie camera, a 7,000mAh battery with 90W wired and 50W wireless charging, IP68/IP69 and Android 17 with seven OS updates. Indian prices are expected on launch day.",
+      "status": "Released",
+      "price": "Rs 1,34,999 (12GB/256GB); Rs 1,49,999 (16GB/512GB); up to Rs 10,000 off with bank or exchange offers",
+      "summary": "Motorola's Signature 27 flagship launched in India from Rs 1,34,999, the first phone there with the Snapdragon 8 Elite Extreme Gen 6.",
+      "details": "Motorola will sell it through its own website and leading retail stores. GSMArena reports two Indian configurations, 12GB/256GB and 16GB/512GB. It is the same phone already on sale in Europe (from Nov 16, RRP EUR 1,899) and launching in the US at $1,599.99: a 6.78-inch 1.5K 120Hz tandem AMOLED, Snapdragon 8 Elite Extreme Gen 6, 50MP Lytia 910 main, 200MP 3x periscope and 50MP ultrawide cameras, a 50MP selfie camera, a 7,000mAh battery with 90W wired and 50W wireless charging, IP68/IP69 and Android 17 with seven OS updates. Indian prices are expected on launch day. Update Dec 9: Motorola launched it in India alongside the Moto Watch Ultra at Rs 1,34,999 (12GB/256GB) and Rs 1,49,999 (16GB/512GB), in Pantone Coal Smoke and Capulet Olive. Sales start Dec 16 at noon on Flipkart, Motorola.in, Reliance Digital and other stores, with a Rs 10,000 bank discount or exchange bonus (Beebom, The Hindu). Specs match the global model.",
       "sources": [
         {
           "name": "GSMArena",
           "url": "https://www.gsmarena.com/motorola_officially_announces_when_the_signature_27_is_coming_to_india-news-75601.php"
+        },
+        {
+          "name": "Beebom (Dec 9)",
+          "url": "https://gadgets.beebom.com/news/motorola-signature-27-launched-india-price-sale-date-specs"
+        },
+        {
+          "name": "The Hindu (Dec 9)",
+          "url": "https://www.thehindu.com/sci-tech/technology/gadgets/motorola-launches-signature-27-with-snapdragon-8-elite-extreme-gen-6-in-india/article71794458.ece"
         }
       ]
     },
@@ -5528,12 +5565,12 @@
       ],
       "type": "Game",
       "date": "2026-12-08",
-      "date_label": "Dec 8, 2026, 10 AM PT",
+      "date_label": "Dec 8, 2026 (live on all platforms; free Open Play Week to Dec 15)",
       "precision": "day",
-      "status": "Confirmed",
-      "price": "",
-      "summary": "Bungie's Symbiosis update for Marathon arrives Dec 8 with Bishop, a jet-boosted melee runner shell.",
-      "details": "Bungie's press release sets Symbiosis for Dec 8. Bishop is a close-range 'hunter killer' shell with leg-mounted thrusters, an extendable blade and throwable hacking knives, shown in a cinematic trailer on Nov 24 after a first gameplay trailer earlier in November. See Bungie's roadmap for the rest of the update's contents. Update Dec 8: Bungie's latest Future of Marathon post sets Symbiosis for 10 AM PT on Dec 8, alongside a free Open Play Week from Dec 8 to Dec 15; players who buy afterwards keep their progress. Symbiosis adds the PvE Expedition mode (phase 1), a 3v3 Deathmatch beta, the Limbo social space, a reworked Perimeter zone and new weapons.",
+      "status": "Released",
+      "price": "Free update ($39.99 game; free to play Dec 8-15)",
+      "summary": "Bungie's Symbiosis update is live in Marathon, adding the Expedition PvE mode and the Bishop shell, with the game free to play until Dec 15.",
+      "details": "Bungie's press release sets Symbiosis for Dec 8. Bishop is a close-range 'hunter killer' shell with leg-mounted thrusters, an extendable blade and throwable hacking knives, shown in a cinematic trailer on Nov 24 after a first gameplay trailer earlier in November. See Bungie's roadmap for the rest of the update's contents. Update Dec 8: Bungie's latest Future of Marathon post sets Symbiosis for 10 AM PT on Dec 8, alongside a free Open Play Week from Dec 8 to Dec 15; players who buy afterwards keep their progress. Symbiosis adds the PvE Expedition mode (phase 1), a 3v3 Deathmatch beta, the Limbo social space, a reworked Perimeter zone and new weapons. Update Dec 8: Symbiosis went live on Dec 8 alongside the free Open Play Week (to Dec 15); Bungie fixed a delay that held up Open Play Week on Xbox later that afternoon. Steam showed more than 47,000 concurrent players shortly after the free week opened, Marathon's biggest crowd since its launch month (Output Lag). A Crew Up co-op event runs to Dec 22.",
       "sources": [
         {
           "name": "Bungie Press Room",
@@ -5554,6 +5591,14 @@
         {
           "name": "Steam (Symbiosis preview)",
           "url": "https://store.steampowered.com/news/app/3065800/view/710041502255942318"
+        },
+        {
+          "name": "Marathon Dev Team on X (Dec 8)",
+          "url": "https://x.com/MarathonDevTeam/status/2130448351355433232"
+        },
+        {
+          "name": "Output Lag (Dec 8)",
+          "url": "https://outputlag.com/news/marathon-jumps-from-1700-to-over-47000-players-on-steam-as-symbiosis-and-a-free-week-go-live/"
         }
       ]
     },
@@ -6141,12 +6186,12 @@
       ],
       "type": "Event",
       "date": "2026-12-10",
-      "date_label": "Dec 10, 2026 (Peacock Theater, Los Angeles; livestream)",
+      "date_label": "Dec 10, 2026, 4:30 PM PT (Peacock Theater, Los Angeles; livestream incl. Prime Video)",
       "precision": "day",
       "status": "Confirmed",
       "price": "",
       "summary": "Geoff Keighley's annual awards show and trailer showcase streams live from the Peacock Theater in Los Angeles on Thursday, Dec 10.",
-      "details": "Announced in August by The Game Awards. Usually the biggest night of the year for new game reveals and release dates; this year the show is also streaming on Disney+ (Variety). Update Dec 5: Keighley teased that a new technology that will 'literally change your future' will be revealed at the show; the graphic shows a 'Soul' logo and a small 'c' mark, and nothing else is known (PC Gamer). Update Dec 7-8: Keighley confirmed Resident Evil Veronica (Capcom's Code Veronica remake, due 2027) will be shown, joining The Witcher 4, Vindictus: Defying Fate and Exodus (Push Square). A leak says FromSoftware will reveal a new game called Ghostlights; see the rumor tracker.",
+      "details": "Announced in August by The Game Awards. Usually the biggest night of the year for new game reveals and release dates; this year the show is also streaming on Disney+ (Variety). Update Dec 5: Keighley teased that a new technology that will 'literally change your future' will be revealed at the show; the graphic shows a 'Soul' logo and a small 'c' mark, and nothing else is known (PC Gamer). Update Dec 7-8: Keighley confirmed Resident Evil Veronica (Capcom's Code Veronica remake, due 2027) will be shown, joining The Witcher 4, Vindictus: Defying Fate and Exodus (Push Square). A leak says FromSoftware will reveal a new game called Ghostlights; see the rumor tracker. Update Dec 9: Keighley lists the show for Thursday, Dec 10 at 7:30 PM ET / 4:30 PM PT, streaming globally on Prime Video and the usual platforms. A SteamDB listing for a 'Back 4 Blood 2 Closed Beta Test' surfaced on Dec 8; see the rumor tracker.",
       "sources": [
         {
           "name": "The Game Awards",
@@ -6163,6 +6208,10 @@
         {
           "name": "Push Square (Dec 7)",
           "url": "https://www.pushsquare.com/news/2026/12/capcoms-bringing-resident-evil-veronica-to-the-game-awards"
+        },
+        {
+          "name": "Geoff Keighley on X",
+          "url": "https://x.com/geoffkeighley/status/2123171858011070971"
         }
       ]
     },
@@ -6397,7 +6446,7 @@
       "status": "Confirmed",
       "price": "",
       "summary": "Xiaomi confirmed the standard Xiaomi 18 launches in China later in December with two 200MP cameras, a main and a periscope telephoto.",
-      "details": "Xiaomi's Weibo teaser shows a phone without the Pro models' rear screen, a square camera island and a black glass back, and names the Light Hunter 960 sensor (1/1.28-inch). Digital Chat Station says the periscope is a 75mm 1/1.56-inch sensor. Xiaomi has not given a date; MyDrivers expects Dec 10, tied to a Beijing fan event. Charging, chip and battery specs are still leaks (see our rumor tracker). No word on a global release. Update Dec 4: a tipster says the standard Xiaomi 18 will not be sold in India (GSMArena); see our rumor tracker. Update Dec 7: Xiaomi confirmed on Weibo that the Xiaomi 18 launches in China on Dec 10 at 7 PM local time, with full specs and pricing then. It has a 6.4-inch flat display with 0.99mm bezels and comes in white, black and a new Crushed Ice Purple. Lu Weibing called it Xiaomi's last flagship of 2026 and said memory prices have risen about 400% this year and phone prices will keep going up. Pre-orders are open in China; still no global launch confirmed.",
+      "details": "Xiaomi's Weibo teaser shows a phone without the Pro models' rear screen, a square camera island and a black glass back, and names the Light Hunter 960 sensor (1/1.28-inch). Digital Chat Station says the periscope is a 75mm 1/1.56-inch sensor. Xiaomi has not given a date; MyDrivers expects Dec 10, tied to a Beijing fan event. Charging, chip and battery specs are still leaks (see our rumor tracker). No word on a global release. Update Dec 4: a tipster says the standard Xiaomi 18 will not be sold in India (GSMArena); see our rumor tracker. Update Dec 7: Xiaomi confirmed on Weibo that the Xiaomi 18 launches in China on Dec 10 at 7 PM local time, with full specs and pricing then. It has a 6.4-inch flat display with 0.99mm bezels and comes in white, black and a new Crushed Ice Purple. Lu Weibing called it Xiaomi's last flagship of 2026 and said memory prices have risen about 400% this year and phone prices will keep going up. Pre-orders are open in China; still no global launch confirmed. Update Dec 8-9: Xiaomi confirmed a 7,250mAh silicon-carbon battery (28% silicon), the Snapdragon 8 Elite Gen 6, a 4,000-nit display and two 200MP rear cameras, and posted official live photos (GSMArena). Prices come at the launch.",
       "sources": [
         {
           "name": "Android Authority",
@@ -6414,6 +6463,10 @@
         {
           "name": "Beebom (Dec 7)",
           "url": "https://gadgets.beebom.com/news/xiaomi-18-launch-date-china-confirmed"
+        },
+        {
+          "name": "GSMArena (Dec 9)",
+          "url": "https://www.gsmarena.com/xiaomi_18_has_its_soc_and_battery_capacity_confirmed_live_images_are_out-news-75821.php"
         }
       ]
     },
@@ -6738,16 +6791,28 @@
       ],
       "type": "Phone",
       "date": "2026-12-09",
-      "date_label": "Dec 9, 2026 (India, Amazon)",
+      "date_label": "Dec 9, 2026 (India; Bold N4 Pro sales Dec 15, Bold N4 5G Dec 18, Amazon)",
       "precision": "day",
-      "status": "Confirmed",
-      "price": "",
-      "summary": "Lava's two budget big-battery phones launch in India on Dec 9 and sell through Amazon.",
-      "details": "The Bold N4 5G has a 6,000mAh battery, 4GB of RAM and 64GB of storage, a 3.5mm headphone jack and Lava's NEO UI with the Vayu AI assistant; its chip, display and cameras are not yet announced. The Bold N4 Pro 4G has a 7,000mAh battery with an 18W charger in the box and a 6.75-inch HD+ 120Hz display with a waterdrop notch, also with 4GB/64GB. Prices are not announced; Beebom expects the 5G model under Rs 20,000.",
+      "status": "Released",
+      "price": "Bold N4 5G Rs 13,999; Bold N4 Pro Rs 10,499 (4GB/64GB each; Rs 1,500 / Rs 1,000 lower with day-one bank offers)",
+      "summary": "Lava launched the Bold N4 5G (Rs 13,999) and the 7,000mAh Bold N4 Pro (Rs 10,499) in India, sold on Amazon.",
+      "details": "The Bold N4 5G has a 6,000mAh battery, 4GB of RAM and 64GB of storage, a 3.5mm headphone jack and Lava's NEO UI with the Vayu AI assistant; its chip, display and cameras are not yet announced. The Bold N4 Pro 4G has a 7,000mAh battery with an 18W charger in the box and a 6.75-inch HD+ 120Hz display with a waterdrop notch, also with 4GB/64GB. Prices are not announced; Beebom expects the 5G model under Rs 20,000. Update Dec 9: both phones launched. The Bold N4 5G uses a Unisoc T8200, a 6.75-inch HD+ 120Hz display, a 6,000mAh battery with 18W charging, a 13MP rear camera, IP64 and MIL-STD-810H, and Android 16 with Lava's NEO UI and Vayu AI; it costs Rs 13,999 (Rs 12,499 with a bank offer) and goes on sale Dec 18. The Bold N4 Pro (4G) uses a Unisoc T610 with a 6.75-inch HD+ 90Hz display and a 7,000mAh battery, at Rs 10,499 (Rs 9,499 with a bank offer), on sale Dec 15. Both have 4GB of RAM and 64GB of storage (Beebom, Mint).",
       "sources": [
         {
           "name": "Beebom",
           "url": "https://gadgets.beebom.com/news/all-upcoming-phones-launching-this-week-december-7-december-13"
+        },
+        {
+          "name": "Beebom (Dec 9)",
+          "url": "https://gadgets.beebom.com/news/lava-bold-n4-5g-bold-n4-pro-launched-india-price-specs-sale-date"
+        },
+        {
+          "name": "Mint (Dec 9)",
+          "url": "https://www.livemint.com/technology/gadgets/lava-launches-bold-n4-5g-with-vayu-ai-and-bold-n4-pro-with-7-000mah-battery-price-specs-11796802955451.html"
+        },
+        {
+          "name": "GSMArena (Dec 9)",
+          "url": "https://www.gsmarena.com/lava_bold_n4_5g_and_bold_n4_pro_go_official-news-75827.php"
         }
       ]
     },
@@ -6760,12 +6825,12 @@
       ],
       "type": "Tablet",
       "date": "2026-12-09",
-      "date_label": "Dec 9, 2026 (India)",
+      "date_label": "Dec 9, 2026 (India launch; sales from Dec 16)",
       "precision": "day",
-      "status": "Confirmed",
-      "price": "",
-      "summary": "OnePlus's budget 12.61-inch tablet with an 11,000mAh battery and a bundled stylus launches in India on Dec 9.",
-      "details": "OnePlus has confirmed a 12.61-inch 2.4K LCD (3:2, 90Hz, up to 700 nits in high-brightness mode), an 11,000mAh battery with 45W wired charging and up to 14.1 hours of YouTube playback, a 6.52mm body under 600g, gray and silver colors, ColorOS 17 on Android 17 and a Smart Stylus in the box. Earlier Google Play Console and Geekbench listings point to the Helio G99 with 6GB or 8GB of RAM, but OnePlus has not named the chip. It appears to sit below last year's Pad Go 2. Price will be announced at launch.",
+      "status": "Released",
+      "price": "Rs 29,999 (Lite Edition, 4GB/64GB Wi-Fi); Rs 36,999 (6GB/128GB Wi-Fi); Rs 39,999 (6GB/128GB LTE)",
+      "summary": "OnePlus's 12.61-inch Pad Go 2r launched in India from Rs 29,999 with a stylus in the box; sales start Dec 16.",
+      "details": "OnePlus has confirmed a 12.61-inch 2.4K LCD (3:2, 90Hz, up to 700 nits in high-brightness mode), an 11,000mAh battery with 45W wired charging and up to 14.1 hours of YouTube playback, a 6.52mm body under 600g, gray and silver colors, ColorOS 17 on Android 17 and a Smart Stylus in the box. Earlier Google Play Console and Geekbench listings point to the Helio G99 with 6GB or 8GB of RAM, but OnePlus has not named the chip. It appears to sit below last year's Pad Go 2. Price will be announced at launch. Update Dec 9: OnePlus launched it in India with a MediaTek Helio G200 Ultra (not the Helio G99 that earlier listings suggested), up to 6GB of RAM and 128GB of expandable storage, a 12.61-inch 2.4K 90Hz LCD, an 11,000mAh battery with 45W charging and 27W reverse charging, four speakers and ColorOS 17. The 4GB/64GB Wi-Fi model is sold as the 'Pad Go 2r Lite Edition' at Rs 29,999; the 6GB/128GB Wi-Fi and LTE models cost Rs 36,999 and Rs 39,999. Bank offers take Rs 2,000-2,500 off, and sales start Dec 16 on OnePlus.in, Amazon, Flipkart and in stores (Business Standard, Beebom).",
       "sources": [
         {
           "name": "GSMArena",
@@ -6774,6 +6839,14 @@
         {
           "name": "GSMArena (Play Console)",
           "url": "https://www.gsmarena.com/more_oneplus_pad_go_2r_specs_appear_in_a_google_play_console_listing-news-75742.php"
+        },
+        {
+          "name": "Business Standard (Dec 9)",
+          "url": "https://www.business-standard.com/technology/gadgets/oneplus-pad-go-2r-launch-india-price-specs-offers-126120900406_1.html"
+        },
+        {
+          "name": "Beebom (Dec 9)",
+          "url": "https://gadgets.beebom.com/news/oneplus-pad-go-2r-launched-india-price-sale-date-specs"
         }
       ]
     },
@@ -6840,6 +6913,140 @@
         {
           "name": "9to5Mac (Dec 7)",
           "url": "https://9to5mac.com/2026/12/07/xbox-announces-apple-account-support-for-new-account-sign-ups/"
+        }
+      ]
+    },
+    {
+      "id": "vivo-v80-fe-india",
+      "name": "vivo V80 FE (India)",
+      "brand": "vivo",
+      "categories": [
+        "android"
+      ],
+      "type": "Phone",
+      "date": "2026-12-17",
+      "date_label": "Dec 17, 2026, 12 PM IST (India launch)",
+      "precision": "day",
+      "status": "Confirmed",
+      "price": "",
+      "summary": "vivo's V80 FE, with a 7,000mAh battery and 90W charging, launches in India on Dec 17.",
+      "details": "vivo India confirmed the date and three colors (Canyon Red, Mist Green, Space Black). The Indian model keeps the Dimensity 7400 Turbo, OriginOS 7, a 6.59-inch 1.5K 120Hz OLED, a 7,000mAh battery with 90W charging, stereo speakers and three 50MP ZEISS-branded cameras (main, ultrawide and selfie). Memory options and prices come at launch (GSMArena). The phone already launched in the Philippines.",
+      "sources": [
+        {
+          "name": "GSMArena (Dec 9)",
+          "url": "https://www.gsmarena.com/vivo_v80_fe_india_launch_date-news-75825.php"
+        }
+      ]
+    },
+    {
+      "id": "tesla-2026-holiday-update",
+      "name": "Tesla 2026 Holiday Update (FSD v15 wide release, Grok on Intel cars)",
+      "brand": "Tesla",
+      "categories": [
+        "evs",
+        "ai"
+      ],
+      "type": "Software",
+      "date": "2026-12-15",
+      "date_label": "Announced Dec 8, 2026; rolling out 'shortly' (Tesla)",
+      "precision": "window",
+      "status": "Confirmed",
+      "price": "Free (FSD requires purchase or subscription)",
+      "summary": "Tesla's yearly holiday software update brings FSD v15 to more owners and Grok to older Intel-based Model 3 and Model Y cars.",
+      "details": "Tesla posted the full '2026 Holiday Release' list on X on Dec 8 and says it is 'rolling out shortly'. It leads with the wide release of FSD v15 (first sent to some owners on Nov 21), with Tesla Reality View, fleet-learned route choice and better handling of debris, animals and standing water, plus slowing for speed cameras and a Bike Rack Mode. It also brings Grok to Intel-based Model 3 and Model Y vehicles, an XL font option, touchscreen seat and mirror controls, a rear display that can be switched off, a decal editor, a reworked Santa Mode, a Roadster game in Tesla Arcade and a rewritten Tidal app. Which features reach which cars varies (Electrek, Not a Tesla App). We will mark it Released once owners report receiving it widely.",
+      "sources": [
+        {
+          "name": "Electrek (Dec 8)",
+          "url": "https://electrek.co/2026/12/08/tesla-2026-holiday-update-fsd-v15-grok-intel/"
+        },
+        {
+          "name": "Not a Tesla App (Dec 8)",
+          "url": "https://www.notateslaapp.com/news/5156/tesla-announces-2026-holiday-update-fsd-v15-grok-on-intel-car-decals-more"
+        }
+      ]
+    },
+    {
+      "id": "google-nano-banana-3",
+      "name": "Google Nano Banana 3 (Gemini image model)",
+      "brand": "Google",
+      "categories": [
+        "ai",
+        "android"
+      ],
+      "type": "Software",
+      "date": "2026-12-08",
+      "date_label": "Dec 8, 2026 (Gemini app; all users 18+)",
+      "precision": "day",
+      "status": "Released",
+      "price": "Free with limits; higher limits on paid Gemini plans",
+      "summary": "Google's Nano Banana 3 image model adds tap-to-select object editing, layers and transparent backgrounds in Gemini.",
+      "details": "Google launched Nano Banana 3 in the Gemini app for all users aged 18 and older, with usage limits depending on the subscription. It uses object segmentation so you can select an element by tapping, doodling or describing it and edit it without changing the rest of the image, and it adds editable layers, transparent backgrounds, better color and font control and 8K upscaling. Gemini also gets a redesigned image gallery, shareable custom styles and up to 10 images generated at once (Android Authority, TechCrunch).",
+      "sources": [
+        {
+          "name": "Android Authority (Dec 8)",
+          "url": "https://www.androidauthority.com/google-gemini-nano-banana-3-3743990/"
+        },
+        {
+          "name": "TechCrunch (Dec 8)",
+          "url": "https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/"
+        }
+      ]
+    },
+    {
+      "id": "rivian-point-to-point",
+      "name": "Rivian Point to Point hands-free driving (Autonomy+)",
+      "brand": "Rivian",
+      "categories": [
+        "evs",
+        "ai"
+      ],
+      "type": "Software",
+      "date": "2026-12-16",
+      "date_label": "Select owners from the week of Dec 14, 2026; broader R2 and Gen 2 R1 rollout by mid-2027 (Rivian)",
+      "precision": "window",
+      "status": "Confirmed",
+      "price": "Autonomy+: $2,500 one-time or $49.99/month (included on R2 Performance Launch Edition)",
+      "summary": "Rivian's hands-free Point to Point assistant steers, handles stoplights and intersections and drives to a destination under driver supervision.",
+      "details": "Announced Dec 9 alongside Rivian's Autonomy & AI Day. Point to Point lets the car accelerate, steer and handle traffic lights and intersections on the way to a set destination while the driver supervises. Rivian says it reaches select owners starting next week, with a broader rollout to the R2 and second-generation R1 by mid-2027. It is part of the Autonomy+ package ($2,500 once or $49.99 a month) and is included on the R2 Performance Launch Edition (CNBC). It runs on Rivian's 'Large Driving Model', trained on data from customer cars plus about 100 expert-driven vehicles; Rivian says passing Point to Point testing hit the second milestone of Uber's planned investment (TechCrunch).",
+      "sources": [
+        {
+          "name": "CNBC (Dec 9)",
+          "url": "https://www.cnbc.com/2026/12/09/rivian-autonomy-ai-day.html"
+        },
+        {
+          "name": "TechCrunch (Dec 9)",
+          "url": "https://techcrunch.com/2026/12/09/rivians-answer-to-tesla-fsd-unlocks-an-investment-from-uber/"
+        },
+        {
+          "name": "The Verge (test drive)",
+          "url": "https://www.theverge.com/transportation/1052410/rivian-point-to-point-hands-free-driving-test-drive"
+        }
+      ]
+    },
+    {
+      "id": "rivian-d2-robotaxi",
+      "name": "Rivian D2 robotaxi (for Uber)",
+      "brand": "Rivian",
+      "categories": [
+        "evs",
+        "ai"
+      ],
+      "type": "Car",
+      "date": "2028-12-31",
+      "date_label": "2028 (San Francisco and Miami first, on Uber; Rivian)",
+      "precision": "window",
+      "status": "Confirmed",
+      "price": "",
+      "summary": "Rivian's D2 is a driverless version of the R2 SUV built for Uber, starting in San Francisco and Miami in 2028.",
+      "details": "Unveiled Dec 9. The D2 is based on the mid-size R2 with a roof-integrated lidar, RGB light bars that show when it is driving itself, side-window screens with the Uber logo and rider initials, self-closing doors, a rear touchscreen built with Uber, no glovebox or door pockets, and cabin cameras that check for forgotten items. Rivian plans 50,000 robotaxis on Uber's network over time, with a first phase of 10,000 across several cities starting in San Francisco and Miami in 2028 (The Verge).",
+      "sources": [
+        {
+          "name": "The Verge (Dec 9)",
+          "url": "https://www.theverge.com/transportation/1052513/rivian-d2-robotaxi-uber-r2-autonomous-suv"
+        },
+        {
+          "name": "CNBC (Dec 9)",
+          "url": "https://www.cnbc.com/2026/12/09/rivian-autonomy-ai-day.html"
         }
       ]
     }

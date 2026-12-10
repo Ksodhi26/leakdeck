@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09",
+  "updated": "2026-12-10",
   "items": [
     {
       "id": "gtc-berlin-2026",
@@ -3052,7 +3052,7 @@
       "status": "Confirmed",
       "price": "Free",
       "summary": "Apple says iOS 27.3 ships to the public in December, bringing the first Apple Intelligence features to iPhones in China; developer beta 1 arrived Nov 3.",
-      "details": "Apple confirmed the timing in an Oct 30-31 China Newsroom release, an unusual step for a point update. The beta starts Nov 4 China time (likely Nov 3 in the US, per MacRumors). Apple gave no exact December day. The China features exclude Siri AI and Image Playground; other iOS 27.3 changes have not been detailed. Update Nov 3: as of early morning Pacific time Apple had not yet posted the iOS 27.3 beta (Apple's developer releases page still tops out at iOS 27.2); MacRumors expects it later on Nov 3. Separately, Apple is testing a bug-fix iOS 27.2.1. Update Nov 4: Apple seeded iOS 27.3 beta 1 (plus iPadOS, macOS Golden Gate, watchOS, tvOS and visionOS 27.3 betas) on Nov 3. Besides Apple Intelligence in China, early hands-on reports list more Siri AI capabilities and new Siri AI languages, a redesigned Health app, Vertical Tabs and an adaptive dark mode in Safari, the iPhone Duo's StandBy design on iPhone 11 and later, Reachability for iPhone Duo, and Fitness+ Gym Strength plans. Features can still change before release. Update Nov 25: Apple has said iOS 27.3 ships to everyone in December after beta testing. Based on past x.2-style December releases (Dec 11-12 in recent years), 9to5Mac expects it between the week of Dec 7 and Monday, Dec 14 at the latest; that is an estimate, not an Apple date. Update Dec 7: Apple seeded the iOS 27.3 and iPadOS 27.3 release candidates, plus RCs of macOS 27.3, watchOS 27.3, tvOS 27.3 and visionOS 27.3. An RC is normally the build that ships about a week later, so a public release next week is likely; Apple has not given a date (MacRumors). The RC also enables third-party conversational AI apps for HomeView and adds a 'Soundscapes' icon for a redesigned Ambient Sounds feature (9to5Mac).",
+      "details": "Apple confirmed the timing in an Oct 30-31 China Newsroom release, an unusual step for a point update. The beta starts Nov 4 China time (likely Nov 3 in the US, per MacRumors). Apple gave no exact December day. The China features exclude Siri AI and Image Playground; other iOS 27.3 changes have not been detailed. Update Nov 3: as of early morning Pacific time Apple had not yet posted the iOS 27.3 beta (Apple's developer releases page still tops out at iOS 27.2); MacRumors expects it later on Nov 3. Separately, Apple is testing a bug-fix iOS 27.2.1. Update Nov 4: Apple seeded iOS 27.3 beta 1 (plus iPadOS, macOS Golden Gate, watchOS, tvOS and visionOS 27.3 betas) on Nov 3. Besides Apple Intelligence in China, early hands-on reports list more Siri AI capabilities and new Siri AI languages, a redesigned Health app, Vertical Tabs and an adaptive dark mode in Safari, the iPhone Duo's StandBy design on iPhone 11 and later, Reachability for iPhone Duo, and Fitness+ Gym Strength plans. Features can still change before release. Update Nov 25: Apple has said iOS 27.3 ships to everyone in December after beta testing. Based on past x.2-style December releases (Dec 11-12 in recent years), 9to5Mac expects it between the week of Dec 7 and Monday, Dec 14 at the latest; that is an estimate, not an Apple date. Update Dec 7: Apple seeded the iOS 27.3 and iPadOS 27.3 release candidates, plus RCs of macOS 27.3, watchOS 27.3, tvOS 27.3 and visionOS 27.3. An RC is normally the build that ships about a week later, so a public release next week is likely; Apple has not given a date (MacRumors). The RC also enables third-party conversational AI apps for HomeView and adds a 'Soundscapes' icon for a redesigned Ambient Sounds feature (9to5Mac). Update Dec 9: MacRumors expects the release as soon as Monday, Dec 14, after the Dec 7 release candidates. Headline features: Siri AI actions in Apple apps (with new daily Apple Intelligence usage limits, raised by iCloud+ plans), a redesigned Health app with Insights and Longevity tabs, Safari vertical tabs and Adaptive Dark Mode, a StandBy overhaul, and Apple Intelligence in China.",
       "sources": [
         {
           "name": "9to5Mac (release timing)",
@@ -3085,6 +3085,10 @@
         {
           "name": "MacRumors (RC, Dec 7)",
           "url": "https://www.macrumors.com/2026/12/07/apple-seeds-ios-27-3-rc/"
+        },
+        {
+          "name": "MacRumors (Dec 9)",
+          "url": "https://www.macrumors.com/2026/12/09/ios-27-3-whats-new/"
         }
       ]
     },
@@ -3803,10 +3807,10 @@
       "date": "2026-12-10",
       "date_label": "Ships Dec 10, 2026 (US and South Korea); pre-orders opened Nov 12",
       "precision": "day",
-      "status": "Confirmed",
+      "status": "Released",
       "price": "$395-$489 (Warby Parker from $395, Gentle Monster from $449)",
-      "summary": "Samsung and Google's audio-first Android XR Intelligent Eyewear is on pre-order in the US and Korea from $395 and ships Dec 10.",
-      "details": "Developed with Google; frames from Warby Parker and Gentle Monster. Android Authority and SamMobile say pre-orders open Nov 12, when the full collection, lens options and pricing are due. Shipping has been tipped for mid-December. Audio-first design first; display-integrated Samsung models come later. Privacy features include a recording LED that blocks capture if covered. Update Nov 6: Gentle Monster posted on X that its first Intelligent Eyewear collection 'launches this December', alongside a Joaquin Phoenix short film due mid-November. That is the first official December release window; Warby Parker has not yet given its ship date. Update Nov 10: SamMobile found pairing support and frame images for Gentle Monster and Warby Parker models (codename Jinju, model numbers SM-0200J to SM-0205J and SM-0200P to SM-0204P) in the latest Galaxy Wearable app, another sign the Nov 12 pre-orders are on track. Update Nov 12: pre-orders opened in the US and South Korea through Warby Parker, Gentle Monster and select Samsung stores, with retail availability on Dec 10. Prices run $395-$489 (Warby Parker from $395 in 14 variants; Gentle Monster from $449 in 16). Specs: Snapdragon AR1 Gen 1, 2GB RAM, 64GB storage, 12MP ultra-wide camera (3K 30fps video), four mics, open-ear speakers, 9 hours per charge, IPX4, about 41g. Works with Galaxy phones on One UI 9.0+, Pixel 7 and newer, and iPhone 13 and newer (9to5Google, SamMobile). Update Nov 16: all 16 Gentle Monster designs show 'Pre-order sold out' in the US and Korea (neither company has said how many units were allocated); Warby Parker frames are still available with estimated ship dates of Dec 9 or Dec 21. Gentle Monster pairs cost $449-489; general availability is still Dec 10. Update Dec 3: Google says Gemini 4 Live and Gemini 4 Live Translate are coming to the glasses, which go on sale Dec 10 in the US and South Korea (GSMArena).",
+      "summary": "Samsung and Google's audio-first Android XR Intelligent Eyewear went on sale Dec 10 in the US (from $395) and South Korea; some Korean orders slip to March 2027.",
+      "details": "Developed with Google; frames from Warby Parker and Gentle Monster. Android Authority and SamMobile say pre-orders open Nov 12, when the full collection, lens options and pricing are due. Shipping has been tipped for mid-December. Audio-first design first; display-integrated Samsung models come later. Privacy features include a recording LED that blocks capture if covered. Update Nov 6: Gentle Monster posted on X that its first Intelligent Eyewear collection 'launches this December', alongside a Joaquin Phoenix short film due mid-November. That is the first official December release window; Warby Parker has not yet given its ship date. Update Nov 10: SamMobile found pairing support and frame images for Gentle Monster and Warby Parker models (codename Jinju, model numbers SM-0200J to SM-0205J and SM-0200P to SM-0204P) in the latest Galaxy Wearable app, another sign the Nov 12 pre-orders are on track. Update Nov 12: pre-orders opened in the US and South Korea through Warby Parker, Gentle Monster and select Samsung stores, with retail availability on Dec 10. Prices run $395-$489 (Warby Parker from $395 in 14 variants; Gentle Monster from $449 in 16). Specs: Snapdragon AR1 Gen 1, 2GB RAM, 64GB storage, 12MP ultra-wide camera (3K 30fps video), four mics, open-ear speakers, 9 hours per charge, IPX4, about 41g. Works with Galaxy phones on One UI 9.0+, Pixel 7 and newer, and iPhone 13 and newer (9to5Google, SamMobile). Update Nov 16: all 16 Gentle Monster designs show 'Pre-order sold out' in the US and Korea (neither company has said how many units were allocated); Warby Parker frames are still available with estimated ship dates of Dec 9 or Dec 21. Gentle Monster pairs cost $449-489; general availability is still Dec 10. Update Dec 3: Google says Gemini 4 Live and Gemini 4 Live Translate are coming to the glasses, which go on sale Dec 10 in the US and South Korea (GSMArena). Update Dec 10: general sales began in South Korea (KRW 650,000-700,000, Gentle Monster only) and in the US through Warby Parker and Gentle Monster (from $395); select Samsung stores offer demos only. Samsung says Korean customers from the second pre-order wave (Nov 27) will get their glasses by mid-March 2027 (Yonhap via Android Authority). No other markets announced.",
       "sources": [
         {
           "name": "GSMArena (Gentle Monster sold out)",
@@ -3843,6 +3847,14 @@
         {
           "name": "GSMArena (Gemini 4 Live)",
           "url": "https://www.gsmarena.com/google_rolls_out_gemini_4_live_with_faster_replies_and_live_translation-news-75747.php"
+        },
+        {
+          "name": "SamMobile (Dec 10, on sale)",
+          "url": "https://www.sammobile.com/news/samsung-intelligent-eyewear-smart-glasses-available-launch-price/"
+        },
+        {
+          "name": "Android Authority (Dec 10)",
+          "url": "https://www.androidauthority.com/samsung-android-xr-smart-glasses-us-sale-3744945/"
         }
       ]
     },
@@ -5301,7 +5313,7 @@
       "status": "Expected",
       "price": "From 169,900 AED (SU7 Standard) to 375,900 AED (SU7 Ultra)",
       "summary": "Xiaomi's cars go on sale outside China for the first time, in the UAE through distributor Gargash Prime Automotive.",
-      "details": "13 variants of the SU7 sedan, YU7 SUV and Skynomad extended-range SUV are listed. First deliveries of the SU7 Standard and Ultra, YU7 Standard and Skynomad N70 Pro are scheduled for December 2026, with the remaining variants in February 2027 (CarNewsChina via Electrek). Lei Jun said at the APEC CEO Summit on Nov 17 that Xiaomi will enter Western car markets next year. Update Dec 1: Gargash Prime's site still lists the YU7 Standard as 'December 2026, built to order'; no deliveries have been reported yet.",
+      "details": "13 variants of the SU7 sedan, YU7 SUV and Skynomad extended-range SUV are listed. First deliveries of the SU7 Standard and Ultra, YU7 Standard and Skynomad N70 Pro are scheduled for December 2026, with the remaining variants in February 2027 (CarNewsChina via Electrek). Lei Jun said at the APEC CEO Summit on Nov 17 that Xiaomi will enter Western car markets next year. Update Dec 1: Gargash Prime's site still lists the YU7 Standard as 'December 2026, built to order'; no deliveries have been reported yet. Update Dec 10: still no reports of first UAE deliveries.",
       "sources": [
         {
           "name": "Electrek",
@@ -5325,10 +5337,10 @@
       "date": "2026-12-09",
       "date_label": "Dec 9, 2026, 10 AM PT (livestream; Palo Alto)",
       "precision": "day",
-      "status": "Confirmed",
+      "status": "Released",
       "price": "",
-      "summary": "Rivian's second Autonomy & AI Day, livestreamed on YouTube, to show progress on its self-driving and AI roadmap.",
-      "details": "Rivian announced the date in a Nov 18 media advisory and will stream the event on its YouTube channel. It has not listed the announcements; coverage expects driver-assistance updates such as point-to-point driving, but those are expectations, not Rivian's word. Update Dec 9 (morning, US Pacific): ahead of the 10 AM PT stream, Rivian announced its hands-free Point to Point driver assistance, rolling out to select owners from next week as part of Autonomy+ ($2,500 or $49.99 a month), and unveiled the D2, an R2-based robotaxi for Uber due in San Francisco and Miami in 2028; see those entries. Rivian says Point to Point testing hit the second milestone in its Uber deal (TechCrunch). We will mark the event Released after the stream.",
+      "summary": "Rivian's second Autonomy & AI Day (Dec 9) brought Point to Point hands-free driving from next week, the D2 robotaxi for Uber, Claude and Starbucks in Rivian Assistant, and the STAR simulation card.",
+      "details": "Rivian announced the date in a Nov 18 media advisory and will stream the event on its YouTube channel. It has not listed the announcements; coverage expects driver-assistance updates such as point-to-point driving, but those are expectations, not Rivian's word. Update Dec 9 (morning, US Pacific): ahead of the 10 AM PT stream, Rivian announced its hands-free Point to Point driver assistance, rolling out to select owners from next week as part of Autonomy+ ($2,500 or $49.99 a month), and unveiled the D2, an R2-based robotaxi for Uber due in San Francisco and Miami in 2028; see those entries. Rivian says Point to Point testing hit the second milestone in its Uber deal (TechCrunch). We will mark the event Released after the stream. Update Dec 9 (after the event): Rivian confirmed Point to Point opens to early access Autonomy+ owners in select markets from next week, with all Autonomy+ customers (R2 and second-gen R1) expected by mid-2027, later than it planned a year ago. CEO RJ Scaringe and Uber CEO Dara Khosrowshahi showed the D2 robotaxi for Uber (2028, San Francisco and Miami first). Rivian Assistant will add Anthropic's Claude for tasks such as summarizing and sending messages next year (no date), plus voice ordering from Starbucks early next year. Rivian says the LiDAR-equipped R2 and its RAP1 chip are in early production, with deliveries in the first half of 2027, and introduced the STAR card, which runs RAP1 for AI simulation. Point to Point testing hit the second milestone in the Uber deal, unlocking about $250M (TechCrunch).",
       "sources": [
         {
           "name": "Rivian newsroom",
@@ -5345,6 +5357,14 @@
         {
           "name": "TechCrunch (Dec 9)",
           "url": "https://techcrunch.com/2026/12/09/rivians-answer-to-tesla-fsd-unlocks-an-investment-from-uber/"
+        },
+        {
+          "name": "Rivian (event recap)",
+          "url": "https://rivian.com/stories/rivian-autonomy-and-ai-day-2026"
+        },
+        {
+          "name": "Not a Tesla App (recap)",
+          "url": "https://www.notateslaapp.com/news/5165/rivian-autonomy-ai-day-2026-recap-point-to-point-self-driving-d2-robotaxis-claude-more"
         }
       ]
     },
@@ -5548,11 +5568,19 @@
       "status": "Confirmed",
       "price": "Plus, Pro and Business plans; extra credits purchasable",
       "summary": "From December, ChatGPT, Work and Codex draw on one usage allowance measured in tokens on paid plans; Instant chat is exempt.",
-      "details": "An OpenAI support page (reported by Android Authority) says the change applies to Plus, Pro and Business. Today Work and Codex share a limit while regular ChatGPT chats have their own; from December heavy Codex use can reduce what is left for ChatGPT Thinking or deep research, and vice versa. Usage will be counted in tokens rather than messages, so bigger models and longer tasks use more. OpenAI has not said how large the combined allowances are, but says most users should hit limits less often. Remaining usage shows under Settings > Usage. It comes as OpenAI starts testing a combined Chat and Work experience with a small group of Pro users.",
+      "details": "An OpenAI support page (reported by Android Authority) says the change applies to Plus, Pro and Business. Today Work and Codex share a limit while regular ChatGPT chats have their own; from December heavy Codex use can reduce what is left for ChatGPT Thinking or deep research, and vice versa. Usage will be counted in tokens rather than messages, so bigger models and longer tasks use more. OpenAI has not said how large the combined allowances are, but says most users should hit limits less often. Remaining usage shows under Settings > Usage. It comes as OpenAI starts testing a combined Chat and Work experience with a small group of Pro users. Update Dec 10: subscriber reports on OpenAI's community forum and r/codex (collected by Codex Insider on Dec 9) say the shared allowance is now live and drains faster, but OpenAI has not published a dated announcement that the switch is complete, so we are not marking it released yet. OpenAI's Codex help page describes a shared allowance for Codex, ChatGPT Work and other agent features.",
       "sources": [
         {
           "name": "Android Authority",
           "url": "https://www.androidauthority.com/chatgpt-codex-shared-usage-limits-3739254/"
+        },
+        {
+          "name": "Codex Insider (Dec 9, user reports)",
+          "url": "https://codexinsider.ai/articles/openai-s-shared-chatgpt-and-codex-usage-limit-drains-faster-subscribers-1efc9a/"
+        },
+        {
+          "name": "OpenAI Help Center (Codex with ChatGPT)",
+          "url": "https://help.openai.com/en/articles/11369540"
         }
       ]
     },
@@ -5867,11 +5895,15 @@
       "status": "Confirmed",
       "price": "Free",
       "summary": "Silksong's first content expansion, the nautical-themed Sea of Sorrow, arrives as a free update on Dec 11.",
-      "details": "Revealed in Team Cherry's 'Cherry Time!' presentation on Nov 27. Team Cherry says it adds multiple new areas, power-ups and bosses; the trailer also shows new NPCs. It is the game's first content update since launch.",
+      "details": "Revealed in Team Cherry's 'Cherry Time!' presentation on Nov 27. Team Cherry says it adds multiple new areas, power-ups and bosses; the trailer also shows new NPCs. It is the game's first content update since launch. Update Dec 10: Team Cherry has not posted a release time; PC Gamer guesses about 7 AM PT on Dec 11 based on past Silksong timings. It is a free update, so there is no preload.",
       "sources": [
         {
           "name": "PC Gamer",
           "url": "https://www.pcgamer.com/games/action/silksong-is-getting-a-free-expansion-its-first-content-update-since-launch-in-2-weeks/"
+        },
+        {
+          "name": "PC Gamer (Dec 10, release time)",
+          "url": "https://www.pcgamer.com/games/action/silksong-sea-of-sorrow-release-date-launch-time/"
         }
       ]
     },
@@ -6191,7 +6223,7 @@
       "status": "Confirmed",
       "price": "",
       "summary": "Geoff Keighley's annual awards show and trailer showcase streams live from the Peacock Theater in Los Angeles on Thursday, Dec 10.",
-      "details": "Announced in August by The Game Awards. Usually the biggest night of the year for new game reveals and release dates; this year the show is also streaming on Disney+ (Variety). Update Dec 5: Keighley teased that a new technology that will 'literally change your future' will be revealed at the show; the graphic shows a 'Soul' logo and a small 'c' mark, and nothing else is known (PC Gamer). Update Dec 7-8: Keighley confirmed Resident Evil Veronica (Capcom's Code Veronica remake, due 2027) will be shown, joining The Witcher 4, Vindictus: Defying Fate and Exodus (Push Square). A leak says FromSoftware will reveal a new game called Ghostlights; see the rumor tracker. Update Dec 9: Keighley lists the show for Thursday, Dec 10 at 7:30 PM ET / 4:30 PM PT, streaming globally on Prime Video and the usual platforms. A SteamDB listing for a 'Back 4 Blood 2 Closed Beta Test' surfaced on Dec 8; see the rumor tracker.",
+      "details": "Announced in August by The Game Awards. Usually the biggest night of the year for new game reveals and release dates; this year the show is also streaming on Disney+ (Variety). Update Dec 5: Keighley teased that a new technology that will 'literally change your future' will be revealed at the show; the graphic shows a 'Soul' logo and a small 'c' mark, and nothing else is known (PC Gamer). Update Dec 7-8: Keighley confirmed Resident Evil Veronica (Capcom's Code Veronica remake, due 2027) will be shown, joining The Witcher 4, Vindictus: Defying Fate and Exodus (Push Square). A leak says FromSoftware will reveal a new game called Ghostlights; see the rumor tracker. Update Dec 9: Keighley lists the show for Thursday, Dec 10 at 7:30 PM ET / 4:30 PM PT, streaming globally on Prime Video and the usual platforms. A SteamDB listing for a 'Back 4 Blood 2 Closed Beta Test' surfaced on Dec 8; see the rumor tracker. Update Dec 10 (before the show): two leaks landed hours ahead of it. Key art apparently for NetherRealm's Injustice 3 surfaced (PC Gamer), and a trailer for Saber's Star Wars: Knights of the Old Republic remake briefly appeared on the Microsoft Store (PC Gamer); neither is confirmed as part of the show. See the rumor tracker. The show starts at 4:30 PM PT tonight.",
       "sources": [
         {
           "name": "The Game Awards",
@@ -6226,14 +6258,22 @@
       "date": "2026-12-10",
       "date_label": "Dec 10, 2026 (Istanbul event)",
       "precision": "day",
-      "status": "Confirmed",
+      "status": "Released",
       "price": "",
-      "summary": "Huawei takes its wide foldable, on sale in China since May, global at a 'Widen the Wow' event in Istanbul on Dec 10.",
-      "details": "Huawei Mobile announced the event on X on Nov 30. The China model has a 7.7-inch 120Hz inner screen, a 5.4-inch 120Hz cover screen, Kirin 9030 Pro, 12/16GB RAM, a 50MP main camera with OIS, a 50MP 3.5x periscope, a 12.5MP ultrawide and a 5,300mAh battery with 66W wired and 50W wireless charging. Global prices and markets are not announced; like other Huawei phones it will not have Google services.",
+      "summary": "Huawei launched the wide-format Pura X Max foldable outside China at its Istanbul event, starting in the Middle East, Africa and Southeast Asia; no global price yet.",
+      "details": "Huawei Mobile announced the event on X on Nov 30. The China model has a 7.7-inch 120Hz inner screen, a 5.4-inch 120Hz cover screen, Kirin 9030 Pro, 12/16GB RAM, a 50MP main camera with OIS, a 50MP 3.5x periscope, a 12.5MP ultrawide and a 5,300mAh battery with 66W wired and 50W wireless charging. Global prices and markets are not announced; like other Huawei phones it will not have Google services. Update Dec 10: Huawei took the Pura X Max global at its 'Widen the Wow' event in Istanbul. Global specs: Kirin 9030 Pro, 7.7-inch 2:1 inner and 5.4-inch cover LTPO screens, 50MP variable-aperture (f/1.4-4.0) main, 50MP 3.5x periscope and 12.5MP ultrawide cameras, 5,300mAh battery with 66W wired and 50W wireless charging, IP58/IP59, EMUI 16, 12/256GB and 12/512GB plus a 16GB Collector's Edition. It reaches the Middle East, Africa and Southeast Asia first, with more markets later (some only in January). Huawei gave no global price; the China model started at CNY 10,999. The Watch Air, FreeBuds 7 and MatePad Air Z also launched at the event.",
       "sources": [
         {
           "name": "GSMArena",
           "url": "https://www.gsmarena.com/huawei_schedules_a_global_launch_event_for_the_pura_x_max-news-75709.php"
+        },
+        {
+          "name": "GSMArena (Dec 10)",
+          "url": "https://www.gsmarena.com/the_wide_huawei_pura_x_max_foldable_has_finally_made_its_global_debut-news-75829.php"
+        },
+        {
+          "name": "Android Authority (Dec 10)",
+          "url": "https://www.androidauthority.com/huawei-pura-x-max-global-launch-2-3743440/"
         }
       ]
     },
@@ -6441,12 +6481,12 @@
       ],
       "type": "Phone",
       "date": "2026-12-10",
-      "date_label": "Dec 10, 2026, 7 PM China time (China launch)",
+      "date_label": "Dec 10, 2026 (China; on sale now)",
       "precision": "day",
-      "status": "Confirmed",
-      "price": "",
-      "summary": "Xiaomi confirmed the standard Xiaomi 18 launches in China later in December with two 200MP cameras, a main and a periscope telephoto.",
-      "details": "Xiaomi's Weibo teaser shows a phone without the Pro models' rear screen, a square camera island and a black glass back, and names the Light Hunter 960 sensor (1/1.28-inch). Digital Chat Station says the periscope is a 75mm 1/1.56-inch sensor. Xiaomi has not given a date; MyDrivers expects Dec 10, tied to a Beijing fan event. Charging, chip and battery specs are still leaks (see our rumor tracker). No word on a global release. Update Dec 4: a tipster says the standard Xiaomi 18 will not be sold in India (GSMArena); see our rumor tracker. Update Dec 7: Xiaomi confirmed on Weibo that the Xiaomi 18 launches in China on Dec 10 at 7 PM local time, with full specs and pricing then. It has a 6.4-inch flat display with 0.99mm bezels and comes in white, black and a new Crushed Ice Purple. Lu Weibing called it Xiaomi's last flagship of 2026 and said memory prices have risen about 400% this year and phone prices will keep going up. Pre-orders are open in China; still no global launch confirmed. Update Dec 8-9: Xiaomi confirmed a 7,250mAh silicon-carbon battery (28% silicon), the Snapdragon 8 Elite Gen 6, a 4,000-nit display and two 200MP rear cameras, and posted official live photos (GSMArena). Prices come at the launch.",
+      "status": "Released",
+      "price": "From CNY 5,499 (12/256GB) to CNY 7,499 (16GB/1TB)",
+      "summary": "Xiaomi's compact Xiaomi 18 launched in China from CNY 5,499 with two 200MP Leica cameras, the Snapdragon 8 Elite Gen 6 and a 7,250mAh battery.",
+      "details": "Xiaomi's Weibo teaser shows a phone without the Pro models' rear screen, a square camera island and a black glass back, and names the Light Hunter 960 sensor (1/1.28-inch). Digital Chat Station says the periscope is a 75mm 1/1.56-inch sensor. Xiaomi has not given a date; MyDrivers expects Dec 10, tied to a Beijing fan event. Charging, chip and battery specs are still leaks (see our rumor tracker). No word on a global release. Update Dec 4: a tipster says the standard Xiaomi 18 will not be sold in India (GSMArena); see our rumor tracker. Update Dec 7: Xiaomi confirmed on Weibo that the Xiaomi 18 launches in China on Dec 10 at 7 PM local time, with full specs and pricing then. It has a 6.4-inch flat display with 0.99mm bezels and comes in white, black and a new Crushed Ice Purple. Lu Weibing called it Xiaomi's last flagship of 2026 and said memory prices have risen about 400% this year and phone prices will keep going up. Pre-orders are open in China; still no global launch confirmed. Update Dec 8-9: Xiaomi confirmed a 7,250mAh silicon-carbon battery (28% silicon), the Snapdragon 8 Elite Gen 6, a 4,000-nit display and two 200MP rear cameras, and posted official live photos (GSMArena). Prices come at the launch. Update Dec 10 (launch): the Xiaomi 18 went on sale in China at CNY 5,499 (12/256GB), 5,999 (12/512GB), 6,499 (16/512GB) and 7,499 (16GB/1TB), CNY 1,000 more than the Xiaomi 17's launch price; first-sale discounts and China's subsidy bring the base model to CNY 4,999. Specs: 6.4-inch LTPO 1-120Hz display (4,000 nits), Snapdragon 8 Elite Gen 6, 200MP main and 200MP 3.2x periscope cameras, 7,250mAh battery with 100W wired and 50W wireless charging, IP68/IP69, HyperOS 4. No global launch announced; a leak says the global model gets a smaller 6,120mAh battery (see our rumor tracker).",
       "sources": [
         {
           "name": "Android Authority",
@@ -6467,6 +6507,14 @@
         {
           "name": "GSMArena (Dec 9)",
           "url": "https://www.gsmarena.com/xiaomi_18_has_its_soc_and_battery_capacity_confirmed_live_images_are_out-news-75821.php"
+        },
+        {
+          "name": "Beebom (Dec 10, launch)",
+          "url": "https://gadgets.beebom.com/news/xiaomi-18-launched-china-price-specs-features"
+        },
+        {
+          "name": "NetEase Tech (Dec 10)",
+          "url": "https://www.163.com/tech/article/LDQH3F4G00099F4I.html"
         }
       ]
     },
@@ -6531,16 +6579,24 @@
       ],
       "type": "Phone",
       "date": "2026-12-10",
-      "date_label": "Dec 10, 2026 (Japan; pre-orders open)",
+      "date_label": "Dec 10, 2026 (Japan; Y!mobile and Rakuten Mobile)",
       "precision": "day",
-      "status": "Confirmed",
+      "status": "Released",
       "price": "JPY 25,990 (Rakuten Mobile)",
       "summary": "nubia's budget 5G phone for Japan, with a 6.8-inch 120Hz screen, Unisoc T8300 and a 5,000mAh battery, goes on sale Dec 10 via Y!mobile and Rakuten Mobile.",
-      "details": "4GB RAM and 128GB storage with microSD, Android 16, 50MP main plus 2MP depth camera, 5MP selfie, 18W charging, side fingerprint reader, 3.5mm jack, NFC, Osaifu-Keitai, IP64 and MIL-STD-810H. Software extras include AI call recording, scam warnings, translation, a senior mode and a Junior Mode for kids. White, purple and black.",
+      "details": "4GB RAM and 128GB storage with microSD, Android 16, 50MP main plus 2MP depth camera, 5MP selfie, 18W charging, side fingerprint reader, 3.5mm jack, NFC, Osaifu-Keitai, IP64 and MIL-STD-810H. Software extras include AI call recording, scam warnings, translation, a senior mode and a Junior Mode for kids. White, purple and black. Update Dec 10: on sale in Japan from Y!mobile (JPY 31,680) and Rakuten Mobile (JPY 25,990), as both carriers announced on Dec 3 (SoftBank press release, Keitai Watch).",
       "sources": [
         {
           "name": "GSMArena",
           "url": "https://www.gsmarena.com/nubia_s3_features_price_sale_date-news-75750.php"
+        },
+        {
+          "name": "SoftBank (Y!mobile press release)",
+          "url": "https://www.softbank.jp/corp/news/press/sbkk/2026/20261203_01/"
+        },
+        {
+          "name": "Keitai Watch (Rakuten price)",
+          "url": "https://k-tai.watch.impress.co.jp/docs/news/2161464.html"
         }
       ]
     },
@@ -7047,6 +7103,99 @@
         {
           "name": "CNBC (Dec 9)",
           "url": "https://www.cnbc.com/2026/12/09/rivian-autonomy-ai-day.html"
+        }
+      ]
+    },
+    {
+      "id": "xiaomi-18-pro-india",
+      "name": "Xiaomi 18 Pro (India)",
+      "brand": "Xiaomi",
+      "categories": [
+        "android"
+      ],
+      "type": "Phone",
+      "date": "2027-01-07",
+      "date_label": "Jan 7, 2027 (India)",
+      "precision": "day",
+      "status": "Confirmed",
+      "price": "",
+      "summary": "Xiaomi India will launch the Xiaomi 18 Pro, with its rear display, on Jan 7, 2027; prices come at launch.",
+      "details": "Announced by Xiaomi India on X on Dec 10. The Indian model shares the global spec sheet: Snapdragon 8 Elite Gen 6, two 120Hz LTPO AMOLED screens (front and rear), 200MP main and 200MP periscope cameras plus a 50MP ultrawide, 50MP selfie camera, and a 6,000mAh battery with 100W wired charging. Colors: White, Velvet Red and Cosmic Blue. No word on the 18 Pro Max for India; it lands the same day as the iQOO 16 series.",
+      "sources": [
+        {
+          "name": "GSMArena (Dec 10)",
+          "url": "https://www.gsmarena.com/xiaomi_18_pro_india_launch_date-news-75845.php"
+        }
+      ]
+    },
+    {
+      "id": "nvidia-reflex-2",
+      "name": "NVIDIA Reflex 2 with Frame Warp",
+      "brand": "NVIDIA",
+      "categories": [
+        "chips",
+        "gaming"
+      ],
+      "type": "Software",
+      "date": "2026-12-10",
+      "date_label": "Dec 10, 2026 (The Finals first)",
+      "precision": "day",
+      "status": "Released",
+      "price": "Free (GeForce RTX GPUs)",
+      "summary": "NVIDIA released Reflex 2, which warps frames to the latest mouse input to cut latency, for all GeForce RTX GPUs, starting with The Finals.",
+      "details": "Nearly two years after announcing it, NVIDIA launched Reflex 2 on Dec 10 in one game, The Finals, and opened it to all RTX GPUs rather than only the RTX 50 series. NVIDIA measured 50ms latency without Reflex, 26ms with Reflex 1 and 13ms with Reflex 2 (RTX 5070, Ryzen 7 9800X3D), a 74% cut. It does not work with Frame Generation yet. A public Reflex 2 SDK is out; Valorant support was promised earlier but has no date.",
+      "sources": [
+        {
+          "name": "The Verge (Dec 10)",
+          "url": "https://www.theverge.com/news/1052753/nvidia-reflex-2-release-date-the-finals"
+        },
+        {
+          "name": "PC Gamer (Dec 10)",
+          "url": "https://www.pcgamer.com/hardware/nvidia-finally-launches-reflex-2-in-the-finals-claims-up-to-74-percent-latency-reduction-and-hopefully-more-games-to-join-soon/"
+        }
+      ]
+    },
+    {
+      "id": "viture-luma-cyber-ultra",
+      "name": "VITURE Luma Cyber Ultra (Cyberpunk: Edgerunners 2 edition XR glasses)",
+      "brand": "VITURE",
+      "categories": [
+        "gaming"
+      ],
+      "type": "Wearable",
+      "date": "2026-12-10",
+      "date_label": "Dec 10, 2026 (orders open; ships late December)",
+      "precision": "day",
+      "status": "Released",
+      "price": "$599",
+      "summary": "VITURE and CD PROJEKT RED's Edgerunners 2-themed Luma Cyber Ultra XR glasses went on sale for $599, shipping in late December.",
+      "details": "A special edition of the Luma Ultra: dual 1920x1200 Micro OLED displays up to 120Hz, a 52-degree field of view (a virtual 152-inch screen), an RGB camera and 6DoF tracking without a compute puck, nine-level electrochromic dimming and spatial audio. The kit adds a themed case, lens cloth and stickers plus a Cyberpunk-style UI.",
+      "sources": [
+        {
+          "name": "Android Authority (Dec 10)",
+          "url": "https://www.androidauthority.com/viture-luma-cyber-ultra-3744845/"
+        }
+      ]
+    },
+    {
+      "id": "oppo-pocket",
+      "name": "Oppo Pocket (gimbal camera)",
+      "brand": "Oppo",
+      "categories": [
+        "android"
+      ],
+      "type": "Gadget",
+      "date": "2026-12-31",
+      "date_label": "December 2026 (expected)",
+      "precision": "window",
+      "status": "Expected",
+      "price": "",
+      "summary": "Oppo's first gimbal camera, the Pocket, has a dual-lens 1-inch sensor setup per Oppo's Pete Lau and is expected to launch this month.",
+      "details": "Oppo chief product officer Pete Lau posted the key specs on X on Dec 10: dual lenses, a 1-inch sensor, an 'ultra-large aperture' and 17 stops of dynamic range; earlier rumors said 1/1.12-inch. Codename Fuyao. Reports expect a December launch with Hasselblad branding, but Oppo has not given a date or price. It would take on DJI's Osmo Pocket.",
+      "sources": [
+        {
+          "name": "GSMArena (Dec 10)",
+          "url": "https://www.gsmarena.com/oppo_pocket_key_specs_revealed_-news-75848.php"
         }
       ]
     }

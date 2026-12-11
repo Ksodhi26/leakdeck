@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10",
+  "updated": "2026-12-11",
   "items": [
     {
       "id": "gtc-berlin-2026",
@@ -2092,7 +2092,7 @@
     },
     {
       "id": "claude-duet",
-      "name": "Claude Duet (research preview)",
+      "name": "Claude Duet",
       "brand": "Anthropic",
       "categories": [
         "ai"
@@ -2102,13 +2102,21 @@
       "date_label": "Oct 21, 2026 (US waitlist)",
       "precision": "day",
       "status": "Released",
-      "price": "Included with Claude plans (waitlist)",
-      "summary": "Anthropic announced Claude Duet, a proactive personal agent with its own iOS and Android apps, as a US research preview.",
-      "details": "Duet runs on Opus 5.5 in its own virtual machine, sends a daily briefing of action items from connected apps, takes on tasks in the background and checks in before acting. For now it is a waitlist for US Claude subscribers; Anthropic says Pro ($20/month) subscribers get it at general availability. It competes with Meta Muse and OpenAI Dots.",
+      "price": "Included with Claude Pro, Max, Ultra and Team plans",
+      "summary": "Anthropic's proactive personal agent Claude Duet left its waitlist on Dec 10 and is now available to Pro, Max, Ultra and Team subscribers in 150+ countries.",
+      "details": "Duet runs on Opus 5.5 in its own virtual machine, sends a daily briefing of action items from connected apps, takes on tasks in the background and checks in before acting. For now it is a waitlist for US Claude subscribers; Anthropic says Pro ($20/month) subscribers get it at general availability. It competes with Meta Muse and OpenAI Dots. Update Dec 10: Anthropic made Duet generally available, with no waitlist, to Pro, Max, Ultra and Team users in more than 150 countries, on iOS, Android and the web. It can now start more email, calendar and document tasks without asking first; users can set when it must check in, and it always asks before purchases or deleting data (Android Authority).",
       "sources": [
         {
           "name": "Engadget",
           "url": "https://www.engadget.com/2293646/claude-duet-is-anthropics-answer-to-meta-muse-and-openai-dots/"
+        },
+        {
+          "name": "Android Authority (Dec 10, no waitlist)",
+          "url": "https://www.androidauthority.com/claude-duet-waitlist-3745442/"
+        },
+        {
+          "name": "Yonhap (Dec 11)",
+          "url": "https://en.yna.co.kr/view/AEN20261211002300320"
         }
       ]
     },
@@ -3867,12 +3875,12 @@
       ],
       "type": "Game",
       "date": "2026-12-11",
-      "date_label": "Dec 11, 2026",
+      "date_label": "Dec 11, 2026, 11 AM PT (free-to-play)",
       "precision": "day",
       "status": "Confirmed",
       "price": "",
       "summary": "Path of Exile 2 leaves early access on Dec 11 with its finished six-act campaign, two new classes and a new league.",
-      "details": "Grinding Gear Games' 1.0 update adds the Shadow (daggers, traps, stealth) and Duelist (swords, stances) classes, Acts 5 and 6, the base-building 'Conquerors of Wraeclast' league with faction battles over castles on the Atlas, 25+ new maps, a trimmed atlas passive tree (about 70 nodes instead of 300+), reworked support gems and jewel sockets, and about 40 new uniques, per PC Gamer's breakdown of the reveal. Update Dec 8: Grinding Gear Games published the 1.0 patch notes ahead of the Dec 11 launch; PC Gamer counts about 36,000 words of changes.",
+      "details": "Grinding Gear Games' 1.0 update adds the Shadow (daggers, traps, stealth) and Duelist (swords, stances) classes, Acts 5 and 6, the base-building 'Conquerors of Wraeclast' league with faction battles over castles on the Atlas, 25+ new maps, a trimmed atlas passive tree (about 70 nodes instead of 300+), reworked support gems and jewel sockets, and about 40 new uniques, per PC Gamer's breakdown of the reveal. Update Dec 8: Grinding Gear Games published the 1.0 patch notes ahead of the Dec 11 launch; PC Gamer counts about 36,000 words of changes. Update Dec 11: per Grinding Gear Games' 1.0 FAQ, the game goes live at 11 AM PT (7 PM UTC) on all platforms at once and becomes free-to-play; realms closed 12 hours earlier for the roughly 150GB update (Outsider Gaming).",
       "sources": [
         {
           "name": "PC Gamer",
@@ -3885,6 +3893,10 @@
         {
           "name": "PC Gamer (Dec 8)",
           "url": "https://www.pcgamer.com/games/rpg/path-of-exile-2s-1-0-patch-notes-are-36-000-words-long-heres-what-you-need-to-know-before-launch/"
+        },
+        {
+          "name": "Outsider Gaming (release time)",
+          "url": "https://outsidergaming.com/path-of-exile-2-1-0-release-time/"
         }
       ]
     },
@@ -5721,17 +5733,21 @@
         "gaming"
       ],
       "type": "Game",
-      "date": "2027-04-01",
-      "date_label": "April 2027 (exact date due in December)",
-      "precision": "window",
+      "date": "2027-04-29",
+      "date_label": "Apr 29, 2027",
+      "precision": "day",
       "status": "Confirmed",
       "price": "",
-      "summary": "CI Games has delayed Lords of the Fallen II again, to April 2027, and will give an exact date in December.",
-      "details": "The action RPG was first set for 2026, then moved to Q1 2027 partly to avoid GTA VI. On Nov 25 CI Games said it now arrives in April 2027 and that the exact release date will be announced in December; fans expect that at The Game Awards on Dec 10, but CI Games has not said so. Despite the name, it is the third game in the series.",
+      "summary": "CI Games' Lords of the Fallen II launches on April 29, 2027, a date revealed at The Game Awards.",
+      "details": "The action RPG was first set for 2026, then moved to Q1 2027 partly to avoid GTA VI. On Nov 25 CI Games said it now arrives in April 2027 and that the exact release date will be announced in December; fans expect that at The Game Awards on Dec 10, but CI Games has not said so. Despite the name, it is the third game in the series. Update Dec 11: a new trailer at The Game Awards gave the exact date, April 29, 2027 (GameSpot).",
       "sources": [
         {
           "name": "GameSpot",
           "url": "https://www.gamespot.com/articles/lords-of-the-fallen-2-delayed-yet-again/"
+        },
+        {
+          "name": "GameSpot (TGA, Dec 10)",
+          "url": "https://www.gamespot.com/articles/the-game-awards-2026-all-the-biggest-announcements-and-games/"
         }
       ]
     },
@@ -5895,7 +5911,7 @@
       "status": "Confirmed",
       "price": "Free",
       "summary": "Silksong's first content expansion, the nautical-themed Sea of Sorrow, arrives as a free update on Dec 11.",
-      "details": "Revealed in Team Cherry's 'Cherry Time!' presentation on Nov 27. Team Cherry says it adds multiple new areas, power-ups and bosses; the trailer also shows new NPCs. It is the game's first content update since launch. Update Dec 10: Team Cherry has not posted a release time; PC Gamer guesses about 7 AM PT on Dec 11 based on past Silksong timings. It is a free update, so there is no preload.",
+      "details": "Revealed in Team Cherry's 'Cherry Time!' presentation on Nov 27. Team Cherry says it adds multiple new areas, power-ups and bosses; the trailer also shows new NPCs. It is the game's first content update since launch. Update Dec 10: Team Cherry has not posted a release time; PC Gamer guesses about 7 AM PT on Dec 11 based on past Silksong timings. It is a free update, so there is no preload. Update Dec 11 (morning PT): still no official release time from Team Cherry; release-time guides estimate 6-7 AM PT based on past Silksong launches.",
       "sources": [
         {
           "name": "PC Gamer",
@@ -6220,10 +6236,10 @@
       "date": "2026-12-10",
       "date_label": "Dec 10, 2026, 4:30 PM PT (Peacock Theater, Los Angeles; livestream incl. Prime Video)",
       "precision": "day",
-      "status": "Confirmed",
+      "status": "Released",
       "price": "",
-      "summary": "Geoff Keighley's annual awards show and trailer showcase streams live from the Peacock Theater in Los Angeles on Thursday, Dec 10.",
-      "details": "Announced in August by The Game Awards. Usually the biggest night of the year for new game reveals and release dates; this year the show is also streaming on Disney+ (Variety). Update Dec 5: Keighley teased that a new technology that will 'literally change your future' will be revealed at the show; the graphic shows a 'Soul' logo and a small 'c' mark, and nothing else is known (PC Gamer). Update Dec 7-8: Keighley confirmed Resident Evil Veronica (Capcom's Code Veronica remake, due 2027) will be shown, joining The Witcher 4, Vindictus: Defying Fate and Exodus (Push Square). A leak says FromSoftware will reveal a new game called Ghostlights; see the rumor tracker. Update Dec 9: Keighley lists the show for Thursday, Dec 10 at 7:30 PM ET / 4:30 PM PT, streaming globally on Prime Video and the usual platforms. A SteamDB listing for a 'Back 4 Blood 2 Closed Beta Test' surfaced on Dec 8; see the rumor tracker. Update Dec 10 (before the show): two leaks landed hours ahead of it. Key art apparently for NetherRealm's Injustice 3 surfaced (PC Gamer), and a trailer for Saber's Star Wars: Knights of the Old Republic remake briefly appeared on the Microsoft Store (PC Gamer); neither is confirmed as part of the show. See the rumor tracker. The show starts at 4:30 PM PT tonight.",
+      "summary": "Grand Theft Auto VI won Game of the Year and eight awards in all at The Game Awards 2026, a show packed with reveals including Injustice 3, Back 4 Blood 2, a KOTOR remake trailer, two BioShock games and FromSoftware's Armored Core: Prisoner's Vigil.",
+      "details": "Announced in August by The Game Awards. Usually the biggest night of the year for new game reveals and release dates; this year the show is also streaming on Disney+ (Variety). Update Dec 5: Keighley teased that a new technology that will 'literally change your future' will be revealed at the show; the graphic shows a 'Soul' logo and a small 'c' mark, and nothing else is known (PC Gamer). Update Dec 7-8: Keighley confirmed Resident Evil Veronica (Capcom's Code Veronica remake, due 2027) will be shown, joining The Witcher 4, Vindictus: Defying Fate and Exodus (Push Square). A leak says FromSoftware will reveal a new game called Ghostlights; see the rumor tracker. Update Dec 9: Keighley lists the show for Thursday, Dec 10 at 7:30 PM ET / 4:30 PM PT, streaming globally on Prime Video and the usual platforms. A SteamDB listing for a 'Back 4 Blood 2 Closed Beta Test' surfaced on Dec 8; see the rumor tracker. Update Dec 10 (before the show): two leaks landed hours ahead of it. Key art apparently for NetherRealm's Injustice 3 surfaced (PC Gamer), and a trailer for Saber's Star Wars: Knights of the Old Republic remake briefly appeared on the Microsoft Store (PC Gamer); neither is confirmed as part of the show. See the rumor tracker. The show starts at 4:30 PM PT tonight. Update Dec 11 (after the show): GTA VI took eight awards including Game of the Year, Best Performance (Manni L. Perez as Lucia) and Players' Voice; The Witcher 4 won Most Anticipated Game and Big Walk won Best Multiplayer and Games for Impact (PC Gamer, The Verge). Dated reveals: Injustice 3 (Apr 27, 2027), Back 4 Blood 2 (May 27, 2027), The Duskbloods on Switch 2 (Mar 18, 2027), Exodus (Apr 7, with a demo out now), Spyro: A Realm Beyond (Apr 2), Metro 2039 (Feb 4), Lords of the Fallen II (Apr 29), Resident Evil Veronica (fall 2027) and Armored Core: Prisoner's Vigil (2027). Also shown: BioShock: Memento Mori and a BioShock remake (early 2028), The Witcher 4 (2028, with Lady Gaga), Dead Rising's return (2028), It Takes Another Two, a new Ace Attorney, a Persona 6 tease, the Star Wars: KOTOR remake (no date) and Simpsons: Hit & Run's remake (summer 2027). Keighley's 'Soul' technology tease turned out to be for Ken Levine's Judas (2027). The pre-show leaks for Injustice 3, KOTOR and Back 4 Blood 2 all proved real; the 'Ghostlights' FromSoftware leak did not. See the rumor tracker's resolved section.",
       "sources": [
         {
           "name": "The Game Awards",
@@ -6244,6 +6260,18 @@
         {
           "name": "Geoff Keighley on X",
           "url": "https://x.com/geoffkeighley/status/2123171858011070971"
+        },
+        {
+          "name": "PC Gamer (winners, Dec 11)",
+          "url": "https://www.pcgamer.com/games/grand-theft-auto-6-dominates-the-game-awards-2026/"
+        },
+        {
+          "name": "The Verge (Dec 11 roundup)",
+          "url": "https://www.theverge.com/entertainment/1053900/the-game-awards-2026-news-trailers-announcements"
+        },
+        {
+          "name": "GameSpot (all announcements)",
+          "url": "https://www.gamespot.com/articles/the-game-awards-2026-all-the-biggest-announcements-and-games/"
         }
       ]
     },
@@ -6313,7 +6341,7 @@
       "status": "Confirmed",
       "price": "",
       "summary": "OnePlus confirmed its China-only Turbo 7 series, now with a Pro model, for this month, teasing a purple flat-backed design with what looks like a cooling-fan vent.",
-      "details": "OnePlus announced the series on Weibo on Dec 1 (Gadgets 360, IT Home). The teaser shows a horizontal camera bar with two cameras and a vent, suggesting active cooling. Reports say the Turbo 7 uses an unreleased Snapdragon chip, a 200MP main camera and a screen up to 185Hz; OnePlus has not confirmed specs. See our rumor tracker for the Turbo 7 Pro chip leak. Update Dec 4: a OnePlus PYN110, believed to be the standard Turbo 7, appeared on Geekbench with a MediaTek MT6881 (Dimensity 7500), 12GB RAM and Android 17, a big step down from the Turbo 6's Snapdragon 8s Gen 4; the same model passed 3C with 80W charging (GSMArena). OnePlus has not confirmed the chip; see our rumor tracker. Update Dec 6: the Turbo 7 Pro (PYP110) appeared on Geekbench with the standard Snapdragon 8 Gen 5 (2x 3.80GHz + 6x 3.32GHz), 12GB RAM and Android 17, scoring 2,321 single-core and 9,103 multi-core; OnePlus China president Li Jie has confirmed the high-refresh display (Gizmochina). Still no date or price. Update Dec 8: Digital Chat Station says the Turbo 7 will be OnePlus's first phone with a 10,000mAh battery, using a single cell rather than a split design (Android Authority). Not confirmed; see the rumor tracker.",
+      "details": "OnePlus announced the series on Weibo on Dec 1 (Gadgets 360, IT Home). The teaser shows a horizontal camera bar with two cameras and a vent, suggesting active cooling. Reports say the Turbo 7 uses an unreleased Snapdragon chip, a 200MP main camera and a screen up to 185Hz; OnePlus has not confirmed specs. See our rumor tracker for the Turbo 7 Pro chip leak. Update Dec 4: a OnePlus PYN110, believed to be the standard Turbo 7, appeared on Geekbench with a MediaTek MT6881 (Dimensity 7500), 12GB RAM and Android 17, a big step down from the Turbo 6's Snapdragon 8s Gen 4; the same model passed 3C with 80W charging (GSMArena). OnePlus has not confirmed the chip; see our rumor tracker. Update Dec 6: the Turbo 7 Pro (PYP110) appeared on Geekbench with the standard Snapdragon 8 Gen 5 (2x 3.80GHz + 6x 3.32GHz), 12GB RAM and Android 17, scoring 2,321 single-core and 9,103 multi-core; OnePlus China president Li Jie has confirmed the high-refresh display (Gizmochina). Still no date or price. Update Dec 8: Digital Chat Station says the Turbo 7 will be OnePlus's first phone with a 10,000mAh battery, using a single cell rather than a split design (Android Authority). Not confirmed; see the rumor tracker. Update Dec 11: OnePlus revealed the Turbo 7 Pro's design on Weibo: a metal frame, Crystal Shield glass, a square camera module and Obsidian Gray, Victory Purple and Light Chaser White colors. It has no built-in fan; instead an optional case with a fan draws power through pogo pins next to the camera. OnePlus also confirms 165Hz system-wide, and pre-orders are open on the Oppo China store. Still no launch date or price (GSMArena).",
       "sources": [
         {
           "name": "Gadgets 360",
@@ -6334,6 +6362,10 @@
         {
           "name": "Android Authority (Dec 8)",
           "url": "https://www.androidauthority.com/oneplus-turbo-7-10000-mah-battery-3743898/"
+        },
+        {
+          "name": "GSMArena (Dec 11, Turbo 7 Pro design)",
+          "url": "https://www.gsmarena.com/oneplus_turbo_7_pros_design_and_colors_revealed_to_offer_a_pin_connected_fan-news-75855.php"
         }
       ]
     },
@@ -7196,6 +7228,203 @@
         {
           "name": "GSMArena (Dec 10)",
           "url": "https://www.gsmarena.com/oppo_pocket_key_specs_revealed_-news-75848.php"
+        }
+      ]
+    },
+    {
+      "id": "injustice-3",
+      "name": "Injustice 3",
+      "brand": "NetherRealm Studios / Warner Bros. Games",
+      "categories": [
+        "gaming"
+      ],
+      "type": "Game",
+      "date": "2027-04-27",
+      "date_label": "Apr 27, 2027",
+      "precision": "day",
+      "status": "Confirmed",
+      "price": "",
+      "summary": "NetherRealm's Injustice 3 was officially revealed at The Game Awards and launches April 27, 2027 on PC, PS5 and Xbox Series X|S.",
+      "details": "The reveal trailer again centers on an evil Superman and shows newcomers including Static, Beast Boy and Constantine. Pre-orders include beta access and Harley Quinn. Key art leaked hours before the show (see the resolved rumor). It is the first Injustice game since 2017's Injustice 2 (GameSpot).",
+      "sources": [
+        {
+          "name": "GameSpot (Dec 10)",
+          "url": "https://www.gamespot.com/articles/injustice-returns-with-a-threequel-in-april-2027/"
+        },
+        {
+          "name": "GameSpot (TGA roundup)",
+          "url": "https://www.gamespot.com/articles/the-game-awards-2026-all-the-biggest-announcements-and-games/"
+        }
+      ]
+    },
+    {
+      "id": "back-4-blood-2",
+      "name": "Back 4 Blood 2",
+      "brand": "Turtle Rock Studios",
+      "categories": [
+        "gaming"
+      ],
+      "type": "Game",
+      "date": "2027-05-27",
+      "date_label": "May 27, 2027",
+      "precision": "day",
+      "status": "Confirmed",
+      "price": "",
+      "summary": "Turtle Rock revealed Back 4 Blood 2 at The Game Awards for May 27, 2027, dropping the card system for bigger open levels, a character creator and skyscraper-sized bosses.",
+      "details": "Per PC Gamer's preview: the roguelike card system is gone (failing a run costs your loadout, not the campaign), levels are five to six times larger, the fixed cast is replaced by a character creator with kits and mutations, it is fully playable solo (no bots), and it launches with 20+ base weapons and three regions. It is Turtle Rock's first self-published game. A SteamDB closed-beta listing leaked it on Dec 8 (see the resolved rumor). Platforms were not listed in the sources we checked.",
+      "sources": [
+        {
+          "name": "PC Gamer (Dec 11)",
+          "url": "https://www.pcgamer.com/games/fps/back-4-blood-2-is-a-ferocious-follow-up-to-turtle-rocks-co-op-zombie-fps-with-big-maps-bigger-bosses-and-custom-characters/"
+        },
+        {
+          "name": "GameSpot (TGA roundup)",
+          "url": "https://www.gamespot.com/articles/the-game-awards-2026-all-the-biggest-announcements-and-games/"
+        }
+      ]
+    },
+    {
+      "id": "the-duskbloods",
+      "name": "The Duskbloods (Switch 2)",
+      "brand": "FromSoftware / Nintendo",
+      "categories": [
+        "gaming"
+      ],
+      "type": "Game",
+      "date": "2027-03-18",
+      "date_label": "Mar 18, 2027",
+      "precision": "day",
+      "status": "Confirmed",
+      "price": "",
+      "summary": "FromSoftware's Switch 2-exclusive multiplayer PvPvE game The Duskbloods, directed by Hidetaka Miyazaki, launches March 18, 2027.",
+      "details": "The date was announced with a new gameplay trailer at The Game Awards. The game had been planned for 2026 before FromSoftware moved it to 2027 (GameSpot).",
+      "sources": [
+        {
+          "name": "GameSpot (Dec 10)",
+          "url": "https://www.gamespot.com/articles/the-duskbloods-hits-switch-2-on-march-18/"
+        }
+      ]
+    },
+    {
+      "id": "armored-core-prisoners-vigil",
+      "name": "Armored Core: Prisoner's Vigil",
+      "brand": "FromSoftware",
+      "categories": [
+        "gaming"
+      ],
+      "type": "Game",
+      "date": "2027-12-31",
+      "date_label": "2027 (no date yet)",
+      "precision": "window",
+      "status": "Estimated",
+      "price": "",
+      "summary": "FromSoftware's Armored Core 6 follow-up, Prisoner's Vigil, was announced at The Game Awards for 2027, with a branching story and the series' first co-op.",
+      "details": "The Steam page calls it 'the largest entry in the Armored Core franchise', with a branching story: you fight for a government prison unit in a walled-off nation's civil war over an artificial sun. Keighley confirmed crossplay multiplayer, and the Steam page points to two-player co-op. FromSoftware gave only a 2027 window; platforms beyond Steam (PC) were not detailed in our sources (PC Gamer).",
+      "sources": [
+        {
+          "name": "PC Gamer (Dec 11)",
+          "url": "https://www.pcgamer.com/games/action/fromsoftware-announces-armored-core-6-follow-up-prisoners-vigil/"
+        },
+        {
+          "name": "GameSpot (Dec 10)",
+          "url": "https://www.gamespot.com/articles/new-armored-core-announced-and-its-coming-sooner-than-you-think/"
+        }
+      ]
+    },
+    {
+      "id": "resident-evil-veronica",
+      "name": "Resident Evil Veronica",
+      "brand": "Capcom",
+      "categories": [
+        "gaming"
+      ],
+      "type": "Game",
+      "date": "2027-10-15",
+      "date_label": "Fall 2027 (Capcom)",
+      "precision": "window",
+      "status": "Confirmed",
+      "price": "",
+      "summary": "Capcom's remake of Resident Evil Code: Veronica is due in fall 2027, per a release-window trailer at The Game Awards.",
+      "details": "The trailer, built on the RE Engine, reintroduces Alfred Ashford, Claire Redfield on Rockfort Island and a new take on Steve Burnside. Capcom first teased the remake at Summer Game Fest 2026 (PC Gamer, GameSpot). No exact date or platforms yet in our sources.",
+      "sources": [
+        {
+          "name": "PC Gamer (Dec 11)",
+          "url": "https://www.pcgamer.com/games/resident-evil/resident-evil-veronica-is-coming-fall-2027/"
+        },
+        {
+          "name": "GameSpot (Dec 10)",
+          "url": "https://www.gamespot.com/articles/resident-evil-veronica-trailer-teases-fall-release/"
+        }
+      ]
+    },
+    {
+      "id": "exodus-archetype",
+      "name": "Exodus",
+      "brand": "Archetype Entertainment / Wizards of the Coast",
+      "categories": [
+        "gaming"
+      ],
+      "type": "Game",
+      "date": "2027-04-07",
+      "date_label": "Apr 7, 2027 (demo out now)",
+      "precision": "day",
+      "status": "Confirmed",
+      "price": "",
+      "summary": "Archetype's sci-fi action RPG Exodus launches April 7, 2027 on PS5, Xbox Series X|S and PC, and an hour-long demo went live during The Game Awards.",
+      "details": "The TGA trailer focused on protagonist Jun and time dilation between space travel and home. The demo covers a mission on the Khonsu defense platform with two companions; pre-orders are open (GameSpot, PC Gamer).",
+      "sources": [
+        {
+          "name": "GameSpot (Dec 10)",
+          "url": "https://www.gamespot.com/articles/exodus-tga-trailer-shows-off-more-interstellar-action-demo-and-preorders-available-now/"
+        },
+        {
+          "name": "PC Gamer (demo)",
+          "url": "https://www.pcgamer.com/games/rpg/you-can-play-an-hour-of-exodus-right-now-on-steam/"
+        }
+      ]
+    },
+    {
+      "id": "xiaomi-watch-6-ai-glasses-china",
+      "name": "Xiaomi Watch 6 and Xiaomi AI Glasses (China)",
+      "brand": "Xiaomi",
+      "categories": [
+        "android",
+        "ai"
+      ],
+      "type": "Wearable",
+      "date": "2026-12-10",
+      "date_label": "Dec 10, 2026 (China)",
+      "precision": "day",
+      "status": "Released",
+      "price": "From CNY 2,500 (watch); from CNY 2,000 (glasses)",
+      "summary": "Xiaomi launched the Wear OS Watch 6 with a 1,200mAh battery (from CNY 2,500) and display-less Xiaomi AI Glasses (from CNY 2,000) alongside the Xiaomi 18 in China.",
+      "details": "Watch 6: 46mm titanium case, 11.65mm thick, 47g, 1.54-inch OLED under sapphire, Snapdragon W5 Gen 1 plus BES 2800, ECG and an EMG sensor for pinch gestures, up to 7 days in performance mode or 21 days in power saving; CNY 2,500 (Bluetooth) or CNY 2,800 (eSIM). AI Glasses: Snapdragon AR1, 12MP 105-degree camera, five mics, 236mAh battery (about 8.6 hours), IP54, optional electrochromic lenses; CNY 2,000, or CNY 2,700-3,000 with electrochromic lenses. Both China-only for now (GSMArena).",
+      "sources": [
+        {
+          "name": "GSMArena (Dec 10)",
+          "url": "https://www.gsmarena.com/xiaomi_watch_6_unveiled_with_1200mah_battery_xiaomi_ai_glasses_also_launch-news-75861.php"
+        }
+      ]
+    },
+    {
+      "id": "huawei-freebuds-7-global",
+      "name": "Huawei FreeBuds 7 (global/UK)",
+      "brand": "Huawei",
+      "categories": [
+        "android"
+      ],
+      "type": "Audio",
+      "date": "2027-01-20",
+      "date_label": "Jan 20, 2027 (UK sales)",
+      "precision": "day",
+      "status": "Confirmed",
+      "price": "GBP 140",
+      "summary": "Huawei's open-fit, noise-canceling FreeBuds 7 go global at GBP 140, on sale in the UK from January 20.",
+      "details": "Shown at Huawei's Dec 10 Istanbul event alongside the Pura X Max. Open-fit design with adaptive ANC, a 10.8mm driver, 24-bit/48kHz lossless streaming, IP55, about 5 hours with ANC and 42 hours with the case. Huawei Store, Amazon and Currys sell them from Jan 20 with GBP 20 off until Feb 16. The FreeClip 2 Color Play (GBP 180, available Dec 10) and FreeClip 2 S Rose Gold (GBP 200, Jan 20) also launched (GSMArena).",
+      "sources": [
+        {
+          "name": "GSMArena (Dec 10)",
+          "url": "https://www.gsmarena.com/huawei_freebuds_7_go_global_alongside_new_colors_for_freeclip_2_and_freeclip_2s-news-75839.php"
         }
       ]
     }

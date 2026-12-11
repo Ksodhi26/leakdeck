@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10",
+  "updated": "2026-12-11",
   "scale": {
     "Confirmed": "Announced by the company or shown in an official source.",
     "Likely": "Multiple credible outlets or hard evidence (certifications, databases, supply chain), but no official word.",
@@ -680,10 +680,10 @@
         "chips"
       ],
       "status": "Active",
-      "updated": "2026-11-20",
+      "updated": "2026-12-11",
       "expected": "CES 2027; retail Mar-Jun",
       "claim": "AMD's Zen 6 'Olympic Ridge' desktop CPUs will be revealed at CES 2027 with retail from March to June 2027.",
-      "why": "Trade-press reports of a delay from earlier plans; retail window is an estimate. AMD has not confirmed. Update Nov 20: a Chiphell leaker now claims a slip to the second half of 2027 (see the separate rumor), which conflicts with the March-June retail window. AMD still teases CES news, so this stays a Rumor.",
+      "why": "Trade-press reports of a delay from earlier plans; retail window is an estimate. AMD has not confirmed. Update Nov 20: a Chiphell leaker now claims a slip to the second half of 2027 (see the separate rumor), which conflicts with the March-June retail window. AMD still teases CES news, so this stays a Rumor. Update Dec 11: HP says its EliteBook X G3a gets 'a next-generation AMD processor' by summer 2027, the first official hint at a consumer Zen 6 timeline, though it concerns mobile chips (Medusa Point), not desktop. AMD's Jack Huynh keynotes CES on Jan 5 (Tom's Hardware). No change for desktop; stays a Rumor.",
       "sources": [
         {
           "name": "Tom's Hardware",
@@ -696,6 +696,10 @@
         {
           "name": "PC Gamer (Nov 20)",
           "url": "https://www.pcgamer.com/hardware/processors/amds-next-gen-zen-6-desktop-cpus-are-rumoured-to-be-delayed-may-be-pushed-back-to-second-half-of-2027/"
+        },
+        {
+          "name": "Tom's Hardware (Dec 10, HP)",
+          "url": "https://www.tomshardware.com/pc-components/cpus/hp-confirms-next-gen-amd-zen-6-mobile-processors-will-arrive-by-summer-next-year-elitebook-x-g3-launches-with-amd-and-intel-nova-lake-in-2027"
         }
       ],
       "first_reported": null
@@ -873,10 +877,10 @@
       ],
       "status": "Active",
       "first_reported": "2026-10-21",
-      "updated": "2026-12-06",
+      "updated": "2026-12-11",
       "expected": "December 2026 (tipster)",
       "claim": "OnePlus is developing a Turbo Pro (possibly Turbo 7 Pro) with a new 3nm Snapdragon 8 Gen 5 Pro (SM8845 Pro), a 6.78-inch 1.5K 185Hz screen, a 200MP main camera and a 9,000mAh battery, launching around the end of the year.",
-      "why": "From Digital Chat Station, a prolific Weibo tipster with a decent record, in a post he later edited; Android Authority reported it. Qualcomm has not announced a Snapdragon 8 Gen 5 Pro, and OnePlus has not mentioned the phone. The timing is vague. GSMArena adds that the tipster also mentioned a clip-on external fan accessory, and that the screen, camera and battery match the OnePlus 16; the same SM8845 Pro chip is rumored for the iQOO Z12 Turbo/iQOO 16R. Update Nov 2: another Weibo tipster says a OnePlus Turbo 7 will use the unannounced 'Snapdragon 8 Gen 6' with a 200MP main camera and a 185Hz screen, and launch by the end of the year; GSMArena notes it may be the same phone. Similar details from a second tipster, but Qualcomm and OnePlus have announced nothing, so it stays a Rumor. Update Nov 18: a OnePlus phone with model number PYP110, which Digital Chat Station says is the Turbo 7 Pro, passed China's 3C certification with 100W chargers. DCS adds a 185Hz screen (165Hz system-wide), a 200MP main camera, a battery of at least 9,000mAh, no built-in fan and a December launch; a tipster on X lists the SM8845 Pro chip and about 10,000mAh. The certification is hard evidence that the phone exists and charges at 100W, so this moves to Likely; the chip name, battery size and date are still unconfirmed. Update Dec 1: OnePlus officially confirmed the Turbo 7 series, including a Turbo 7 Pro, for a China launch this month, and its teaser shows a vent that suggests a built-in cooling fan (Gadgets 360), which contradicts DCS's 'no built-in fan'. The phone and timing are now confirmed; the chip, battery and screen specs are not, so it stays Likely. Update Dec 6: the PYP110 showed up on Geekbench with CPU clocks (2x 3.80GHz + 6x 3.32GHz) that match the standard Snapdragon 8 Gen 5 rather than an unreleased 'Pro' chip, plus 12GB RAM and Android 17 (Gizmochina). That undercuts the SM8845 Pro part of the claim, though pre-release listings can differ from final hardware. The phone, 100W charging and December launch are solid, so the overall rumor stays Likely, but treat the 'Pro' chip as doubtful.",
+      "why": "From Digital Chat Station, a prolific Weibo tipster with a decent record, in a post he later edited; Android Authority reported it. Qualcomm has not announced a Snapdragon 8 Gen 5 Pro, and OnePlus has not mentioned the phone. The timing is vague. GSMArena adds that the tipster also mentioned a clip-on external fan accessory, and that the screen, camera and battery match the OnePlus 16; the same SM8845 Pro chip is rumored for the iQOO Z12 Turbo/iQOO 16R. Update Nov 2: another Weibo tipster says a OnePlus Turbo 7 will use the unannounced 'Snapdragon 8 Gen 6' with a 200MP main camera and a 185Hz screen, and launch by the end of the year; GSMArena notes it may be the same phone. Similar details from a second tipster, but Qualcomm and OnePlus have announced nothing, so it stays a Rumor. Update Nov 18: a OnePlus phone with model number PYP110, which Digital Chat Station says is the Turbo 7 Pro, passed China's 3C certification with 100W chargers. DCS adds a 185Hz screen (165Hz system-wide), a 200MP main camera, a battery of at least 9,000mAh, no built-in fan and a December launch; a tipster on X lists the SM8845 Pro chip and about 10,000mAh. The certification is hard evidence that the phone exists and charges at 100W, so this moves to Likely; the chip name, battery size and date are still unconfirmed. Update Dec 1: OnePlus officially confirmed the Turbo 7 series, including a Turbo 7 Pro, for a China launch this month, and its teaser shows a vent that suggests a built-in cooling fan (Gadgets 360), which contradicts DCS's 'no built-in fan'. The phone and timing are now confirmed; the chip, battery and screen specs are not, so it stays Likely. Update Dec 6: the PYP110 showed up on Geekbench with CPU clocks (2x 3.80GHz + 6x 3.32GHz) that match the standard Snapdragon 8 Gen 5 rather than an unreleased 'Pro' chip, plus 12GB RAM and Android 17 (Gizmochina). That undercuts the SM8845 Pro part of the claim, though pre-release listings can differ from final hardware. The phone, 100W charging and December launch are solid, so the overall rumor stays Likely, but treat the 'Pro' chip as doubtful. Update Dec 11: OnePlus confirmed the Turbo 7 Pro has no built-in fan; the vent belongs to an optional fan case powered through pogo pins, which matches DCS's earlier 'no built-in fan, external fan accessory' detail. OnePlus also confirms 165Hz system-wide (GSMArena). The chip is still unconfirmed and Geekbench points to the regular Snapdragon 8 Gen 5, so it stays Likely.",
       "sources": [
         {
           "name": "Gizmochina (Geekbench, Dec 4)",
@@ -901,6 +905,10 @@
         {
           "name": "GSMArena",
           "url": "https://www.gsmarena.com/oneplus_turbo_pro_to_borrow_a_lot_from_the_oneplus_16_key_specs_leak-news-75150.php"
+        },
+        {
+          "name": "GSMArena (Dec 11)",
+          "url": "https://www.gsmarena.com/oneplus_turbo_7_pros_design_and_colors_revealed_to_offer_a_pin_connected_fan-news-75855.php"
         }
       ]
     },
@@ -3283,12 +3291,12 @@
       ]
     },
     {
-      "status": "Active",
+      "status": "Resolved",
       "first_reported": "2026-11-05",
-      "updated": "2026-12-08",
+      "updated": "2026-12-11",
       "id": "homeview-third-party-ai-chatbots",
       "title": "Apple's HomeView will run third-party AI chatbots like ChatGPT and Claude",
-      "rating": "Likely",
+      "rating": "Confirmed",
       "categories": [
         "apple",
         "ai"
@@ -3308,8 +3316,17 @@
         {
           "name": "9to5Mac (Dec 7)",
           "url": "https://9to5mac.com/2026/12/07/ios-27-3-to-add-chatgpt-claude-more-to-apple-homeview-per-leak/"
+        },
+        {
+          "name": "The Verge (Dec 10)",
+          "url": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-a"
+        },
+        {
+          "name": "9to5Mac (Dec 10)",
+          "url": "https://9to5mac.com/2026/12/10/homeview-27-3-adds-fresh-evidence-of-a-major-security-feature/"
         }
-      ]
+      ],
+      "outcome": "Correct. Apple released HomeView Software 27.3 on Dec 10; supported third-party voice conversation apps such as ChatGPT, Gemini and Claude now appear on HomeView when it is connected to an iPhone running iOS 27.3 or later (The Verge, 9to5Mac). iOS 27.3 itself had not shipped publicly as of Dec 11, so most owners will see the apps once it does."
     },
     {
       "status": "Active",
@@ -6721,12 +6738,12 @@
       ]
     },
     {
-      "status": "Active",
+      "status": "Resolved",
       "first_reported": "2026-12-08",
-      "updated": "2026-12-08",
+      "updated": "2026-12-11",
       "id": "fromsoftware-ghostlights-tga",
       "title": "FromSoftware reveals 'Ghostlights', a Souls-style mech game, at The Game Awards",
-      "rating": "Rumor",
+      "rating": "Debunked",
       "categories": [
         "gaming"
       ],
@@ -6741,8 +6758,13 @@
         {
           "name": "TheGamer",
           "url": "https://www.thegamer.com/the-game-awards-leak-fromsoftware-soulslike-singe-player-mech-game/"
+        },
+        {
+          "name": "PC Gamer (Dec 11, Prisoner's Vigil)",
+          "url": "https://www.pcgamer.com/games/action/fromsoftware-announces-armored-core-6-follow-up-prisoners-vigil/"
         }
-      ]
+      ],
+      "outcome": "Mostly wrong. FromSoftware did reveal a mech game at The Game Awards, but it was Armored Core: Prisoner's Vigil, a 2027 follow-up to Armored Core 6, not a new IP called 'Ghostlights' with Elden Ring-style combat on foot. Only the mech theme and the TGA reveal held up; the name, new-IP claim and late-2027/2028 window did not (PC Gamer, GameSpot)."
     },
     {
       "status": "Active",
@@ -6855,12 +6877,12 @@
       ]
     },
     {
-      "status": "Active",
+      "status": "Resolved",
       "first_reported": "2026-12-09",
-      "updated": "2026-12-09",
+      "updated": "2026-12-11",
       "id": "back-4-blood-2-tga",
       "title": "Turtle Rock's Back 4 Blood 2 is coming, possibly revealed at The Game Awards",
-      "rating": "Rumor",
+      "rating": "Confirmed",
       "categories": [
         "gaming"
       ],
@@ -6875,8 +6897,13 @@
         {
           "name": "PC Gamer (Dec 8)",
           "url": "https://www.pcgamer.com/games/fps/back-4-blood-2-leaked-by-steamdb-beta-test-listing/"
+        },
+        {
+          "name": "PC Gamer (Dec 11, reveal)",
+          "url": "https://www.pcgamer.com/games/fps/back-4-blood-2-is-a-ferocious-follow-up-to-turtle-rocks-co-op-zombie-fps-with-big-maps-bigger-bosses-and-custom-characters/"
         }
-      ]
+      ],
+      "outcome": "Correct. Turtle Rock revealed Back 4 Blood 2 at The Game Awards on Dec 10 and dated it May 27, 2027 (PC Gamer, GameSpot). The SteamDB closed-beta listing was genuine."
     },
     {
       "status": "Active",
@@ -6926,13 +6953,13 @@
     {
       "id": "injustice-3-tga",
       "title": "Injustice 3 is coming, and key art leaked before The Game Awards",
-      "rating": "Rumor",
+      "rating": "Confirmed",
       "categories": [
         "gaming"
       ],
-      "status": "Active",
+      "status": "Resolved",
       "first_reported": "2026-12-10",
-      "updated": "2026-12-10",
+      "updated": "2026-12-11",
       "expected": "Possible reveal at The Game Awards, Dec 10, 2026 (speculated)",
       "claim": "NetherRealm is making Injustice 3, which again centers on an evil Superman, and leaked key art shows Batman, Superman, Batwoman and Batman in a Justice Buster suit.",
       "why": "A piece of key art and three screenshots spread on Dec 10 (PC Gamer, GameSpot). It follows a May leak from a Warner Bros. Games employee's resume. The art has not been verified and WB has said nothing; a Game Awards reveal is fans' assumption from the timing. Rumor.",
@@ -6944,19 +6971,24 @@
         {
           "name": "GameSpot (Dec 10)",
           "url": "https://www.gamespot.com/articles/injustice-3-may-have-leaked-early-and-it-looks-very-different/"
+        },
+        {
+          "name": "GameSpot (Dec 10, reveal)",
+          "url": "https://www.gamespot.com/articles/injustice-returns-with-a-threequel-in-april-2027/"
         }
-      ]
+      ],
+      "outcome": "Correct. NetherRealm officially revealed Injustice 3 at The Game Awards on Dec 10, again built around an evil Superman, for April 27, 2027 on PC, PS5 and Xbox Series X|S (GameSpot). The leaked key art was real."
     },
     {
       "id": "kotor-remake-trailer-leak",
       "title": "Saber's KOTOR remake trailer leaks: voiced hero, real-time combat with pause",
-      "rating": "Likely",
+      "rating": "Confirmed",
       "categories": [
         "gaming"
       ],
-      "status": "Active",
+      "status": "Resolved",
       "first_reported": "2026-12-10",
-      "updated": "2026-12-10",
+      "updated": "2026-12-11",
       "expected": "Not announced (reveal looks close)",
       "claim": "The Star Wars: Knights of the Old Republic remake, now made by Saber, has a fully voiced protagonist and real-time action combat with tactical pause, and brings back original voice actors for Bastila, Carth and HK-47.",
       "why": "A trailer and store description briefly went up on the Microsoft Store before being pulled; Gematsu preserved the description (via PC Gamer). A first-party store listing is strong evidence, but the voice-cast detail is PC Gamer's ear, not a credit list, and neither Saber, Lucasfilm nor Microsoft has commented or given a date. Likely.",
@@ -6964,8 +6996,17 @@
         {
           "name": "PC Gamer (Dec 10)",
           "url": "https://www.pcgamer.com/games/rpg/leaked-kotor-remake-trailer-has-me-hooting-and-hollering-at-some-familiar-voices/"
+        },
+        {
+          "name": "GameSpot (Dec 10, reveal)",
+          "url": "https://www.gamespot.com/articles/star-wars-knights-of-the-old-republic-remake-is-real-and-looks-fantastic/"
+        },
+        {
+          "name": "GameSpot (TGA roundup)",
+          "url": "https://www.gamespot.com/articles/the-game-awards-2026-all-the-biggest-announcements-and-games/"
         }
-      ]
+      ],
+      "outcome": "Mostly correct. Saber's Star Wars: KOTOR remake was officially revealed at The Game Awards the same night, with in-engine footage of Bastila, HK-47, Carth and Darth Malak, more active real-time combat, and a fully voiced protagonist (Ben Starr and Alix Winton Regan). Still no release date; platforms are PC, PS5 and Xbox Series X|S (GameSpot). Whether original voice actors return was not addressed in the coverage we checked."
     },
     {
       "id": "xiaomi-18-global-6120mah",
@@ -7025,6 +7066,92 @@
         {
           "name": "MacRumors (Dec 10)",
           "url": "https://www.macrumors.com/2026/12/10/amazon-planning-devices-powered-by-alexa/"
+        }
+      ]
+    },
+    {
+      "id": "gpt-6-3-astra-imminent",
+      "title": "OpenAI is about to release GPT-6.3 Astra, with a new \"persistent\" reasoning mode",
+      "rating": "Likely",
+      "categories": [
+        "ai"
+      ],
+      "status": "Active",
+      "first_reported": "2026-12-11",
+      "updated": "2026-12-11",
+      "expected": "Imminent (reported); OpenAI has not announced it",
+      "claim": "OpenAI's next flagship update, GPT-6.3 Astra, is close to release and adds a new 'persistent' reasoning effort level alongside the existing low-to-ultra settings.",
+      "why": "Permission entries for 'gpt-6.3-astra' appeared in the page source of OpenAI's Codex enterprise page, with a tenth 'reasoning.persistent' entry no other GPT-6 model has; the references were pulled shortly afterward, and AiBattle says the name also surfaced on openai.com (TestingCatalog). Code traces on OpenAI's own pages are hard evidence that the model exists, and Codex staff have hinted at something 'big', hence Likely. What 'persistent' reasoning does, the timing and any link to the internal model in OpenAI's Dec 9 Mazda research chart are unconfirmed.",
+      "sources": [
+        {
+          "name": "TestingCatalog (Dec 10)",
+          "url": "https://www.testingcatalog.com/openai-preps-gpt-6-3-astra-with-persistent-reasoning-option/"
+        }
+      ]
+    },
+    {
+      "id": "nvidia-rtx-3070-ti-production-restart",
+      "title": "NVIDIA restarts GeForce RTX 3070 Ti production to ease RTX 50 shortages",
+      "rating": "Rumor",
+      "categories": [
+        "chips",
+        "gaming"
+      ],
+      "status": "Active",
+      "first_reported": "2026-12-11",
+      "updated": "2026-12-11",
+      "expected": "Shipments late December 2026 or early January 2027 (China, reported)",
+      "claim": "NVIDIA has agreed with some board partners to resume making and selling the 8GB GeForce RTX 3070 Ti, with shipments in China from late December or early January.",
+      "why": "Single sourced to China's Board Channels forum, relayed by VideoCardz, TechRadar and others. It follows the RTX 3060's unannounced comeback earlier this year, which did happen, and building Ampere on Samsung 8nm would avoid using TSMC capacity, so it is plausible. NVIDIA has not commented, and there is no word on other regions or pricing. Rumor.",
+      "sources": [
+        {
+          "name": "VideoCardz (Dec 10)",
+          "url": "https://videocardz.com/newz/nvidia-reportedly-restarting-geforce-rtx-3070-ti-production"
+        },
+        {
+          "name": "TechRadar (Dec 10)",
+          "url": "https://www.techradar.com/computing/gpu/nvidias-next-trick-is-to-resurrect-the-rtx-3070-ti-rumor-claims-are-more-past-gen-gpus-coming-as-band-aids-for-the-rtx-5000-stock-shortage"
+        }
+      ]
+    },
+    {
+      "id": "iphone-air-3-not-on-roadmap",
+      "title": "No iPhone Air 3 on Apple's 2027-2028 roadmap",
+      "rating": "Rumor",
+      "categories": [
+        "apple"
+      ],
+      "status": "Active",
+      "first_reported": "2026-12-11",
+      "updated": "2026-12-11",
+      "expected": "iPhone Air 2 expected first half of 2027; no Air 3 planned through 2028 (leaker)",
+      "claim": "Apple has no third-generation iPhone Air among its planned 2027-2028 devices, so the Air line could end after the iPhone Air 2.",
+      "why": "Weibo leaker Fixed Focus Digital says there is no model identifier for an iPhone Air 3 in Apple's 2027-2028 plans (via MacRumors). It fits Digital Chat Station's June claim that the Air 3 had not reached prototyping and reports of weak iPhone Air demand. But a missing identifier could also mean a longer refresh cycle, and Apple has said nothing. One leaker; Rumor.",
+      "sources": [
+        {
+          "name": "MacRumors (Dec 11)",
+          "url": "https://www.macrumors.com/2026/12/11/iphone-air-3-missing-apple-roadmap/"
+        }
+      ]
+    },
+    {
+      "id": "galaxy-z-fold-9-thinner-bigger-battery",
+      "title": "Galaxy Z Fold 9 gets thinner but gains 100-250mAh of battery",
+      "rating": "Rumor",
+      "categories": [
+        "samsung",
+        "android"
+      ],
+      "status": "Active",
+      "first_reported": "2026-12-11",
+      "updated": "2026-12-11",
+      "expected": "Galaxy Z Fold 9 launch (expected mid-2027)",
+      "claim": "Samsung's Galaxy Z Fold 9 will have reduced thickness and volume versus the Fold 8 but a battery 100-250mAh larger than the Fold 8's 4,800mAh, likely using silicon-carbon cells.",
+      "why": "From Naver leaker Lanzuk, reported by 9to5Google and Android Police. It fits Samsung's push toward thinner foldables and the industry move to silicon-carbon batteries, but it is one leaker and Samsung has said nothing. Android Police adds that the cameras may not change. Rumor.",
+      "sources": [
+        {
+          "name": "9to5Google (Dec 10)",
+          "url": "https://9to5google.com/2026/12/10/galaxy-z-fold-9-getting-a-bigger-battery-in-a-thinner-design-report/"
         }
       ]
     }

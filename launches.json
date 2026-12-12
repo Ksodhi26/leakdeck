@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11",
+  "updated": "2026-12-12",
   "items": [
     {
       "id": "gtc-berlin-2026",
@@ -1286,7 +1286,7 @@
       "status": "Estimated",
       "price": "",
       "summary": "A court filing says OpenAI's first device won't ship before the end of February 2027; rumors point to a smart speaker with a camera.",
-      "details": "OpenAI earlier said it would unveil a product in late 2026, which is a reveal, not a shipping date. Pricing and form factor are unconfirmed.",
+      "details": "OpenAI earlier said it would unveil a product in late 2026, which is a reveal, not a shipping date. Pricing and form factor are unconfirmed. Update Dec 12: OpenAI confirmed to Fortune that it will not unveil the device in 2026 as planned; the first look moves to 2027. On the GPT-6.3 press call Sam Altman said leaks 'could start to happen' and asked reporters not to cover them.",
       "sources": [
         {
           "name": "Business Insider",
@@ -1299,6 +1299,10 @@
         {
           "name": "WIRED",
           "url": "https://www.wired.com/story/openai-drops-io-branding-hardware-devices/"
+        },
+        {
+          "name": "Fortune via Yahoo (Dec 12)",
+          "url": "https://tech.yahoo.com/ai/apple-intelligence/articles/exclusive-openai-not-reveal-hardware-001729267.html"
         }
       ]
     },
@@ -2031,7 +2035,7 @@
       "status": "Confirmed",
       "price": "$29,990 plus a required $299/month Autonomy Subscription",
       "summary": "Tesla is inviting select customers to buy the steering-wheel-free Cybercab for $29,990, with a required $299-a-month subscription and first deliveries estimated for December in Austin.",
-      "details": "Tesla engineering VP Lars Moravy said current Cybercab production goes to Tesla's own robotaxi fleet, with customer deliveries starting small later. Musk said most Cybercabs will still be Tesla-owned and sold as transport-as-a-service. NHTSA opened an investigation in September into whether the Cybercab meets federal safety standards, which could affect the plan. On the same call CFO Vaibhav Taneja said Cybercab robotaxi service expands from Austin to Dallas next month and to more cities by year-end. Treat Tesla timelines with caution. Update Nov 13: Tesla's Robotaxi account on X said select customers are being invited to buy the Cybercab for personal use. The order page shown in screenshots lists $29,990 before taxes, a $1,000 non-refundable deposit and estimated delivery in December 2026 in Austin. A $299-per-month Autonomy Subscription is required for the car to operate (one month included), and it works only in Tesla's supported Robotaxi service areas, currently cities in Texas and Florida. It is unclear when or whether sales open to the general public, and NHTSA has not yet ruled on whether a car without pedals meets federal safety standards. Update Dec 4: at the Dec 3 shareholder meeting Musk said Tesla will sell only 'a few' Cybercabs this month, partly over a bet with YouTuber MKBHD, because the software that lets an owner recover a stuck car (it has no wheel or pedals) is not finished and should land 'in a week or two'. He expects sales to scale sometime in 2027.",
+      "details": "Tesla engineering VP Lars Moravy said current Cybercab production goes to Tesla's own robotaxi fleet, with customer deliveries starting small later. Musk said most Cybercabs will still be Tesla-owned and sold as transport-as-a-service. NHTSA opened an investigation in September into whether the Cybercab meets federal safety standards, which could affect the plan. On the same call CFO Vaibhav Taneja said Cybercab robotaxi service expands from Austin to Dallas next month and to more cities by year-end. Treat Tesla timelines with caution. Update Nov 13: Tesla's Robotaxi account on X said select customers are being invited to buy the Cybercab for personal use. The order page shown in screenshots lists $29,990 before taxes, a $1,000 non-refundable deposit and estimated delivery in December 2026 in Austin. A $299-per-month Autonomy Subscription is required for the car to operate (one month included), and it works only in Tesla's supported Robotaxi service areas, currently cities in Texas and Florida. It is unclear when or whether sales open to the general public, and NHTSA has not yet ruled on whether a car without pedals meets federal safety standards. Update Dec 4: at the Dec 3 shareholder meeting Musk said Tesla will sell only 'a few' Cybercabs this month, partly over a bet with YouTuber MKBHD, because the software that lets an owner recover a stuck car (it has no wheel or pedals) is not finished and should land 'in a week or two'. He expects sales to scale sometime in 2027. Update Dec 11: Tesla launched driverless Cybercab rides in Miami through the Robotaxi app, its second state after Texas; Florida DMV data shows 215 Cybercabs registered there (InsideEVs). This is fleet service, not the customer sales tracked here; no customer deliveries reported yet.",
       "sources": [
         {
           "name": "Electrek (Nov 13, orders open)",
@@ -2060,6 +2064,10 @@
         {
           "name": "The Verge (MKBHD bet)",
           "url": "https://www.theverge.com/transportation/1050159/musk-admits-cybercab-sales-are-being-rushed-to-win-mkbhd-bet"
+        },
+        {
+          "name": "InsideEVs (Dec 11, Miami)",
+          "url": "https://insideevs.com/news/818487/tesla-cybercab-robotaxi-miami-launch/"
         }
       ]
     },
@@ -3060,7 +3068,7 @@
       "status": "Confirmed",
       "price": "Free",
       "summary": "Apple says iOS 27.3 ships to the public in December, bringing the first Apple Intelligence features to iPhones in China; developer beta 1 arrived Nov 3.",
-      "details": "Apple confirmed the timing in an Oct 30-31 China Newsroom release, an unusual step for a point update. The beta starts Nov 4 China time (likely Nov 3 in the US, per MacRumors). Apple gave no exact December day. The China features exclude Siri AI and Image Playground; other iOS 27.3 changes have not been detailed. Update Nov 3: as of early morning Pacific time Apple had not yet posted the iOS 27.3 beta (Apple's developer releases page still tops out at iOS 27.2); MacRumors expects it later on Nov 3. Separately, Apple is testing a bug-fix iOS 27.2.1. Update Nov 4: Apple seeded iOS 27.3 beta 1 (plus iPadOS, macOS Golden Gate, watchOS, tvOS and visionOS 27.3 betas) on Nov 3. Besides Apple Intelligence in China, early hands-on reports list more Siri AI capabilities and new Siri AI languages, a redesigned Health app, Vertical Tabs and an adaptive dark mode in Safari, the iPhone Duo's StandBy design on iPhone 11 and later, Reachability for iPhone Duo, and Fitness+ Gym Strength plans. Features can still change before release. Update Nov 25: Apple has said iOS 27.3 ships to everyone in December after beta testing. Based on past x.2-style December releases (Dec 11-12 in recent years), 9to5Mac expects it between the week of Dec 7 and Monday, Dec 14 at the latest; that is an estimate, not an Apple date. Update Dec 7: Apple seeded the iOS 27.3 and iPadOS 27.3 release candidates, plus RCs of macOS 27.3, watchOS 27.3, tvOS 27.3 and visionOS 27.3. An RC is normally the build that ships about a week later, so a public release next week is likely; Apple has not given a date (MacRumors). The RC also enables third-party conversational AI apps for HomeView and adds a 'Soundscapes' icon for a redesigned Ambient Sounds feature (9to5Mac). Update Dec 9: MacRumors expects the release as soon as Monday, Dec 14, after the Dec 7 release candidates. Headline features: Siri AI actions in Apple apps (with new daily Apple Intelligence usage limits, raised by iCloud+ plans), a redesigned Health app with Insights and Longevity tabs, Safari vertical tabs and Adaptive Dark Mode, a StandBy overhaul, and Apple Intelligence in China.",
+      "details": "Apple confirmed the timing in an Oct 30-31 China Newsroom release, an unusual step for a point update. The beta starts Nov 4 China time (likely Nov 3 in the US, per MacRumors). Apple gave no exact December day. The China features exclude Siri AI and Image Playground; other iOS 27.3 changes have not been detailed. Update Nov 3: as of early morning Pacific time Apple had not yet posted the iOS 27.3 beta (Apple's developer releases page still tops out at iOS 27.2); MacRumors expects it later on Nov 3. Separately, Apple is testing a bug-fix iOS 27.2.1. Update Nov 4: Apple seeded iOS 27.3 beta 1 (plus iPadOS, macOS Golden Gate, watchOS, tvOS and visionOS 27.3 betas) on Nov 3. Besides Apple Intelligence in China, early hands-on reports list more Siri AI capabilities and new Siri AI languages, a redesigned Health app, Vertical Tabs and an adaptive dark mode in Safari, the iPhone Duo's StandBy design on iPhone 11 and later, Reachability for iPhone Duo, and Fitness+ Gym Strength plans. Features can still change before release. Update Nov 25: Apple has said iOS 27.3 ships to everyone in December after beta testing. Based on past x.2-style December releases (Dec 11-12 in recent years), 9to5Mac expects it between the week of Dec 7 and Monday, Dec 14 at the latest; that is an estimate, not an Apple date. Update Dec 7: Apple seeded the iOS 27.3 and iPadOS 27.3 release candidates, plus RCs of macOS 27.3, watchOS 27.3, tvOS 27.3 and visionOS 27.3. An RC is normally the build that ships about a week later, so a public release next week is likely; Apple has not given a date (MacRumors). The RC also enables third-party conversational AI apps for HomeView and adds a 'Soundscapes' icon for a redesigned Ambient Sounds feature (9to5Mac). Update Dec 9: MacRumors expects the release as soon as Monday, Dec 14, after the Dec 7 release candidates. Headline features: Siri AI actions in Apple apps (with new daily Apple Intelligence usage limits, raised by iCloud+ plans), a redesigned Health app with Insights and Longevity tabs, Safari vertical tabs and Adaptive Dark Mode, a StandBy overhaul, and Apple Intelligence in China. Update Dec 11: 9to5Mac says iOS 27.3 launches next week, highlighting the redesigned Health app (Insights and Longevity tabs, at-home movement tests), many more Siri AI app actions and Adaptive Dark Mode in Safari. Apple still has not named the day.",
       "sources": [
         {
           "name": "9to5Mac (release timing)",
@@ -3097,6 +3105,10 @@
         {
           "name": "MacRumors (Dec 9)",
           "url": "https://www.macrumors.com/2026/12/09/ios-27-3-whats-new/"
+        },
+        {
+          "name": "9to5Mac (Dec 11)",
+          "url": "https://9to5mac.com/2026/12/11/ios-27-3-launches-next-week-here-are-my-three-favorite-new-features/"
         }
       ]
     },
@@ -3875,12 +3887,12 @@
       ],
       "type": "Game",
       "date": "2026-12-11",
-      "date_label": "Dec 11, 2026, 11 AM PT (free-to-play)",
+      "date_label": "Dec 11, 2026 (free-to-play, out now)",
       "precision": "day",
-      "status": "Confirmed",
+      "status": "Released",
       "price": "",
-      "summary": "Path of Exile 2 leaves early access on Dec 11 with its finished six-act campaign, two new classes and a new league.",
-      "details": "Grinding Gear Games' 1.0 update adds the Shadow (daggers, traps, stealth) and Duelist (swords, stances) classes, Acts 5 and 6, the base-building 'Conquerors of Wraeclast' league with faction battles over castles on the Atlas, 25+ new maps, a trimmed atlas passive tree (about 70 nodes instead of 300+), reworked support gems and jewel sockets, and about 40 new uniques, per PC Gamer's breakdown of the reveal. Update Dec 8: Grinding Gear Games published the 1.0 patch notes ahead of the Dec 11 launch; PC Gamer counts about 36,000 words of changes. Update Dec 11: per Grinding Gear Games' 1.0 FAQ, the game goes live at 11 AM PT (7 PM UTC) on all platforms at once and becomes free-to-play; realms closed 12 hours earlier for the roughly 150GB update (Outsider Gaming).",
+      "summary": "Path of Exile 2 has left early access: the free-to-play 1.0 release adds the final two acts, the Shadow and Duelist classes and a new league.",
+      "details": "Grinding Gear Games' 1.0 update adds the Shadow (daggers, traps, stealth) and Duelist (swords, stances) classes, Acts 5 and 6, the base-building 'Conquerors of Wraeclast' league with faction battles over castles on the Atlas, 25+ new maps, a trimmed atlas passive tree (about 70 nodes instead of 300+), reworked support gems and jewel sockets, and about 40 new uniques, per PC Gamer's breakdown of the reveal. Update Dec 8: Grinding Gear Games published the 1.0 patch notes ahead of the Dec 11 launch; PC Gamer counts about 36,000 words of changes. Update Dec 11: per Grinding Gear Games' 1.0 FAQ, the game goes live at 11 AM PT (7 PM UTC) on all platforms at once and becomes free-to-play; realms closed 12 hours earlier for the roughly 150GB update (Outsider Gaming). Update Dec 12: the 1.0 release went live on Dec 11 as scheduled. Steam concurrent players peaked at about 573,000 on launch day per SteamDB, just under the early-access record of about 578,500 from December 2024; console and standalone-client players are not counted (Notebookcheck). Grinding Gear Games had said it hoped to pass a million players on Steam.",
       "sources": [
         {
           "name": "PC Gamer",
@@ -3897,6 +3909,10 @@
         {
           "name": "Outsider Gaming (release time)",
           "url": "https://outsidergaming.com/path-of-exile-2-1-0-release-time/"
+        },
+        {
+          "name": "Notebookcheck (Dec 12, player count)",
+          "url": "https://www.notebookcheck.net/Path-of-Exile-2-Steam-player-count-set-to-top-578K-record-after-1-0-release-date.1475268.0.html"
         }
       ]
     },
@@ -4756,7 +4772,7 @@
       "status": "Released",
       "price": "From CNY 12,999 (12GB/256GB); Collector's Edition from CNY 15,999",
       "summary": "Huawei launched the Mate X8 book-style foldable in China on Nov 24 with an 8.2-inch inner screen, the Kirin 9050 Pro and a 6,200mAh battery, from CNY 12,999.",
-      "details": "Huawei announced the event on Weibo on Nov 16. The teaser shows a purple Mate X8 with a round, four-camera Mate-style camera island. Huawei Central lists a 50MP variable-aperture main camera, a 40MP ultrawide and a 50MP 3.5x telephoto macro; leaks point to an 8.15-inch inner and 6.5-inch cover screen and a Kirin 9050-series chip, but specs and prices are not official yet. See the rumor tracker for the leaked details. Update Nov 19: Huawei says the Mate 90 Air thin phone and the Watch Air will also be unveiled at this event (see their entries). Update Nov 24 (launched): Huawei's spec page lists an 8.2-inch 2424x2340 LTPO inner OLED and a 6.54-inch dual-layer LTPO cover OLED (both 1-120Hz), the Kirin 9050 Pro on every model, HarmonyOS 7.0, 4.2mm unfolded and 8.95mm folded, about 237g (239g Collector's Edition), and a 6,200mAh battery with 66W wired and 50W wireless charging. Cameras: 50MP RYYB variable-aperture main (f/1.49-4.0, 1/1.28-inch on the Collector's Edition), 40MP ultrawide and 50MP periscope telephoto; it also works with Huawei's Ruiying Z10 1-inch camera add-on. Prices: CNY 12,999 (12/256GB) and CNY 13,999 (12/512GB); the 16GB Collector's Edition (512GB to 2TB) starts at CNY 15,999. Pre-sales opened Nov 24 at 18:08 China time, open sales start Dec 4 and the 2TB Collector's Edition follows Dec 20. No international launch has been announced.",
+      "details": "Huawei announced the event on Weibo on Nov 16. The teaser shows a purple Mate X8 with a round, four-camera Mate-style camera island. Huawei Central lists a 50MP variable-aperture main camera, a 40MP ultrawide and a 50MP 3.5x telephoto macro; leaks point to an 8.15-inch inner and 6.5-inch cover screen and a Kirin 9050-series chip, but specs and prices are not official yet. See the rumor tracker for the leaked details. Update Nov 19: Huawei says the Mate 90 Air thin phone and the Watch Air will also be unveiled at this event (see their entries). Update Nov 24 (launched): Huawei's spec page lists an 8.2-inch 2424x2340 LTPO inner OLED and a 6.54-inch dual-layer LTPO cover OLED (both 1-120Hz), the Kirin 9050 Pro on every model, HarmonyOS 7.0, 4.2mm unfolded and 8.95mm folded, about 237g (239g Collector's Edition), and a 6,200mAh battery with 66W wired and 50W wireless charging. Cameras: 50MP RYYB variable-aperture main (f/1.49-4.0, 1/1.28-inch on the Collector's Edition), 40MP ultrawide and 50MP periscope telephoto; it also works with Huawei's Ruiying Z10 1-inch camera add-on. Prices: CNY 12,999 (12/256GB) and CNY 13,999 (12/512GB); the 16GB Collector's Edition (512GB to 2TB) starts at CNY 15,999. Pre-sales opened Nov 24 at 18:08 China time, open sales start Dec 4 and the 2TB Collector's Edition follows Dec 20. No international launch has been announced. Update Dec 11: Huawei teased the Mate X8's global launch on X, focusing on its brighter tandem OLED inner screen and reduced crease; no date or price yet (GSMArena).",
       "sources": [
         {
           "name": "Android Authority (launch and prices)",
@@ -4789,6 +4805,10 @@
         {
           "name": "MobiDevices (sale dates)",
           "url": "https://mobidevices.com/en/huawei-mate-x8"
+        },
+        {
+          "name": "GSMArena (Dec 11, global tease)",
+          "url": "https://www.gsmarena.com/huawei_teases_the_global_launch_of_the_mate_x8-news-75862.php"
         }
       ]
     },
@@ -5325,7 +5345,7 @@
       "status": "Expected",
       "price": "From 169,900 AED (SU7 Standard) to 375,900 AED (SU7 Ultra)",
       "summary": "Xiaomi's cars go on sale outside China for the first time, in the UAE through distributor Gargash Prime Automotive.",
-      "details": "13 variants of the SU7 sedan, YU7 SUV and Skynomad extended-range SUV are listed. First deliveries of the SU7 Standard and Ultra, YU7 Standard and Skynomad N70 Pro are scheduled for December 2026, with the remaining variants in February 2027 (CarNewsChina via Electrek). Lei Jun said at the APEC CEO Summit on Nov 17 that Xiaomi will enter Western car markets next year. Update Dec 1: Gargash Prime's site still lists the YU7 Standard as 'December 2026, built to order'; no deliveries have been reported yet. Update Dec 10: still no reports of first UAE deliveries.",
+      "details": "13 variants of the SU7 sedan, YU7 SUV and Skynomad extended-range SUV are listed. First deliveries of the SU7 Standard and Ultra, YU7 Standard and Skynomad N70 Pro are scheduled for December 2026, with the remaining variants in February 2027 (CarNewsChina via Electrek). Lei Jun said at the APEC CEO Summit on Nov 17 that Xiaomi will enter Western car markets next year. Update Dec 1: Gargash Prime's site still lists the YU7 Standard as 'December 2026, built to order'; no deliveries have been reported yet. Update Dec 10: still no reports of first UAE deliveries. Update Dec 12: still no reports of first UAE deliveries found.",
       "sources": [
         {
           "name": "Electrek",
@@ -5580,7 +5600,7 @@
       "status": "Confirmed",
       "price": "Plus, Pro and Business plans; extra credits purchasable",
       "summary": "From December, ChatGPT, Work and Codex draw on one usage allowance measured in tokens on paid plans; Instant chat is exempt.",
-      "details": "An OpenAI support page (reported by Android Authority) says the change applies to Plus, Pro and Business. Today Work and Codex share a limit while regular ChatGPT chats have their own; from December heavy Codex use can reduce what is left for ChatGPT Thinking or deep research, and vice versa. Usage will be counted in tokens rather than messages, so bigger models and longer tasks use more. OpenAI has not said how large the combined allowances are, but says most users should hit limits less often. Remaining usage shows under Settings > Usage. It comes as OpenAI starts testing a combined Chat and Work experience with a small group of Pro users. Update Dec 10: subscriber reports on OpenAI's community forum and r/codex (collected by Codex Insider on Dec 9) say the shared allowance is now live and drains faster, but OpenAI has not published a dated announcement that the switch is complete, so we are not marking it released yet. OpenAI's Codex help page describes a shared allowance for Codex, ChatGPT Work and other agent features.",
+      "details": "An OpenAI support page (reported by Android Authority) says the change applies to Plus, Pro and Business. Today Work and Codex share a limit while regular ChatGPT chats have their own; from December heavy Codex use can reduce what is left for ChatGPT Thinking or deep research, and vice versa. Usage will be counted in tokens rather than messages, so bigger models and longer tasks use more. OpenAI has not said how large the combined allowances are, but says most users should hit limits less often. Remaining usage shows under Settings > Usage. It comes as OpenAI starts testing a combined Chat and Work experience with a small group of Pro users. Update Dec 10: subscriber reports on OpenAI's community forum and r/codex (collected by Codex Insider on Dec 9) say the shared allowance is now live and drains faster, but OpenAI has not published a dated announcement that the switch is complete, so we are not marking it released yet. OpenAI's Codex help page describes a shared allowance for Codex, ChatGPT Work and other agent features. Update Dec 12: still no dated OpenAI announcement that the shared allowance has reached everyone. With GPT-6.3 Astra (Dec 11), OpenAI gives Plus, Pro and Business users 3x the usage of GPT-6.2 Astra (MacRumors).",
       "sources": [
         {
           "name": "Android Authority",
@@ -5593,6 +5613,10 @@
         {
           "name": "OpenAI Help Center (Codex with ChatGPT)",
           "url": "https://help.openai.com/en/articles/11369540"
+        },
+        {
+          "name": "MacRumors (Dec 11, GPT-6.3)",
+          "url": "https://www.macrumors.com/2026/12/11/openai-gpt-6-3-astra/"
         }
       ]
     },
@@ -5906,12 +5930,12 @@
       ],
       "type": "Game",
       "date": "2026-12-11",
-      "date_label": "Dec 11, 2026",
+      "date_label": "Dec 11, 2026 (free update, out now)",
       "precision": "day",
-      "status": "Confirmed",
+      "status": "Released",
       "price": "Free",
-      "summary": "Silksong's first content expansion, the nautical-themed Sea of Sorrow, arrives as a free update on Dec 11.",
-      "details": "Revealed in Team Cherry's 'Cherry Time!' presentation on Nov 27. Team Cherry says it adds multiple new areas, power-ups and bosses; the trailer also shows new NPCs. It is the game's first content update since launch. Update Dec 10: Team Cherry has not posted a release time; PC Gamer guesses about 7 AM PT on Dec 11 based on past Silksong timings. It is a free update, so there is no preload. Update Dec 11 (morning PT): still no official release time from Team Cherry; release-time guides estimate 6-7 AM PT based on past Silksong launches.",
+      "summary": "Silksong's first content expansion, the nautical Sea of Sorrow, is out now as a free update.",
+      "details": "Revealed in Team Cherry's 'Cherry Time!' presentation on Nov 27. Team Cherry says it adds multiple new areas, power-ups and bosses; the trailer also shows new NPCs. It is the game's first content update since launch. Update Dec 10: Team Cherry has not posted a release time; PC Gamer guesses about 7 AM PT on Dec 11 based on past Silksong timings. It is a free update, so there is no preload. Update Dec 11 (morning PT): still no official release time from Team Cherry; release-time guides estimate 6-7 AM PT based on past Silksong launches. Update Dec 11 (release): Team Cherry released Sea of Sorrow on Dec 11, adding a new crest, tools, quests, characters and enemies. SteamDB showed more than 250,000 people playing Silksong on Steam shortly after the update went live, putting the game back in Steam's top 10 most played (PC Gamer).",
       "sources": [
         {
           "name": "PC Gamer",
@@ -5920,6 +5944,10 @@
         {
           "name": "PC Gamer (Dec 10, release time)",
           "url": "https://www.pcgamer.com/games/action/silksong-sea-of-sorrow-release-date-launch-time/"
+        },
+        {
+          "name": "PC Gamer (Dec 11, launch)",
+          "url": "https://www.pcgamer.com/games/action/sea-of-sorrow-sends-silksong-back-up-the-steam-charts-with-over-250-000-concurrent-patch-day-players/"
         }
       ]
     },
@@ -6341,7 +6369,7 @@
       "status": "Confirmed",
       "price": "",
       "summary": "OnePlus confirmed its China-only Turbo 7 series, now with a Pro model, for this month, teasing a purple flat-backed design with what looks like a cooling-fan vent.",
-      "details": "OnePlus announced the series on Weibo on Dec 1 (Gadgets 360, IT Home). The teaser shows a horizontal camera bar with two cameras and a vent, suggesting active cooling. Reports say the Turbo 7 uses an unreleased Snapdragon chip, a 200MP main camera and a screen up to 185Hz; OnePlus has not confirmed specs. See our rumor tracker for the Turbo 7 Pro chip leak. Update Dec 4: a OnePlus PYN110, believed to be the standard Turbo 7, appeared on Geekbench with a MediaTek MT6881 (Dimensity 7500), 12GB RAM and Android 17, a big step down from the Turbo 6's Snapdragon 8s Gen 4; the same model passed 3C with 80W charging (GSMArena). OnePlus has not confirmed the chip; see our rumor tracker. Update Dec 6: the Turbo 7 Pro (PYP110) appeared on Geekbench with the standard Snapdragon 8 Gen 5 (2x 3.80GHz + 6x 3.32GHz), 12GB RAM and Android 17, scoring 2,321 single-core and 9,103 multi-core; OnePlus China president Li Jie has confirmed the high-refresh display (Gizmochina). Still no date or price. Update Dec 8: Digital Chat Station says the Turbo 7 will be OnePlus's first phone with a 10,000mAh battery, using a single cell rather than a split design (Android Authority). Not confirmed; see the rumor tracker. Update Dec 11: OnePlus revealed the Turbo 7 Pro's design on Weibo: a metal frame, Crystal Shield glass, a square camera module and Obsidian Gray, Victory Purple and Light Chaser White colors. It has no built-in fan; instead an optional case with a fan draws power through pogo pins next to the camera. OnePlus also confirms 165Hz system-wide, and pre-orders are open on the Oppo China store. Still no launch date or price (GSMArena).",
+      "details": "OnePlus announced the series on Weibo on Dec 1 (Gadgets 360, IT Home). The teaser shows a horizontal camera bar with two cameras and a vent, suggesting active cooling. Reports say the Turbo 7 uses an unreleased Snapdragon chip, a 200MP main camera and a screen up to 185Hz; OnePlus has not confirmed specs. See our rumor tracker for the Turbo 7 Pro chip leak. Update Dec 4: a OnePlus PYN110, believed to be the standard Turbo 7, appeared on Geekbench with a MediaTek MT6881 (Dimensity 7500), 12GB RAM and Android 17, a big step down from the Turbo 6's Snapdragon 8s Gen 4; the same model passed 3C with 80W charging (GSMArena). OnePlus has not confirmed the chip; see our rumor tracker. Update Dec 6: the Turbo 7 Pro (PYP110) appeared on Geekbench with the standard Snapdragon 8 Gen 5 (2x 3.80GHz + 6x 3.32GHz), 12GB RAM and Android 17, scoring 2,321 single-core and 9,103 multi-core; OnePlus China president Li Jie has confirmed the high-refresh display (Gizmochina). Still no date or price. Update Dec 8: Digital Chat Station says the Turbo 7 will be OnePlus's first phone with a 10,000mAh battery, using a single cell rather than a split design (Android Authority). Not confirmed; see the rumor tracker. Update Dec 11: OnePlus revealed the Turbo 7 Pro's design on Weibo: a metal frame, Crystal Shield glass, a square camera module and Obsidian Gray, Victory Purple and Light Chaser White colors. It has no built-in fan; instead an optional case with a fan draws power through pogo pins next to the camera. OnePlus also confirms 165Hz system-wide, and pre-orders are open on the Oppo China store. Still no launch date or price (GSMArena). Update Dec 11 (later): OnePlus showed the standard Turbo 7 (flat frame, square camera module, black) with pre-bookings open in China, and confirmed at a gaming-cooling event that the Turbo 7 Pro uses the Snapdragon 8 Gen 5 with a 185Hz display. GSMArena expects the launch next week; no date yet.",
       "sources": [
         {
           "name": "Gadgets 360",
@@ -6366,6 +6394,10 @@
         {
           "name": "GSMArena (Dec 11, Turbo 7 Pro design)",
           "url": "https://www.gsmarena.com/oneplus_turbo_7_pros_design_and_colors_revealed_to_offer_a_pin_connected_fan-news-75855.php"
+        },
+        {
+          "name": "GSMArena (Dec 11, Turbo 7 design)",
+          "url": "https://www.gsmarena.com/oneplus_turbo_7_design_revealed_turbo_7_pro_chipset_confirmed-news-75874.php"
         }
       ]
     },
@@ -6646,7 +6678,7 @@
       "status": "Confirmed",
       "price": "",
       "summary": "vivo confirmed its S70 series launches in China on Dec 14; its post points to a standard S70 and an S70 Flagship Edition.",
-      "details": "vivo announced the date on Weibo after opening blind pre-orders late last month, with a teaser showing one phone with a portrait light accessory that has its own flash. vivo has not shown the designs or given specs. Leaks say the Flagship Edition has a 6.59-inch LTPS screen, a Snapdragon 8s Gen 4, a 7,000mAh battery, a 64MP periscope with 200mm teleconverter support and a 50MP selfie camera; those are unconfirmed (see our rumor tracker). Update Dec 7: vivo posted the first official look on Weibo: a design close to the S60 with a wide horizontal camera island, three colors (a patterned white, light blue and gray) and pre-orders on vivo's China store. Tipster Digital Chat Station says the S70 uses the Dimensity 8450 and the S70 Flagship Edition the Snapdragon 8s Gen 4; those chips are not confirmed.",
+      "details": "vivo announced the date on Weibo after opening blind pre-orders late last month, with a teaser showing one phone with a portrait light accessory that has its own flash. vivo has not shown the designs or given specs. Leaks say the Flagship Edition has a 6.59-inch LTPS screen, a Snapdragon 8s Gen 4, a 7,000mAh battery, a 64MP periscope with 200mm teleconverter support and a 50MP selfie camera; those are unconfirmed (see our rumor tracker). Update Dec 7: vivo posted the first official look on Weibo: a design close to the S60 with a wide horizontal camera island, three colors (a patterned white, light blue and gray) and pre-orders on vivo's China store. Tipster Digital Chat Station says the S70 uses the Dimensity 8450 and the S70 Flagship Edition the Snapdragon 8s Gen 4; those chips are not confirmed. Update Dec 12: vivo confirmed on Weibo that the S70 Flagship Edition uses the Snapdragon 8s Gen 4, has an 8,000mAh battery (larger than the 7,000mAh leak) and an ultrasonic under-display fingerprint reader. Charging speed has not been confirmed; 90W is expected (GSMArena).",
       "sources": [
         {
           "name": "GSMArena",
@@ -6655,6 +6687,10 @@
         {
           "name": "GSMArena (Dec 7)",
           "url": "https://www.gsmarena.com/heres_your_first_look_at_the_upcoming_vivo_s70_lineup-news-75795.php"
+        },
+        {
+          "name": "GSMArena (Dec 12)",
+          "url": "https://www.gsmarena.com/vivo_s70_flagship_editions_key_specs_confirmed_ahead_of_launch-news-75878.php"
         }
       ]
     },
@@ -7425,6 +7461,172 @@
         {
           "name": "GSMArena (Dec 10)",
           "url": "https://www.gsmarena.com/huawei_freebuds_7_go_global_alongside_new_colors_for_freeclip_2_and_freeclip_2s-news-75839.php"
+        }
+      ]
+    },
+    {
+      "id": "gpt-6-3-astra",
+      "name": "GPT-6.3 Astra",
+      "brand": "OpenAI",
+      "categories": [
+        "ai"
+      ],
+      "type": "AI model",
+      "date": "2026-12-11",
+      "date_label": "Dec 11, 2026 (rolling out)",
+      "precision": "day",
+      "status": "Released",
+      "price": "API $8/$40 per million input/output tokens",
+      "summary": "OpenAI's new flagship GPT-6.3 Astra understands audio and video natively and adds a 'persistent' mode for long-running Codex tasks.",
+      "details": "Rolling out in ChatGPT and Codex for Plus, Pro, Business, Edu and Enterprise users, with 3x the usage of GPT-6.2 Astra on Plus, Pro and Business. It processes sound and video directly instead of via transcripts and still frames. OpenAI says it beats Claude Fable 5.2 and Gemini 4 Neon on most coding and professional-work benchmarks. A new persistent mode in Codex and the Responses API lets it work on one task for hours, sometimes over a day. API pricing is unchanged from GPT-6.2 Astra. OpenAI rates it Critical for cybersecurity and High for AI self-improvement, biological and chemical capabilities, with tighter limits on high-risk cyber help (MacRumors, The Verge).",
+      "sources": [
+        {
+          "name": "MacRumors",
+          "url": "https://www.macrumors.com/2026/12/11/openai-gpt-6-3-astra/"
+        },
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra"
+        }
+      ]
+    },
+    {
+      "id": "android-auto-redesign-beta",
+      "name": "Android Auto redesign (beta)",
+      "brand": "Google",
+      "categories": [
+        "android"
+      ],
+      "type": "Software",
+      "date": "2026-12-11",
+      "date_label": "Dec 11, 2026 (public beta)",
+      "precision": "day",
+      "status": "Released",
+      "price": "Free",
+      "summary": "Google's Android Auto redesign, first shown at I/O in May, is now in public beta with a light mode, Quick Settings and a less intrusive Gemini.",
+      "details": "Beta testers enrolled through the Play Store get edge-to-edge visuals, rounded corners, new fonts and animations, a light theme (with an Auto option), a Quick Settings panel from the status bar and a Gemini waveform that stays in the status bar. Google announced it on Reddit and is asking testers about display fit on unusual screens. Widgets are not in the beta yet. No date for the stable release (Android Police, 9to5Google).",
+      "sources": [
+        {
+          "name": "Android Police",
+          "url": "https://www.androidpolice.com/the-new-android-auto-experience-heads-to-beta-testing/"
+        },
+        {
+          "name": "9to5Google",
+          "url": "https://9to5google.com/2026/12/11/android-auto-redesign-beta-updates-widgets/"
+        }
+      ]
+    },
+    {
+      "id": "unreal-engine-5-9",
+      "name": "Unreal Engine 5.9",
+      "brand": "Epic Games",
+      "categories": [
+        "gaming"
+      ],
+      "type": "Software",
+      "date": "2026-12-11",
+      "date_label": "Dec 11, 2026",
+      "precision": "day",
+      "status": "Released",
+      "price": "",
+      "summary": "Epic's Unreal Engine 5.9 is out with built-in AI agent tools, experimental web browser support and native Gaussian splats.",
+      "details": "Unreal MCP now starts with the editor; Unreal Assistant lets developers use Claude Code, Codex, Cursor or OpenCode inside the editor; Unreal Canvas generates concept art, meshes and video from prompts. It also adds experimental WebAssembly/WebGPU browser builds (mobile renderer, source build required), Gaussian splat import with Niagara support, faster Nanite culling and Dynamic Wind. PC Gamer expects Unreal Engine 6 early access in 2027.",
+      "sources": [
+        {
+          "name": "PC Gamer",
+          "url": "https://www.pcgamer.com/hardware/unreal-engine-5-9-is-here-and-surprise-surprise-its-stuffed-with-generative-ai-tools-although-games-can-run-in-web-browsers-now-so-thats-pretty-cool/"
+        }
+      ]
+    },
+    {
+      "id": "discord-phoenix",
+      "name": "Discord Phoenix (Rust client, early access)",
+      "brand": "Discord",
+      "categories": [
+        "gaming"
+      ],
+      "type": "Software",
+      "date": "2026-12-11",
+      "date_label": "Dec 11, 2026 (Nitro early access)",
+      "precision": "day",
+      "status": "Released",
+      "price": "Nitro (early access); free for all later",
+      "summary": "Discord is replacing its Electron app with Phoenix, a Rust-based client now in early access for Nitro subscribers.",
+      "details": "Phoenix uses a shared Rust core with the GPUI framework on desktop and native interfaces on mobile, promising faster startup and lower RAM and CPU use. It is available to Nitro members on Windows, macOS, Linux, iOS and Android, who can switch back to the old client; Nitro Basic is excluded, and a small share of free users get it via A/B tests. Discord will make it the default free update once stable but has given no date (Ars Technica).",
+      "sources": [
+        {
+          "name": "Ars Technica",
+          "url": "https://arstechnica.com/gadgets/2026/12/discord-is-ditching-electron-for-a-new-rust-based-client/"
+        }
+      ]
+    },
+    {
+      "id": "witchfire-1-0",
+      "name": "Witchfire 1.0",
+      "brand": "The Astronauts",
+      "categories": [
+        "gaming"
+      ],
+      "type": "Game",
+      "date": "2027-02-16",
+      "date_label": "Feb 16, 2027",
+      "precision": "day",
+      "status": "Confirmed",
+      "price": "",
+      "summary": "The Astronauts' dark-fantasy roguelite shooter Witchfire leaves early access on Feb 16, 2027, after more than three years.",
+      "details": "Announced with a release-date trailer at The Game Awards on Dec 10. Witchfire mixes guns, spells and roguelite runs as a Vatican witch hunter facing the Witch of the Black Sea. It has been in early access on PC (PC Gamer).",
+      "sources": [
+        {
+          "name": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/fps/after-more-than-3-years-in-early-access-witchfire-the-rpg-shooter-where-you-do-murders-for-the-vatican-is-set-to-launch-in-february/"
+        }
+      ]
+    },
+    {
+      "id": "huawei-matepad-air-z-global",
+      "name": "Huawei MatePad Air Z (global)",
+      "brand": "Huawei",
+      "categories": [
+        "android"
+      ],
+      "type": "Tablet",
+      "date": "2026-12-10",
+      "date_label": "Dec 10, 2026 (Europe)",
+      "precision": "day",
+      "status": "Released",
+      "price": "From EUR 599 (8/128GB with keyboard case)",
+      "summary": "Huawei's 12-inch, 144Hz MatePad Air Z tablet launched globally from EUR 599 with a keyboard case.",
+      "details": "Announced at Huawei's Dec 10 Istanbul event alongside the Pura X Max. 12-inch 2800x1840 3:2 LCD at 144Hz (900 nits, optional PaperMatte), Kirin T93SD, 8/12GB RAM, 128/256GB storage, 10,100mAh battery with 66W charging and stylus support. EUR 699 for the 8/256GB PaperMatte and EUR 799 for 12GB RAM (GSMArena).",
+      "sources": [
+        {
+          "name": "GSMArena",
+          "url": "https://www.gsmarena.com/huawei_matepad_air_z_goes_global-news-75871.php"
+        }
+      ]
+    },
+    {
+      "id": "lexus-tz",
+      "name": "2027 Lexus TZ",
+      "brand": "Lexus",
+      "categories": [
+        "evs"
+      ],
+      "type": "EV",
+      "date": "2026-12-08",
+      "date_label": "On sale Dec 2026 (Premium); other trims early 2027",
+      "precision": "day",
+      "status": "Released",
+      "price": "From $64,050 (incl. $1,550 delivery)",
+      "summary": "Lexus's first three-row electric SUV, the TZ, is reaching US dealers from $64,050 with up to 315 miles of EPA range.",
+      "details": "The TZ 450e Premium (76.96kWh, 253 miles) arrives first; the Premium Touring ($72,050, 95.82kWh, 315 miles) and Luxury ($80,550, 279 miles) follow in early 2027. All have 308hp dual-motor AWD, a native NACS port and DC charging up to 150kW (10-80% in about 35 minutes) (Electrek, Dec 8).",
+      "sources": [
+        {
+          "name": "Electrek",
+          "url": "https://electrek.co/2026/12/08/lexus-tz-on-sale-under-65000-long-range-version-costs-more/"
+        },
+        {
+          "name": "Kelley Blue Book",
+          "url": "https://www.kbb.com/car-news/all-new-2027-lexus-tz-priced-from-64050/"
         }
       ]
     }

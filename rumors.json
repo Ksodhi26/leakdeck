@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11",
+  "updated": "2026-12-12",
   "scale": {
     "Confirmed": "Announced by the company or shown in an official source.",
     "Likely": "Multiple credible outlets or hard evidence (certifications, databases, supply chain), but no official word.",
@@ -712,10 +712,10 @@
         "ai"
       ],
       "status": "Active",
-      "updated": "2026-10-17",
-      "expected": "Not before end of Feb 2027",
+      "updated": "2026-12-12",
+      "expected": "2027 (reveal no longer planned for 2026)",
       "claim": "The first Jony Ive-designed OpenAI device is a hockey-puck-sized speaker with a camera and sensors, priced around $200-$300.",
-      "why": "Form factor and price come from reports and leaks that OpenAI has not confirmed. One piece is firm: a court filing says no shipping before the end of February 2027.",
+      "why": "Form factor and price come from reports and leaks that OpenAI has not confirmed. One piece is firm: a court filing says no shipping before the end of February 2027. Update Dec 12: OpenAI told Fortune it will not reveal the device in 2026; Fortune notes Bloomberg reports it is built around OpenAI's Dots agent. Form factor and price remain unconfirmed.",
       "sources": [
         {
           "name": "MacRumors",
@@ -728,6 +728,10 @@
         {
           "name": "Business Insider",
           "url": "https://www.businessinsider.com/openai-timeline-hardware-ai-device-launch-jony-ive-iyo-2026-2"
+        },
+        {
+          "name": "Fortune via Yahoo (Dec 12)",
+          "url": "https://tech.yahoo.com/ai/apple-intelligence/articles/exclusive-openai-not-reveal-hardware-001729267.html"
         }
       ],
       "first_reported": "2026-02-20"
@@ -2031,16 +2035,16 @@
     {
       "id": "vivo-s70-periscope-teleconverter",
       "title": "vivo S70 launches soon with a 64MP periscope that supports a teleconverter",
-      "rating": "Rumor",
+      "rating": "Likely",
       "categories": [
         "android"
       ],
       "status": "Active",
       "first_reported": "2026-10-24",
-      "updated": "2026-12-04",
-      "expected": "Not announced (China; S70 and S70 Pro reportedly together)",
+      "updated": "2026-12-12",
+      "expected": "Dec 14, 2026 (China launch)",
       "claim": "vivo's next S-series phone, the S70, has a 64MP Sony LYT-610 periscope telephoto with support for a 200mm teleconverter, a 6.59-inch 1.5K LTPS OLED screen and the Snapdragon 8s Gen 4.",
-      "why": "From tipster Digital Chat Station on Weibo, relayed by GSMArena; he says it is based on an engineering sample and that vivo tested, then dropped, a rear screen. DCS has a good record on Chinese phones, but this is a single source and vivo has said nothing. The S60 launched in May, so a late-2026 successor fits vivo's cadence. Update Oct 30: DCS added more detail, relayed by Gizmochina: the Snapdragon 8s Gen 4, a 50MP main, 8MP ultrawide and 50MP selfie camera, and support for a 200mm teleconverter. It is still the same single tipster, and reports point to a November launch in China. Update Nov 9: Digital Chat Station's latest leak (via 91mobiles and My Mobile India) adds an S70 Pro alongside the S70: both reportedly use the Snapdragon 8s Gen 4 and a 6.59-inch 1.5K 144Hz OLED, the S70 with up to an 8,000mAh battery and the Pro with a 200MP main camera, 64MP periscope and 7,000mAh-plus battery, both with 90W charging. 91mobiles says the Pro may go global as the V90 Pro. Still one tipster and no word from vivo, so it stays a Rumor. Update Nov 22: a new leak with a purported live photo of the S70 Pro (via GSMArena) repeats 200mm teleconverter support, a 200MP main, 64MP LYT-610 OIS telephoto, 8MP ultrawide and 50MP selfie camera, a 6.59-inch 1.5K LTPS OLED, Snapdragon 8s Gen 4, 7,000mAh-plus battery with about 90W charging, a metal frame and IP69. It matches earlier details; vivo still hasn't announced a date, so it stays a Rumor. Update Dec 4: vivo confirmed on Weibo that the S70 series launches in China on Dec 14, apparently as an S70 and S70 Flagship Edition, but has not confirmed any specs (GSMArena). The specs stay a Rumor until launch day.",
+      "why": "From tipster Digital Chat Station on Weibo, relayed by GSMArena; he says it is based on an engineering sample and that vivo tested, then dropped, a rear screen. DCS has a good record on Chinese phones, but this is a single source and vivo has said nothing. The S60 launched in May, so a late-2026 successor fits vivo's cadence. Update Oct 30: DCS added more detail, relayed by Gizmochina: the Snapdragon 8s Gen 4, a 50MP main, 8MP ultrawide and 50MP selfie camera, and support for a 200mm teleconverter. It is still the same single tipster, and reports point to a November launch in China. Update Nov 9: Digital Chat Station's latest leak (via 91mobiles and My Mobile India) adds an S70 Pro alongside the S70: both reportedly use the Snapdragon 8s Gen 4 and a 6.59-inch 1.5K 144Hz OLED, the S70 with up to an 8,000mAh battery and the Pro with a 200MP main camera, 64MP periscope and 7,000mAh-plus battery, both with 90W charging. 91mobiles says the Pro may go global as the V90 Pro. Still one tipster and no word from vivo, so it stays a Rumor. Update Nov 22: a new leak with a purported live photo of the S70 Pro (via GSMArena) repeats 200mm teleconverter support, a 200MP main, 64MP LYT-610 OIS telephoto, 8MP ultrawide and 50MP selfie camera, a 6.59-inch 1.5K LTPS OLED, Snapdragon 8s Gen 4, 7,000mAh-plus battery with about 90W charging, a metal frame and IP69. It matches earlier details; vivo still hasn't announced a date, so it stays a Rumor. Update Dec 4: vivo confirmed on Weibo that the S70 series launches in China on Dec 14, apparently as an S70 and S70 Flagship Edition, but has not confirmed any specs (GSMArena). The specs stay a Rumor until launch day. Update Dec 12: vivo confirmed on Weibo that the S70 Flagship Edition uses the Snapdragon 8s Gen 4 (plus an 8,000mAh battery and ultrasonic fingerprint reader), matching the leak's chip and the Dec 14 launch is confirmed. The periscope, teleconverter and screen details are still unofficial. Raised to Likely; the launch should settle it.",
       "sources": [
         {
           "name": "GSMArena (Nov 22, S70 Pro live photo)",
@@ -2065,6 +2069,10 @@
         {
           "name": "GSMArena (Dec 14 date)",
           "url": "https://www.gsmarena.com/vivo_s70_series_launch_date_is_now_official-news-75774.php"
+        },
+        {
+          "name": "GSMArena (Dec 12)",
+          "url": "https://www.gsmarena.com/vivo_s70_flagship_editions_key_specs_confirmed_ahead_of_launch-news-75878.php"
         }
       ]
     },
@@ -4947,7 +4955,7 @@
     {
       "status": "Active",
       "first_reported": "2026-11-22",
-      "updated": "2026-11-22",
+      "updated": "2026-12-12",
       "id": "galaxy-s27-gen-video-shorts",
       "title": "Galaxy S27 adds 'Gen Video' and 'Shorts' AI video tools, with only a few free generations",
       "rating": "Rumor",
@@ -4958,11 +4966,15 @@
       ],
       "expected": "Galaxy S27 launch (early 2027)",
       "claim": "Galaxy S27 phones get Gen Video (prompt- and preset-based AI video generation) and an opt-in Shorts tool that turns up to 30 photos into a video; after three free videos, users must buy credits or a Pro/Premium plan.",
-      "why": "Based on leaked screenshots from CipherProject, relayed by Sammy Fans. Screenshots are better evidence than a tipster's word, but this is one source, the paywall details could change, and Samsung has not announced either tool. It fits earlier reports of a paid Galaxy Premium app. Rumor.",
+      "why": "Based on leaked screenshots from CipherProject, relayed by Sammy Fans. Screenshots are better evidence than a tipster's word, but this is one source, the paywall details could change, and Samsung has not announced either tool. It fits earlier reports of a paid Galaxy Premium app. Rumor. Update Dec 11: SamMobile found and tested Gen Video in the One UI 9.5 beta Gallery app (5, 8 or 10-second clips from a photo, 8 preset styles, 720p for now), so the tool itself is real; whether it is paywalled is still speculation (Android Police). Stays Rumor until Samsung details pricing.",
       "sources": [
         {
           "name": "Sammy Fans",
           "url": "https://www.sammyfans.com/2026/11/21/samsung-galaxy-s27-gen-video-ai-shorts-video-tools-leak/"
+        },
+        {
+          "name": "Android Police (Dec 11)",
+          "url": "https://www.androidpolice.com/samsung-may-want-you-to-pay-for-galaxy-s27-coolest-ai-features/"
         }
       ]
     },
@@ -6426,7 +6438,7 @@
     {
       "status": "Active",
       "first_reported": "2026-12-04",
-      "updated": "2026-12-04",
+      "updated": "2026-12-12",
       "id": "oneplus-turbo-7-dimensity-7500",
       "title": "The standard OnePlus Turbo 7 steps down to a Dimensity 7500",
       "rating": "Rumor",
@@ -6436,11 +6448,15 @@
       ],
       "expected": "December 2026 (China; OnePlus has confirmed the series for this month)",
       "claim": "The base OnePlus Turbo 7 (model PYN110) uses MediaTek's midrange Dimensity 7500 with 12GB of RAM and 80W charging, a big step down from the Turbo 6's Snapdragon 8s Gen 4, while the Turbo 7 Pro keeps a flagship-class Snapdragon.",
-      "why": "Two Geekbench runs show PYN110 with an MT6881 (Dimensity 7500) and Android 17, and the same model number passed 3C with 80W charging (GSMArena). Database entries are hard evidence for the chip, but linking PYN110 to the 'Turbo 7' name is GSMArena's inference and OnePlus has not confirmed. Rumor until the launch.",
+      "why": "Two Geekbench runs show PYN110 with an MT6881 (Dimensity 7500) and Android 17, and the same model number passed 3C with 80W charging (GSMArena). Database entries are hard evidence for the chip, but linking PYN110 to the 'Turbo 7' name is GSMArena's inference and OnePlus has not confirmed. Rumor until the launch. Update Dec 11: OnePlus confirmed the Turbo 7 Pro uses the Snapdragon 8 Gen 5, matching the 'flagship-class Snapdragon' part of this claim. The base Turbo 7's chip is still unconfirmed; launch expected next week. Stays Rumor.",
       "sources": [
         {
           "name": "GSMArena",
           "url": "https://www.gsmarena.com/alleged_oneplus_turbo_7_appears_on_geekbench_reveals_its_chipset-news-75760.php"
+        },
+        {
+          "name": "GSMArena (Dec 11)",
+          "url": "https://www.gsmarena.com/oneplus_turbo_7_design_revealed_turbo_7_pro_chipset_confirmed-news-75874.php"
         }
       ]
     },
@@ -6492,7 +6508,7 @@
     {
       "status": "Active",
       "first_reported": "2026-12-05",
-      "updated": "2026-12-05",
+      "updated": "2026-12-12",
       "id": "huawei-pura-100-pro-max-wide-dual-periscope",
       "title": "Huawei's Pura 100 Pro Max goes wide with two periscope cameras and 10x optical zoom",
       "rating": "Rumor",
@@ -6501,11 +6517,15 @@
       ],
       "expected": "First half of 2027 (China, reported)",
       "claim": "The Pura 90 Pro Max successor, called Pura 100 Pro Max, gets a wide-aspect display like the Pura X View and a quad rear camera with two periscope telephotos, one of them a 50MP sensor reaching 10x optical zoom, plus a Kirin 9050 Pro chip.",
-      "why": "The camera details come from tipster Digital Chat Station on Weibo, relayed by GSMArena; the wide display and chip come from other recent tipster claims. DCS has a decent record on Chinese phones, but this is early, single-source and the name itself is unconfirmed. Huawei has said nothing.",
+      "why": "The camera details come from tipster Digital Chat Station on Weibo, relayed by GSMArena; the wide display and chip come from other recent tipster claims. DCS has a decent record on Chinese phones, but this is early, single-source and the name itself is unconfirmed. Huawei has said nothing. Update Dec 11: another Weibo tipster lists the Pro Max with a 200MP main, 40MP ultrawide, 200MP periscope and an extra 50MP periscope plus a BT.2020 wide screen at 12,000 nits, consistent with the dual-periscope claim (GSMArena). Still tipsters only; stays Rumor.",
       "sources": [
         {
           "name": "GSMArena (citing Digital Chat Station)",
           "url": "https://www.gsmarena.com/huaweis_wide_pura_flagship_said_to_feature_dual_periscope_cameras-news-75780.php"
+        },
+        {
+          "name": "GSMArena (Dec 11)",
+          "url": "https://www.gsmarena.com/new_leak_fills_in_the_camera_specs_of_the_huawei_pura_100_pro_and_pro_max-news-75876.php"
         }
       ]
     },
@@ -7072,22 +7092,31 @@
     {
       "id": "gpt-6-3-astra-imminent",
       "title": "OpenAI is about to release GPT-6.3 Astra, with a new \"persistent\" reasoning mode",
-      "rating": "Likely",
+      "rating": "Confirmed",
       "categories": [
         "ai"
       ],
-      "status": "Active",
+      "status": "Resolved",
       "first_reported": "2026-12-11",
-      "updated": "2026-12-11",
-      "expected": "Imminent (reported); OpenAI has not announced it",
+      "updated": "2026-12-12",
+      "expected": "Released Dec 11, 2026",
       "claim": "OpenAI's next flagship update, GPT-6.3 Astra, is close to release and adds a new 'persistent' reasoning effort level alongside the existing low-to-ultra settings.",
       "why": "Permission entries for 'gpt-6.3-astra' appeared in the page source of OpenAI's Codex enterprise page, with a tenth 'reasoning.persistent' entry no other GPT-6 model has; the references were pulled shortly afterward, and AiBattle says the name also surfaced on openai.com (TestingCatalog). Code traces on OpenAI's own pages are hard evidence that the model exists, and Codex staff have hinted at something 'big', hence Likely. What 'persistent' reasoning does, the timing and any link to the internal model in OpenAI's Dec 9 Mazda research chart are unconfirmed.",
       "sources": [
         {
           "name": "TestingCatalog (Dec 10)",
           "url": "https://www.testingcatalog.com/openai-preps-gpt-6-3-astra-with-persistent-reasoning-option/"
+        },
+        {
+          "name": "MacRumors (Dec 11, launch)",
+          "url": "https://www.macrumors.com/2026/12/11/openai-gpt-6-3-astra/"
+        },
+        {
+          "name": "The Verge (Dec 11)",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra"
         }
-      ]
+      ],
+      "outcome": "Correct. OpenAI released GPT-6.3 Astra on Dec 11, the day after the leak, as its new flagship in ChatGPT and Codex, with a new 'persistent' mode in Codex and the Responses API that lets the model work on one task for hours or more than a day. OpenAI presents it as a mode rather than a reasoning-effort level, a minor difference from the leak's wording (MacRumors, The Verge)."
     },
     {
       "id": "nvidia-rtx-3070-ti-production-restart",
@@ -7152,6 +7181,97 @@
         {
           "name": "9to5Google (Dec 10)",
           "url": "https://9to5google.com/2026/12/10/galaxy-z-fold-9-getting-a-bigger-battery-in-a-thinner-design-report/"
+        }
+      ]
+    },
+    {
+      "id": "moto-buds-loop-camera",
+      "title": "Next Moto Buds Loop gets a camera in each earbud",
+      "rating": "Rumor",
+      "categories": [
+        "android",
+        "ai"
+      ],
+      "status": "Active",
+      "first_reported": "2026-12-11",
+      "updated": "2026-12-11",
+      "expected": "Possibly around CES 2027 (January)",
+      "claim": "Motorola's second-generation Moto Buds Loop open-ear earbuds have a small camera in each bud, likely for its Qira AI assistant, with LED indicators, a rounder case and a textured band.",
+      "why": "Renders leaked via Android Headlines and were reported by 9to5Google and Android Authority. Renders are decent evidence of a real design, but there is no name, specs or date, and Motorola has said nothing. The CES timing is 9to5Google's guess. Rumor.",
+      "sources": [
+        {
+          "name": "9to5Google (Dec 11)",
+          "url": "https://9to5google.com/2026/12/11/leaked-moto-buds-loop-have-a-camera/"
+        },
+        {
+          "name": "Android Authority (Dec 11)",
+          "url": "https://www.androidauthority.com/motorola-camera-equipped-earbuds-3745722/"
+        }
+      ]
+    },
+    {
+      "id": "xiaomi-leeds-firewheel",
+      "title": "Xiaomi to be first with Qualcomm's 'Firewheel' AI coprocessor",
+      "rating": "Rumor",
+      "categories": [
+        "android",
+        "chips",
+        "ai"
+      ],
+      "status": "Active",
+      "first_reported": "2026-12-11",
+      "updated": "2026-12-11",
+      "expected": "After Qualcomm's MWC 2027 announcement (March)",
+      "claim": "Xiaomi is working on a phone codenamed 'Leeds' that pairs Qualcomm's CPN3050 'Firewheel' AI coprocessor with the Snapdragon 8 Elite Extreme Gen 6, including a global version, making it the first phone to use the chip.",
+      "why": "From a report relayed by GSMArena and Android Authority. Qualcomm has confirmed a dedicated AI coprocessor for MWC in March, but the Firewheel name, Xiaomi as launch partner and the Leeds codename are unconfirmed. GSMArena notes the chip's 8W draw makes fitting it next to a flagship SoC hard. Rumor.",
+      "sources": [
+        {
+          "name": "GSMArena (Dec 11)",
+          "url": "https://www.gsmarena.com/xiaomi_to_be_the_first_to_use_qualcomms_firewheel_ai_coprocessor-news-75864.php"
+        },
+        {
+          "name": "Android Authority (Dec 11)",
+          "url": "https://www.androidauthority.com/xiaomi-qualcomm-dedicated-ai-chip-3745813/"
+        }
+      ]
+    },
+    {
+      "id": "realme-17-series-india-prices",
+      "title": "Realme 17 series India prices: about Rs 40,000, 60,000 and 90,000",
+      "rating": "Rumor",
+      "categories": [
+        "android"
+      ],
+      "status": "Active",
+      "first_reported": "2026-12-11",
+      "updated": "2026-12-11",
+      "expected": "From January 2027 (India, reported)",
+      "claim": "In India the Realme 17 5G costs around Rs 40,000 with a Dimensity 7400 or 7500, the 17 Pro around Rs 60,000 with a Snapdragon 7 Gen 4, and the 17 Ultra around Rs 90,000 with a Snapdragon 8 Gen 5; the Pro and Ultra start at 256GB.",
+      "why": "One tipster on X with screenshots of storage and color options (GSMArena). The 17 Pro chip contradicts an earlier Dimensity 7300 leak, and Realme has only confirmed the 17 Ultra exists. Rumor.",
+      "sources": [
+        {
+          "name": "GSMArena (Dec 11)",
+          "url": "https://www.gsmarena.com/prices_and_chipsets_for_the_entire_realme_17_series_leak-news-75867.php"
+        }
+      ]
+    },
+    {
+      "id": "huawei-pura-100-pro-200mp-cameras",
+      "title": "Huawei Pura 100 Pro gets 200MP main and 200MP periscope cameras",
+      "rating": "Rumor",
+      "categories": [
+        "android"
+      ],
+      "status": "Active",
+      "first_reported": "2026-12-11",
+      "updated": "2026-12-11",
+      "expected": "First half of 2027 (China, reported)",
+      "claim": "The Pura 100 Pro has a 200MP main camera, a 40MP ultrawide and a 200MP periscope telephoto, 12GB or 16GB of RAM and a custom wide P3 screen reaching 12,000 nits with Kunlun Glass; a Collector's Edition of the Pro Max comes only with 16GB.",
+      "why": "A single Weibo tipster's spec list (GSMArena). It is a big jump from the Pura 90 Pro's 50MP cameras, and Huawei has not commented. Rumor.",
+      "sources": [
+        {
+          "name": "GSMArena (Dec 11)",
+          "url": "https://www.gsmarena.com/new_leak_fills_in_the_camera_specs_of_the_huawei_pura_100_pro_and_pro_max-news-75876.php"
         }
       ]
     }

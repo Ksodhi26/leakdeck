@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12",
+  "updated": "2026-12-13",
   "scale": {
     "Confirmed": "Announced by the company or shown in an official source.",
     "Likely": "Multiple credible outlets or hard evidence (certifications, databases, supply chain), but no official word.",
@@ -3596,7 +3596,7 @@
     {
       "status": "Active",
       "first_reported": "2026-11-10",
-      "updated": "2026-11-18",
+      "updated": "2026-12-13",
       "id": "one-ui-9-5-third-party-call-recording",
       "title": "One UI 9.5 lets Galaxy phones record WhatsApp, Telegram and Google Meet calls",
       "rating": "Likely",
@@ -3606,7 +3606,7 @@
       ],
       "expected": "One UI 9.5 (with the Galaxy S27 series, early 2027)",
       "claim": "Samsung's Phone app in One UI 9.5 adds a 'Record calls in other apps' setting with per-app toggles for VoIP calls in WhatsApp, Telegram and Google Meet, possibly limited by country.",
-      "why": "SamMobile found and screenshotted the setting in One UI 9.5 software, which is hard evidence rather than a tip; Android Authority relays it. Samsung has not announced it, features in test builds can change, and availability may depend on local recording laws (some regions may announce the recording to the other caller). Update Nov 18: the first One UI 9.5 beta changelog for the Galaxy S26 does not mention recording calls in other apps. Samsung often holds features for the stable release with new phones, so it stays Likely, but it is now unconfirmed by the first official feature list.",
+      "why": "SamMobile found and screenshotted the setting in One UI 9.5 software, which is hard evidence rather than a tip; Android Authority relays it. Samsung has not announced it, features in test builds can change, and availability may depend on local recording laws (some regions may announce the recording to the other caller). Update Nov 18: the first One UI 9.5 beta changelog for the Galaxy S26 does not mention recording calls in other apps. Samsung often holds features for the stable release with new phones, so it stays Likely, but it is now unconfirmed by the first official feature list. Update Dec 13: SammyGuru got the hidden feature working on a Galaxy S26 Ultra and showed WhatsApp, Google Meet, Messenger, Telegram and Instagram calls being recorded, with an announcement to the other caller and files saved to Voice Recorder (GSMArena). Neither One UI 9.5 beta enables it officially, so it stays Likely.",
       "sources": [
         {
           "name": "SamMobile (One UI 9.5 beta changelog)",
@@ -3623,6 +3623,10 @@
         {
           "name": "GSMArena (Nov 11)",
           "url": "https://www.gsmarena.com/samsung_one_ui_9_5_voip_voice_call_recording-news-75433.php"
+        },
+        {
+          "name": "GSMArena (Dec 12, how it works)",
+          "url": "https://www.gsmarena.com/samsung_one_ui_9_5_whatsapp_call_recording-news-75893.php"
         }
       ]
     },
@@ -7173,14 +7177,18 @@
       ],
       "status": "Active",
       "first_reported": "2026-12-11",
-      "updated": "2026-12-11",
+      "updated": "2026-12-13",
       "expected": "Galaxy Z Fold 9 launch (expected mid-2027)",
       "claim": "Samsung's Galaxy Z Fold 9 will have reduced thickness and volume versus the Fold 8 but a battery 100-250mAh larger than the Fold 8's 4,800mAh, likely using silicon-carbon cells.",
-      "why": "From Naver leaker Lanzuk, reported by 9to5Google and Android Police. It fits Samsung's push toward thinner foldables and the industry move to silicon-carbon batteries, but it is one leaker and Samsung has said nothing. Android Police adds that the cameras may not change. Rumor.",
+      "why": "From Naver leaker Lanzuk, reported by 9to5Google and Android Police. It fits Samsung's push toward thinner foldables and the industry move to silicon-carbon batteries, but it is one leaker and Samsung has said nothing. Android Police adds that the cameras may not change. Rumor. Update Dec 13: SamMobile found international model numbers for the Galaxy Z Fold 9 (SM-F981B) and Fold 9 Ultra (SM-F986B), with a dark Graphite color expected, and still expects a July announcement. That confirms the phones are in development but says nothing about thickness or battery, so this stays a Rumor.",
       "sources": [
         {
           "name": "9to5Google (Dec 10)",
           "url": "https://9to5google.com/2026/12/10/galaxy-z-fold-9-getting-a-bigger-battery-in-a-thinner-design-report/"
+        },
+        {
+          "name": "SamMobile (Dec 12, model numbers)",
+          "url": "https://www.sammobile.com/news/galaxy-z-fold-9-ultra-international-model-numbers-color/"
         }
       ]
     },
@@ -7272,6 +7280,135 @@
         {
           "name": "GSMArena (Dec 11)",
           "url": "https://www.gsmarena.com/new_leak_fills_in_the_camera_specs_of_the_huawei_pura_100_pro_and_pro_max-news-75876.php"
+        }
+      ]
+    },
+    {
+      "id": "intel-core-ultra-9-4970k-bfc-geekbench",
+      "title": "Intel's Core Ultra 9 4970K BFC brings 144MB of big cache to fight AMD's X3D chips",
+      "rating": "Likely",
+      "categories": [
+        "chips"
+      ],
+      "status": "Active",
+      "first_reported": "2026-12-13",
+      "updated": "2026-12-13",
+      "expected": "Nova Lake-S launch (CES 2027 reveal expected; retail early 2027)",
+      "claim": "An unreleased Nova Lake-S chip called the Core Ultra 9 4970K BFC has 28 cores (8P+16E+4LPE), 144MB of L3 'big Last Level Cache' and a 5.5GHz boost, and roughly ties AMD's Ryzen 9 9950X3D2 in single-core Geekbench scores while trailing it in multi-core.",
+      "why": "Geekbench 6 and 7 database entries for the chip, reported by Tom's Hardware, are hard evidence that it exists and is being tested. Intel has not announced the name, the specs or a date, early benchmark runs vary, and Geekbench says little about gaming, where the big cache should matter most. Likely.",
+      "sources": [
+        {
+          "name": "Tom's Hardware (Dec 12)",
+          "url": "https://www.tomshardware.com/pc-components/cpus/intels-next-gen-core-ultra-9-4970k-bfc-cpu-breaks-cover-in-early-geekbench-results-unreleased-bllc-chip-leads-9950x3d2-in-single-threaded-perf-but-trails-in-multi-threaded-work"
+        }
+      ]
+    },
+    {
+      "id": "galaxy-watch-9-ultra-2-golf-edition",
+      "title": "Samsung readies Golf Editions of the Galaxy Watch 9 and Watch Ultra 2",
+      "rating": "Rumor",
+      "categories": [
+        "samsung"
+      ],
+      "status": "Active",
+      "first_reported": "2026-12-13",
+      "updated": "2026-12-13",
+      "expected": "Soon (no date; possibly select markets)",
+      "claim": "Samsung is preparing Golf Edition versions of the Galaxy Watch 9 and Galaxy Watch Ultra 2 with green accents and a golf watch face showing UV index, wind direction and speed, likely with no hardware changes.",
+      "why": "A single leaked image of the Ultra 2 Golf Edition reported by SamMobile and relayed by Gizmochina and Talk Android. Samsung made a similar Golf Edition of the Watch 6 Classic in 2023, so it is plausible, but there is no date, price or official word. Rumor.",
+      "sources": [
+        {
+          "name": "Gizmochina (Dec 13)",
+          "url": "https://www.gizmochina.com/2026/12/13/samsung-is-preparing-golf-editions-of-galaxy-watch-9-and-galaxy-watch-ultra-2/"
+        },
+        {
+          "name": "Talk Android (Dec 13)",
+          "url": "https://www.talkandroid.com/539386-galaxy-watch-9-ultra-2-golf-edition-leak/"
+        }
+      ]
+    },
+    {
+      "id": "iphone-20-pro-four-models-curved",
+      "title": "Apple tests four 2027 Pro iPhones, two with quad-curved edge-to-edge screens",
+      "rating": "Likely",
+      "categories": [
+        "apple"
+      ],
+      "status": "Active",
+      "first_reported": "2026-12-10",
+      "updated": "2026-12-13",
+      "expected": "Fall 2027 (reported)",
+      "claim": "Apple is developing four Pro iPhones for fall 2027: two sizes of a 20th-anniversary model with quad-curved, edge-to-edge OLED screens (possibly 'iPhone 20 Pro') and two flat-screen models that may be called iPhone 19 Pro.",
+      "why": "Korea's ETNews reported the four-model plan, and Digital Chat Station, a Weibo leaker with supply-chain sources, independently says Apple has tested two curved and two flat models (MacRumors). Two separate sources agree on the structure, so Likely; names, sizes and whether all four ship are unconfirmed.",
+      "sources": [
+        {
+          "name": "MacRumors (Dec 11)",
+          "url": "https://www.macrumors.com/2026/12/11/four-iphones-20th-anniversary-pro-models/"
+        }
+      ]
+    },
+    {
+      "id": "iphone-21-privacy-island",
+      "title": "A future 'iPhone 21' hides Dynamic Island content from side angles",
+      "rating": "Shaky",
+      "categories": [
+        "apple"
+      ],
+      "status": "Active",
+      "first_reported": "2026-12-11",
+      "updated": "2026-12-13",
+      "expected": "No date ('iPhone 21' generation, per leaker)",
+      "claim": "An 'iPhone 21' model will have a privacy zone that blacks out the Dynamic Island's contents, like Live Activities, for people viewing the screen at an angle while the rest of the screen stays visible.",
+      "why": "One Weibo post by Ice Universe with concept images, not real hardware (MacRumors). Apple has patents on adjustable viewing angles and Samsung ships a similar Privacy Display, but the product is years away and the evidence is a concept, so Shaky.",
+      "sources": [
+        {
+          "name": "MacRumors (Dec 11)",
+          "url": "https://www.macrumors.com/2026/12/11/iphone-21-could-feature-privacy-island/"
+        }
+      ]
+    },
+    {
+      "id": "galaxy-s28-more-exynos",
+      "title": "Samsung puts Exynos in more high-end Galaxy S28 models as Qualcomm chips get pricier",
+      "rating": "Rumor",
+      "categories": [
+        "samsung",
+        "chips"
+      ],
+      "status": "Active",
+      "first_reported": "2026-12-12",
+      "updated": "2026-12-13",
+      "expected": "Galaxy S28 series (2028)",
+      "claim": "With Qualcomm and MediaTek flagship chips over 20% pricier than last year, Samsung is expected to expand Exynos to higher-end Galaxy S28 models; the Exynos 2700 reportedly beat Qualcomm's flagship by about 20% in multi-core CPU and peak GPU tests internally.",
+      "why": "The price rise comes from Counterpoint Research; the Exynos expansion and the internal benchmark are attributed to unnamed industry observers and an industry official (GSMArena, citing Korean reports). Plausible given costs, but a 2028 product plan from unnamed sources. Rumor.",
+      "sources": [
+        {
+          "name": "GSMArena (Dec 12)",
+          "url": "https://www.gsmarena.com/samsung_may_use_exynos_more_as_qualcomm_and_mediatek_chips_get_pricier-news-75881.php"
+        }
+      ]
+    },
+    {
+      "id": "kling-4-5-public-launch",
+      "title": "Kuaishou's Kling 4.5 video model launches soon with 45-second clips",
+      "rating": "Likely",
+      "categories": [
+        "ai"
+      ],
+      "status": "Active",
+      "first_reported": "2026-12-11",
+      "updated": "2026-12-13",
+      "expected": "Soon (early access began Dec 11)",
+      "claim": "Kling 4.5, now in early-access testing as 'Kling 4.5 Preview', will launch publicly soon, generating single clips of up to 45 seconds (up from Kling 4.0's 30) with a 480p draft mode that finishes in 1080p.",
+      "why": "China's STAR Market Daily reported the early-access test (via IT Home), testers are posting Kling 4.5 Preview clips on X, and API host Runware lists it as 'coming soon'. The model clearly exists; Kuaishou has not given a public launch date, so Likely.",
+      "sources": [
+        {
+          "name": "Today for AI (IT Home, Dec 11)",
+          "url": "https://todayforai.com/en/items/art-807e7bb2-3f5"
+        },
+        {
+          "name": "Runware",
+          "url": "https://runware.ai/kling-4-5-preview"
         }
       ]
     }

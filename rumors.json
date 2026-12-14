@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13",
+  "updated": "2026-12-14",
   "scale": {
     "Confirmed": "Announced by the company or shown in an official source.",
     "Likely": "Multiple credible outlets or hard evidence (certifications, databases, supply chain), but no official word.",
@@ -412,11 +412,15 @@
         "apple"
       ],
       "status": "Active",
-      "updated": "2026-12-07",
+      "updated": "2026-12-14",
       "expected": "About March 2027",
       "claim": "Apple is splitting its iPhone releases: Pro and foldable models in fall, the standard iPhone 18 and 18e in spring.",
-      "why": "Reported repeatedly by Mark Gurman and echoed by several outlets. The fall 2026 lineup (iPhone 18 Pro and the foldable iPhone Duo) matched the split. Apple has not confirmed the spring models or date. Update Nov 18: Korea's ETNews says Samsung Display and LG Display will start mass-producing OLED panels for the iPhone 18 and iPhone Air 2 in late December and early January, lining up with a March 2027 launch (MacRumors). Supply-chain timing that fits the spring window; Apple still has not confirmed anything, so it stays Likely. Update Nov 22: Gurman ties the iPhone 18e and iPhone 18 to the iOS 27.4 cycle (February-March), probably at separate events, with the iPhone Air 2 a bit later in the first half (GSMArena). Consistent with the supply-chain timing; stays Likely. Update Nov 27: Fixed Focus Digital claims mass production of the iPhone 18 and 18e has slipped to around New Year's Day (MacRumors); see the separate rumor. A January start could still support a February-March launch, so this stays Likely. Update Dec 7: in Power On, Gurman lists the iPhone 18 and 18e among the 'budget-minded' products in Apple's first wave of 2027 launches, with a new entry-level iPad, MacBook Air and MacBook Neo (9to5Mac). Another strong report for a first-half 2027 launch; stays Likely.",
+      "why": "Reported repeatedly by Mark Gurman and echoed by several outlets. The fall 2026 lineup (iPhone 18 Pro and the foldable iPhone Duo) matched the split. Apple has not confirmed the spring models or date. Update Nov 18: Korea's ETNews says Samsung Display and LG Display will start mass-producing OLED panels for the iPhone 18 and iPhone Air 2 in late December and early January, lining up with a March 2027 launch (MacRumors). Supply-chain timing that fits the spring window; Apple still has not confirmed anything, so it stays Likely. Update Nov 22: Gurman ties the iPhone 18e and iPhone 18 to the iOS 27.4 cycle (February-March), probably at separate events, with the iPhone Air 2 a bit later in the first half (GSMArena). Consistent with the supply-chain timing; stays Likely. Update Nov 27: Fixed Focus Digital claims mass production of the iPhone 18 and 18e has slipped to around New Year's Day (MacRumors); see the separate rumor. A January start could still support a February-March launch, so this stays Likely. Update Dec 7: in Power On, Gurman lists the iPhone 18 and 18e among the 'budget-minded' products in Apple's first wave of 2027 launches, with a new entry-level iPad, MacBook Air and MacBook Neo (9to5Mac). Another strong report for a first-half 2027 launch; stays Likely. Update Dec 13: Gurman's latest Power On says the iPhone 18 and 18e come first in Apple's early-2027 wave, followed by a base iPad and the MacBook Air and Neo, all by March (GSMArena). Stays Likely.",
       "sources": [
+        {
+          "name": "GSMArena (Gurman, Dec 13)",
+          "url": "https://www.gsmarena.com/gurman_apple_is_kicking_off_2027_with_new_entrylevel_iphones_base_ipad_and_updated_macbook_air_and_n-news-75900.php"
+        },
         {
           "name": "GSMArena (Nov 23, Gurman)",
           "url": "https://www.gsmarena.com/apple_will_focus_on_affordable_models__iphone_18e_new_ipad_new_macbook_neo__in_early_2027-news-75591.php"
@@ -881,11 +885,15 @@
       ],
       "status": "Active",
       "first_reported": "2026-10-21",
-      "updated": "2026-12-11",
-      "expected": "December 2026 (tipster)",
+      "updated": "2026-12-14",
+      "expected": "Dec 17, 2026 (China launch, confirmed)",
       "claim": "OnePlus is developing a Turbo Pro (possibly Turbo 7 Pro) with a new 3nm Snapdragon 8 Gen 5 Pro (SM8845 Pro), a 6.78-inch 1.5K 185Hz screen, a 200MP main camera and a 9,000mAh battery, launching around the end of the year.",
-      "why": "From Digital Chat Station, a prolific Weibo tipster with a decent record, in a post he later edited; Android Authority reported it. Qualcomm has not announced a Snapdragon 8 Gen 5 Pro, and OnePlus has not mentioned the phone. The timing is vague. GSMArena adds that the tipster also mentioned a clip-on external fan accessory, and that the screen, camera and battery match the OnePlus 16; the same SM8845 Pro chip is rumored for the iQOO Z12 Turbo/iQOO 16R. Update Nov 2: another Weibo tipster says a OnePlus Turbo 7 will use the unannounced 'Snapdragon 8 Gen 6' with a 200MP main camera and a 185Hz screen, and launch by the end of the year; GSMArena notes it may be the same phone. Similar details from a second tipster, but Qualcomm and OnePlus have announced nothing, so it stays a Rumor. Update Nov 18: a OnePlus phone with model number PYP110, which Digital Chat Station says is the Turbo 7 Pro, passed China's 3C certification with 100W chargers. DCS adds a 185Hz screen (165Hz system-wide), a 200MP main camera, a battery of at least 9,000mAh, no built-in fan and a December launch; a tipster on X lists the SM8845 Pro chip and about 10,000mAh. The certification is hard evidence that the phone exists and charges at 100W, so this moves to Likely; the chip name, battery size and date are still unconfirmed. Update Dec 1: OnePlus officially confirmed the Turbo 7 series, including a Turbo 7 Pro, for a China launch this month, and its teaser shows a vent that suggests a built-in cooling fan (Gadgets 360), which contradicts DCS's 'no built-in fan'. The phone and timing are now confirmed; the chip, battery and screen specs are not, so it stays Likely. Update Dec 6: the PYP110 showed up on Geekbench with CPU clocks (2x 3.80GHz + 6x 3.32GHz) that match the standard Snapdragon 8 Gen 5 rather than an unreleased 'Pro' chip, plus 12GB RAM and Android 17 (Gizmochina). That undercuts the SM8845 Pro part of the claim, though pre-release listings can differ from final hardware. The phone, 100W charging and December launch are solid, so the overall rumor stays Likely, but treat the 'Pro' chip as doubtful. Update Dec 11: OnePlus confirmed the Turbo 7 Pro has no built-in fan; the vent belongs to an optional fan case powered through pogo pins, which matches DCS's earlier 'no built-in fan, external fan accessory' detail. OnePlus also confirms 165Hz system-wide (GSMArena). The chip is still unconfirmed and Geekbench points to the regular Snapdragon 8 Gen 5, so it stays Likely.",
+      "why": "From Digital Chat Station, a prolific Weibo tipster with a decent record, in a post he later edited; Android Authority reported it. Qualcomm has not announced a Snapdragon 8 Gen 5 Pro, and OnePlus has not mentioned the phone. The timing is vague. GSMArena adds that the tipster also mentioned a clip-on external fan accessory, and that the screen, camera and battery match the OnePlus 16; the same SM8845 Pro chip is rumored for the iQOO Z12 Turbo/iQOO 16R. Update Nov 2: another Weibo tipster says a OnePlus Turbo 7 will use the unannounced 'Snapdragon 8 Gen 6' with a 200MP main camera and a 185Hz screen, and launch by the end of the year; GSMArena notes it may be the same phone. Similar details from a second tipster, but Qualcomm and OnePlus have announced nothing, so it stays a Rumor. Update Nov 18: a OnePlus phone with model number PYP110, which Digital Chat Station says is the Turbo 7 Pro, passed China's 3C certification with 100W chargers. DCS adds a 185Hz screen (165Hz system-wide), a 200MP main camera, a battery of at least 9,000mAh, no built-in fan and a December launch; a tipster on X lists the SM8845 Pro chip and about 10,000mAh. The certification is hard evidence that the phone exists and charges at 100W, so this moves to Likely; the chip name, battery size and date are still unconfirmed. Update Dec 1: OnePlus officially confirmed the Turbo 7 series, including a Turbo 7 Pro, for a China launch this month, and its teaser shows a vent that suggests a built-in cooling fan (Gadgets 360), which contradicts DCS's 'no built-in fan'. The phone and timing are now confirmed; the chip, battery and screen specs are not, so it stays Likely. Update Dec 6: the PYP110 showed up on Geekbench with CPU clocks (2x 3.80GHz + 6x 3.32GHz) that match the standard Snapdragon 8 Gen 5 rather than an unreleased 'Pro' chip, plus 12GB RAM and Android 17 (Gizmochina). That undercuts the SM8845 Pro part of the claim, though pre-release listings can differ from final hardware. The phone, 100W charging and December launch are solid, so the overall rumor stays Likely, but treat the 'Pro' chip as doubtful. Update Dec 11: OnePlus confirmed the Turbo 7 Pro has no built-in fan; the vent belongs to an optional fan case powered through pogo pins, which matches DCS's earlier 'no built-in fan, external fan accessory' detail. OnePlus also confirms 165Hz system-wide (GSMArena). The chip is still unconfirmed and Geekbench points to the regular Snapdragon 8 Gen 5, so it stays Likely. Update Dec 14: OnePlus set the launch for Dec 17 and its teasers show a 200MP main camera, a metal frame and IP66 to IP69K ratings; it again calls the chip the Snapdragon 8 Gen 5, with no 'Pro' branding (Business Upturn, Beebom). The phone, screen and camera parts check out; the 'Pro' chip looks wrong. Stays Likely until launch.",
       "sources": [
+        {
+          "name": "Beebom (Dec 14)",
+          "url": "https://gadgets.beebom.com/news/oneplus-turbo-7-series-launch-date-china-specs"
+        },
         {
           "name": "Gizmochina (Geekbench, Dec 4)",
           "url": "https://www.gizmochina.com/2026/12/04/oneplus-upcoming-sub-flagship-spotted-running-last-years-snapdragon-chip/"
@@ -2035,14 +2043,14 @@
     {
       "id": "vivo-s70-periscope-teleconverter",
       "title": "vivo S70 launches soon with a 64MP periscope that supports a teleconverter",
-      "rating": "Likely",
+      "rating": "Confirmed",
       "categories": [
         "android"
       ],
-      "status": "Active",
+      "status": "Resolved",
       "first_reported": "2026-10-24",
-      "updated": "2026-12-12",
-      "expected": "Dec 14, 2026 (China launch)",
+      "updated": "2026-12-14",
+      "expected": "Launched Dec 14, 2026 (China)",
       "claim": "vivo's next S-series phone, the S70, has a 64MP Sony LYT-610 periscope telephoto with support for a 200mm teleconverter, a 6.59-inch 1.5K LTPS OLED screen and the Snapdragon 8s Gen 4.",
       "why": "From tipster Digital Chat Station on Weibo, relayed by GSMArena; he says it is based on an engineering sample and that vivo tested, then dropped, a rear screen. DCS has a good record on Chinese phones, but this is a single source and vivo has said nothing. The S60 launched in May, so a late-2026 successor fits vivo's cadence. Update Oct 30: DCS added more detail, relayed by Gizmochina: the Snapdragon 8s Gen 4, a 50MP main, 8MP ultrawide and 50MP selfie camera, and support for a 200mm teleconverter. It is still the same single tipster, and reports point to a November launch in China. Update Nov 9: Digital Chat Station's latest leak (via 91mobiles and My Mobile India) adds an S70 Pro alongside the S70: both reportedly use the Snapdragon 8s Gen 4 and a 6.59-inch 1.5K 144Hz OLED, the S70 with up to an 8,000mAh battery and the Pro with a 200MP main camera, 64MP periscope and 7,000mAh-plus battery, both with 90W charging. 91mobiles says the Pro may go global as the V90 Pro. Still one tipster and no word from vivo, so it stays a Rumor. Update Nov 22: a new leak with a purported live photo of the S70 Pro (via GSMArena) repeats 200mm teleconverter support, a 200MP main, 64MP LYT-610 OIS telephoto, 8MP ultrawide and 50MP selfie camera, a 6.59-inch 1.5K LTPS OLED, Snapdragon 8s Gen 4, 7,000mAh-plus battery with about 90W charging, a metal frame and IP69. It matches earlier details; vivo still hasn't announced a date, so it stays a Rumor. Update Dec 4: vivo confirmed on Weibo that the S70 series launches in China on Dec 14, apparently as an S70 and S70 Flagship Edition, but has not confirmed any specs (GSMArena). The specs stay a Rumor until launch day. Update Dec 12: vivo confirmed on Weibo that the S70 Flagship Edition uses the Snapdragon 8s Gen 4 (plus an 8,000mAh battery and ultrasonic fingerprint reader), matching the leak's chip and the Dec 14 launch is confirmed. The periscope, teleconverter and screen details are still unofficial. Raised to Likely; the launch should settle it.",
       "sources": [
@@ -2073,8 +2081,13 @@
         {
           "name": "GSMArena (Dec 12)",
           "url": "https://www.gsmarena.com/vivo_s70_flagship_editions_key_specs_confirmed_ahead_of_launch-news-75878.php"
+        },
+        {
+          "name": "Gizmochina (Dec 14, launch)",
+          "url": "https://www.gizmochina.com/2026/12/14/vivo-s70-flagship-edition-launches-with-64mp-periscope-camera-and-8000mah-battery/"
         }
-      ]
+      ],
+      "outcome": "Mostly correct. vivo launched the S70 series on Dec 14, and the S70 Flagship Edition (not the standard S70) has the Snapdragon 8s Gen 4, a 6.59-inch screen and a 64MP periscope on Sony's 1/2-inch LYT-610 sensor, as leaked. vivo's launch materials we found do not mention a 200mm teleconverter (its add-on is a Godox xenon flash and portrait kit instead), and the screen is quoted at 144Hz without confirming LTPS (Gizmochina, Sina Tech)."
     },
     {
       "id": "realme-17-pro-10000mah",
@@ -2873,11 +2886,19 @@
       ],
       "status": "Active",
       "first_reported": "2026-11-01",
-      "updated": "2026-12-07",
+      "updated": "2026-12-14",
       "expected": "First half of 2027 (reported)",
       "claim": "Apple will release three iPads in the first half of 2027: an iPad Air with an OLED screen, an iPad Pro with a new chip and vapor-chamber cooling, and a base iPad with the A19, 8GB of RAM (enabling Apple Intelligence), the N1 wireless chip and the C1X modem.",
-      "why": "From Bloomberg's Mark Gurman (Power On, Nov 1), who called this autumn's MacBook Pro, iPad mini and iMac line-up correctly. Chip choices beyond the base iPad's A19 (M5 for the Air, M6 or later for the Pro) are outlets' expectations, not part of the report. One strong source and no supply-chain confirmation yet, so it stays a Rumor. Update Nov 6: Korean industry sources (via GSMArena and SamMobile) independently put the first OLED iPad Air in the first half of 2027, with Samsung Display supplying most panels alongside BOE and 4-5 million Air units forecast for 2027. Supply-chain backing for the headline OLED Air moves this to Likely; the iPad Pro and base iPad details are still Gurman-only. Update Nov 10: DigiTimes (via MacRumors) also says both iPad Air sizes move to OLED in the first half of 2027, using the iPad mini's single-stack LTPS panel design (earlier DigiTimes reporting said it stays at 60Hz), with Samsung Display the main supplier and BOE still qualifying. Another supply-chain source for the OLED Air; stays Likely. Update Nov 22: Gurman says the low-end iPad (A19, 8GB of RAM, N1 wireless chip, optional C1X modem) and the OLED iPad Air are aimed at the iOS 27.4 cycle in February-March, with new M6 iPad Pros later in the first half (GSMArena, 9to5Mac). More detail from the same reporter; stays Likely. Update Dec 2: The Elec, via MacRumors, says BOE started 'risk production' of 11-inch iPad Air OLED panels in October at its B12 Chongqing fab, aiming for a January shipment before it has Apple's approval. Samsung Display remains the main approved supplier. This is more supply-chain evidence of an OLED Air in the first half of 2027; stays Likely. Update Dec 7: Gurman again says the base iPad, iPad Air and iPad Pro all arrive in the first half of 2027, but the Air and Pro may come in a second wave because their overseas production ramp is behind the budget products (9to5Mac). Stays Likely.",
+      "why": "From Bloomberg's Mark Gurman (Power On, Nov 1), who called this autumn's MacBook Pro, iPad mini and iMac line-up correctly. Chip choices beyond the base iPad's A19 (M5 for the Air, M6 or later for the Pro) are outlets' expectations, not part of the report. One strong source and no supply-chain confirmation yet, so it stays a Rumor. Update Nov 6: Korean industry sources (via GSMArena and SamMobile) independently put the first OLED iPad Air in the first half of 2027, with Samsung Display supplying most panels alongside BOE and 4-5 million Air units forecast for 2027. Supply-chain backing for the headline OLED Air moves this to Likely; the iPad Pro and base iPad details are still Gurman-only. Update Nov 10: DigiTimes (via MacRumors) also says both iPad Air sizes move to OLED in the first half of 2027, using the iPad mini's single-stack LTPS panel design (earlier DigiTimes reporting said it stays at 60Hz), with Samsung Display the main supplier and BOE still qualifying. Another supply-chain source for the OLED Air; stays Likely. Update Nov 22: Gurman says the low-end iPad (A19, 8GB of RAM, N1 wireless chip, optional C1X modem) and the OLED iPad Air are aimed at the iOS 27.4 cycle in February-March, with new M6 iPad Pros later in the first half (GSMArena, 9to5Mac). More detail from the same reporter; stays Likely. Update Dec 2: The Elec, via MacRumors, says BOE started 'risk production' of 11-inch iPad Air OLED panels in October at its B12 Chongqing fab, aiming for a January shipment before it has Apple's approval. Samsung Display remains the main approved supplier. This is more supply-chain evidence of an OLED Air in the first half of 2027; stays Likely. Update Dec 7: Gurman again says the base iPad, iPad Air and iPad Pro all arrive in the first half of 2027, but the Air and Pro may come in a second wave because their overseas production ramp is behind the budget products (9to5Mac). Stays Likely. Update Dec 13: Gurman now places the base iPad (A19, 8GB RAM, C1X on cellular models) in the launches planned by March 2027 (GSMArena). Stays Likely. Gurman also expects two new Apple Pencil models alongside the three iPads (MacRumors).",
       "sources": [
+        {
+          "name": "MacRumors (Dec 13, Apple Pencils)",
+          "url": "https://www.macrumors.com/2026/12/13/two-new-apple-pencils-in-2027-rumor/"
+        },
+        {
+          "name": "GSMArena (Gurman, Dec 13)",
+          "url": "https://www.gsmarena.com/gurman_apple_is_kicking_off_2027_with_new_entrylevel_iphones_base_ipad_and_updated_macbook_air_and_n-news-75900.php"
+        },
         {
           "name": "GSMArena (Nov 23, Gurman)",
           "url": "https://www.gsmarena.com/apple_will_focus_on_affordable_models__iphone_18e_new_ipad_new_macbook_neo__in_early_2027-news-75591.php"
@@ -2926,11 +2947,15 @@
       ],
       "status": "Active",
       "first_reported": "2026-11-01",
-      "updated": "2026-11-04",
+      "updated": "2026-12-14",
       "expected": "Late 2027 (reported)",
       "claim": "Apple will ship second-generation OLED touchscreen MacBook Pros with M7 Pro and M7 Max chips next year and then stop selling the non-touch M5 Pro/Max models, keeping only an entry 14-inch MacBook Pro that moves to M7 and the new thinner design without touch.",
-      "why": "From Mark Gurman's Nov 1 Power On newsletter, relayed by AppleInsider and Digital Trends; MacRumors earlier reported (Oct 15) that the OLED models won't get M7 until late 2027. Gurman's Mac reporting has been reliable this year, but this is a single source about plans a year out, and Apple has not commented. The current touchscreen models launched Oct 28 with M5 Pro/Max. Update Nov 4: MacRumors relays Gurman's view that Apple will likely fold its high-end MacBook Pros into touchscreen-only models, and repeats the 2027 M7 Pro/Max touch generation plus a thinner M7 base 14-inch. Same single source, so still Rumor.",
+      "why": "From Mark Gurman's Nov 1 Power On newsletter, relayed by AppleInsider and Digital Trends; MacRumors earlier reported (Oct 15) that the OLED models won't get M7 until late 2027. Gurman's Mac reporting has been reliable this year, but this is a single source about plans a year out, and Apple has not commented. The current touchscreen models launched Oct 28 with M5 Pro/Max. Update Nov 4: MacRumors relays Gurman's view that Apple will likely fold its high-end MacBook Pros into touchscreen-only models, and repeats the 2027 M7 Pro/Max touch generation plus a thinner M7 base 14-inch. Same single source, so still Rumor. Update Dec 13: in Power On, Gurman says Apple will skip M6 Pro, M6 Max and M6 Ultra entirely; the 2027 PROLED XDR MacBook Pros get M7 Pro and M7 Max, and the base 14-inch moves to M7, possibly with a Dynamic Island and an illuminated Apple logo (MacRumors). Same reporter, so still a Rumor.",
       "sources": [
+        {
+          "name": "MacRumors (Dec 13, Power On)",
+          "url": "https://www.macrumors.com/2026/12/13/new-macs-next-year-report/"
+        },
         {
           "name": "MacRumors (Nov 4)",
           "url": "https://www.macrumors.com/2026/11/04/apple-may-phase-out-non-touch-macbook-pros/"
@@ -3755,7 +3780,7 @@
     {
       "status": "Active",
       "first_reported": "2026-11-11",
-      "updated": "2026-11-11",
+      "updated": "2026-12-14",
       "id": "samsung-vertical-rollable-phone",
       "title": "Samsung is developing a phone whose screen slides up from 16:9 to 21:9",
       "rating": "Rumor",
@@ -3765,11 +3790,15 @@
       ],
       "expected": "No timeline (an earlier rumor said first half of 2028)",
       "claim": "Samsung is working on a phone with a vertically rolling display that extends from a 16:9 to a 21:9 aspect ratio, with battery capacity as the main challenge because of the sliding mechanism.",
-      "why": "From leaker Ice Universe, who has a good Samsung record, relayed by GSMArena. It fits Samsung's 'Galaxy Z Roll' trademark, a side-rolling patent and a June rumor of a rollable in the first half of 2028, but there is no timing, model name or Samsung comment.",
+      "why": "From leaker Ice Universe, who has a good Samsung record, relayed by GSMArena. It fits Samsung's 'Galaxy Z Roll' trademark, a side-rolling patent and a June rumor of a rollable in the first half of 2028, but there is no timing, model name or Samsung comment. Update Dec 14: Samsung filed a South Korean trademark for 'Z Flex', which GSMArena thinks may name the rollable or slidable phone; Samsung has also registered 'Galaxy Z Roll'. Trademarks often go unused and earlier reports point to the first half of 2028, so it stays a Rumor.",
       "sources": [
         {
           "name": "GSMArena",
           "url": "https://www.gsmarena.com/samsung_reportedly_working_on_a_phone_with_an_expandable_display-news-75431.php"
+        },
+        {
+          "name": "GSMArena (Dec 14, Z Flex trademark)",
+          "url": "https://www.gsmarena.com/this_is_what_samsungs_rollable_slidable_display_phone_will_probably_be_called-news-75902.php"
         }
       ]
     },
@@ -5074,7 +5103,7 @@
     {
       "status": "Active",
       "first_reported": "2026-11-23",
-      "updated": "2026-11-26",
+      "updated": "2026-12-14",
       "id": "macbook-neo-2-spring-2027",
       "title": "MacBook Neo 2 with A19 Pro and 12GB of RAM arrives around March 2027",
       "rating": "Likely",
@@ -5083,8 +5112,12 @@
       ],
       "expected": "February-March 2027 (iOS/macOS 27.4 cycle, reported)",
       "claim": "Apple's second MacBook Neo moves from the A18 Pro with 8GB of RAM to the A19 Pro with 12GB and launches in the iOS/macOS 27.4 window (February-March 2027), possibly in new colors; Apple plans to refresh the Neo's colors often.",
-      "why": "From Bloomberg's Mark Gurman in his Nov 22 Power On newsletter (via 9to5Mac and GSMArena), matching his September report of an A19 Pro, 12GB Neo in 2027. Gurman has a strong record on Apple timing, but Apple has said nothing and the date could fall at either end of the window. Likely. Update Nov 25: on his Power On podcast Gurman again said Apple plans an M6 MacBook Air refresh in early 2027 alongside the MacBook Neo 2, with no redesign (MacRumors).",
+      "why": "From Bloomberg's Mark Gurman in his Nov 22 Power On newsletter (via 9to5Mac and GSMArena), matching his September report of an A19 Pro, 12GB Neo in 2027. Gurman has a strong record on Apple timing, but Apple has said nothing and the date could fall at either end of the window. Likely. Update Nov 25: on his Power On podcast Gurman again said Apple plans an M6 MacBook Air refresh in early 2027 alongside the MacBook Neo 2, with no redesign (MacRumors). Update Dec 13: Gurman again lists a MacBook Neo with the A19 Pro, 12GB of RAM and possibly new colors, plus an M6 MacBook Air, among Apple's launches planned by March 2027 (MacRumors, GSMArena). Stays Likely.",
       "sources": [
+        {
+          "name": "MacRumors (Dec 13)",
+          "url": "https://www.macrumors.com/2026/12/13/new-macs-next-year-report/"
+        },
         {
           "name": "MacRumors (Power On, Nov 25)",
           "url": "https://www.macrumors.com/2026/11/25/oled-macbook-air-2027-2028/"
@@ -5935,17 +5968,21 @@
     {
       "status": "Active",
       "first_reported": "2026-11-28",
-      "updated": "2026-12-08",
+      "updated": "2026-12-14",
       "id": "realme-17-ultra-cooling-fan",
       "title": "Realme 17 Ultra has a built-in cooling fan, 200MP camera and 9,000mAh battery",
-      "rating": "Rumor",
+      "rating": "Likely",
       "categories": [
         "android"
       ],
       "expected": "Q1 2027 in India (expected, per GSMArena); overseas-only model, reported",
       "claim": "The Realme 17 Ultra (RMX5341) has a Snapdragon chip, a 6.78-inch 1.5K OLED at 165-185Hz, an active cooling fan with a light ring, a 200MP main plus 50MP 3.5x periscope camera, and a 9,000mAh battery with 100W charging, and it skips China.",
-      "why": "From tipster Abhishek Yadav on X, relayed by Gizmochina, with a model number. The refresh-rate figure differs between his post (165Hz) and Gizmochina's summary (185Hz), and Realme has confirmed nothing, including timing or price. Fans have appeared in other BBK-group leaks (Oppo K15 Turbo Pro), so it is plausible, but it is one leaker. Rumor. Update Nov 29: The original tipster adds a full metal build, ColorOS 17, 120x zoom, Open Gate and log video and 4K/120fps recording, while a second source shared an image (possibly not the final design) and broadly backs the fan and RGB light ring but contradicts some details: no ultrawide camera, an 8,700mAh typical battery, and a 185Hz panel used only in supported games with the system capped at 165Hz (GSMArena). GSMArena expects an India launch in Q1 2027. Two leakers agree on the core idea but disagree on specs, so it stays a Rumor. Update Dec 8: Realme officially confirmed the Realme 17 Ultra, 'coming soon' to India, as the first phone under its new 'Own Your Game' slogan, but gave no specs (GSMArena). The name and the gaming focus are now official; the fan, cameras and battery are still leaks, so it stays a Rumor.",
+      "why": "From tipster Abhishek Yadav on X, relayed by Gizmochina, with a model number. The refresh-rate figure differs between his post (165Hz) and Gizmochina's summary (185Hz), and Realme has confirmed nothing, including timing or price. Fans have appeared in other BBK-group leaks (Oppo K15 Turbo Pro), so it is plausible, but it is one leaker. Rumor. Update Nov 29: The original tipster adds a full metal build, ColorOS 17, 120x zoom, Open Gate and log video and 4K/120fps recording, while a second source shared an image (possibly not the final design) and broadly backs the fan and RGB light ring but contradicts some details: no ultrawide camera, an 8,700mAh typical battery, and a 185Hz panel used only in supported games with the system capped at 165Hz (GSMArena). GSMArena expects an India launch in Q1 2027. Two leakers agree on the core idea but disagree on specs, so it stays a Rumor. Update Dec 8: Realme officially confirmed the Realme 17 Ultra, 'coming soon' to India, as the first phone under its new 'Own Your Game' slogan, but gave no specs (GSMArena). The name and the gaming focus are now official; the fan, cameras and battery are still leaks, so it stays a Rumor. Update Dec 14: Realme's first official image of the 17 Ultra shows a square camera module with vent-like cutouts on one side and pogo pins on the other, in Ultra Red and Ultra Silver, and Realme confirmed a metal frame and glass back (GSMArena). The vents back up the built-in fan leak, so this moves to Likely; the cameras, battery and chip are still unofficial.",
       "sources": [
+        {
+          "name": "GSMArena (Dec 14, official design)",
+          "url": "https://www.gsmarena.com/realme_17_ultra_design_and_color_options_revealed-news-75899.php"
+        },
         {
           "name": "GSMArena (Nov 29, second source)",
           "url": "https://www.gsmarena.com/realme_17_ultra_specs_design-news-75684.php"
@@ -6442,7 +6479,7 @@
     {
       "status": "Active",
       "first_reported": "2026-12-04",
-      "updated": "2026-12-12",
+      "updated": "2026-12-14",
       "id": "oneplus-turbo-7-dimensity-7500",
       "title": "The standard OnePlus Turbo 7 steps down to a Dimensity 7500",
       "rating": "Rumor",
@@ -6450,9 +6487,9 @@
         "android",
         "chips"
       ],
-      "expected": "December 2026 (China; OnePlus has confirmed the series for this month)",
+      "expected": "Dec 17, 2026 (China launch)",
       "claim": "The base OnePlus Turbo 7 (model PYN110) uses MediaTek's midrange Dimensity 7500 with 12GB of RAM and 80W charging, a big step down from the Turbo 6's Snapdragon 8s Gen 4, while the Turbo 7 Pro keeps a flagship-class Snapdragon.",
-      "why": "Two Geekbench runs show PYN110 with an MT6881 (Dimensity 7500) and Android 17, and the same model number passed 3C with 80W charging (GSMArena). Database entries are hard evidence for the chip, but linking PYN110 to the 'Turbo 7' name is GSMArena's inference and OnePlus has not confirmed. Rumor until the launch. Update Dec 11: OnePlus confirmed the Turbo 7 Pro uses the Snapdragon 8 Gen 5, matching the 'flagship-class Snapdragon' part of this claim. The base Turbo 7's chip is still unconfirmed; launch expected next week. Stays Rumor.",
+      "why": "Two Geekbench runs show PYN110 with an MT6881 (Dimensity 7500) and Android 17, and the same model number passed 3C with 80W charging (GSMArena). Database entries are hard evidence for the chip, but linking PYN110 to the 'Turbo 7' name is GSMArena's inference and OnePlus has not confirmed. Rumor until the launch. Update Dec 11: OnePlus confirmed the Turbo 7 Pro uses the Snapdragon 8 Gen 5, matching the 'flagship-class Snapdragon' part of this claim. The base Turbo 7's chip is still unconfirmed; launch expected next week. Stays Rumor. Update Dec 14: OnePlus confirmed the Turbo 7's 10,000mAh battery and 80W charging (the 80W matches the PYN110 certification) and set the launch for Dec 17, but still has not named the Turbo 7's chip (GSMArena). Stays Rumor until launch.",
       "sources": [
         {
           "name": "GSMArena",
@@ -6461,6 +6498,10 @@
         {
           "name": "GSMArena (Dec 11)",
           "url": "https://www.gsmarena.com/oneplus_turbo_7_design_revealed_turbo_7_pro_chipset_confirmed-news-75874.php"
+        },
+        {
+          "name": "GSMArena (Dec 14)",
+          "url": "https://www.gsmarena.com/oneplus_turbo_7_series_is_going_official_later_this_week-news-75897.php"
         }
       ]
     },
@@ -6651,17 +6692,21 @@
     {
       "status": "Active",
       "first_reported": "2026-12-06",
-      "updated": "2026-12-06",
+      "updated": "2026-12-14",
       "id": "honor-x10-note-7-5-inch",
       "title": "Honor X10 Note: a 7.5-inch 16:9 phone with an 8,800mAh battery, launching in December",
-      "rating": "Likely",
+      "rating": "Confirmed",
       "categories": [
         "android"
       ],
-      "expected": "December 2026 (China, tipster)",
+      "expected": "Late December 2026 (China; pre-orders open)",
       "claim": "Honor will launch the X10 Note in China this month: a wide 7.5-inch 1080p LTPS LCD phone (16:9, centered punch-hole) with an entry-level 5G Snapdragon chip, SIM support, a 50MP rear camera and an 8,800mAh battery.",
-      "why": "Photos of the device on a store display appeared on Weibo on Dec 5, and Honor's general manager for tablets and IoT reshared them and replied that 'it is a phone itself', which confirms the product is real. The specs and December timing come from tipster Digital Chat Station (Gizmochina, IT Home). Honor has not announced it or a price, so Likely rather than Confirmed.",
+      "why": "Photos of the device on a store display appeared on Weibo on Dec 5, and Honor's general manager for tablets and IoT reshared them and replied that 'it is a phone itself', which confirms the product is real. The specs and December timing come from tipster Digital Chat Station (Gizmochina, IT Home). Honor has not announced it or a price, so Likely rather than Confirmed. Update Dec 14: Honor opened pre-orders in China (its store and JD.com) for the device, officially named Honor Tablet X10 Note, confirming the 7.5-inch LCD and 50MP rear camera, with sales expected at the end of December (GSMArena). The product, size and timing are now official, so Confirmed; the chip and 8,800mAh battery still come from Digital Chat Station. Note Honor sells it under its tablet brand.",
       "sources": [
+        {
+          "name": "GSMArena (Dec 14, pre-orders)",
+          "url": "https://www.gsmarena.com/honor_tablet_x10_note_to_debut_soon_with_a_75inch_display_preorders_go_live-news-75898.php"
+        },
         {
           "name": "Gizmochina",
           "url": "https://www.gizmochina.com/2026/12/05/honor-x10-note-7-5-inch-phablet-8800mah-battery-specs-image-leak/"
@@ -6744,17 +6789,21 @@
     {
       "status": "Active",
       "first_reported": "2026-12-08",
-      "updated": "2026-12-08",
+      "updated": "2026-12-14",
       "id": "oneplus-turbo-7-10000mah",
       "title": "OnePlus Turbo 7 is OnePlus's first phone with a 10,000mAh battery",
-      "rating": "Rumor",
+      "rating": "Confirmed",
       "categories": [
         "android"
       ],
-      "expected": "December 2026 (China; OnePlus has confirmed the Turbo 7 series for this month)",
+      "expected": "Dec 17, 2026 (China launch, confirmed)",
       "claim": "The OnePlus Turbo 7 packs a single-cell 10,000mAh battery, a first for OnePlus, using an OPPO power-management chip for low-voltage discharge.",
-      "why": "From Weibo leaker Digital Chat Station, who is often right on Chinese phones, relayed by Android Authority. The Turbo 6 already had a 9,000mAh silicon-carbon battery, so it is plausible, but OnePlus has not confirmed the capacity and this is one source. Rumor until the launch.",
+      "why": "From Weibo leaker Digital Chat Station, who is often right on Chinese phones, relayed by Android Authority. The Turbo 6 already had a 9,000mAh silicon-carbon battery, so it is plausible, but OnePlus has not confirmed the capacity and this is one source. Rumor until the launch. Update Dec 14: OnePlus confirmed the standard Turbo 7 has a 10,000mAh 'Glacier' battery with 80W charging, its largest ever, and set the launch for Dec 17 (GSMArena, Beebom). The capacity is now official, so Confirmed; the OPPO power-management chip detail is still unconfirmed. We will resolve it at launch.",
       "sources": [
+        {
+          "name": "GSMArena (Dec 14, OnePlus confirms)",
+          "url": "https://www.gsmarena.com/oneplus_turbo_7_series_is_going_official_later_this_week-news-75897.php"
+        },
         {
           "name": "Android Authority",
           "url": "https://www.androidauthority.com/oneplus-turbo-7-10000-mah-battery-3743898/"
@@ -7356,14 +7405,18 @@
       ],
       "status": "Active",
       "first_reported": "2026-12-11",
-      "updated": "2026-12-13",
+      "updated": "2026-12-14",
       "expected": "No date ('iPhone 21' generation, per leaker)",
       "claim": "An 'iPhone 21' model will have a privacy zone that blacks out the Dynamic Island's contents, like Live Activities, for people viewing the screen at an angle while the rest of the screen stays visible.",
-      "why": "One Weibo post by Ice Universe with concept images, not real hardware (MacRumors). Apple has patents on adjustable viewing angles and Samsung ships a similar Privacy Display, but the product is years away and the evidence is a concept, so Shaky.",
+      "why": "One Weibo post by Ice Universe with concept images, not real hardware (MacRumors). Apple has patents on adjustable viewing angles and Samsung ships a similar Privacy Display, but the product is years away and the evidence is a concept, so Shaky. Update Dec 13: GSMArena relays the same Ice Universe images and puts the 'iPhone 21 Pro' generation in fall 2028. No new evidence; still concept images, so Shaky.",
       "sources": [
         {
           "name": "MacRumors (Dec 11)",
           "url": "https://www.macrumors.com/2026/12/11/iphone-21-could-feature-privacy-island/"
+        },
+        {
+          "name": "GSMArena (Dec 13)",
+          "url": "https://www.gsmarena.com/iphone_21_pro_and_pro_max_could_get_a_galaxy_s26_ultrastyle_privacy_display-news-75888.php"
         }
       ]
     },
@@ -7409,6 +7462,144 @@
         {
           "name": "Runware",
           "url": "https://runware.ai/kling-4-5-preview"
+        }
+      ]
+    },
+    {
+      "id": "apple-watch-redesigns-2027",
+      "title": "Apple redesigns the Apple Watch Series, Ultra and SE in 2027, with a health-first watchOS rethink",
+      "rating": "Rumor",
+      "categories": [
+        "apple"
+      ],
+      "status": "Active",
+      "first_reported": "2026-12-13",
+      "updated": "2026-12-14",
+      "expected": "2027 (likely September, with the iPhone lineup)",
+      "claim": "Apple is considering full redesigns of the Apple Watch Series, Ultra and SE in 2027 as part of its iPhone 20th-anniversary lineup, alongside a fundamental rethink of watchOS around health rather than apps.",
+      "why": "From Bloomberg's Mark Gurman in his Dec 13 Power On newsletter (via 9to5Mac and Digital Trends). Gurman has a strong Apple record, but he describes redesigns as being considered, with no design details, model names or timing, and Apple has not commented. The Series last changed shape in 2024 and the Ultra in 2022. Rumor.",
+      "sources": [
+        {
+          "name": "9to5Mac (Dec 13)",
+          "url": "https://9to5mac.com/2026/12/13/apple-watch-redesign-and-watchos-overhaul-rethink-next-year/"
+        },
+        {
+          "name": "Digital Trends",
+          "url": "https://www.digitaltrends.com/phones/apple-watch-might-get-a-watchos-rethink-in-2027-because-apps-never-quite-took-off/"
+        },
+        {
+          "name": "MacRumors (Dec 13)",
+          "url": "https://www.macrumors.com/2026/12/13/apple-watch-full-redesign-watchos-28-rumors/"
+        }
+      ]
+    },
+    {
+      "id": "apple-skips-m6-pro-max-m7-ultra-2028",
+      "title": "Apple skips M6 Pro, Max and Ultra; no M7 Ultra (or new Mac Studio) until 2028",
+      "rating": "Rumor",
+      "categories": [
+        "apple",
+        "chips"
+      ],
+      "status": "Active",
+      "first_reported": "2026-12-13",
+      "updated": "2026-12-14",
+      "expected": "M7 Pro/Max in 2027; M7 Ultra 2028 (reported)",
+      "claim": "Apple will never ship M6 Pro, M6 Max or M6 Ultra chips, moving its pro MacBooks straight from M5 Pro/Max to M7 Pro/Max in 2027, and an M7 Ultra won't arrive until 2028, making a new Mac Studio unlikely next year.",
+      "why": "From Mark Gurman's Dec 13 Power On newsletter (MacRumors). It fits his earlier reports of M7 Pro/Max touchscreen MacBook Pros in 2027 (see related rumor), but it is one reporter and plans a year or more out; Apple has not commented. It is still unclear whether the iMac and Mac mini get M7 next year. Rumor.",
+      "sources": [
+        {
+          "name": "MacRumors (Dec 13)",
+          "url": "https://www.macrumors.com/2026/12/13/new-macs-next-year-report/"
+        }
+      ]
+    },
+    {
+      "id": "pixel-now-playing-deep-dive",
+      "title": "Pixel's Now Playing gets 'Deep Dive' song and artist pages with concert dates and listening stats",
+      "rating": "Likely",
+      "categories": [
+        "android"
+      ],
+      "status": "Active",
+      "first_reported": "2026-12-14",
+      "updated": "2026-12-14",
+      "expected": "Not announced (found in app code)",
+      "claim": "Google is adding a 'Deep Dive' page to the Pixel Now Playing app: tap a recognized song to see album and release year, a song description, a lyrics search, an artist bio with social links, upcoming concerts, albums and top songs, plus your personal recognition stats.",
+      "why": "Android Authority found the feature in Now Playing version 2026.12.10 and enabled it, publishing screenshots and a video. A working hidden build is strong evidence the feature exists, so Likely, but it is work-in-progress code, Google has not announced it and it may change or never ship.",
+      "sources": [
+        {
+          "name": "Android Authority (Dec 13)",
+          "url": "https://www.androidauthority.com/google-pixel-now-playing-upgrade-3745876/"
+        },
+        {
+          "name": "Digital Trends",
+          "url": "https://www.digitaltrends.com/phones/one-of-the-google-pixels-coolest-features-is-getting-a-massive-overhaul/"
+        }
+      ]
+    },
+    {
+      "id": "galaxy-s27-pro-camera-bump-4mm",
+      "title": "Galaxy S27 Pro's camera bump sticks out 4.26mm, a bit less than the Ultra's",
+      "rating": "Rumor",
+      "categories": [
+        "samsung",
+        "android"
+      ],
+      "status": "Active",
+      "first_reported": "2026-12-14",
+      "updated": "2026-12-14",
+      "expected": "Galaxy S27 launch (early 2027)",
+      "claim": "CAD data puts the Galaxy S27 Pro's camera island at 2.26mm plus 2mm lens rings, a 4.26mm bump on a 7.97mm body (12.23mm at the thickest point), versus about 4.6-4.7mm on the S27 Ultra.",
+      "why": "From leaker Ice Universe on X, relayed by Android Authority. Ice Universe has a good Samsung record and OnLeaks gave a similar figure for the Ultra, but this is one CAD-based leak with no Samsung comment. Rumor.",
+      "sources": [
+        {
+          "name": "Android Authority (Dec 14)",
+          "url": "https://www.androidauthority.com/samsung-galaxy-s27-pro-camera-bump-leak-3745969/"
+        }
+      ]
+    },
+    {
+      "id": "galaxy-buds4-sleep-detection",
+      "title": "Galaxy Buds4 and Buds4 Pro get automatic pause when you fall asleep",
+      "rating": "Rumor",
+      "categories": [
+        "samsung"
+      ],
+      "status": "Active",
+      "first_reported": "2026-12-13",
+      "updated": "2026-12-14",
+      "expected": "No timeline (found in app code)",
+      "claim": "Samsung will bring the Galaxy Buds On's sleep detection, which pauses media once you fall asleep using data from a Galaxy phone on One UI 9 or later, to the Galaxy Buds4 and Buds4 Pro.",
+      "why": "A 'pause_media_when_you_are_asleep' string appeared in a new Buds4 Manager app build (GSMArena). The feature already ships on the Buds On, so it is plausible, but a code string alone is thin evidence and there is no timeline. Rumor.",
+      "sources": [
+        {
+          "name": "GSMArena (Dec 13)",
+          "url": "https://www.gsmarena.com/samsung_is_reportedly_preparing_sleep_detection_for_the_galaxy_buds4_and_buds4_pro-news-75891.php"
+        }
+      ]
+    },
+    {
+      "id": "ios-28-multitasking-rethink",
+      "title": "iOS 28 brings a 'multitasking rethink' to the iPhone",
+      "rating": "Rumor",
+      "categories": [
+        "apple"
+      ],
+      "status": "Active",
+      "first_reported": "2026-12-13",
+      "updated": "2026-12-14",
+      "expected": "iOS 28 (WWDC preview June 2027; release fall 2027)",
+      "claim": "Apple is working on a rethink of how multitasking works on the iPhone for iOS 28.",
+      "why": "From Bloomberg's Mark Gurman in his Dec 13 Power On newsletter (MacRumors, 9to5Mac). He gave no details on what changes, and Apple has not commented. Gurman is usually right about Apple's software priorities, but with no specifics this stays a Rumor.",
+      "sources": [
+        {
+          "name": "MacRumors (Dec 13)",
+          "url": "https://www.macrumors.com/2026/12/13/ios-28-multitasking-revamp-rumor/"
+        },
+        {
+          "name": "9to5Mac",
+          "url": "https://9to5mac.com/2026/12/13/ios-28-could-revamp-iphone-multitasking-per-report/"
         }
       ]
     }

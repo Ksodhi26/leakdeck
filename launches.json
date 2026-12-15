@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14",
+  "updated": "2026-12-15",
   "items": [
     {
       "id": "gtc-berlin-2026",
@@ -2774,7 +2774,7 @@
       "status": "Confirmed",
       "price": "",
       "summary": "Amazon's biggest smart display, the Echo Show 16, ships Dec 16; pre-orders opened Oct 28 with an early discount.",
-      "details": "Amazon calls it its most powerful and best-sounding smart display: eight woofers and two tweeters, a VESA-compatible design, an optional pricier nanomatte screen, and the full Fire TV experience by touch. The Verge reports a $100 pre-order discount.",
+      "details": "Amazon calls it its most powerful and best-sounding smart display: eight woofers and two tweeters, a VESA-compatible design, an optional pricier nanomatte screen, and the full Fire TV experience by touch. The Verge reports a $100 pre-order discount. Update Dec 15: still on track for Dec 16; no change announced.",
       "sources": [
         {
           "name": "The Verge (availability)",
@@ -3062,13 +3062,13 @@
         "ai"
       ],
       "type": "Software",
-      "date": "2026-12-15",
-      "date_label": "Mid-December 2026 (release candidate out Dec 7)",
-      "precision": "window",
-      "status": "Confirmed",
+      "date": "2026-12-14",
+      "date_label": "Dec 14, 2026",
+      "precision": "day",
+      "status": "Released",
       "price": "Free",
-      "summary": "Apple says iOS 27.3 ships to the public in December, bringing the first Apple Intelligence features to iPhones in China; developer beta 1 arrived Nov 3.",
-      "details": "Apple confirmed the timing in an Oct 30-31 China Newsroom release, an unusual step for a point update. The beta starts Nov 4 China time (likely Nov 3 in the US, per MacRumors). Apple gave no exact December day. The China features exclude Siri AI and Image Playground; other iOS 27.3 changes have not been detailed. Update Nov 3: as of early morning Pacific time Apple had not yet posted the iOS 27.3 beta (Apple's developer releases page still tops out at iOS 27.2); MacRumors expects it later on Nov 3. Separately, Apple is testing a bug-fix iOS 27.2.1. Update Nov 4: Apple seeded iOS 27.3 beta 1 (plus iPadOS, macOS Golden Gate, watchOS, tvOS and visionOS 27.3 betas) on Nov 3. Besides Apple Intelligence in China, early hands-on reports list more Siri AI capabilities and new Siri AI languages, a redesigned Health app, Vertical Tabs and an adaptive dark mode in Safari, the iPhone Duo's StandBy design on iPhone 11 and later, Reachability for iPhone Duo, and Fitness+ Gym Strength plans. Features can still change before release. Update Nov 25: Apple has said iOS 27.3 ships to everyone in December after beta testing. Based on past x.2-style December releases (Dec 11-12 in recent years), 9to5Mac expects it between the week of Dec 7 and Monday, Dec 14 at the latest; that is an estimate, not an Apple date. Update Dec 7: Apple seeded the iOS 27.3 and iPadOS 27.3 release candidates, plus RCs of macOS 27.3, watchOS 27.3, tvOS 27.3 and visionOS 27.3. An RC is normally the build that ships about a week later, so a public release next week is likely; Apple has not given a date (MacRumors). The RC also enables third-party conversational AI apps for HomeView and adds a 'Soundscapes' icon for a redesigned Ambient Sounds feature (9to5Mac). Update Dec 9: MacRumors expects the release as soon as Monday, Dec 14, after the Dec 7 release candidates. Headline features: Siri AI actions in Apple apps (with new daily Apple Intelligence usage limits, raised by iCloud+ plans), a redesigned Health app with Insights and Longevity tabs, Safari vertical tabs and Adaptive Dark Mode, a StandBy overhaul, and Apple Intelligence in China. Update Dec 11: 9to5Mac says iOS 27.3 launches next week, highlighting the redesigned Health app (Insights and Longevity tabs, at-home movement tests), many more Siri AI app actions and Adaptive Dark Mode in Safari. Apple still has not named the day. Update Dec 13: not released yet. MacRumors (Dec 9) expects iOS 27.3 and its sister updates as soon as Monday, Dec 14; Apple has not announced a date. Update Dec 14 (morning PT): not released yet as of about 6:30 AM PT; Apple usually posts updates around 10 AM PT. MacRumors still expects it as soon as today.",
+      "summary": "iOS 27.3 is out with a redesigned, AI-powered Health app, many more Siri AI app actions (with new usage limits tied to iCloud+), Safari vertical tabs and Apple Intelligence in China.",
+      "details": "Apple confirmed the timing in an Oct 30-31 China Newsroom release, an unusual step for a point update. The beta starts Nov 4 China time (likely Nov 3 in the US, per MacRumors). Apple gave no exact December day. The China features exclude Siri AI and Image Playground; other iOS 27.3 changes have not been detailed. Update Nov 3: as of early morning Pacific time Apple had not yet posted the iOS 27.3 beta (Apple's developer releases page still tops out at iOS 27.2); MacRumors expects it later on Nov 3. Separately, Apple is testing a bug-fix iOS 27.2.1. Update Nov 4: Apple seeded iOS 27.3 beta 1 (plus iPadOS, macOS Golden Gate, watchOS, tvOS and visionOS 27.3 betas) on Nov 3. Besides Apple Intelligence in China, early hands-on reports list more Siri AI capabilities and new Siri AI languages, a redesigned Health app, Vertical Tabs and an adaptive dark mode in Safari, the iPhone Duo's StandBy design on iPhone 11 and later, Reachability for iPhone Duo, and Fitness+ Gym Strength plans. Features can still change before release. Update Nov 25: Apple has said iOS 27.3 ships to everyone in December after beta testing. Based on past x.2-style December releases (Dec 11-12 in recent years), 9to5Mac expects it between the week of Dec 7 and Monday, Dec 14 at the latest; that is an estimate, not an Apple date. Update Dec 7: Apple seeded the iOS 27.3 and iPadOS 27.3 release candidates, plus RCs of macOS 27.3, watchOS 27.3, tvOS 27.3 and visionOS 27.3. An RC is normally the build that ships about a week later, so a public release next week is likely; Apple has not given a date (MacRumors). The RC also enables third-party conversational AI apps for HomeView and adds a 'Soundscapes' icon for a redesigned Ambient Sounds feature (9to5Mac). Update Dec 9: MacRumors expects the release as soon as Monday, Dec 14, after the Dec 7 release candidates. Headline features: Siri AI actions in Apple apps (with new daily Apple Intelligence usage limits, raised by iCloud+ plans), a redesigned Health app with Insights and Longevity tabs, Safari vertical tabs and Adaptive Dark Mode, a StandBy overhaul, and Apple Intelligence in China. Update Dec 11: 9to5Mac says iOS 27.3 launches next week, highlighting the redesigned Health app (Insights and Longevity tabs, at-home movement tests), many more Siri AI app actions and Adaptive Dark Mode in Safari. Apple still has not named the day. Update Dec 13: not released yet. MacRumors (Dec 9) expects iOS 27.3 and its sister updates as soon as Monday, Dec 14; Apple has not announced a date. Update Dec 14 (morning PT): not released yet as of about 6:30 AM PT; Apple usually posts updates around 10 AM PT. MacRumors still expects it as soon as today. Update Dec 15: Apple released iOS 27.3 and iPadOS 27.3 on Monday, Dec 14, around 10 AM PT, alongside macOS Golden Gate 27.3 and watchOS 27.3. Highlights: a redesigned Health app with Insights and Longevity tabs (including a Health Age estimate), Siri AI actions across 14 Apple apps plus new developer hooks, daily Apple Intelligence and Siri AI usage limits that rise with iCloud+ plans, Safari vertical tabs (iPhone Duo and iPad) and Adaptive Dark Mode, face unlock for the iPhone Duo, group app subscriptions for up to 100 people, and fixes for more than 100 security issues. Apple Intelligence also launched in China, without Siri AI. Siri Recap and Live Rewind on Apple Watch were held back; see their own entry (MacRumors, The Verge, GSMArena).",
       "sources": [
         {
           "name": "9to5Mac (release timing)",
@@ -3109,6 +3109,18 @@
         {
           "name": "9to5Mac (Dec 11)",
           "url": "https://9to5mac.com/2026/12/11/ios-27-3-launches-next-week-here-are-my-three-favorite-new-features/"
+        },
+        {
+          "name": "MacRumors (Dec 14, release)",
+          "url": "https://www.macrumors.com/2026/12/14/apple-releases-ios-27-3/"
+        },
+        {
+          "name": "The Verge (Dec 14)",
+          "url": "https://www.theverge.com/tech/1055610/apple-ios-27-3-update-availability"
+        },
+        {
+          "name": "GSMArena (Dec 14)",
+          "url": "https://www.gsmarena.com/ios_273_is_out_with_face_unlock_for_the_iphone_duo_and_a_new_health_app-news-75908.php"
         }
       ]
     },
@@ -4178,7 +4190,7 @@
       "status": "Confirmed",
       "price": "$999.99",
       "summary": "Ring's $999.99 Rover Cam, a security robot built on Amazon's Astro, arrives Dec 16 for small and medium businesses.",
-      "details": "Announced Nov 10 with the Ring Drone Cam. The Rover Cam looks almost identical to Amazon Astro (whose $2,350 business version was discontinued in 2024) and targets small and medium businesses. It has a 4K camera on a periscope that extends up to 4 feet, a siren, a light tower, a speaker and microphone, scheduled or event-triggered patrols, and person-motion detection while docked. Pre-orders are open and The Verge says shipping starts Dec 16, the same day Engadget says the updated Alexa Home Map software arrives. A Ring Protect plan is needed for video storage.",
+      "details": "Announced Nov 10 with the Ring Drone Cam. The Rover Cam looks almost identical to Amazon Astro (whose $2,350 business version was discontinued in 2024) and targets small and medium businesses. It has a 4K camera on a periscope that extends up to 4 feet, a siren, a light tower, a speaker and microphone, scheduled or event-triggered patrols, and person-motion detection while docked. Pre-orders are open and The Verge says shipping starts Dec 16, the same day Engadget says the updated Alexa Home Map software arrives. A Ring Protect plan is needed for video storage. Update Dec 15: still due to ship Dec 16; no change announced.",
       "sources": [
         {
           "name": "Engadget",
@@ -4638,13 +4650,13 @@
         "apple"
       ],
       "type": "Gadget",
-      "date": "2026-12-14",
-      "date_label": "Ships Dec 14-18, 2026 (orders opened Nov 13)",
-      "precision": "window",
-      "status": "Confirmed",
+      "date": "2026-12-15",
+      "date_label": "Dec 15, 2026 (Apple Store sales; first orders delivering Dec 14-18)",
+      "precision": "day",
+      "status": "Released",
       "price": "$199.95 (Indoor Cam), $299.95 (Outdoor Cam), $249.95 (Video Doorbell)",
       "summary": "The first three HomeView-compatible Apple Home Collection accessories, all LG security devices, opened for orders Nov 13 and ship in mid-December.",
-      "details": "Apple opened orders on Nov 13 for the LG Indoor Cam, LG Outdoor Cam and LG Video Doorbell, with delivery dates of Dec 14-18 listed at launch. The doorbell and outdoor camera come in Essence Silver and Essence Graphite; the indoor camera only in white. The rest of the Apple Home Collection from LG and Schneider Home rolls out from December into early 2027. Update Dec 5: a second group (LG Smart Thermostat, Floodlight Cam and Temperature Sensor) opened for orders on Dec 4; see its own entry. Update Dec 14: the Dec 14-18 delivery window starts today; no customer delivery reports found yet.",
+      "details": "Apple opened orders on Nov 13 for the LG Indoor Cam, LG Outdoor Cam and LG Video Doorbell, with delivery dates of Dec 14-18 listed at launch. The doorbell and outdoor camera come in Essence Silver and Essence Graphite; the indoor camera only in white. The rest of the Apple Home Collection from LG and Schneider Home rolls out from December into early 2027. Update Dec 5: a second group (LG Smart Thermostat, Floodlight Cam and Temperature Sensor) opened for orders on Dec 4; see its own entry. Update Dec 14: the Dec 14-18 delivery window starts today; no customer delivery reports found yet. Update Dec 15: Apple has started selling the Apple Home Collection on its website and in its stores; new orders of the available items ship in about three to five days (Engadget). The LG Smart Deadbolt Lock and Schneider Home's thermostat and room sensor are still unavailable and expected in early 2027.",
       "sources": [
         {
           "name": "MacRumors",
@@ -4653,6 +4665,10 @@
         {
           "name": "AppleInsider",
           "url": "https://appleinsider.com/articles/26/11/13/first-apple-home-collection-devices-can-now-be-ordered"
+        },
+        {
+          "name": "Engadget (Dec 15, on sale)",
+          "url": "https://www.engadget.com/2346239/apple-home-collection-available/"
         }
       ]
     },
@@ -5345,7 +5361,7 @@
       "status": "Expected",
       "price": "From 169,900 AED (SU7 Standard) to 375,900 AED (SU7 Ultra)",
       "summary": "Xiaomi's cars go on sale outside China for the first time, in the UAE through distributor Gargash Prime Automotive.",
-      "details": "13 variants of the SU7 sedan, YU7 SUV and Skynomad extended-range SUV are listed. First deliveries of the SU7 Standard and Ultra, YU7 Standard and Skynomad N70 Pro are scheduled for December 2026, with the remaining variants in February 2027 (CarNewsChina via Electrek). Lei Jun said at the APEC CEO Summit on Nov 17 that Xiaomi will enter Western car markets next year. Update Dec 1: Gargash Prime's site still lists the YU7 Standard as 'December 2026, built to order'; no deliveries have been reported yet. Update Dec 10: still no reports of first UAE deliveries. Update Dec 12: still no reports of first UAE deliveries found. Update Dec 13: still no reports of first UAE deliveries found. Update Dec 14: still no reports of first UAE deliveries found.",
+      "details": "13 variants of the SU7 sedan, YU7 SUV and Skynomad extended-range SUV are listed. First deliveries of the SU7 Standard and Ultra, YU7 Standard and Skynomad N70 Pro are scheduled for December 2026, with the remaining variants in February 2027 (CarNewsChina via Electrek). Lei Jun said at the APEC CEO Summit on Nov 17 that Xiaomi will enter Western car markets next year. Update Dec 1: Gargash Prime's site still lists the YU7 Standard as 'December 2026, built to order'; no deliveries have been reported yet. Update Dec 10: still no reports of first UAE deliveries. Update Dec 12: still no reports of first UAE deliveries found. Update Dec 13: still no reports of first UAE deliveries found. Update Dec 14: still no reports of first UAE deliveries found. Update Dec 15: still no reports of first UAE deliveries. GQ Middle East (Dec 15) says four versions are due in December, but now lists the remaining nine for April 2027 rather than February.",
       "sources": [
         {
           "name": "Electrek",
@@ -5354,6 +5370,10 @@
         {
           "name": "Gargash Prime (YU7 listing)",
           "url": "https://www.gargashprimeautomotive.ae/buy/yu7"
+        },
+        {
+          "name": "GQ Middle East (Dec 15)",
+          "url": "https://www.gqmiddleeast.com/article/xiaomi-cars-uae-release"
         }
       ]
     },
@@ -5594,13 +5614,13 @@
         "ai"
       ],
       "type": "Software",
-      "date": "2026-12-01",
-      "date_label": "December 2026 (some users earlier)",
-      "precision": "window",
-      "status": "Confirmed",
+      "date": "2026-12-14",
+      "date_label": "Dec 14, 2026 (rolling out; Pro first)",
+      "precision": "day",
+      "status": "Released",
       "price": "Plus, Pro and Business plans; extra credits purchasable",
-      "summary": "From December, ChatGPT, Work and Codex draw on one usage allowance measured in tokens on paid plans; Instant chat is exempt.",
-      "details": "An OpenAI support page (reported by Android Authority) says the change applies to Plus, Pro and Business. Today Work and Codex share a limit while regular ChatGPT chats have their own; from December heavy Codex use can reduce what is left for ChatGPT Thinking or deep research, and vice versa. Usage will be counted in tokens rather than messages, so bigger models and longer tasks use more. OpenAI has not said how large the combined allowances are, but says most users should hit limits less often. Remaining usage shows under Settings > Usage. It comes as OpenAI starts testing a combined Chat and Work experience with a small group of Pro users. Update Dec 10: subscriber reports on OpenAI's community forum and r/codex (collected by Codex Insider on Dec 9) say the shared allowance is now live and drains faster, but OpenAI has not published a dated announcement that the switch is complete, so we are not marking it released yet. OpenAI's Codex help page describes a shared allowance for Codex, ChatGPT Work and other agent features. Update Dec 12: still no dated OpenAI announcement that the shared allowance has reached everyone. With GPT-6.3 Astra (Dec 11), OpenAI gives Plus, Pro and Business users 3x the usage of GPT-6.2 Astra (MacRumors). Update Dec 13: no new OpenAI announcement found; still not marked released. Update Dec 14: no new OpenAI announcement found; still not marked released.",
+      "summary": "ChatGPT and Codex now draw on one shared usage allowance on Plus, Pro and Business, as OpenAI merges the Chat and Work tabs; Instant text chats stay unlimited.",
+      "details": "An OpenAI support page (reported by Android Authority) says the change applies to Plus, Pro and Business. Today Work and Codex share a limit while regular ChatGPT chats have their own; from December heavy Codex use can reduce what is left for ChatGPT Thinking or deep research, and vice versa. Usage will be counted in tokens rather than messages, so bigger models and longer tasks use more. OpenAI has not said how large the combined allowances are, but says most users should hit limits less often. Remaining usage shows under Settings > Usage. It comes as OpenAI starts testing a combined Chat and Work experience with a small group of Pro users. Update Dec 10: subscriber reports on OpenAI's community forum and r/codex (collected by Codex Insider on Dec 9) say the shared allowance is now live and drains faster, but OpenAI has not published a dated announcement that the switch is complete, so we are not marking it released yet. OpenAI's Codex help page describes a shared allowance for Codex, ChatGPT Work and other agent features. Update Dec 12: still no dated OpenAI announcement that the shared allowance has reached everyone. With GPT-6.3 Astra (Dec 11), OpenAI gives Plus, Pro and Business users 3x the usage of GPT-6.2 Astra (MacRumors). Update Dec 13: no new OpenAI announcement found; still not marked released. Update Dec 14: no new OpenAI announcement found; still not marked released. Update Dec 15: OpenAI's Dec 14 ChatGPT release notes say Chat and Work are now one experience and that ChatGPT and Codex now share one usage allowance, rolling out on Plus, Pro and Business across web, mobile and desktop starting Dec 14 (Pro first, per OpenAI's Codex lead); Enterprise gets an opt-in beta. Instant text chats stay unlimited even after the limit is reached. Plus and Business Standard keep both 5-hour and weekly windows; Pro has a weekly limit only. OpenAI still has not published allowance sizes. Marked released.",
       "sources": [
         {
           "name": "Android Authority",
@@ -5617,6 +5637,10 @@
         {
           "name": "MacRumors (Dec 11, GPT-6.3)",
           "url": "https://www.macrumors.com/2026/12/11/openai-gpt-6-3-astra/"
+        },
+        {
+          "name": "OpenAI ChatGPT release notes (Dec 14)",
+          "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
         }
       ]
     },
@@ -6776,13 +6800,13 @@
         "apple"
       ],
       "type": "Gadget",
-      "date": "2026-12-14",
-      "date_label": "Ships Dec 14-18, 2026 (orders opened Dec 4, US)",
-      "precision": "window",
-      "status": "Confirmed",
+      "date": "2026-12-15",
+      "date_label": "Dec 15, 2026 (Apple Store sales; first orders delivering Dec 14-18)",
+      "precision": "day",
+      "status": "Released",
       "price": "$199.95 (Smart Thermostat), $399.95 (Floodlight Cam), $39.95 (Temperature Sensor)",
       "summary": "The second wave of Apple Home Collection accessories, LG's Smart Thermostat, Floodlight Cam and Temperature Sensor, opened for orders Dec 4 with mid-December delivery.",
-      "details": "Apple's US store started taking orders on Dec 4, with delivery estimates of Dec 14-18. The thermostat supports the Home app's Adaptive Temperature (it uses your iPhone to preheat or precool before you get home) and Clean Energy Guidance. The hardwired Floodlight Cam has two motion-activated floodlights, 2.5K video, color night vision and HomeKit Secure Video, in Essence Graphite or Essence Silver; Apple recommends an electrician to install it. The Temperature Sensor pairs with the thermostat to balance other rooms. Still not orderable: the LG Smart Deadbolt Lock and Schneider Home's thermostat and room sensor. Update Dec 14: the Dec 14-18 delivery window starts today; no customer delivery reports found yet.",
+      "details": "Apple's US store started taking orders on Dec 4, with delivery estimates of Dec 14-18. The thermostat supports the Home app's Adaptive Temperature (it uses your iPhone to preheat or precool before you get home) and Clean Energy Guidance. The hardwired Floodlight Cam has two motion-activated floodlights, 2.5K video, color night vision and HomeKit Secure Video, in Essence Graphite or Essence Silver; Apple recommends an electrician to install it. The Temperature Sensor pairs with the thermostat to balance other rooms. Still not orderable: the LG Smart Deadbolt Lock and Schneider Home's thermostat and room sensor. Update Dec 14: the Dec 14-18 delivery window starts today; no customer delivery reports found yet. Update Dec 15: Apple has started selling the Apple Home Collection on its website and in its stores; new orders of the available items ship in about three to five days (Engadget). The LG Smart Deadbolt Lock and Schneider Home's thermostat and room sensor are still unavailable and expected in early 2027.",
       "sources": [
         {
           "name": "9to5Mac",
@@ -6791,6 +6815,10 @@
         {
           "name": "iClarified (prices)",
           "url": "https://www.iclarified.com/104103/three-more-apple-home-collection-accessories-now-available-to-order"
+        },
+        {
+          "name": "Engadget (Dec 15, on sale)",
+          "url": "https://www.engadget.com/2346239/apple-home-collection-available/"
         }
       ]
     },
@@ -7167,7 +7195,7 @@
       "status": "Confirmed",
       "price": "Autonomy+: $2,500 one-time or $49.99/month (included on R2 Performance Launch Edition)",
       "summary": "Rivian's hands-free Point to Point assistant steers, handles stoplights and intersections and drives to a destination under driver supervision.",
-      "details": "Announced Dec 9 alongside Rivian's Autonomy & AI Day. Point to Point lets the car accelerate, steer and handle traffic lights and intersections on the way to a set destination while the driver supervises. Rivian says it reaches select owners starting next week, with a broader rollout to the R2 and second-generation R1 by mid-2027. It is part of the Autonomy+ package ($2,500 once or $49.99 a month) and is included on the R2 Performance Launch Edition (CNBC). It runs on Rivian's 'Large Driving Model', trained on data from customer cars plus about 100 expert-driven vehicles; Rivian says passing Point to Point testing hit the second milestone of Uber's planned investment (TechCrunch). Update Dec 14: no reports yet of owners receiving it. The first wave is limited to members of Rivian's invitation-only Autonomy Early Access Program, starting with owners in California and Florida; Gen 1 vehicles, Canadian owners and Autonomy+ trial users are excluded (ShiftDelete, citing Rivian's support page).",
+      "details": "Announced Dec 9 alongside Rivian's Autonomy & AI Day. Point to Point lets the car accelerate, steer and handle traffic lights and intersections on the way to a set destination while the driver supervises. Rivian says it reaches select owners starting next week, with a broader rollout to the R2 and second-generation R1 by mid-2027. It is part of the Autonomy+ package ($2,500 once or $49.99 a month) and is included on the R2 Performance Launch Edition (CNBC). It runs on Rivian's 'Large Driving Model', trained on data from customer cars plus about 100 expert-driven vehicles; Rivian says passing Point to Point testing hit the second milestone of Uber's planned investment (TechCrunch). Update Dec 14: no reports yet of owners receiving it. The first wave is limited to members of Rivian's invitation-only Autonomy Early Access Program, starting with owners in California and Florida; Gen 1 vehicles, Canadian owners and Autonomy+ trial users are excluded (ShiftDelete, citing Rivian's support page). Update Dec 15: no reports yet of early-access owners receiving Point to Point. Separately, Rivian is taking $8,000 off the R1 Quad and including Autonomy+ (Electrek).",
       "sources": [
         {
           "name": "CNBC (Dec 9)",
@@ -7184,6 +7212,10 @@
         {
           "name": "ShiftDelete (early access details)",
           "url": "https://shiftdelete.net/en/rivian-point-to-point-rollout-d2-uber-robotaxi"
+        },
+        {
+          "name": "Electrek (Dec 14, R1 Quad offer)",
+          "url": "https://electrek.co/2026/12/14/rivian-r1-quad-8000-off-free-autonomy-plus/"
         }
       ]
     },
@@ -7786,10 +7818,10 @@
       "date": "2026-12-15",
       "date_label": "Dec 15, 2026, 10 AM KST (Dec 14, 5 PM PT; South Korea)",
       "precision": "day",
-      "status": "Confirmed",
+      "status": "Released",
       "price": "Free, no usage limits",
       "summary": "South Korea's state-backed AI agents from SK Telecom, KT and Kakao go live nationwide for free on Dec 15, reachable by phone call, text, TV and KakaoTalk.",
-      "details": "Unveiled at a Ministry of Science and ICT event in Seoul on Dec 14. SK Telecom's A.ll (built on its A.X K2 model; call or text 1532-1000) can place calls for you, issue public certificates and book KTX trains; KT's Eeumcube links specialized agents in seven areas such as real estate, finance and welfare and works by phone (dial 100) and Genie TV; Kakao's Dr.TalkTalk runs inside KakaoTalk on Kakao's Kanana and LG's EXAONE models. Service starts at 10 AM on Dec 15 Korea time, with a public testing program running to Dec 30 (Korea Times, Korea Herald, Yonhap).",
+      "details": "Unveiled at a Ministry of Science and ICT event in Seoul on Dec 14. SK Telecom's A.ll (built on its A.X K2 model; call or text 1532-1000) can place calls for you, issue public certificates and book KTX trains; KT's Eeumcube links specialized agents in seven areas such as real estate, finance and welfare and works by phone (dial 100) and Genie TV; Kakao's Dr.TalkTalk runs inside KakaoTalk on Kakao's Kanana and LG's EXAONE models. Service starts at 10 AM on Dec 15 Korea time, with a public testing program running to Dec 30 (Korea Times, Korea Herald, Yonhap). Update Dec 15: the three services went live as planned at 10 AM KST on Dec 15. SKT's A.ll is reachable by calling or texting 1532-1000; the government plans to spend 250 billion won next year to keep basic chatbot and public-service features free until at least 2030, while specialized services such as health counseling could become paid (Yonhap, Kyodo).",
       "sources": [
         {
           "name": "Korea Times",
@@ -7802,6 +7834,14 @@
         {
           "name": "Yonhap",
           "url": "https://en.yna.co.kr/view/AEN20261214006700320"
+        },
+        {
+          "name": "Yonhap (Dec 15, launch)",
+          "url": "https://en.yna.co.kr/view/AEN20261215001300320"
+        },
+        {
+          "name": "Kyodo (Dec 15)",
+          "url": "https://english.kyodonews.net/articles/-/94607"
         }
       ]
     },
@@ -7824,6 +7864,152 @@
         {
           "name": "GSMArena (Dec 14, pre-orders)",
           "url": "https://www.gsmarena.com/honor_tablet_x10_note_to_debut_soon_with_a_75inch_display_preorders_go_live-news-75898.php"
+        }
+      ]
+    },
+    {
+      "id": "openai-skydive-mac",
+      "name": "OpenAI Skydive (real-time computer use in ChatGPT for Mac)",
+      "brand": "OpenAI",
+      "categories": [
+        "ai",
+        "apple"
+      ],
+      "type": "AI feature",
+      "date": "2026-12-14",
+      "date_label": "Dec 14, 2026 (Pro and Business Premium)",
+      "precision": "day",
+      "status": "Released",
+      "price": "ChatGPT Pro ($100+/month) and Business Premium; uses the shared allowance",
+      "summary": "Skydive lets you talk to ChatGPT on a Mac while it points at controls or clicks, types and works through tasks for you in real time.",
+      "details": "Launched Dec 14 in the ChatGPT desktop app for Mac. OpenAI says it is 17x faster than its existing voice mode and can click up to 300 times a minute in its fastest setting, running on GPT-6.3 Astra with a new real-time safety system. It is compute-hungry: TechCrunch reports the $100 Pro plan covers about 5 hours a week and the $500 plan about 25 hours before the allowance runs out (TechCrunch, The Verge, OpenAI release notes).",
+      "sources": [
+        {
+          "name": "TechCrunch (Dec 14)",
+          "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/"
+        },
+        {
+          "name": "The Verge (Dec 14)",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use"
+        },
+        {
+          "name": "OpenAI ChatGPT release notes",
+          "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
+        }
+      ]
+    },
+    {
+      "id": "gemini-agent-consumer",
+      "name": "Gemini Agent in the Gemini app",
+      "brand": "Google",
+      "categories": [
+        "ai",
+        "android"
+      ],
+      "type": "AI feature",
+      "date": "2026-12-14",
+      "date_label": "Dec 14, 2026 (rolling out: US, Canada, Australia, South Korea)",
+      "precision": "day",
+      "status": "Released",
+      "price": "Free",
+      "summary": "Google's free Gemini Agent is a single, continuous chat that can take on multi-step tasks across Google apps and message you proactively.",
+      "details": "Rolling out from Dec 14 in the Gemini app on mobile, web, macOS and Windows in the US, Canada, Australia and South Korea, under a new Agent tab. It works like a messaging thread with Gemini Live support, lets you send prompts back to back, and uses your opted-in Personal Intelligence connections (Gmail, Calendar, Maps and more); Google says agent work runs in secure virtual machines. Google Messages access is coming soon. It follows last week's enterprise agent and replaces the earlier Spark/Tasks attempt (Ars Technica, 9to5Google).",
+      "sources": [
+        {
+          "name": "Ars Technica (Dec 14)",
+          "url": "https://arstechnica.com/ai/2026/12/the-free-gemini-agent-begins-rolling-out-in-gemini-app-today/"
+        },
+        {
+          "name": "9to5Google (Dec 14)",
+          "url": "https://9to5google.com/2026/12/14/gemini-app-agent/"
+        },
+        {
+          "name": "9to5Google (Messages access)",
+          "url": "https://9to5google.com/2026/12/14/gemini-live-agentic-google-messages/"
+        }
+      ]
+    },
+    {
+      "id": "motorola-razr-flex-27-ces",
+      "name": "Motorola wide foldable (Razr Flex 27) at CES 2027",
+      "brand": "Motorola",
+      "categories": [
+        "android"
+      ],
+      "type": "Phone",
+      "date": "2027-01-06",
+      "date_label": "Jan 6, 2027 (CES unveiling)",
+      "precision": "day",
+      "status": "Confirmed",
+      "price": "",
+      "summary": "Motorola has confirmed it will unveil a new foldable, expected to be its first wide-screen 'Razr Flex 27', on Jan 6 at CES 2027.",
+      "details": "A Motorola social post teases 'a whole new way to flex' for Jan 6, 2027, at CES. Motorola has not confirmed the name or specs. Leaks point to a 6.92-inch inner and 4.97-inch cover screen, a 5,000mAh battery, dual 50MP cameras and three colors; new Reddit photos show it smaller than the iPhone Duo (GSMArena). See our rumor tracker for the chip.",
+      "sources": [
+        {
+          "name": "GSMArena (Dec 15)",
+          "url": "https://www.gsmarena.com/motorola_razr_flex_27_set_for_ces_2027_debut_new_leaked_images_compare_it_with_iphone_duo-news-75912.php"
+        },
+        {
+          "name": "Android Authority (Dec 15)",
+          "url": "https://www.androidauthority.com/motorola-razr-flex-2027-vs-iphone-duo-images-3746402/"
+        }
+      ]
+    },
+    {
+      "id": "apple-watch-siri-recap-live-rewind",
+      "name": "Apple Watch Siri Recap and Live Rewind (Audio Intelligence)",
+      "brand": "Apple",
+      "categories": [
+        "apple",
+        "ai"
+      ],
+      "type": "Software",
+      "date": "2027-03-31",
+      "date_label": "Delayed; no new date (pulled from watchOS 27.3)",
+      "precision": "window",
+      "status": "Estimated",
+      "price": "Free (Apple Watch Series 12 and Ultra 4)",
+      "summary": "Apple has delayed Siri Recap and Live Rewind, the opt-in listening features for the Apple Watch Series 12 and Ultra 4, to refine them after privacy concerns.",
+      "details": "The features were in the watchOS 27.3 betas but left out of the Dec 14 release. Apple says it needs to 'refine them and address feedback from customers and the broader community' and gave no new date (statement to The Verge). Siri Recap listens in the background to summarize conversations; Live Rewind transcribes the last 15 seconds when you double-press the Digital Crown. Both need the S11 chip. MacRumors notes at least one state attorney general is looking at consent and recording laws. Our date is a placeholder, not an Apple estimate.",
+      "sources": [
+        {
+          "name": "MacRumors (Dec 14)",
+          "url": "https://www.macrumors.com/2026/12/14/apple-watch-siri-recap-delayed/"
+        },
+        {
+          "name": "The Verge (Dec 14)",
+          "url": "https://www.theverge.com/news/1055729/apple-is-delaying-siri-recap-and-live-rewind"
+        },
+        {
+          "name": "Engadget (Dec 14)",
+          "url": "https://www.engadget.com/2345768/apple-is-delaing-siri-recap-and-live-rewind-audio-intelligence-apple-watch-features/"
+        }
+      ]
+    },
+    {
+      "id": "kodiak-driverless-freight-texas",
+      "name": "Kodiak driverless commercial freight runs (Dallas-Houston)",
+      "brand": "Kodiak AI",
+      "categories": [
+        "evs",
+        "ai"
+      ],
+      "type": "Autonomous driving",
+      "date": "2026-12-14",
+      "date_label": "Dec 14, 2026 (Texas)",
+      "precision": "day",
+      "status": "Released",
+      "price": "",
+      "summary": "Kodiak has pulled safety drivers from daily overnight semitruck runs between Dallas and Houston, hauling commercial loads including IKEA cargo.",
+      "details": "After four years of supervised testing, Kodiak AI announced on Dec 14 that it is running daily driverless freight on public highways between Dallas and Houston, starting with overnight routes, with IKEA among the shippers (The Verge, TechCrunch, InsideEVs).",
+      "sources": [
+        {
+          "name": "The Verge (Dec 14)",
+          "url": "https://www.theverge.com/transportation/1055949/kodiak-ai-driverless-trucks-ikea-freight-texas"
+        },
+        {
+          "name": "TechCrunch (Dec 14)",
+          "url": "https://techcrunch.com/2026/12/14/kodiak-ai-makes-the-leap-to-commercial-driverless-trucking-on-public-highways/"
         }
       ]
     }

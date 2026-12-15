@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14",
+  "updated": "2026-12-15",
   "scale": {
     "Confirmed": "Announced by the company or shown in an official source.",
     "Likely": "Multiple credible outlets or hard evidence (certifications, databases, supply chain), but no official word.",
@@ -1170,9 +1170,9 @@
         "apple",
         "ai"
       ],
-      "status": "Active",
-      "updated": "2026-11-04",
-      "expected": "December 2026 (Apple; developer beta live since Nov 3)",
+      "status": "Resolved",
+      "updated": "2026-12-15",
+      "expected": "Released Dec 14, 2026 (iOS 27.3)",
       "claim": "After an October beta, Apple will roll out Apple Intelligence in China with iOS 27.3 in December, without the new Siri, Image Playground or the newer Genmoji.",
       "why": "Reported by Bloomberg. The groundwork is confirmed: Tim Cook said on Oct 15 that a beta arrives this month after regulators approved the first features and Alibaba's Qwen models, and the SCMP reports China's MIIT granted network permits for the models. Apple has not given a date or feature list for the full launch. Update Oct 31: Apple confirmed it. Its China Newsroom says the features enter developer beta on Nov 4 and launch with iOS 27.3 in December; Siri AI and Image Playground are excluded, as Bloomberg reported, though Genmoji is in the first wave. The October beta Cook promised did not happen. Stays active until iOS 27.3 actually ships. Update Nov 4: the developer beta arrived on schedule. iOS 27.3 beta 1 (Nov 3 US, Nov 4 China) lets developers in China turn on Apple Intelligence, with Siri AI still excluded. The remaining question is the December public release.",
       "sources": [
@@ -1199,9 +1199,14 @@
         {
           "name": "TechNode",
           "url": "https://technode.com/2026/10/16/apple-intelligence-to-enter-china-beta-testing-this-month-tim-cook-confirms/"
+        },
+        {
+          "name": "MacRumors (Dec 14, China launch)",
+          "url": "https://www.macrumors.com/2026/12/14/apple-intelligence-china-ios-27-3-2/"
         }
       ],
-      "first_reported": "2026-10-14"
+      "first_reported": "2026-10-14",
+      "outcome": "Correct. Apple released iOS 27.3, iPadOS 27.3 and macOS Golden Gate 27.3 on Dec 14, bringing Apple Intelligence to China for the first time, with Siri, Writing Tools and Visual Intelligence using Alibaba's Qwen model. As Apple had said, Siri AI, the Siri app and the newer iOS 27 features are not included (MacRumors)."
     },
     {
       "id": "one-ui-10-overhaul",
@@ -3854,7 +3859,7 @@
     {
       "status": "Active",
       "first_reported": "2026-11-08",
-      "updated": "2026-11-15",
+      "updated": "2026-12-15",
       "id": "samsung-galaxy-ai-premium-subscription",
       "title": "Samsung is testing a $4.99-a-month Galaxy AI Premium subscription",
       "rating": "Rumor",
@@ -3865,7 +3870,7 @@
       ],
       "expected": "Early-access test first; possibly around the Galaxy S27 launch (speculation)",
       "claim": "Samsung will offer a paid Galaxy AI Premium plan at $4.99 a month or $47.99 a year, with higher usage limits and paid-only features such as Gen Video, Bixby Action and Daily Briefing, while core features stay free with usage caps.",
-      "why": "From SammyGuru (Nov 8), with screenshots of an opt-in early-access program in which test charges are refunded; relayed by SamMobile and Android Authority. Samsung told Tech Advisor that core Galaxy AI features will remain free but that some advanced capabilities or new services 'may be offered as paid options' in the future. That supports the idea of a paid tier but not the price, the feature list or the timing, which all rest on the one leak. Update Nov 15: screenshots from a leaked One UI 9.5 build, posted by the Telegram channel The Cipher Project and reported by Appdated, show a Galaxy AI Premium upsell with a 'Try free' button listing full access to a new Bixby Work agent, Gen Video and higher limits. It backs the existence of a paid tier with a free trial; price and timing still rest on the original leak.",
+      "why": "From SammyGuru (Nov 8), with screenshots of an opt-in early-access program in which test charges are refunded; relayed by SamMobile and Android Authority. Samsung told Tech Advisor that core Galaxy AI features will remain free but that some advanced capabilities or new services 'may be offered as paid options' in the future. That supports the idea of a paid tier but not the price, the feature list or the timing, which all rest on the one leak. Update Nov 15: screenshots from a leaked One UI 9.5 build, posted by the Telegram channel The Cipher Project and reported by Appdated, show a Galaxy AI Premium upsell with a 'Try free' button listing full access to a new Bixby Work agent, Gen Video and higher limits. It backs the existence of a paid tier with a free trial; price and timing still rest on the original leak. Update Dec 15: The Cipher Project now reports signs the plan may be on hold: Gen Video no longer enforces its three-free-videos limit, the usage tracker stopped counting, Now Brief's limits page dropped its mention of a premium tier, and Samsung's browser removed a direct link to the AI Plan app. Android Authority notes this could be a bug or Samsung holding the plan back for the Galaxy S27, since Premium-linked features are gated to the S27's AI version. Samsung has announced nothing; stays a Rumor.",
       "sources": [
         {
           "name": "Appdated (Nov 15, One UI 9.5 leak)",
@@ -3882,6 +3887,10 @@
         {
           "name": "Android Authority",
           "url": "https://www.androidauthority.com/samsung-galaxy-ai-premium-subscription-report-3732775/"
+        },
+        {
+          "name": "Android Authority (Dec 15, on hold?)",
+          "url": "https://www.androidauthority.com/samsung-galaxy-ai-premium-plan-on-hold-leak-3746551/"
         }
       ]
     },
@@ -4611,7 +4620,7 @@
     {
       "status": "Active",
       "first_reported": "2026-11-19",
-      "updated": "2026-12-07",
+      "updated": "2026-12-15",
       "id": "razr-flex-2027-snapdragon-8-gen-5-pro",
       "title": "Motorola Razr Flex 2027 uses an unreleased Snapdragon 8 Gen 5 Pro",
       "rating": "Likely",
@@ -4619,9 +4628,9 @@
         "android",
         "chips"
       ],
-      "expected": "2027 (no date)",
+      "expected": "Jan 6, 2027 (CES; Motorola teaser)",
       "claim": "The Razr Flex 2027 (XT2761, codename Parker), a compact wide foldable, runs Android 17 on Qualcomm's unannounced SM8845 Pro chip, with an under-display fingerprint reader and Bluetooth 6.0.",
-      "why": "Android Authority cites a security certification document for the XT2761, a model number already tied to the Razr Flex 27 in UAE filings, and the phone appeared on Motorola's own website earlier this month. A certification listing is good evidence for the chip; the 'Snapdragon 8 Gen 5 Pro' name is the expected branding, not confirmed. A rear photo from Reddit is unverified, and the in-display fingerprint contradicts earlier leaks. Update Nov 20: GSMArena also reports the TrustCB listing (SM8845 Pro, Bluetooth 6.0, face unlock, under-display fingerprint) and notes a tipster says the same chip may be branded Snapdragon 8 Gen 6 in the OnePlus Turbo 7 Pro, so the final name is still open. It expects a mid-December launch. Stays Likely. Update Nov 21: New renders show the Razr Flex in two Pantone finishes (green fabric-like and beige leather-like backs), and their source claims a US price around $1,700. Earlier leaks pointed to mid-December, but a test version of Motorola's Australian support site hinted at a 2027 debut (GSMArena). The price and timing are unverified; the chip claim stays Likely. Update Dec 1: alleged real-life photos show the Razr Flex in Pantone Coriander with a pill-shaped two-camera bar, a curved cover screen and a barely visible inner crease; GSMArena now expects an unveiling at CES 2027 and lists rumored specs (6.92-inch inner and 4.97-inch cover screens, 5,000mAh, 50MP main and ultrawide). The photos are unverified and add nothing on the chip; stays Likely. Update Dec 4: official-looking renders from Android Headlines show the name 'Razr Flex 27', a blue 'Pantone Botanical Garden' and a white version with textured backs, and an extra button on top, possibly an AI key (9to5Google, GSMArena). Nothing new on the chip; stays Likely. Update Dec 7: Evan Blass posted 18 more renders in green and white, showing a landscape cover-screen mode for desk use, and the phone is rumored to have a 6.92-inch inner and 4.97-inch cover screen with a 5,000mAh battery (Android Authority). Nothing new on the chip; stays Likely.",
+      "why": "Android Authority cites a security certification document for the XT2761, a model number already tied to the Razr Flex 27 in UAE filings, and the phone appeared on Motorola's own website earlier this month. A certification listing is good evidence for the chip; the 'Snapdragon 8 Gen 5 Pro' name is the expected branding, not confirmed. A rear photo from Reddit is unverified, and the in-display fingerprint contradicts earlier leaks. Update Nov 20: GSMArena also reports the TrustCB listing (SM8845 Pro, Bluetooth 6.0, face unlock, under-display fingerprint) and notes a tipster says the same chip may be branded Snapdragon 8 Gen 6 in the OnePlus Turbo 7 Pro, so the final name is still open. It expects a mid-December launch. Stays Likely. Update Nov 21: New renders show the Razr Flex in two Pantone finishes (green fabric-like and beige leather-like backs), and their source claims a US price around $1,700. Earlier leaks pointed to mid-December, but a test version of Motorola's Australian support site hinted at a 2027 debut (GSMArena). The price and timing are unverified; the chip claim stays Likely. Update Dec 1: alleged real-life photos show the Razr Flex in Pantone Coriander with a pill-shaped two-camera bar, a curved cover screen and a barely visible inner crease; GSMArena now expects an unveiling at CES 2027 and lists rumored specs (6.92-inch inner and 4.97-inch cover screens, 5,000mAh, 50MP main and ultrawide). The photos are unverified and add nothing on the chip; stays Likely. Update Dec 4: official-looking renders from Android Headlines show the name 'Razr Flex 27', a blue 'Pantone Botanical Garden' and a white version with textured backs, and an extra button on top, possibly an AI key (9to5Google, GSMArena). Nothing new on the chip; stays Likely. Update Dec 7: Evan Blass posted 18 more renders in green and white, showing a landscape cover-screen mode for desk use, and the phone is rumored to have a 6.92-inch inner and 4.97-inch cover screen with a 5,000mAh battery (Android Authority). Nothing new on the chip; stays Likely. Update Dec 15: Motorola officially teased a Jan 6, 2027 CES unveiling ('a whole new way to flex'), and new Reddit photos show it beside the iPhone Duo. GSMArena's spec list now says Snapdragon 8 Gen 5; Motorola has not named the chip. Stays Likely.",
       "sources": [
         {
           "name": "GSMArena (live images, Dec 1)",
@@ -4646,6 +4655,10 @@
         {
           "name": "Android Authority (Dec 7)",
           "url": "https://www.androidauthority.com/motorola-razr-flex-2027-cover-screen-leak-3743305/"
+        },
+        {
+          "name": "GSMArena (Dec 15, CES date)",
+          "url": "https://www.gsmarena.com/motorola_razr_flex_27_set_for_ces_2027_debut_new_leaked_images_compare_it_with_iphone_duo-news-75912.php"
         }
       ]
     },
@@ -7548,14 +7561,18 @@
       ],
       "status": "Active",
       "first_reported": "2026-12-14",
-      "updated": "2026-12-14",
+      "updated": "2026-12-15",
       "expected": "Galaxy S27 launch (early 2027)",
       "claim": "CAD data puts the Galaxy S27 Pro's camera island at 2.26mm plus 2mm lens rings, a 4.26mm bump on a 7.97mm body (12.23mm at the thickest point), versus about 4.6-4.7mm on the S27 Ultra.",
-      "why": "From leaker Ice Universe on X, relayed by Android Authority. Ice Universe has a good Samsung record and OnLeaks gave a similar figure for the Ultra, but this is one CAD-based leak with no Samsung comment. Rumor.",
+      "why": "From leaker Ice Universe on X, relayed by Android Authority. Ice Universe has a good Samsung record and OnLeaks gave a similar figure for the Ultra, but this is one CAD-based leak with no Samsung comment. Rumor. Update Dec 15: Samsung's FCC filing for the Galaxy S27 Pro shows two large stacked camera rings plus a pill around the flash, a mic and the third camera, matching August renders and November dummies rather than Ice Universe's later diamond-style sketch (GSMArena). The filing does not give the bump height, so the 4.26mm figure still rests on the CAD claim; stays a Rumor.",
       "sources": [
         {
           "name": "Android Authority (Dec 14)",
           "url": "https://www.androidauthority.com/samsung-galaxy-s27-pro-camera-bump-leak-3745969/"
+        },
+        {
+          "name": "GSMArena (Dec 15, FCC filing)",
+          "url": "https://www.gsmarena.com/galaxy_s27_pros_fcc_filing_backs_an_earlier_camera_design_cad_leak_shows_how_far_the_cameras_stick_o-news-75909.php"
         }
       ]
     },
@@ -7600,6 +7617,136 @@
         {
           "name": "9to5Mac",
           "url": "https://9to5mac.com/2026/12/13/ios-28-could-revamp-iphone-multitasking-per-report/"
+        }
+      ]
+    },
+    {
+      "id": "nvidia-shield-tv-darcy-nova",
+      "title": "NVIDIA is testing a new Shield TV ('darcy_nova') running Android 16",
+      "rating": "Likely",
+      "categories": [
+        "chips",
+        "android"
+      ],
+      "status": "Active",
+      "first_reported": "2026-12-15",
+      "updated": "2026-12-15",
+      "expected": "No date (in internal testing)",
+      "claim": "NVIDIA's first new Shield TV since 2019, codenamed darcy_nova and called 'Shield 2' in code, runs Android 16 and is being readied for Dolby Vision certification.",
+      "why": "Two independent code trails found by Android Authority: a merged pull request in YouTube's Cobalt TV engine names 'darcy_nova / Shield 2' on Android 16 and calls its dogfood a 'launch blocker', and an AOSP change by two NVIDIA engineers fixing Dolby Vision certification failures was 'verified on darcy_nova'. The codename follows the 2017 'darcy' and 2019 'mdarcy' Shields. Code from both Google and NVIDIA is hard evidence the device exists, hence Likely; name, chip, specs (a 4GB RAM detail and AV1 hints are unconfirmed), price and timing are unknown, and code does not guarantee a launch.",
+      "sources": [
+        {
+          "name": "Android Authority (YouTube code)",
+          "url": "https://www.androidauthority.com/nvidia-shield-2-youtube-code-android-16-3746432/"
+        },
+        {
+          "name": "Android Authority (NVIDIA AOSP code)",
+          "url": "https://www.androidauthority.com/nvidia-shield-tv-darcy-nova-dolby-vision-aosp-3746459/"
+        }
+      ]
+    },
+    {
+      "id": "motorola-vision-buds-pro-cameras",
+      "title": "Motorola's camera-equipped earbuds are called 'Vision Buds Pro'",
+      "rating": "Rumor",
+      "categories": [
+        "android",
+        "ai"
+      ],
+      "status": "Active",
+      "first_reported": "2026-12-15",
+      "updated": "2026-12-15",
+      "expected": "Possibly shown at CES 2027 (speculation)",
+      "claim": "Motorola is preparing clip-on style earbuds with a camera in each bud, for AI visual assistance, named Vision Buds Pro.",
+      "why": "The name comes from Evan Blass, who has a strong track record; images leaked last week show a Moto Buds Loop-like clip design with a camera and a small privacy LED on each bud (Android Authority). Only one source for the name and no word from Motorola on features or timing, so it is a Rumor. Android Authority hopes for a CES showing, which is speculation.",
+      "sources": [
+        {
+          "name": "Android Authority (Dec 15)",
+          "url": "https://www.androidauthority.com/motorola-vision-buds-pro-earbuds-camera-3746555/"
+        }
+      ]
+    },
+    {
+      "id": "honor-magic9-lite-certified",
+      "title": "Honor Magic9 Lite joins the Magic9 Lite+ with 45W charging",
+      "rating": "Likely",
+      "categories": [
+        "android"
+      ],
+      "status": "Active",
+      "first_reported": "2026-12-14",
+      "updated": "2026-12-15",
+      "expected": "Soon (no date)",
+      "claim": "Honor is preparing a Magic9 Lite (model ODN-NX1M) with 45W wired charging alongside the Magic9 Lite+.",
+      "why": "GCF and TUV Rheinland certifications list the ODN-NX1M as the Magic9 Lite with 45W charging (GSMArena); the Lite+ already appeared on an Italian retailer's site in November. Certifications are hard evidence the phone exists, so Likely; specs beyond charging, price and date are unknown, and the idea that it is a rebadged China X80-series phone is speculation.",
+      "sources": [
+        {
+          "name": "GSMArena (Dec 14)",
+          "url": "https://www.gsmarena.com/honor_magic9_lite_is_coming_alongside_the_lite_new_certifications_reveal-news-75905.php"
+        }
+      ]
+    },
+    {
+      "id": "galaxy-tab-active-6-us",
+      "title": "Galaxy Tab Active 6 heads to the US with a removable battery, Wi-Fi 7 and faster charging",
+      "rating": "Likely",
+      "categories": [
+        "samsung",
+        "android"
+      ],
+      "status": "Active",
+      "first_reported": "2026-12-15",
+      "updated": "2026-12-15",
+      "expected": "Early 2027 (reported)",
+      "claim": "Samsung's rugged Galaxy Tab Active 6 (SM-X310) keeps a user-replaceable battery, adds Wi-Fi 7 and likely 25W charging, and launches in the US in early 2027.",
+      "why": "An FCC filing for the SM-X310 says it ships with the battery uninstalled for the user to insert, shows a 128GB configuration and Wi-Fi 7, and its electrical rating matches a TUV listing that hinted at 25W charging; a Safety Korea listing shows the design (Android Authority, SamMobile). Certifications make the hardware Likely; the 25W speed is inferred and the early-2027 timing is a report, not Samsung's word.",
+      "sources": [
+        {
+          "name": "Android Authority (Dec 15)",
+          "url": "https://www.androidauthority.com/galaxy-tab-active-6-fcc-certification-3746547/"
+        }
+      ]
+    },
+    {
+      "id": "apple-private-cloud-compute-upgrade-2027",
+      "title": "Apple upgrades its Private Cloud Compute servers in 2027 for bigger Siri AI features",
+      "rating": "Rumor",
+      "categories": [
+        "apple",
+        "ai",
+        "chips"
+      ],
+      "status": "Active",
+      "first_reported": "2026-12-14",
+      "updated": "2026-12-15",
+      "expected": "2027",
+      "claim": "Apple plans more powerful Private Cloud Compute server hardware next year, replacing much of the M2 Ultra fleet, to enable new Apple Intelligence and Siri AI features.",
+      "why": "From Bloomberg's Mark Gurman in his Dec 14 Power On newsletter (9to5Mac). He did not name the chips; earlier code pointed to an M5-based server design, and Apple already added NVIDIA GPUs on Google Cloud. Gurman is reliable on Apple plans, but this is one report with few specifics, so Rumor.",
+      "sources": [
+        {
+          "name": "9to5Mac (Dec 14)",
+          "url": "https://9to5mac.com/2026/12/14/apple-intelligence-to-get-more-powerful-servers-in-2027-per-report/"
+        }
+      ]
+    },
+    {
+      "id": "htc-ai-pendant-fcc",
+      "title": "HTC readies an AI translation pendant with a screen",
+      "rating": "Likely",
+      "categories": [
+        "ai",
+        "android"
+      ],
+      "status": "Active",
+      "first_reported": "2026-12-15",
+      "updated": "2026-12-15",
+      "expected": "No date",
+      "claim": "HTC's 'Wearable AI Device 004' is a round, screen-equipped pendant with a 400mAh battery and Bluetooth 6.0 that pairs with a phone for offline, simultaneous and audio/video translation.",
+      "why": "An FCC filing, spotted by Abhishek Yadav and checked by Android Authority, includes real photos in several colors, internals and a user manual listing translation features, possible voice cloning, 200 hours of standby and a 1.5-hour charge via a case. An FCC filing with a manual is strong evidence the product exists, so Likely; price, markets and launch date are unknown.",
+      "sources": [
+        {
+          "name": "Android Authority (Dec 15)",
+          "url": "https://www.androidauthority.com/htc-ai-pendant-fcc-3746541/"
         }
       ]
     }

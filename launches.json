@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15",
+  "updated": "2026-12-16",
   "items": [
     {
       "id": "gtc-berlin-2026",
@@ -1286,7 +1286,7 @@
       "status": "Estimated",
       "price": "",
       "summary": "A court filing says OpenAI's first device won't ship before the end of February 2027; rumors point to a smart speaker with a camera.",
-      "details": "OpenAI earlier said it would unveil a product in late 2026, which is a reveal, not a shipping date. Pricing and form factor are unconfirmed. Update Dec 12: OpenAI confirmed to Fortune that it will not unveil the device in 2026 as planned; the first look moves to 2027. On the GPT-6.3 press call Sam Altman said leaks 'could start to happen' and asked reporters not to cover them.",
+      "details": "OpenAI earlier said it would unveil a product in late 2026, which is a reveal, not a shipping date. Pricing and form factor are unconfirmed. Update Dec 12: OpenAI confirmed to Fortune that it will not unveil the device in 2026 as planned; the first look moves to 2027. On the GPT-6.3 press call Sam Altman said leaks 'could start to happen' and asked reporters not to cover them. Update Dec 15: Ming-Chi Kuo now expects mass production of OpenAI's speaker to slip from Q1 to Q2 2027, with 6-7 million units planned in 2027 (GSMArena).",
       "sources": [
         {
           "name": "Business Insider",
@@ -1303,6 +1303,10 @@
         {
           "name": "Fortune via Yahoo (Dec 12)",
           "url": "https://tech.yahoo.com/ai/apple-intelligence/articles/exclusive-openai-not-reveal-hardware-001729267.html"
+        },
+        {
+          "name": "GSMArena (Dec 15, Kuo)",
+          "url": "https://www.gsmarena.com/mingchi_kuo_openais_first_hardware_device_delayed_to_q2-news-75919.php"
         }
       ]
     },
@@ -1320,7 +1324,7 @@
       "status": "Estimated",
       "price": "",
       "summary": "Reports say Apple is splitting the iPhone lineup, with the standard iPhone 18 and 18e arriving in spring 2027; Apple has not confirmed.",
-      "details": "The iPhone 18 Pro, Pro Max and the foldable were the fall 2026 models.",
+      "details": "The iPhone 18 Pro, Pro Max and the foldable were the fall 2026 models. Update Dec 15: Economic Daily News reports trial production starts soon and mass production of the iPhone 18, 18e and Air 2 begins by the end of March, with Foxconn building the 18 and Air 2 and Pegatron the 18e (GSMArena). That points to a launch around or after March.",
       "sources": [
         {
           "name": "MacRumors",
@@ -1333,6 +1337,10 @@
         {
           "name": "Macworld",
           "url": "https://www.macworld.com/article/3188152/iphone-18e-18-2027-release-date-specs-price-cameras.html"
+        },
+        {
+          "name": "GSMArena (Dec 15, EDN production)",
+          "url": "https://www.gsmarena.com/apple_rumored_to_start_mass_production_of_iphone_18_18e_and_air_2_by_the_end_of_march-news-75918.php"
         }
       ]
     },
@@ -2769,12 +2777,12 @@
       ],
       "type": "Gadget",
       "date": "2026-12-16",
-      "date_label": "Dec 16, 2026 (pre-orders open)",
+      "date_label": "Dec 16, 2026 (shipping)",
       "precision": "day",
-      "status": "Confirmed",
-      "price": "",
-      "summary": "Amazon's biggest smart display, the Echo Show 16, ships Dec 16; pre-orders opened Oct 28 with an early discount.",
-      "details": "Amazon calls it its most powerful and best-sounding smart display: eight woofers and two tweeters, a VESA-compatible design, an optional pricier nanomatte screen, and the full Fire TV experience by touch. The Verge reports a $100 pre-order discount. Update Dec 15: still on track for Dec 16; no change announced.",
+      "status": "Released",
+      "price": "$499.99 (Nanomatte $569.99)",
+      "summary": "Amazon's biggest smart display, the Echo Show 16, is shipping now from $499.99, with launch-day discounts to $374.99.",
+      "details": "Amazon calls it its most powerful and best-sounding smart display: eight woofers and two tweeters, a VESA-compatible design, an optional pricier nanomatte screen, and the full Fire TV experience by touch. The Verge reports a $100 pre-order discount. Update Dec 15: still on track for Dec 16; no change announced. Update Dec 16: Amazon says the Echo Show 16 starts shipping today with the latest Alexa+, Screen Styles (family organizer, smart home dashboard or photo frame) and built-in Fire TV in an aluminum frame nearly 40% thinner than the Echo Show 15. The standard display is $499.99 and the Nanomatte display $569.99; a swivel-and-tilt stand costs $124.99 and a fixed stand $69.99 (Amazon). 9to5Toys reports launch-day deals of up to $155 off.",
       "sources": [
         {
           "name": "The Verge (availability)",
@@ -2783,6 +2791,14 @@
         {
           "name": "The Verge (everything announced)",
           "url": "https://www.theverge.com/tech/1020403/everything-announced-at-amazons-october-2026-hardware-launch"
+        },
+        {
+          "name": "Amazon (Dec 16, now shipping)",
+          "url": "https://www.aboutamazon.com/news/devices/echo-show-16-setup-features"
+        },
+        {
+          "name": "9to5Toys (Dec 16, launch deals)",
+          "url": "https://9to5toys.com/2026/12/16/amazons-new-homeview-echo-show-16-deals/"
         }
       ]
     },
@@ -4185,12 +4201,12 @@
       ],
       "type": "Gadget",
       "date": "2026-12-16",
-      "date_label": "Ships Dec 16, 2026 (US; pre-orders open)",
+      "date_label": "Dec 16, 2026 (US shipping start)",
       "precision": "day",
-      "status": "Confirmed",
+      "status": "Released",
       "price": "$999.99",
       "summary": "Ring's $999.99 Rover Cam, a security robot built on Amazon's Astro, arrives Dec 16 for small and medium businesses.",
-      "details": "Announced Nov 10 with the Ring Drone Cam. The Rover Cam looks almost identical to Amazon Astro (whose $2,350 business version was discontinued in 2024) and targets small and medium businesses. It has a 4K camera on a periscope that extends up to 4 feet, a siren, a light tower, a speaker and microphone, scheduled or event-triggered patrols, and person-motion detection while docked. Pre-orders are open and The Verge says shipping starts Dec 16, the same day Engadget says the updated Alexa Home Map software arrives. A Ring Protect plan is needed for video storage. Update Dec 15: still due to ship Dec 16; no change announced.",
+      "details": "Announced Nov 10 with the Ring Drone Cam. The Rover Cam looks almost identical to Amazon Astro (whose $2,350 business version was discontinued in 2024) and targets small and medium businesses. It has a 4K camera on a periscope that extends up to 4 feet, a siren, a light tower, a speaker and microphone, scheduled or event-triggered patrols, and person-motion detection while docked. Pre-orders are open and The Verge says shipping starts Dec 16, the same day Engadget says the updated Alexa Home Map software arrives. A Ring Protect plan is needed for video storage. Update Dec 15: still due to ship Dec 16; no change announced. Update Dec 16: today is Ring's official US ship date ($999.99, per Amazon's Nov 10 announcement), and the Amazon listing is live. We have not seen a separate 'now shipping' notice or first deliveries yet.",
       "sources": [
         {
           "name": "Engadget",
@@ -4203,6 +4219,10 @@
         {
           "name": "The Verge (hands-on)",
           "url": "https://www.theverge.com/tech/1030601/ring-drone-cam-hands-on-price-release-date-ai-pilot"
+        },
+        {
+          "name": "Amazon (Ring Robotics announcement)",
+          "url": "https://www.aboutamazon.com/news/devices/ring-drone-cam-rover-cam-security-robot"
         }
       ]
     },
@@ -5312,7 +5332,7 @@
       "status": "Released",
       "price": "Google AI Plus, Pro or Ultra subscription",
       "summary": "The Gemini app for Mac can now carry out multi-step tasks across local files, desktop apps and websites on its own.",
-      "details": "Gemini works in an isolated background window with a live preview in the chat, so the user's screen and cursor stay free. Users pick which apps it may access and approve key actions. Rolling out in English in the US for personal accounts (18+) on Google AI Plus, Pro and Ultra; needs an Apple Silicon Mac on macOS Sequoia 15.0 or later.",
+      "details": "Gemini works in an isolated background window with a live preview in the chat, so the user's screen and cursor stay free. Users pick which apps it may access and approve key actions. Rolling out in English in the US for personal accounts (18+) on Google AI Plus, Pro and Ultra; needs an Apple Silicon Mac on macOS Sequoia 15.0 or later. Update Dec 15: Google expanded computer use in the Gemini Mac app to free plans, so a subscription is no longer needed, and Gemini for Mac can now connect directly to Apple Mail, Notes, Reminders, Calendar and Messages (MacRumors, 9to5Mac).",
       "sources": [
         {
           "name": "Google blog",
@@ -5321,6 +5341,10 @@
         {
           "name": "TechCrunch",
           "url": "https://techcrunch.com/2026/11/19/google-gives-gemini-the-ability-to-use-your-mac-for-you/"
+        },
+        {
+          "name": "MacRumors (Dec 15, now free)",
+          "url": "https://www.macrumors.com/2026/12/15/gemini-mac-computer-use-free/"
         }
       ]
     },
@@ -5361,7 +5385,7 @@
       "status": "Expected",
       "price": "From 169,900 AED (SU7 Standard) to 375,900 AED (SU7 Ultra)",
       "summary": "Xiaomi's cars go on sale outside China for the first time, in the UAE through distributor Gargash Prime Automotive.",
-      "details": "13 variants of the SU7 sedan, YU7 SUV and Skynomad extended-range SUV are listed. First deliveries of the SU7 Standard and Ultra, YU7 Standard and Skynomad N70 Pro are scheduled for December 2026, with the remaining variants in February 2027 (CarNewsChina via Electrek). Lei Jun said at the APEC CEO Summit on Nov 17 that Xiaomi will enter Western car markets next year. Update Dec 1: Gargash Prime's site still lists the YU7 Standard as 'December 2026, built to order'; no deliveries have been reported yet. Update Dec 10: still no reports of first UAE deliveries. Update Dec 12: still no reports of first UAE deliveries found. Update Dec 13: still no reports of first UAE deliveries found. Update Dec 14: still no reports of first UAE deliveries found. Update Dec 15: still no reports of first UAE deliveries. GQ Middle East (Dec 15) says four versions are due in December, but now lists the remaining nine for April 2027 rather than February.",
+      "details": "13 variants of the SU7 sedan, YU7 SUV and Skynomad extended-range SUV are listed. First deliveries of the SU7 Standard and Ultra, YU7 Standard and Skynomad N70 Pro are scheduled for December 2026, with the remaining variants in February 2027 (CarNewsChina via Electrek). Lei Jun said at the APEC CEO Summit on Nov 17 that Xiaomi will enter Western car markets next year. Update Dec 1: Gargash Prime's site still lists the YU7 Standard as 'December 2026, built to order'; no deliveries have been reported yet. Update Dec 10: still no reports of first UAE deliveries. Update Dec 12: still no reports of first UAE deliveries found. Update Dec 13: still no reports of first UAE deliveries found. Update Dec 14: still no reports of first UAE deliveries found. Update Dec 15: still no reports of first UAE deliveries. GQ Middle East (Dec 15) says four versions are due in December, but now lists the remaining nine for April 2027 rather than February. Update Dec 16: still no reports of first UAE deliveries.",
       "sources": [
         {
           "name": "Electrek",
@@ -7195,7 +7219,7 @@
       "status": "Confirmed",
       "price": "Autonomy+: $2,500 one-time or $49.99/month (included on R2 Performance Launch Edition)",
       "summary": "Rivian's hands-free Point to Point assistant steers, handles stoplights and intersections and drives to a destination under driver supervision.",
-      "details": "Announced Dec 9 alongside Rivian's Autonomy & AI Day. Point to Point lets the car accelerate, steer and handle traffic lights and intersections on the way to a set destination while the driver supervises. Rivian says it reaches select owners starting next week, with a broader rollout to the R2 and second-generation R1 by mid-2027. It is part of the Autonomy+ package ($2,500 once or $49.99 a month) and is included on the R2 Performance Launch Edition (CNBC). It runs on Rivian's 'Large Driving Model', trained on data from customer cars plus about 100 expert-driven vehicles; Rivian says passing Point to Point testing hit the second milestone of Uber's planned investment (TechCrunch). Update Dec 14: no reports yet of owners receiving it. The first wave is limited to members of Rivian's invitation-only Autonomy Early Access Program, starting with owners in California and Florida; Gen 1 vehicles, Canadian owners and Autonomy+ trial users are excluded (ShiftDelete, citing Rivian's support page). Update Dec 15: no reports yet of early-access owners receiving Point to Point. Separately, Rivian is taking $8,000 off the R1 Quad and including Autonomy+ (Electrek).",
+      "details": "Announced Dec 9 alongside Rivian's Autonomy & AI Day. Point to Point lets the car accelerate, steer and handle traffic lights and intersections on the way to a set destination while the driver supervises. Rivian says it reaches select owners starting next week, with a broader rollout to the R2 and second-generation R1 by mid-2027. It is part of the Autonomy+ package ($2,500 once or $49.99 a month) and is included on the R2 Performance Launch Edition (CNBC). It runs on Rivian's 'Large Driving Model', trained on data from customer cars plus about 100 expert-driven vehicles; Rivian says passing Point to Point testing hit the second milestone of Uber's planned investment (TechCrunch). Update Dec 14: no reports yet of owners receiving it. The first wave is limited to members of Rivian's invitation-only Autonomy Early Access Program, starting with owners in California and Florida; Gen 1 vehicles, Canadian owners and Autonomy+ trial users are excluded (ShiftDelete, citing Rivian's support page). Update Dec 15: no reports yet of early-access owners receiving Point to Point. Separately, Rivian is taking $8,000 off the R1 Quad and including Autonomy+ (Electrek). Update Dec 16: Rivian has published a US 'R1 Point to Point Early Access Guide' (December 2026) for software version 2026.46 on 2025-2027 R1s, but we have not yet seen reports of owners using it.",
       "sources": [
         {
           "name": "CNBC (Dec 9)",
@@ -7216,6 +7240,10 @@
         {
           "name": "Electrek (Dec 14, R1 Quad offer)",
           "url": "https://electrek.co/2026/12/14/rivian-r1-quad-8000-off-free-autonomy-plus/"
+        },
+        {
+          "name": "Rivian (R1 Point to Point Early Access Guide, 2026.46)",
+          "url": "https://assets.ctfassets.net/2md5qhoeajym/RCNfd4wcoOQjlY2INPSJJ/3bc61a08b24258754917b57484386641/r1-autonomy-early-access-guide-og-en-us-2026460.pdf"
         }
       ]
     },
@@ -8010,6 +8038,165 @@
         {
           "name": "TechCrunch (Dec 14)",
           "url": "https://techcrunch.com/2026/12/14/kodiak-ai-makes-the-leap-to-commercial-driverless-trucking-on-public-highways/"
+        }
+      ]
+    },
+    {
+      "id": "tesla-assisted-driving-eu",
+      "name": "Tesla Assisted Driving (supervised FSD) across the EU",
+      "brand": "Tesla",
+      "categories": [
+        "evs",
+        "ai"
+      ],
+      "type": "Software",
+      "date": "2027-01-31",
+      "date_label": "After formal EU approval; full approval expected by end of January 2027 (EU vote passed Dec 15)",
+      "precision": "window",
+      "status": "Expected",
+      "price": "",
+      "summary": "EU member states voted Dec 15 to approve Tesla's supervised driver-assistance system bloc-wide; Tesla says it will roll it out over the air once the European Commission publishes the approval.",
+      "details": "No member state voted against, per an EU spokesperson (Engadget). Tesla says the 'software is ready to go' and will go live in all 27 member states after a couple more formal steps; Engadget says full approval is expected by the end of January. To win approval Tesla agreed to speed limits, a name change (Tesla Assisted Driving rather than FSD) and improved driver monitoring, per Germany's transport ministry (TechCrunch). The EU version cannot exceed the speed limit by more than 10% and drops aggressive profiles such as 'Mad Max'. The Netherlands approved the system first in April.",
+      "sources": [
+        {
+          "name": "TechCrunch (Dec 15)",
+          "url": "https://techcrunch.com/2026/12/15/tesla-gets-green-light-to-sell-its-assisted-driving-software-across-the-eu/"
+        },
+        {
+          "name": "Engadget (Dec 15)",
+          "url": "https://www.engadget.com/2346897/tesla-wins-preliminary-approval-to-deploy-assisted-driving-in-the-eu/"
+        }
+      ]
+    },
+    {
+      "id": "redmi-note-18-series-china",
+      "name": "Redmi Note 18, Note 18 Pro and Note 18 Pro Max (China)",
+      "brand": "Xiaomi",
+      "categories": [
+        "android"
+      ],
+      "type": "Phone",
+      "date": "2026-12-22",
+      "date_label": "Dec 22, 2026 (China; pre-reservations open)",
+      "precision": "day",
+      "status": "Confirmed",
+      "price": "",
+      "summary": "Xiaomi has confirmed the Redmi Note 18 series for Dec 22 in China, including the first China-market Note Pro Max.",
+      "details": "Xiaomi announced the date on Weibo and opened pre-reservations on its online store. The Note 18 Pro Max is shown in two colors with a patterned back and a square dual-camera module; the standard Note 18 appears in silver with two rear cameras. Leaks (not confirmed) point to a 10,000mAh battery on the Pro Max and 8,888mAh on the base model (GSMArena).",
+      "sources": [
+        {
+          "name": "GSMArena (Dec 16)",
+          "url": "https://www.gsmarena.com/redmi_note_18_series_to_debut_next_week_will_include_a_pro_max_variant-news-75925.php"
+        }
+      ]
+    },
+    {
+      "id": "meta-muse-india",
+      "name": "Meta Muse AI agent in India",
+      "brand": "Meta",
+      "categories": [
+        "ai"
+      ],
+      "type": "AI feature",
+      "date": "2026-12-16",
+      "date_label": "Dec 16, 2026 (iOS and WhatsApp; Android soon)",
+      "precision": "day",
+      "status": "Released",
+      "price": "Free for most tasks; paid plans for extra capabilities",
+      "summary": "Meta launched its Muse personal AI agent in India, able to order food, book travel, shop and manage email through chat.",
+      "details": "Available on iOS and through WhatsApp, with an Android app expected soon. More than 20 Indian services connect at launch, including Zomato, Swiggy, Blinkit, BookMyShow, MakeMyTrip, Paytm Travel, Urban Company and BigBasket. Tasks run in a cloud 'Muse Secure VM', and Muse asks for approval before sending email, buying or booking (Indian Express).",
+      "sources": [
+        {
+          "name": "Indian Express (Dec 16)",
+          "url": "https://indianexpress.com/article/technology/artificial-intelligence/meta-launches-muse-ai-agent-in-india-11007555/"
+        }
+      ]
+    },
+    {
+      "id": "naver-bird-agent",
+      "name": "Naver Bird personal AI agent",
+      "brand": "Naver",
+      "categories": [
+        "ai"
+      ],
+      "type": "AI app",
+      "date": "2026-12-16",
+      "date_label": "Dec 16, 2026 (Korea; invite-based rollout)",
+      "precision": "day",
+      "status": "Released",
+      "price": "",
+      "summary": "Naver released Bird, a personal AI agent that chains its search, shopping, reservations, maps, calendar and mail services in one chat.",
+      "details": "Bird is on Google Play and the App Store for verified Naver members aged 19 and older, expanding through friend invitations. It can suggest and book recurring appointments, add school supplies to a cart, track flight prices and coordinate plans with a friend's Bird; payments, logins and bookings need final user approval. Naver claims up to about 8x faster execution than other agents on some tasks, by its own measurements (Chosun Biz).",
+      "sources": [
+        {
+          "name": "Chosun Biz (Dec 16)",
+          "url": "https://www.chosun.com/english/industry-en/2026/12/16/OXO5L4PQ4BCP3GPFCIJOKZQ4V4/"
+        }
+      ]
+    },
+    {
+      "id": "google-lyria-4",
+      "name": "Google Lyria 4 music model",
+      "brand": "Google",
+      "categories": [
+        "ai"
+      ],
+      "type": "AI model",
+      "date": "2026-12-15",
+      "date_label": "Dec 15, 2026",
+      "precision": "day",
+      "status": "Released",
+      "price": "",
+      "summary": "Google DeepMind's Lyria 4 generates up to five minutes of music and can build a song from an uploaded sample or hummed melody.",
+      "details": "Google pitches it as offering more creative control, with better instruction following and iterative editing, comparing it to Nano Banana 3 for images; it plans a song's structure before generating (Ars Technica). It arrives alongside a redesign of Google Flow Music (9to5Google).",
+      "sources": [
+        {
+          "name": "Ars Technica (Dec 15)",
+          "url": "https://arstechnica.com/google/2026/12/google-announces-lyria-4-music-ai-with-more-creative-control/"
+        }
+      ]
+    },
+    {
+      "id": "rivian-r2-premium-orders",
+      "name": "Rivian R2 Premium (single-motor RWD) orders",
+      "brand": "Rivian",
+      "categories": [
+        "evs"
+      ],
+      "type": "Car",
+      "date": "2026-12-15",
+      "date_label": "Dec 15, 2026 (orders open to reservation holders)",
+      "precision": "day",
+      "status": "Released",
+      "price": "$51,990",
+      "summary": "Rivian opened orders for the cheaper $51,990 R2 Premium, which Rivian estimates at up to 345 miles of range.",
+      "details": "Until now only the $57,990 dual-motor R2 Performance (330 miles EPA) could be ordered. The single-motor R2 Premium makes 365 hp and 344 lb-ft and does 0-60 mph in 5.6 seconds. A dual-motor R2 Premium at $54,990 follows in 2027 (Electrek).",
+      "sources": [
+        {
+          "name": "Electrek (Dec 15)",
+          "url": "https://electrek.co/2026/12/15/rivians-r2-just-got-6000-cheaper-and-more-range/"
+        }
+      ]
+    },
+    {
+      "id": "lg-quad-color-micro-rgb-ces-2027",
+      "name": "LG Quad Color Micro RGB AI TV (116-inch)",
+      "brand": "LG",
+      "categories": [
+        "chips"
+      ],
+      "type": "TV",
+      "date": "2027-01-06",
+      "date_label": "CES 2027 (Jan 6-9, 2027; showcase)",
+      "precision": "window",
+      "status": "Confirmed",
+      "price": "",
+      "summary": "LG will show a 116-inch Micro RGB TV at CES 2027 that adds cyan to its RGB backlight for up to 130% BT.2020 color.",
+      "details": "LG calls its RGBC 'Ultra Density RGB Color Tech with Quad Color Enhancer' a world first. The TV uses the Alpha 11 AI Processor 27, and LG says next-gen Micro RGB evo models also get the new architecture, eliminating color cross-talk. Pricing and release dates were not given (Engadget).",
+      "sources": [
+        {
+          "name": "Engadget (Dec 15)",
+          "url": "https://www.engadget.com/2347440/lg-debuts-its-next-micro-rgb-tv-tech-coming-to-ces-2027/"
         }
       ]
     }

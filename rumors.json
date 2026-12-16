@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15",
+  "updated": "2026-12-16",
   "scale": {
     "Confirmed": "Announced by the company or shown in an official source.",
     "Likely": "Multiple credible outlets or hard evidence (certifications, databases, supply chain), but no official word.",
@@ -412,10 +412,10 @@
         "apple"
       ],
       "status": "Active",
-      "updated": "2026-12-14",
+      "updated": "2026-12-16",
       "expected": "About March 2027",
       "claim": "Apple is splitting its iPhone releases: Pro and foldable models in fall, the standard iPhone 18 and 18e in spring.",
-      "why": "Reported repeatedly by Mark Gurman and echoed by several outlets. The fall 2026 lineup (iPhone 18 Pro and the foldable iPhone Duo) matched the split. Apple has not confirmed the spring models or date. Update Nov 18: Korea's ETNews says Samsung Display and LG Display will start mass-producing OLED panels for the iPhone 18 and iPhone Air 2 in late December and early January, lining up with a March 2027 launch (MacRumors). Supply-chain timing that fits the spring window; Apple still has not confirmed anything, so it stays Likely. Update Nov 22: Gurman ties the iPhone 18e and iPhone 18 to the iOS 27.4 cycle (February-March), probably at separate events, with the iPhone Air 2 a bit later in the first half (GSMArena). Consistent with the supply-chain timing; stays Likely. Update Nov 27: Fixed Focus Digital claims mass production of the iPhone 18 and 18e has slipped to around New Year's Day (MacRumors); see the separate rumor. A January start could still support a February-March launch, so this stays Likely. Update Dec 7: in Power On, Gurman lists the iPhone 18 and 18e among the 'budget-minded' products in Apple's first wave of 2027 launches, with a new entry-level iPad, MacBook Air and MacBook Neo (9to5Mac). Another strong report for a first-half 2027 launch; stays Likely. Update Dec 13: Gurman's latest Power On says the iPhone 18 and 18e come first in Apple's early-2027 wave, followed by a base iPad and the MacBook Air and Neo, all by March (GSMArena). Stays Likely.",
+      "why": "Reported repeatedly by Mark Gurman and echoed by several outlets. The fall 2026 lineup (iPhone 18 Pro and the foldable iPhone Duo) matched the split. Apple has not confirmed the spring models or date. Update Nov 18: Korea's ETNews says Samsung Display and LG Display will start mass-producing OLED panels for the iPhone 18 and iPhone Air 2 in late December and early January, lining up with a March 2027 launch (MacRumors). Supply-chain timing that fits the spring window; Apple still has not confirmed anything, so it stays Likely. Update Nov 22: Gurman ties the iPhone 18e and iPhone 18 to the iOS 27.4 cycle (February-March), probably at separate events, with the iPhone Air 2 a bit later in the first half (GSMArena). Consistent with the supply-chain timing; stays Likely. Update Nov 27: Fixed Focus Digital claims mass production of the iPhone 18 and 18e has slipped to around New Year's Day (MacRumors); see the separate rumor. A January start could still support a February-March launch, so this stays Likely. Update Dec 7: in Power On, Gurman lists the iPhone 18 and 18e among the 'budget-minded' products in Apple's first wave of 2027 launches, with a new entry-level iPad, MacBook Air and MacBook Neo (9to5Mac). Another strong report for a first-half 2027 launch; stays Likely. Update Dec 13: Gurman's latest Power On says the iPhone 18 and 18e come first in Apple's early-2027 wave, followed by a base iPad and the MacBook Air and Neo, all by March (GSMArena). Stays Likely. Update Dec 16: Economic Daily News reports iPhone 18, 18e and Air 2 trial production starts soon with mass production by the end of March (Foxconn for the 18 and Air 2, Pegatron for the 18e), consistent with a spring launch (GSMArena). Stays Likely.",
       "sources": [
         {
           "name": "GSMArena (Gurman, Dec 13)",
@@ -448,6 +448,10 @@
         {
           "name": "9to5Mac (Gurman, Dec 7)",
           "url": "https://9to5mac.com/2026/12/07/new-apple-products-launching-early-next-year/"
+        },
+        {
+          "name": "GSMArena (Dec 15, EDN production)",
+          "url": "https://www.gsmarena.com/apple_rumored_to_start_mass_production_of_iphone_18_18e_and_air_2_by_the_end_of_march-news-75918.php"
         }
       ],
       "first_reported": "2026-04-08"
@@ -716,10 +720,10 @@
         "ai"
       ],
       "status": "Active",
-      "updated": "2026-12-12",
+      "updated": "2026-12-16",
       "expected": "2027 (reveal no longer planned for 2026)",
       "claim": "The first Jony Ive-designed OpenAI device is a hockey-puck-sized speaker with a camera and sensors, priced around $200-$300.",
-      "why": "Form factor and price come from reports and leaks that OpenAI has not confirmed. One piece is firm: a court filing says no shipping before the end of February 2027. Update Dec 12: OpenAI told Fortune it will not reveal the device in 2026; Fortune notes Bloomberg reports it is built around OpenAI's Dots agent. Form factor and price remain unconfirmed.",
+      "why": "Form factor and price come from reports and leaks that OpenAI has not confirmed. One piece is firm: a court filing says no shipping before the end of February 2027. Update Dec 12: OpenAI told Fortune it will not reveal the device in 2026; Fortune notes Bloomberg reports it is built around OpenAI's Dots agent. Form factor and price remain unconfirmed. Update Dec 16: Ming-Chi Kuo now says mass production slips from Q1 to Q2 2027, with 6-7 million units planned for 2027; an unofficial render carries the internal names Donut and Dots (GSMArena). Form factor and price are still unconfirmed; stays Rumor.",
       "sources": [
         {
           "name": "MacRumors",
@@ -736,6 +740,10 @@
         {
           "name": "Fortune via Yahoo (Dec 12)",
           "url": "https://tech.yahoo.com/ai/apple-intelligence/articles/exclusive-openai-not-reveal-hardware-001729267.html"
+        },
+        {
+          "name": "GSMArena (Dec 15, Kuo)",
+          "url": "https://www.gsmarena.com/mingchi_kuo_openais_first_hardware_device_delayed_to_q2-news-75919.php"
         }
       ],
       "first_reported": "2026-02-20"
@@ -3859,7 +3867,7 @@
     {
       "status": "Active",
       "first_reported": "2026-11-08",
-      "updated": "2026-12-15",
+      "updated": "2026-12-16",
       "id": "samsung-galaxy-ai-premium-subscription",
       "title": "Samsung is testing a $4.99-a-month Galaxy AI Premium subscription",
       "rating": "Rumor",
@@ -3870,7 +3878,7 @@
       ],
       "expected": "Early-access test first; possibly around the Galaxy S27 launch (speculation)",
       "claim": "Samsung will offer a paid Galaxy AI Premium plan at $4.99 a month or $47.99 a year, with higher usage limits and paid-only features such as Gen Video, Bixby Action and Daily Briefing, while core features stay free with usage caps.",
-      "why": "From SammyGuru (Nov 8), with screenshots of an opt-in early-access program in which test charges are refunded; relayed by SamMobile and Android Authority. Samsung told Tech Advisor that core Galaxy AI features will remain free but that some advanced capabilities or new services 'may be offered as paid options' in the future. That supports the idea of a paid tier but not the price, the feature list or the timing, which all rest on the one leak. Update Nov 15: screenshots from a leaked One UI 9.5 build, posted by the Telegram channel The Cipher Project and reported by Appdated, show a Galaxy AI Premium upsell with a 'Try free' button listing full access to a new Bixby Work agent, Gen Video and higher limits. It backs the existence of a paid tier with a free trial; price and timing still rest on the original leak. Update Dec 15: The Cipher Project now reports signs the plan may be on hold: Gen Video no longer enforces its three-free-videos limit, the usage tracker stopped counting, Now Brief's limits page dropped its mention of a premium tier, and Samsung's browser removed a direct link to the AI Plan app. Android Authority notes this could be a bug or Samsung holding the plan back for the Galaxy S27, since Premium-linked features are gated to the S27's AI version. Samsung has announced nothing; stays a Rumor.",
+      "why": "From SammyGuru (Nov 8), with screenshots of an opt-in early-access program in which test charges are refunded; relayed by SamMobile and Android Authority. Samsung told Tech Advisor that core Galaxy AI features will remain free but that some advanced capabilities or new services 'may be offered as paid options' in the future. That supports the idea of a paid tier but not the price, the feature list or the timing, which all rest on the one leak. Update Nov 15: screenshots from a leaked One UI 9.5 build, posted by the Telegram channel The Cipher Project and reported by Appdated, show a Galaxy AI Premium upsell with a 'Try free' button listing full access to a new Bixby Work agent, Gen Video and higher limits. It backs the existence of a paid tier with a free trial; price and timing still rest on the original leak. Update Dec 15: The Cipher Project now reports signs the plan may be on hold: Gen Video no longer enforces its three-free-videos limit, the usage tracker stopped counting, Now Brief's limits page dropped its mention of a premium tier, and Samsung's browser removed a direct link to the AI Plan app. Android Authority notes this could be a bug or Samsung holding the plan back for the Galaxy S27, since Premium-linked features are gated to the S27's AI version. Samsung has announced nothing; stays a Rumor. Update Dec 16: Trusted Reviews relays the same Cipher Project findings; Samsung still has not announced or denied the plan. Stays Rumor.",
       "sources": [
         {
           "name": "Appdated (Nov 15, One UI 9.5 leak)",
@@ -3891,6 +3899,10 @@
         {
           "name": "Android Authority (Dec 15, on hold?)",
           "url": "https://www.androidauthority.com/samsung-galaxy-ai-premium-plan-on-hold-leak-3746551/"
+        },
+        {
+          "name": "Trusted Reviews (Dec 16)",
+          "url": "https://www.trustedreviews.com/news/a-galaxy-ai-leak-raises-fresh-doubts-about-samsungs-subscription-plans"
         }
       ]
     },
@@ -5635,20 +5647,24 @@
     {
       "status": "Active",
       "first_reported": "2026-11-26",
-      "updated": "2026-11-26",
+      "updated": "2026-12-16",
       "id": "redmi-note-18-5g-45w-certified",
       "title": "Redmi Note 18 5G passes 3C certification with 45W charging",
-      "rating": "Rumor",
+      "rating": "Likely",
       "categories": [
         "android"
       ],
-      "expected": "Not announced (Note 17 launched in China in July 2026)",
+      "expected": "Dec 22, 2026 (China launch confirmed)",
       "claim": "Model M077CE in China's 3C database is the vanilla Redmi Note 18 5G and supports 45W wired charging; earlier leaks say it is essentially a Note 17 5G with a larger battery (8,888mAh in China, 8,100mAh globally).",
-      "why": "The 3C listing itself is hard evidence that M077CE exists with 45W charging, but tying it to the Note 18 5G comes from a tipster on X, and the battery figures come from an earlier leak (GSMArena). Xiaomi has said nothing. Rumor until the name is confirmed.",
+      "why": "The 3C listing itself is hard evidence that M077CE exists with 45W charging, but tying it to the Note 18 5G comes from a tipster on X, and the battery figures come from an earlier leak (GSMArena). Xiaomi has said nothing. Rumor until the name is confirmed. Update Dec 16: Xiaomi has confirmed the Redmi Note 18 series (Note 18, Note 18 Pro, Note 18 Pro Max) for Dec 22 in China, so the vanilla Note 18 is real; leaks now cite 8,888mAh for the base model. The 45W figure and the M077CE link remain unconfirmed until launch. Re-rated Likely.",
       "sources": [
         {
           "name": "GSMArena",
           "url": "https://www.gsmarena.com/redmi_note_18_5g_has_seemingly_been_certified_heres_its_charging_speed-news-75634.php"
+        },
+        {
+          "name": "GSMArena (Dec 16, launch date)",
+          "url": "https://www.gsmarena.com/redmi_note_18_series_to_debut_next_week_will_include_a_pro_max_variant-news-75925.php"
         }
       ]
     },
@@ -5746,25 +5762,34 @@
       ]
     },
     {
-      "status": "Active",
+      "status": "Resolved",
       "first_reported": "2026-11-25",
-      "updated": "2026-11-26",
+      "updated": "2026-12-16",
       "id": "tesla-fsd-eu-wide-approval",
       "title": "Tesla's FSD (sold in Europe as Assisted Driving) wins EU-wide approval by Q1 2027",
-      "rating": "Rumor",
+      "rating": "Confirmed",
       "categories": [
         "evs",
         "ai"
       ],
-      "expected": "EU committee (TCMV) meets Dec 15, 2026 (confirmed); a vote is not guaranteed",
+      "expected": "EU vote passed Dec 15, 2026; formal approval expected by end of January 2027",
       "claim": "The EU's Technical Committee on Motor Vehicles will approve Tesla's supervised driver-assistance system for the whole bloc, which Elon Musk said he would be surprised to see take longer than Q1 2027.",
       "why": "The European Commission confirmed to Reuters that the TCMV meeting moved from Dec 1 to Dec 15 (Electrek). The committee has discussed Tesla's file twice without voting, and earlier Tesla-cited European dates (a February RDW approval, an Oct 6 EU vote) did not hold. Approval needs 15 of 27 states with 65% of the EU population; Electrek counts the 12 countries that recognize the Dutch approval at about 29%, so Tesla still needs Germany plus France, or Spain and Poland. Per Reuters, an EU rejection would cancel the national approvals. The meeting date is official; the approval is Musk's expectation. Rumor.",
       "sources": [
         {
           "name": "Electrek",
           "url": "https://electrek.co/2026/11/25/eu-delays-tesla-fsd-vote-december-15-tcmv/"
+        },
+        {
+          "name": "TechCrunch (Dec 15, vote)",
+          "url": "https://techcrunch.com/2026/12/15/tesla-gets-green-light-to-sell-its-assisted-driving-software-across-the-eu/"
+        },
+        {
+          "name": "Engadget (Dec 15)",
+          "url": "https://www.engadget.com/2346897/tesla-wins-preliminary-approval-to-deploy-assisted-driving-in-the-eu/"
         }
-      ]
+      ],
+      "outcome": "Correct. EU member states voted to approve Tesla's supervised system bloc-wide at the Dec 15 meeting, with no country voting against, well inside Musk's Q1 2027 window. It is a preliminary step: Tesla will roll it out once the European Commission publishes the approval, expected by the end of January, and it ships as 'Tesla Assisted Driving' with tighter speed limits and driver monitoring (TechCrunch, Engadget)."
     },
     {
       "status": "Active",
@@ -5790,16 +5815,16 @@
     {
       "status": "Active",
       "first_reported": "2026-11-27",
-      "updated": "2026-12-04",
+      "updated": "2026-12-16",
       "id": "iphone-18-mass-production-january",
       "title": "iPhone 18 and iPhone 18e mass production slips to around New Year's Day",
-      "rating": "Rumor",
+      "rating": "Shaky",
       "categories": [
         "apple"
       ],
-      "expected": "Around Jan 1, 2027 (production start, reported); launch expected Feb-Mar 2027",
+      "expected": "Contradicted: EDN now reports mass production by end of March 2027",
       "claim": "Neither the iPhone 18 nor the iPhone 18e has entered mass production; the start has moved from late October to around New Year's Day 2027.",
-      "why": "From Weibo leaker Fixed Focus Digital via MacRumors. The same source earlier gave a different (late November) target, so its timing claims have shifted. A January start would leave little time to build stock before Gurman's February-March launch window. One leaker, unconfirmed; Rumor. Update Dec 4: in a follow-up, Fixed Focus Digital says memory prices and decisions by CEO John Ternus hit the standard iPhone 18 harder than expected, and that supply chain information on it is unusually scarce (MacRumors). No details on the decisions; MacRumors notes iPhone 18 dummy molds have already circulated. Still one leaker; stays Rumor.",
+      "why": "From Weibo leaker Fixed Focus Digital via MacRumors. The same source earlier gave a different (late November) target, so its timing claims have shifted. A January start would leave little time to build stock before Gurman's February-March launch window. One leaker, unconfirmed; Rumor. Update Dec 4: in a follow-up, Fixed Focus Digital says memory prices and decisions by CEO John Ternus hit the standard iPhone 18 harder than expected, and that supply chain information on it is unusually scarce (MacRumors). No details on the decisions; MacRumors notes iPhone 18 dummy molds have already circulated. Still one leaker; stays Rumor. Update Dec 16: Economic Daily News (via GSMArena) reports trial production starts soon and mass production of the iPhone 18, 18e and Air 2 begins only by the end of March, which conflicts with this leaker's New Year start. Re-rated Shaky.",
       "sources": [
         {
           "name": "MacRumors",
@@ -5808,6 +5833,10 @@
         {
           "name": "MacRumors (Dec 4)",
           "url": "https://www.macrumors.com/2026/12/04/iphone-18-delays-memory-costs-ternus-decisions/"
+        },
+        {
+          "name": "GSMArena (Dec 15, EDN)",
+          "url": "https://www.gsmarena.com/apple_rumored_to_start_mass_production_of_iphone_18_18e_and_air_2_by_the_end_of_march-news-75918.php"
         }
       ]
     },
@@ -7747,6 +7776,134 @@
         {
           "name": "Android Authority (Dec 15)",
           "url": "https://www.androidauthority.com/htc-ai-pendant-fcc-3746541/"
+        }
+      ]
+    },
+    {
+      "id": "galaxy-z-flip-9-fold-9-ultra-imei",
+      "title": "Samsung's 2027 foldables are the Galaxy Z Flip 9, Z Fold 9 and Z Fold 9 Ultra",
+      "rating": "Likely",
+      "categories": [
+        "samsung",
+        "android"
+      ],
+      "status": "Active",
+      "first_reported": "2026-12-15",
+      "updated": "2026-12-16",
+      "expected": "Mid-2027 (expected Unpacked window)",
+      "claim": "Samsung is preparing three 2027 foldables: the Galaxy Z Flip 9 (SM-F786, codename B9), Galaxy Z Fold 9 (SM-F981U, H9) and Galaxy Z Fold 9 Ultra (SM-F986U, Q9), so the Flip line is not being axed.",
+      "why": "Regional model numbers for all three appeared in an IMEI database (OVRPlus via SammyGuru), and the Flip 9 model number was spotted on Samsung's servers the same day (Android Authority, PhoneArena). Database entries are hard evidence that the models exist, hence Likely, but they reveal no specs, and the 'Ultra' name could still change before launch.",
+      "sources": [
+        {
+          "name": "Android Authority (Dec 15)",
+          "url": "https://www.androidauthority.com/galaxy-z-flip-9-fold-9-imei-database-3746834/"
+        },
+        {
+          "name": "PhoneArena (Dec 15)",
+          "url": "https://www.phonearena.com/news/at-least-two-more-foldables-are-all-but-confirmed-to-launch-with-the-galaxy-z-fold-9-next-year_id185598"
+        }
+      ]
+    },
+    {
+      "id": "galaxy-s27-pro-6-5-inch-display",
+      "title": "Galaxy S27 Pro has a 6.5-inch screen with the Ultra's slimmer bezels",
+      "rating": "Rumor",
+      "categories": [
+        "samsung",
+        "android"
+      ],
+      "status": "Active",
+      "first_reported": "2026-12-16",
+      "updated": "2026-12-16",
+      "expected": "Galaxy S27 launch, Jan-Feb 2027",
+      "claim": "The Galaxy S27 Pro uses a 6.48-inch display (marketed as 6.5 inches) in a 154.06 x 73.77mm body and inherits the S27 Ultra's slimmer bezels, rather than the 6.6-inch panel reported earlier.",
+      "why": "From production CAD schematics published by Diamond Glass, a glass-treatment firm, relayed by Android Headlines. An accessory maker's CAD is decent evidence but not official and contradicts an earlier 6.6-inch report; Samsung has not commented. Rumor.",
+      "sources": [
+        {
+          "name": "Android Headlines (Dec 16)",
+          "url": "https://www.androidheadlines.com/2026/12/samsung-galaxy-s27-pro-will-have-a-6-5-inch-display-and-s27-ultra-level-bezels.html"
+        }
+      ]
+    },
+    {
+      "id": "xiaomi-18t-india-bis",
+      "title": "Xiaomi 18T is coming to India with a 200MP Leica camera and Dimensity 8600",
+      "rating": "Likely",
+      "categories": [
+        "android"
+      ],
+      "status": "Active",
+      "first_reported": "2026-12-15",
+      "updated": "2026-12-16",
+      "expected": "Not announced (Xiaomi 17T launched in May 2026)",
+      "claim": "Model 27022PT99I, previously tied to the Xiaomi 18T, is the Indian variant; the phone is expected to bring a 1.5K 165-185Hz flat OLED, Dimensity 8600, a 200MP main, 50MP ultrawide and 50MP periscope Leica cameras, IP69 and Android 17.",
+      "why": "The BIS certification is hard evidence an Indian variant is coming, and the model number was linked to the 18T before, hence Likely for the India launch. The spec list is a tipster's expectation repeated from November, not leaked data, as GSMArena stresses; treat specs as Rumor.",
+      "sources": [
+        {
+          "name": "GSMArena (Dec 15)",
+          "url": "https://www.gsmarena.com/xiaomi_18t_is_headed_to_india_certification_reveals-news-75924.php"
+        }
+      ]
+    },
+    {
+      "id": "apple-ask-music-app-store-ai-search",
+      "title": "Apple adds conversational 'Ask Music' and 'Ask the App Store' AI search",
+      "rating": "Likely",
+      "categories": [
+        "apple",
+        "ai"
+      ],
+      "status": "Active",
+      "first_reported": "2026-12-15",
+      "updated": "2026-12-16",
+      "expected": "Unknown; code found in iOS 27.4 beta 1",
+      "claim": "Apple is building AI chat interfaces for Apple Music and the App Store that sit on top of search and can discover music, create stations and playlists, find concerts and act on your library.",
+      "why": "MacRumors found descriptive strings for unreleased 'Ask Music' and 'Ask the App Store' features in Apple's own iOS 27.4 beta 1 code. Code in Apple's software is hard evidence the features are in development, hence Likely, but Apple has not announced them and they may not ship in 27.4.",
+      "sources": [
+        {
+          "name": "MacRumors (Dec 15)",
+          "url": "https://www.macrumors.com/2026/12/15/apple-music-app-store-conversational-ai-search/"
+        }
+      ]
+    },
+    {
+      "id": "iphone-20-pro-titanium-plateau-ceramic",
+      "title": "iPhone 20 Pro gets a titanium camera plateau and glass back; ceramic is used inside",
+      "rating": "Rumor",
+      "categories": [
+        "apple"
+      ],
+      "status": "Active",
+      "first_reported": "2026-12-15",
+      "updated": "2026-12-16",
+      "expected": "Fall 2027 (20th-anniversary iPhones)",
+      "claim": "Apple has assembled test units of its 20th-anniversary iPhone with ceramic internal parts, and is leaning toward a glass back with a titanium camera plateau for a version of the iPhone 20 Pro, rather than a ceramic back.",
+      "why": "A single Weibo leaker, Fixed Focus Digital, relayed by MacRumors and GSMArena. The leaker suggests ceramic-back reports came from a misunderstanding. It fits other 2027 titanium chatter from Weibo, but it is one source with a mixed timing record. Rumor.",
+      "sources": [
+        {
+          "name": "MacRumors (Dec 15)",
+          "url": "https://www.macrumors.com/2026/12/15/apple-testing-anniversary-iphone-with-ceramic/"
+        }
+      ]
+    },
+    {
+      "id": "lenovo-legion-go-2-intel",
+      "title": "Lenovo readies an Intel Arc G3 Extreme version of the Legion Go Gen 2",
+      "rating": "Rumor",
+      "categories": [
+        "gaming",
+        "chips"
+      ],
+      "status": "Active",
+      "first_reported": "2026-12-15",
+      "updated": "2026-12-16",
+      "expected": "Not announced",
+      "claim": "A 'Legion Go Gen 2 (8.8-inch Intel)' swaps AMD's Ryzen Z2 Extreme for Intel's Arc G3 Extreme and adds TMR joysticks, while keeping the 8.8-inch screen and the same body.",
+      "why": "Reported by Windows Latest with images, relayed by Android Authority. It would follow the MSI Claw and Acer Predator Atlas onto Intel's handheld chip, which makes it plausible, but Lenovo has said nothing and there is no price or date. Rumor.",
+      "sources": [
+        {
+          "name": "Android Authority (Dec 15)",
+          "url": "https://www.androidauthority.com/lenovo-legion-go-2-intel-arc-g3-extreme-leak-3746787/"
         }
       ]
     }

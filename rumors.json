@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16",
+  "updated": "2026-12-17",
   "scale": {
     "Confirmed": "Announced by the company or shown in an official source.",
     "Likely": "Multiple credible outlets or hard evidence (certifications, databases, supply chain), but no official word.",
@@ -886,18 +886,26 @@
     {
       "id": "oneplus-turbo-pro-snapdragon-pro",
       "title": "OnePlus readies a Turbo 7 Pro with an unreleased Snapdragon 'Pro' chip and 100W charging",
-      "rating": "Likely",
+      "rating": "Confirmed",
       "categories": [
         "android",
         "chips"
       ],
-      "status": "Active",
+      "status": "Resolved",
       "first_reported": "2026-10-21",
-      "updated": "2026-12-14",
-      "expected": "Dec 17, 2026 (China launch, confirmed)",
+      "updated": "2026-12-17",
+      "expected": "Launched Dec 17, 2026 (China)",
       "claim": "OnePlus is developing a Turbo Pro (possibly Turbo 7 Pro) with a new 3nm Snapdragon 8 Gen 5 Pro (SM8845 Pro), a 6.78-inch 1.5K 185Hz screen, a 200MP main camera and a 9,000mAh battery, launching around the end of the year.",
-      "why": "From Digital Chat Station, a prolific Weibo tipster with a decent record, in a post he later edited; Android Authority reported it. Qualcomm has not announced a Snapdragon 8 Gen 5 Pro, and OnePlus has not mentioned the phone. The timing is vague. GSMArena adds that the tipster also mentioned a clip-on external fan accessory, and that the screen, camera and battery match the OnePlus 16; the same SM8845 Pro chip is rumored for the iQOO Z12 Turbo/iQOO 16R. Update Nov 2: another Weibo tipster says a OnePlus Turbo 7 will use the unannounced 'Snapdragon 8 Gen 6' with a 200MP main camera and a 185Hz screen, and launch by the end of the year; GSMArena notes it may be the same phone. Similar details from a second tipster, but Qualcomm and OnePlus have announced nothing, so it stays a Rumor. Update Nov 18: a OnePlus phone with model number PYP110, which Digital Chat Station says is the Turbo 7 Pro, passed China's 3C certification with 100W chargers. DCS adds a 185Hz screen (165Hz system-wide), a 200MP main camera, a battery of at least 9,000mAh, no built-in fan and a December launch; a tipster on X lists the SM8845 Pro chip and about 10,000mAh. The certification is hard evidence that the phone exists and charges at 100W, so this moves to Likely; the chip name, battery size and date are still unconfirmed. Update Dec 1: OnePlus officially confirmed the Turbo 7 series, including a Turbo 7 Pro, for a China launch this month, and its teaser shows a vent that suggests a built-in cooling fan (Gadgets 360), which contradicts DCS's 'no built-in fan'. The phone and timing are now confirmed; the chip, battery and screen specs are not, so it stays Likely. Update Dec 6: the PYP110 showed up on Geekbench with CPU clocks (2x 3.80GHz + 6x 3.32GHz) that match the standard Snapdragon 8 Gen 5 rather than an unreleased 'Pro' chip, plus 12GB RAM and Android 17 (Gizmochina). That undercuts the SM8845 Pro part of the claim, though pre-release listings can differ from final hardware. The phone, 100W charging and December launch are solid, so the overall rumor stays Likely, but treat the 'Pro' chip as doubtful. Update Dec 11: OnePlus confirmed the Turbo 7 Pro has no built-in fan; the vent belongs to an optional fan case powered through pogo pins, which matches DCS's earlier 'no built-in fan, external fan accessory' detail. OnePlus also confirms 165Hz system-wide (GSMArena). The chip is still unconfirmed and Geekbench points to the regular Snapdragon 8 Gen 5, so it stays Likely. Update Dec 14: OnePlus set the launch for Dec 17 and its teasers show a 200MP main camera, a metal frame and IP66 to IP69K ratings; it again calls the chip the Snapdragon 8 Gen 5, with no 'Pro' branding (Business Upturn, Beebom). The phone, screen and camera parts check out; the 'Pro' chip looks wrong. Stays Likely until launch.",
+      "why": "From Digital Chat Station, a prolific Weibo tipster with a decent record, in a post he later edited; Android Authority reported it. Qualcomm has not announced a Snapdragon 8 Gen 5 Pro, and OnePlus has not mentioned the phone. The timing is vague. GSMArena adds that the tipster also mentioned a clip-on external fan accessory, and that the screen, camera and battery match the OnePlus 16; the same SM8845 Pro chip is rumored for the iQOO Z12 Turbo/iQOO 16R. Update Nov 2: another Weibo tipster says a OnePlus Turbo 7 will use the unannounced 'Snapdragon 8 Gen 6' with a 200MP main camera and a 185Hz screen, and launch by the end of the year; GSMArena notes it may be the same phone. Similar details from a second tipster, but Qualcomm and OnePlus have announced nothing, so it stays a Rumor. Update Nov 18: a OnePlus phone with model number PYP110, which Digital Chat Station says is the Turbo 7 Pro, passed China's 3C certification with 100W chargers. DCS adds a 185Hz screen (165Hz system-wide), a 200MP main camera, a battery of at least 9,000mAh, no built-in fan and a December launch; a tipster on X lists the SM8845 Pro chip and about 10,000mAh. The certification is hard evidence that the phone exists and charges at 100W, so this moves to Likely; the chip name, battery size and date are still unconfirmed. Update Dec 1: OnePlus officially confirmed the Turbo 7 series, including a Turbo 7 Pro, for a China launch this month, and its teaser shows a vent that suggests a built-in cooling fan (Gadgets 360), which contradicts DCS's 'no built-in fan'. The phone and timing are now confirmed; the chip, battery and screen specs are not, so it stays Likely. Update Dec 6: the PYP110 showed up on Geekbench with CPU clocks (2x 3.80GHz + 6x 3.32GHz) that match the standard Snapdragon 8 Gen 5 rather than an unreleased 'Pro' chip, plus 12GB RAM and Android 17 (Gizmochina). That undercuts the SM8845 Pro part of the claim, though pre-release listings can differ from final hardware. The phone, 100W charging and December launch are solid, so the overall rumor stays Likely, but treat the 'Pro' chip as doubtful. Update Dec 11: OnePlus confirmed the Turbo 7 Pro has no built-in fan; the vent belongs to an optional fan case powered through pogo pins, which matches DCS's earlier 'no built-in fan, external fan accessory' detail. OnePlus also confirms 165Hz system-wide (GSMArena). The chip is still unconfirmed and Geekbench points to the regular Snapdragon 8 Gen 5, so it stays Likely. Update Dec 14: OnePlus set the launch for Dec 17 and its teasers show a 200MP main camera, a metal frame and IP66 to IP69K ratings; it again calls the chip the Snapdragon 8 Gen 5, with no 'Pro' branding (Business Upturn, Beebom). The phone, screen and camera parts check out; the 'Pro' chip looks wrong. Stays Likely until launch. Update Dec 17: launched with the regular Snapdragon 8 Gen 5, 9,000mAh and 100W charging (Gizchina, IT Home).",
       "sources": [
+        {
+          "name": "IT Home (Dec 17, Turbo 7 Pro, Chinese)",
+          "url": "https://www.ithome.com/1/043/720.htm"
+        },
+        {
+          "name": "Gizchina (Dec 17, launch)",
+          "url": "https://www.gizchina.com/oneplus-phones/oneplus-turbo-7-pro-launches-at-about-515-with-a-fan-in-the-box-while-the-cheaper-turbo-7-trades-speed-for-a-10000mah-battery"
+        },
         {
           "name": "Beebom (Dec 14)",
           "url": "https://gadgets.beebom.com/news/oneplus-turbo-7-series-launch-date-china-specs"
@@ -930,7 +938,8 @@
           "name": "GSMArena (Dec 11)",
           "url": "https://www.gsmarena.com/oneplus_turbo_7_pros_design_and_colors_revealed_to_offer_a_pin_connected_fan-news-75855.php"
         }
-      ]
+      ],
+      "outcome": "Mostly correct. The Turbo 7 Pro launched on Dec 17 with a 6.78-inch 1.5K screen up to 185Hz, a 200MP main camera, a 9,000mAh battery with 100W charging and an external fan, as leaked. The headline chip was wrong: it uses the regular Snapdragon 8 Gen 5, not a 'Pro' version."
     },
     {
       "id": "rtx-6060-2029",
@@ -3867,7 +3876,7 @@
     {
       "status": "Active",
       "first_reported": "2026-11-08",
-      "updated": "2026-12-16",
+      "updated": "2026-12-17",
       "id": "samsung-galaxy-ai-premium-subscription",
       "title": "Samsung is testing a $4.99-a-month Galaxy AI Premium subscription",
       "rating": "Rumor",
@@ -3878,8 +3887,12 @@
       ],
       "expected": "Early-access test first; possibly around the Galaxy S27 launch (speculation)",
       "claim": "Samsung will offer a paid Galaxy AI Premium plan at $4.99 a month or $47.99 a year, with higher usage limits and paid-only features such as Gen Video, Bixby Action and Daily Briefing, while core features stay free with usage caps.",
-      "why": "From SammyGuru (Nov 8), with screenshots of an opt-in early-access program in which test charges are refunded; relayed by SamMobile and Android Authority. Samsung told Tech Advisor that core Galaxy AI features will remain free but that some advanced capabilities or new services 'may be offered as paid options' in the future. That supports the idea of a paid tier but not the price, the feature list or the timing, which all rest on the one leak. Update Nov 15: screenshots from a leaked One UI 9.5 build, posted by the Telegram channel The Cipher Project and reported by Appdated, show a Galaxy AI Premium upsell with a 'Try free' button listing full access to a new Bixby Work agent, Gen Video and higher limits. It backs the existence of a paid tier with a free trial; price and timing still rest on the original leak. Update Dec 15: The Cipher Project now reports signs the plan may be on hold: Gen Video no longer enforces its three-free-videos limit, the usage tracker stopped counting, Now Brief's limits page dropped its mention of a premium tier, and Samsung's browser removed a direct link to the AI Plan app. Android Authority notes this could be a bug or Samsung holding the plan back for the Galaxy S27, since Premium-linked features are gated to the S27's AI version. Samsung has announced nothing; stays a Rumor. Update Dec 16: Trusted Reviews relays the same Cipher Project findings; Samsung still has not announced or denied the plan. Stays Rumor.",
+      "why": "From SammyGuru (Nov 8), with screenshots of an opt-in early-access program in which test charges are refunded; relayed by SamMobile and Android Authority. Samsung told Tech Advisor that core Galaxy AI features will remain free but that some advanced capabilities or new services 'may be offered as paid options' in the future. That supports the idea of a paid tier but not the price, the feature list or the timing, which all rest on the one leak. Update Nov 15: screenshots from a leaked One UI 9.5 build, posted by the Telegram channel The Cipher Project and reported by Appdated, show a Galaxy AI Premium upsell with a 'Try free' button listing full access to a new Bixby Work agent, Gen Video and higher limits. It backs the existence of a paid tier with a free trial; price and timing still rest on the original leak. Update Dec 15: The Cipher Project now reports signs the plan may be on hold: Gen Video no longer enforces its three-free-videos limit, the usage tracker stopped counting, Now Brief's limits page dropped its mention of a premium tier, and Samsung's browser removed a direct link to the AI Plan app. Android Authority notes this could be a bug or Samsung holding the plan back for the Galaxy S27, since Premium-linked features are gated to the S27's AI version. Samsung has announced nothing; stays a Rumor. Update Dec 16: Trusted Reviews relays the same Cipher Project findings; Samsung still has not announced or denied the plan. Stays Rumor. Update Dec 17: SamMobile says it independently confirmed that the latest One UI 9.5 beta for the Galaxy S26 removes the paid-tier module, lifts the Gen Video cap and drops upgrade prompts, but it also calls this a likely pause rather than a cancellation, possibly until the Galaxy S27. Samsung has said only that core Galaxy AI features stay free. Stays Rumor.",
       "sources": [
+        {
+          "name": "SamMobile (Dec 15)",
+          "url": "https://www.sammobile.com/news/is-samsung-shelving-galaxy-ai-premium-plan/"
+        },
         {
           "name": "Appdated (Nov 15, One UI 9.5 leak)",
           "url": "https://appdated.de/171561/one-ui-9-5-leak-samsung-enthuellt-bixby-work-und-galaxy-ai-premium-abo/"
@@ -5515,18 +5528,26 @@
     {
       "status": "Active",
       "first_reported": "2026-11-25",
-      "updated": "2026-11-25",
+      "updated": "2026-12-17",
       "id": "galaxy-z-trifold-2-limited-mid-2027",
       "title": "Galaxy Z TriFold 2 (Q9m) is a limited release around mid-2027",
-      "rating": "Rumor",
+      "rating": "Likely",
       "categories": [
         "samsung",
         "android"
       ],
       "expected": "Mid-2027 (reported)",
       "claim": "Samsung's second tri-fold is codenamed Q9m, will again launch only in a few countries like the first TriFold, and will be thinner, lighter and more durable with a new hinge, possibly around mid-2027.",
-      "why": "The codename and limited release come from GalaxyClub, which has a good record on Samsung codenames, via SamMobile; the design and timing claims are from earlier reports. Samsung has not announced a successor, and there is no spec sheet yet. Rumor.",
+      "why": "The codename and limited release come from GalaxyClub, which has a good record on Samsung codenames, via SamMobile; the design and timing claims are from earlier reports. Samsung has not announced a successor, and there is no spec sheet yet. Rumor. Update Dec 17: Korea's The Elec reports Samsung tried and dropped a Huawei-style Z-shaped fold, keeping two inward folds, but will give the TriFold 2 a shorter, wider main screen slightly larger than 10 inches, with a CFRP or titanium back plate under consideration. It puts the production run at only about 40,000 units, 0.6% of Samsung's 2027 foldables (GSMArena, Android Authority). A second credible outlet backing a small, limited release moves this to Likely; timing is still unconfirmed.",
       "sources": [
+        {
+          "name": "Android Authority (Dec 17)",
+          "url": "https://www.androidauthority.com/samsung-galaxy-z-trifold-2-inward-folding-wider-screen-leak-3747548/"
+        },
+        {
+          "name": "GSMArena (Dec 17, The Elec)",
+          "url": "https://www.gsmarena.com/report_galaxy_z_trifold_2_will_bring_shorter_and_wider_display-news-75945.php"
+        },
         {
           "name": "SamMobile",
           "url": "https://www.sammobile.com/news/galaxy-z-trifold-2-codename-limited-release/"
@@ -5647,7 +5668,7 @@
     {
       "status": "Active",
       "first_reported": "2026-11-26",
-      "updated": "2026-12-16",
+      "updated": "2026-12-17",
       "id": "redmi-note-18-5g-45w-certified",
       "title": "Redmi Note 18 5G passes 3C certification with 45W charging",
       "rating": "Likely",
@@ -5656,8 +5677,12 @@
       ],
       "expected": "Dec 22, 2026 (China launch confirmed)",
       "claim": "Model M077CE in China's 3C database is the vanilla Redmi Note 18 5G and supports 45W wired charging; earlier leaks say it is essentially a Note 17 5G with a larger battery (8,888mAh in China, 8,100mAh globally).",
-      "why": "The 3C listing itself is hard evidence that M077CE exists with 45W charging, but tying it to the Note 18 5G comes from a tipster on X, and the battery figures come from an earlier leak (GSMArena). Xiaomi has said nothing. Rumor until the name is confirmed. Update Dec 16: Xiaomi has confirmed the Redmi Note 18 series (Note 18, Note 18 Pro, Note 18 Pro Max) for Dec 22 in China, so the vanilla Note 18 is real; leaks now cite 8,888mAh for the base model. The 45W figure and the M077CE link remain unconfirmed until launch. Re-rated Likely.",
+      "why": "The 3C listing itself is hard evidence that M077CE exists with 45W charging, but tying it to the Note 18 5G comes from a tipster on X, and the battery figures come from an earlier leak (GSMArena). Xiaomi has said nothing. Rumor until the name is confirmed. Update Dec 16: Xiaomi has confirmed the Redmi Note 18 series (Note 18, Note 18 Pro, Note 18 Pro Max) for Dec 22 in China, so the vanilla Note 18 is real; leaks now cite 8,888mAh for the base model. The 45W figure and the M077CE link remain unconfirmed until launch. Re-rated Likely. Update Dec 17: Xiaomi's new teasers focus on the Pro models' screen and durability and still say nothing about the base model's battery or charging. Stays Likely until Dec 22.",
       "sources": [
+        {
+          "name": "Gadgets 360 (Dec 17)",
+          "url": "https://www.gadgets360.com/mobiles/news/xiaomi-redmi-note-18-pro-display-durability-design-launch-teaser-12477793"
+        },
         {
           "name": "GSMArena",
           "url": "https://www.gsmarena.com/redmi_note_18_5g_has_seemingly_been_certified_heres_its_charging_speed-news-75634.php"
@@ -6010,7 +6035,7 @@
     {
       "status": "Active",
       "first_reported": "2026-11-28",
-      "updated": "2026-12-14",
+      "updated": "2026-12-17",
       "id": "realme-17-ultra-cooling-fan",
       "title": "Realme 17 Ultra has a built-in cooling fan, 200MP camera and 9,000mAh battery",
       "rating": "Likely",
@@ -6019,8 +6044,12 @@
       ],
       "expected": "Q1 2027 in India (expected, per GSMArena); overseas-only model, reported",
       "claim": "The Realme 17 Ultra (RMX5341) has a Snapdragon chip, a 6.78-inch 1.5K OLED at 165-185Hz, an active cooling fan with a light ring, a 200MP main plus 50MP 3.5x periscope camera, and a 9,000mAh battery with 100W charging, and it skips China.",
-      "why": "From tipster Abhishek Yadav on X, relayed by Gizmochina, with a model number. The refresh-rate figure differs between his post (165Hz) and Gizmochina's summary (185Hz), and Realme has confirmed nothing, including timing or price. Fans have appeared in other BBK-group leaks (Oppo K15 Turbo Pro), so it is plausible, but it is one leaker. Rumor. Update Nov 29: The original tipster adds a full metal build, ColorOS 17, 120x zoom, Open Gate and log video and 4K/120fps recording, while a second source shared an image (possibly not the final design) and broadly backs the fan and RGB light ring but contradicts some details: no ultrawide camera, an 8,700mAh typical battery, and a 185Hz panel used only in supported games with the system capped at 165Hz (GSMArena). GSMArena expects an India launch in Q1 2027. Two leakers agree on the core idea but disagree on specs, so it stays a Rumor. Update Dec 8: Realme officially confirmed the Realme 17 Ultra, 'coming soon' to India, as the first phone under its new 'Own Your Game' slogan, but gave no specs (GSMArena). The name and the gaming focus are now official; the fan, cameras and battery are still leaks, so it stays a Rumor. Update Dec 14: Realme's first official image of the 17 Ultra shows a square camera module with vent-like cutouts on one side and pogo pins on the other, in Ultra Red and Ultra Silver, and Realme confirmed a metal frame and glass back (GSMArena). The vents back up the built-in fan leak, so this moves to Likely; the cameras, battery and chip are still unofficial.",
+      "why": "From tipster Abhishek Yadav on X, relayed by Gizmochina, with a model number. The refresh-rate figure differs between his post (165Hz) and Gizmochina's summary (185Hz), and Realme has confirmed nothing, including timing or price. Fans have appeared in other BBK-group leaks (Oppo K15 Turbo Pro), so it is plausible, but it is one leaker. Rumor. Update Nov 29: The original tipster adds a full metal build, ColorOS 17, 120x zoom, Open Gate and log video and 4K/120fps recording, while a second source shared an image (possibly not the final design) and broadly backs the fan and RGB light ring but contradicts some details: no ultrawide camera, an 8,700mAh typical battery, and a 185Hz panel used only in supported games with the system capped at 165Hz (GSMArena). GSMArena expects an India launch in Q1 2027. Two leakers agree on the core idea but disagree on specs, so it stays a Rumor. Update Dec 8: Realme officially confirmed the Realme 17 Ultra, 'coming soon' to India, as the first phone under its new 'Own Your Game' slogan, but gave no specs (GSMArena). The name and the gaming focus are now official; the fan, cameras and battery are still leaks, so it stays a Rumor. Update Dec 14: Realme's first official image of the 17 Ultra shows a square camera module with vent-like cutouts on one side and pogo pins on the other, in Ultra Red and Ultra Silver, and Realme confirmed a metal frame and glass back (GSMArena). The vents back up the built-in fan leak, so this moves to Likely; the cameras, battery and chip are still unofficial. Update Dec 17: Realme now teases '185 AceFPS' gaming on its Flipkart page (5.41ms per frame), and Geekbench shows the Snapdragon 8 Gen 5. That fits the 185Hz part of the leak; the fan, cameras and battery are still unofficial. Stays Likely; still no date (GSMArena).",
       "sources": [
+        {
+          "name": "GSMArena (Dec 17, AceFPS)",
+          "url": "https://www.gsmarena.com/realme_17_ultra_teased_with_185_acefps_and_shorter_frame_intervals-news-75947.php"
+        },
         {
           "name": "GSMArena (Dec 14, official design)",
           "url": "https://www.gsmarena.com/realme_17_ultra_design_and_color_options_revealed-news-75899.php"
@@ -6130,17 +6159,21 @@
     {
       "status": "Active",
       "first_reported": "2026-11-30",
-      "updated": "2026-11-30",
+      "updated": "2026-12-17",
       "id": "honor-x90-pro-max-13500mah",
       "title": "Honor X90 Pro Max brings a 13,500mAh battery in December",
-      "rating": "Rumor",
+      "rating": "Likely",
       "categories": [
         "android"
       ],
-      "expected": "December 2026 (China, tipster)",
+      "expected": "Pre-orders open in China; launch date not announced",
       "claim": "Honor's next big-battery phone is called the X90 Pro Max and launches in China in December with a nearly 7-inch 1.5K display, a 13,500mAh battery with 90W wired charging and a mid-range chip.",
-      "why": "From tipster Digital Chat Station, relayed by GSMArena; the same tipster leaked the 13,500mAh X-series phone earlier this month. DCS has a good record on Chinese phones, but it is one leaker and Honor has announced nothing. The X80 Pro Max launched in June with 11,000mAh, so a bigger cell fits the trend. Rumor.",
+      "why": "From tipster Digital Chat Station, relayed by GSMArena; the same tipster leaked the 13,500mAh X-series phone earlier this month. DCS has a good record on Chinese phones, but it is one leaker and Honor has announced nothing. The X80 Pro Max launched in June with 11,000mAh, so a bigger cell fits the trend. Rumor. Update Dec 17: Honor officially teased the X90 Pro Max on Weibo and opened pre-orders in China (red with a gold frame and a koi engraving), confirming the name and an imminent launch. No date or specs yet, so the 13,500mAh battery and 90W charging are still the tipster's; re-rated Likely (GSMArena).",
       "sources": [
+        {
+          "name": "GSMArena (Dec 17, pre-order)",
+          "url": "https://www.gsmarena.com/honor_x90_pro_max_goes_on_preorder-news-75949.php"
+        },
         {
           "name": "GSMArena",
           "url": "https://www.gsmarena.com/honor_x90_pro_max_specifications_and_launch_timeline_leak-news-75692.php"
@@ -6302,17 +6335,21 @@
     {
       "status": "Active",
       "first_reported": "2026-12-02",
-      "updated": "2026-12-02",
+      "updated": "2026-12-17",
       "id": "redmi-pad-3-certified",
       "title": "Redmi Pad 3 is close to launch with a 10,000mAh battery and a 4G option",
-      "rating": "Likely",
+      "rating": "Confirmed",
       "categories": [
         "android"
       ],
-      "expected": "Soon (no date; Redmi Pad 2 launched June 2025)",
+      "expected": "Dec 18, 2026 (China, per GSMArena; pre-orders open)",
       "claim": "The Redmi Pad 3 comes in Wi-Fi and 4G versions with a 10,000mAh battery, 18W charging, IP52, and 4/128GB, 6/128GB and 8/256GB configurations, with a 15W charger in the box in India.",
-      "why": "Certifications from India's BIS, Indonesia's SDPPI, the UAE's TDRA, Thailand's NBTC and TUV (GSMArena) show the tablet exists and is near launch. The memory configurations and charger details come from reports rather than Xiaomi, and there is no date or price, so it is Likely rather than Confirmed.",
+      "why": "Certifications from India's BIS, Indonesia's SDPPI, the UAE's TDRA, Thailand's NBTC and TUV (GSMArena) show the tablet exists and is near launch. The memory configurations and charger details come from reports rather than Xiaomi, and there is no date or price, so it is Likely rather than Confirmed. Update Dec 17: Xiaomi officially revealed the Redmi Pad 3 in China with a 10,000mAh battery, an 11-inch 2.5K LCD and a metal body, and opened pre-orders; GSMArena reports a Dec 18 launch. The tablet and battery are now official, so Confirmed; RAM options, IP52 and charging are still unconfirmed.",
       "sources": [
+        {
+          "name": "GSMArena (Dec 17, official)",
+          "url": "https://www.gsmarena.com/redmi_pad_3_design_and_key_features_revealed_launch_set_for_december_18-news-75940.php"
+        },
         {
           "name": "GSMArena",
           "url": "https://www.gsmarena.com/redmi_pad_3_gets_certified_on_its_way_to_launch-news-75724.php"
@@ -6402,19 +6439,23 @@
       ]
     },
     {
-      "status": "Active",
+      "status": "Resolved",
       "first_reported": "2026-12-03",
-      "updated": "2026-12-09",
+      "updated": "2026-12-17",
       "id": "vivo-v80-fe-india-december",
       "title": "vivo V80 FE launches in India in the third week of December, with a new Canyon Red color",
       "rating": "Confirmed",
       "categories": [
         "android"
       ],
-      "expected": "Dec 17, 2026, 12 PM IST (India; confirmed by vivo)",
+      "expected": "Launched Dec 17, 2026 (India)",
       "claim": "The vivo V80 FE, already out in the Philippines, comes to India in the third week of December in Canyon Red, Mist Green and Space Black.",
       "why": "A single leak relayed by GSMArena; vivo India has not teased the phone yet. The phone itself is real (launched in the Philippines with a Dimensity 7400-Turbo, 7,000mAh battery and 90W charging), and an India launch is routine for vivo's V series, so the timing is plausible but unconfirmed. Update Dec 9: vivo confirmed the V80 FE launches in India on Dec 17 at noon, in Canyon Red, Mist Green and Space Black, with the Dimensity 7400 Turbo, a 6.59-inch 1.5K 120Hz OLED and a 7,000mAh battery with 90W charging (GSMArena). Dec 17 falls in the third week of December, so the leak looks right; upgraded to Confirmed, and we will record the outcome after the launch.",
       "sources": [
+        {
+          "name": "GSMArena (Dec 17, launch)",
+          "url": "https://www.gsmarena.com/vivo_v80_india_price_sale_date-news-75946.php"
+        },
         {
           "name": "GSMArena (India leak)",
           "url": "https://www.gsmarena.com/vivo_v80_fe_tipped_to_launch_in_india_in_new_canyon_red_color-news-75739.php"
@@ -6427,7 +6468,8 @@
           "name": "GSMArena (Dec 9)",
           "url": "https://www.gsmarena.com/vivo_v80_fe_india_launch_date-news-75825.php"
         }
-      ]
+      ],
+      "outcome": "Correct. The V80 FE launched in India on Dec 17, in the third week of December, in Canyon Red, Mist Green and Space Black as leaked, from Rs 52,999; sales start Dec 23."
     },
     {
       "status": "Active",
@@ -6519,20 +6561,28 @@
       ]
     },
     {
-      "status": "Active",
+      "status": "Resolved",
       "first_reported": "2026-12-04",
-      "updated": "2026-12-14",
+      "updated": "2026-12-17",
       "id": "oneplus-turbo-7-dimensity-7500",
       "title": "The standard OnePlus Turbo 7 steps down to a Dimensity 7500",
-      "rating": "Rumor",
+      "rating": "Confirmed",
       "categories": [
         "android",
         "chips"
       ],
-      "expected": "Dec 17, 2026 (China launch)",
+      "expected": "Launched Dec 17, 2026 (China)",
       "claim": "The base OnePlus Turbo 7 (model PYN110) uses MediaTek's midrange Dimensity 7500 with 12GB of RAM and 80W charging, a big step down from the Turbo 6's Snapdragon 8s Gen 4, while the Turbo 7 Pro keeps a flagship-class Snapdragon.",
-      "why": "Two Geekbench runs show PYN110 with an MT6881 (Dimensity 7500) and Android 17, and the same model number passed 3C with 80W charging (GSMArena). Database entries are hard evidence for the chip, but linking PYN110 to the 'Turbo 7' name is GSMArena's inference and OnePlus has not confirmed. Rumor until the launch. Update Dec 11: OnePlus confirmed the Turbo 7 Pro uses the Snapdragon 8 Gen 5, matching the 'flagship-class Snapdragon' part of this claim. The base Turbo 7's chip is still unconfirmed; launch expected next week. Stays Rumor. Update Dec 14: OnePlus confirmed the Turbo 7's 10,000mAh battery and 80W charging (the 80W matches the PYN110 certification) and set the launch for Dec 17, but still has not named the Turbo 7's chip (GSMArena). Stays Rumor until launch.",
+      "why": "Two Geekbench runs show PYN110 with an MT6881 (Dimensity 7500) and Android 17, and the same model number passed 3C with 80W charging (GSMArena). Database entries are hard evidence for the chip, but linking PYN110 to the 'Turbo 7' name is GSMArena's inference and OnePlus has not confirmed. Rumor until the launch. Update Dec 11: OnePlus confirmed the Turbo 7 Pro uses the Snapdragon 8 Gen 5, matching the 'flagship-class Snapdragon' part of this claim. The base Turbo 7's chip is still unconfirmed; launch expected next week. Stays Rumor. Update Dec 14: OnePlus confirmed the Turbo 7's 10,000mAh battery and 80W charging (the 80W matches the PYN110 certification) and set the launch for Dec 17, but still has not named the Turbo 7's chip (GSMArena). Stays Rumor until launch. Update Dec 17: launched with the Dimensity 7550 Super, 80W charging and 8GB or 12GB of RAM (IT Home, OnePlus).",
       "sources": [
+        {
+          "name": "IT Home (Dec 17, Chinese)",
+          "url": "https://www.ithome.com/1/043/721.htm"
+        },
+        {
+          "name": "Gizchina (Dec 17, launch)",
+          "url": "https://www.gizchina.com/oneplus-phones/oneplus-turbo-7-pro-launches-at-about-515-with-a-fan-in-the-box-while-the-cheaper-turbo-7-trades-speed-for-a-10000mah-battery"
+        },
         {
           "name": "GSMArena",
           "url": "https://www.gsmarena.com/alleged_oneplus_turbo_7_appears_on_geekbench_reveals_its_chipset-news-75760.php"
@@ -6545,7 +6595,8 @@
           "name": "GSMArena (Dec 14)",
           "url": "https://www.gsmarena.com/oneplus_turbo_7_series_is_going_official_later_this_week-news-75897.php"
         }
-      ]
+      ],
+      "outcome": "Mostly correct. The base Turbo 7 did drop to a midrange MediaTek chip with 80W charging while the Pro kept a flagship Snapdragon, but OnePlus calls the chip the Dimensity 7550 Super, not the Dimensity 7500, and the base model starts at 8GB of RAM rather than 12GB."
     },
     {
       "status": "Active",
@@ -6829,19 +6880,27 @@
       ]
     },
     {
-      "status": "Active",
+      "status": "Resolved",
       "first_reported": "2026-12-08",
-      "updated": "2026-12-14",
+      "updated": "2026-12-17",
       "id": "oneplus-turbo-7-10000mah",
       "title": "OnePlus Turbo 7 is OnePlus's first phone with a 10,000mAh battery",
       "rating": "Confirmed",
       "categories": [
         "android"
       ],
-      "expected": "Dec 17, 2026 (China launch, confirmed)",
+      "expected": "Launched Dec 17, 2026 (China)",
       "claim": "The OnePlus Turbo 7 packs a single-cell 10,000mAh battery, a first for OnePlus, using an OPPO power-management chip for low-voltage discharge.",
-      "why": "From Weibo leaker Digital Chat Station, who is often right on Chinese phones, relayed by Android Authority. The Turbo 6 already had a 9,000mAh silicon-carbon battery, so it is plausible, but OnePlus has not confirmed the capacity and this is one source. Rumor until the launch. Update Dec 14: OnePlus confirmed the standard Turbo 7 has a 10,000mAh 'Glacier' battery with 80W charging, its largest ever, and set the launch for Dec 17 (GSMArena, Beebom). The capacity is now official, so Confirmed; the OPPO power-management chip detail is still unconfirmed. We will resolve it at launch.",
+      "why": "From Weibo leaker Digital Chat Station, who is often right on Chinese phones, relayed by Android Authority. The Turbo 6 already had a 9,000mAh silicon-carbon battery, so it is plausible, but OnePlus has not confirmed the capacity and this is one source. Rumor until the launch. Update Dec 14: OnePlus confirmed the standard Turbo 7 has a 10,000mAh 'Glacier' battery with 80W charging, its largest ever, and set the launch for Dec 17 (GSMArena, Beebom). The capacity is now official, so Confirmed; the OPPO power-management chip detail is still unconfirmed. We will resolve it at launch. Update Dec 17: launched with a single-cell 10,000mAh battery (37.20Wh typical) and the OPPO power chip, per OnePlus's spec page.",
       "sources": [
+        {
+          "name": "IT Home (Dec 17, Chinese)",
+          "url": "https://www.ithome.com/1/043/721.htm"
+        },
+        {
+          "name": "OnePlus China (Turbo 7 page)",
+          "url": "https://www.oneplus.com/cn/turbo-7"
+        },
         {
           "name": "GSMArena (Dec 14, OnePlus confirms)",
           "url": "https://www.gsmarena.com/oneplus_turbo_7_series_is_going_official_later_this_week-news-75897.php"
@@ -6850,7 +6909,8 @@
           "name": "Android Authority",
           "url": "https://www.androidauthority.com/oneplus-turbo-7-10000-mah-battery-3743898/"
         }
-      ]
+      ],
+      "outcome": "Correct. The Turbo 7 launched on Dec 17 with a single-cell 10,000mAh battery, OnePlus's largest, and OnePlus's own page names the OPPO power-management ('energy') chip for steady performance at low charge, matching both details of the leak."
     },
     {
       "status": "Resolved",
@@ -7684,11 +7744,15 @@
       ],
       "status": "Active",
       "first_reported": "2026-12-15",
-      "updated": "2026-12-15",
-      "expected": "Possibly shown at CES 2027 (speculation)",
+      "updated": "2026-12-17",
+      "expected": "CES 2027 (Jan 5-8), per Evan Blass; not confirmed by Motorola",
       "claim": "Motorola is preparing clip-on style earbuds with a camera in each bud, for AI visual assistance, named Vision Buds Pro.",
-      "why": "The name comes from Evan Blass, who has a strong track record; images leaked last week show a Moto Buds Loop-like clip design with a camera and a small privacy LED on each bud (Android Authority). Only one source for the name and no word from Motorola on features or timing, so it is a Rumor. Android Authority hopes for a CES showing, which is speculation.",
+      "why": "The name comes from Evan Blass, who has a strong track record; images leaked last week show a Moto Buds Loop-like clip design with a camera and a small privacy LED on each bud (Android Authority). Only one source for the name and no word from Motorola on features or timing, so it is a Rumor. Android Authority hopes for a CES showing, which is speculation. Update Dec 17: TechRadar relays Evan Blass as pointing to a CES 2027 unveiling. Motorola has not confirmed the product or a CES showing, so it stays a Rumor.",
       "sources": [
+        {
+          "name": "TechRadar (Dec 17)",
+          "url": "https://www.techradar.com/audio/earbuds-airpods/we-spent-so-long-worrying-about-cameras-in-airpods-we-forgot-to-worry-about-anyone-else-putting-eyes-in-our-earbuds-and-now-moto-may-have-beaten-apple-to-it"
+        },
         {
           "name": "Android Authority (Dec 15)",
           "url": "https://www.androidauthority.com/motorola-vision-buds-pro-earbuds-camera-3746555/"
@@ -7904,6 +7968,93 @@
         {
           "name": "Android Authority (Dec 15)",
           "url": "https://www.androidauthority.com/lenovo-legion-go-2-intel-arc-g3-extreme-leak-3746787/"
+        }
+      ]
+    },
+    {
+      "id": "galaxy-s27-ultra-snapdragon-5-1ghz",
+      "title": "Galaxy S27 Ultra's Snapdragon 8 Elite Extreme Gen 6 for Galaxy runs at 5.1GHz",
+      "rating": "Rumor",
+      "categories": [
+        "samsung",
+        "chips"
+      ],
+      "status": "Active",
+      "first_reported": "2026-12-17",
+      "updated": "2026-12-17",
+      "expected": "With the Galaxy S27 Ultra (early 2027)",
+      "claim": "The Galaxy S27 Ultra uses a 'for Galaxy' Snapdragon 8 Elite Extreme Gen 6 with its prime core at 5.1GHz, 100MHz above the standard chip, paired with 12GB or 16GB of RAM and up to 1TB of storage, while the S27, S27+ and S27 Pro use the Exynos 2700 in most markets.",
+      "why": "From tipster Ice Universe, relayed by SamMobile and Android Authority. Samsung has used higher-clocked 'for Galaxy' Snapdragon chips for several generations, so it is plausible, but it is one leaker and Samsung and Qualcomm have said nothing. Rumor.",
+      "sources": [
+        {
+          "name": "SamMobile (Dec 17)",
+          "url": "https://www.sammobile.com/news/galaxy-s27-ultra-snapdragon-chip-faster-than-regular-version/"
+        },
+        {
+          "name": "Android Authority (Dec 17)",
+          "url": "https://www.androidauthority.com/samsung-galaxy-s27-snapdragon-8-elite-extreme-gen-6-for-galaxy-3747469/"
+        }
+      ]
+    },
+    {
+      "id": "qualcomm-coast-arth-artl-chips",
+      "title": "Three unannounced Snapdragon platforms, Coast, Arth and Artl, show up in firmware",
+      "rating": "Rumor",
+      "categories": [
+        "chips",
+        "android"
+      ],
+      "status": "Active",
+      "first_reported": "2026-12-17",
+      "updated": "2026-12-17",
+      "expected": "Unknown (possibly 2027)",
+      "claim": "Firmware references point to three new Qualcomm platforms: Coast, with a new 3+4+1 CPU layout and its own GPU and video drivers, and Arth and Artl, which share the Snapdragon 8 Elite Extreme Gen 6's core layout and may be variants of it.",
+      "why": "Shared by tipster Abhishek Yadav on X and relayed by Android Authority. Firmware codenames are real evidence that something is in development, but their names, positioning and launch plans are unknown, and the idea that Coast is a 2027 upper-midrange or non-Elite Snapdragon 8 chip is speculation. Rumor.",
+      "sources": [
+        {
+          "name": "Android Authority (Dec 17)",
+          "url": "https://www.androidauthority.com/qualcomm-snapdragon-chips-leak-3747610/"
+        }
+      ]
+    },
+    {
+      "id": "google-nest-cam-floodlight-2nd-gen",
+      "title": "Google readies a second-gen Nest Cam with Floodlight with 2K video and Matter",
+      "rating": "Likely",
+      "categories": [
+        "android",
+        "ai"
+      ],
+      "status": "Active",
+      "first_reported": "2026-12-17",
+      "updated": "2026-12-17",
+      "expected": "Soon (no date; shipping records from Nov 29 and Dec 13)",
+      "claim": "Google's 'Nest Cam with Floodlight (wired, 2nd gen)', codenamed Spargi, adds 2K video, Matter support and Gemini for Home features, comes in Cotton White in US and EU versions, reuses some first-gen mounting hardware and mentions six hours or more of event history.",
+      "why": "An Android Authority teardown and exclusive, backed by hard evidence: a Matter 1.5.1 certification (Apr 30, 2026) under the same product ID confirming 2K video, import records for the US and Canadian SKUs dated Nov 29 and Dec 13, and private install videos on YouTube. Google has not announced it, and price and timing are unknown. Likely.",
+      "sources": [
+        {
+          "name": "Android Authority (Dec 17)",
+          "url": "https://www.androidauthority.com/exclusive-google-nest-cam-with-floodlight-wired-2nd-gen-3747505/"
+        }
+      ]
+    },
+    {
+      "id": "huawei-nova-17-series-january",
+      "title": "Huawei Nova 17 series launches in January with a 10,000mAh Nova 17 SE and a wide 'Nova 17 View'",
+      "rating": "Rumor",
+      "categories": [
+        "android"
+      ],
+      "status": "Active",
+      "first_reported": "2026-12-17",
+      "updated": "2026-12-17",
+      "expected": "January 2027 (China, tipster)",
+      "claim": "Huawei's Nova 17 series launches in China in January 2027 with three models: the Nova 17, the Nova 17 SE with a 10,000mAh battery (up from 8,500mAh), and a new wide-screen model, possibly called the Nova 17 View.",
+      "why": "From Weibo tipster Fixed Focus Digital, relayed by GSMArena. The tipster has a decent record on Chinese phones and Huawei's Nova line updates often, but it is one source and Huawei has announced nothing; the 'View' name is a further rumor. Rumor.",
+      "sources": [
+        {
+          "name": "GSMArena (Dec 16)",
+          "url": "https://www.gsmarena.com/huaweis_nova_17_se_tipped_to_pack_a_massive_10000mah_battery-news-75939.php"
         }
       ]
     }

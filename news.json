@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T21:43:20Z",
+ "updated": "2026-12-17T07:17:38Z",
  "sources": [
   "9to5Google",
   "9to5Mac",
@@ -21,6 +21,734 @@
  ],
  "count": 600,
  "items": [
+  {
+   "id": "f9649b7a9014",
+   "title": "Exclusive: This is Google’s second-gen Nest Cam with Floodlight",
+   "url": "https://www.androidauthority.com/exclusive-google-nest-cam-with-floodlight-wired-2nd-gen-3747505/",
+   "source": "Android Authority",
+   "published": "2026-12-17T07:09:19Z",
+   "categories": [
+    "android"
+   ],
+   "rumor": false
+  },
+  {
+   "id": "2e876a4ea263",
+   "title": "Honor confirms and teases the Power3",
+   "url": "https://www.gsmarena.com/honor_confirms_and_teases_the_power3-news-75941.php",
+   "source": "GSMArena",
+   "published": "2026-12-17T07:04:02Z",
+   "categories": [
+    "android"
+   ],
+   "rumor": false
+  },
+  {
+   "id": "38f0a8959220",
+   "title": "I thought my smart TV was the quietest device on my network, until I found out it was skipping Pi-hole",
+   "url": "https://www.xda-developers.com/thought-smart-tv-quietest-device-on-network-until-found-skipping-pi-hole/",
+   "source": "XDA Developers",
+   "published": "2026-12-17T07:00:20Z",
+   "categories": [],
+   "rumor": false
+  },
+  {
+   "id": "5ec3b71cecfd",
+   "title": "Tomb Raider: Legacy of Atlantis experience director teases new character Shivani who has 'a little bit of history' with Lara Croft and a 'connection' that may be leveraged in future games like Catalyst",
+   "url": "https://www.techradar.com/gaming/tomb-raider-legacy-of-atlantis-experience-director-teases-new-character-shivani-who-has-a-little-bit-of-history-with-lara-croft-and-a-connection-that-may-be-leveraged-in-future-games-like-catalyst",
+   "source": "TechRadar",
+   "published": "2026-12-17T07:00:00Z",
+   "categories": [
+    "gaming"
+   ],
+   "rumor": true
+  },
+  {
+   "id": "3cb5509dd925",
+   "title": "It’s official: Android’s Heads Up safety tool is going away next year",
+   "url": "https://www.androidauthority.com/android-heads-up-digital-wellbeing-shutdown-3747523/",
+   "source": "Android Authority",
+   "published": "2026-12-17T06:55:28Z",
+   "categories": [
+    "android"
+   ],
+   "rumor": false
+  },
+  {
+   "id": "0e156993f71f",
+   "title": "Samsung starts testing One UI 9.5 for the Galaxy S24 series",
+   "url": "https://www.androidauthority.com/samsung-galaxy-s24-one-ui-9-5-test-build-3747509/",
+   "source": "Android Authority",
+   "published": "2026-12-17T06:51:55Z",
+   "categories": [
+    "android",
+    "samsung"
+   ],
+   "rumor": false
+  },
+  {
+   "id": "7de2db9f1ce7",
+   "title": "First look: Spotify is working on a cleaner settings page with customizable shortcuts",
+   "url": "https://www.androidauthority.com/spotify-redesigned-settings-page-customizable-shortcuts-apk-teardown-3747466/",
+   "source": "Android Authority",
+   "published": "2026-12-17T06:49:12Z",
+   "categories": [
+    "android"
+   ],
+   "rumor": false
+  },
+  {
+   "id": "7feaaa5c821a",
+   "title": "Apple turns to Micron for American-made memory",
+   "url": "https://www.gsmarena.com/apple_turns_to_micron_for_americanmade_memory-news-75943.php",
+   "source": "GSMArena",
+   "published": "2026-12-17T06:04:02Z",
+   "categories": [
+    "apple",
+    "chips"
+   ],
+   "rumor": false
+  },
+  {
+   "id": "8c70b4fb07a5",
+   "title": "Android’s Advanced Protection could soon stop you from turning off Private DNS",
+   "url": "https://www.androidauthority.com/android-advanced-protection-private-dns-3747479/",
+   "source": "Android Authority",
+   "published": "2026-12-17T06:01:09Z",
+   "categories": [
+    "android"
+   ],
+   "rumor": true
+  },
+  {
+   "id": "82a8a01667be",
+   "title": "GrapheneOS gets a useful update with Bluetooth fixes and better privacy controls",
+   "url": "https://www.androidauthority.com/grapheneos-update-version-2026121600-3747487/",
+   "source": "Android Authority",
+   "published": "2026-12-17T05:52:43Z",
+   "categories": [
+    "android"
+   ],
+   "rumor": false
+  },
+  {
+   "id": "ee217bb36dd4",
+   "title": "Snapdragon 8 Elite Extreme Gen 6 for Galaxy could bring crazy 5.1GHz CPU to Galaxy S27 series",
+   "url": "https://www.androidauthority.com/samsung-galaxy-s27-snapdragon-8-elite-extreme-gen-6-for-galaxy-3747469/",
+   "source": "Android Authority",
+   "published": "2026-12-17T05:45:23Z",
+   "categories": [
+    "android",
+    "chips",
+    "samsung"
+   ],
+   "rumor": true
+  },
+  {
+   "id": "624fce764868",
+   "title": "Spotify could soon give your listening history a prominent spot on the home screen",
+   "url": "https://www.androidauthority.com/spotify-listening-history-recents-home-screen-shortcut-3747458/",
+   "source": "Android Authority",
+   "published": "2026-12-17T05:20:33Z",
+   "categories": [
+    "android"
+   ],
+   "rumor": true
+  },
+  {
+   "id": "8c8ceda52e30",
+   "title": "Elon Musk’s X Money is now available to everyone in the US with Apple Pay support",
+   "url": "https://www.gsmarena.com/elon_musks_x_money_is_now_available_to_everyone_in_the_us_with_apple_pay_support-news-75944.php",
+   "source": "GSMArena",
+   "published": "2026-12-17T05:04:02Z",
+   "categories": [
+    "apple"
+   ],
+   "rumor": false
+  },
+  {
+   "id": "f9570e628f5a",
+   "title": "Google Home finally lets you tell Gemini to get to the point",
+   "url": "https://www.androidpolice.com/google-home-finally-lets-you-tell-gemini-to-get-point/",
+   "source": "Android Police",
+   "published": "2026-12-17T04:54:19Z",
+   "categories": [
+    "ai",
+    "android"
+   ],
+   "rumor": false
+  },
+  {
+   "id": "1602d01abd2f",
+   "title": "How Higgsfield built a fast-growing business around AI video",
+   "url": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/",
+   "source": "TechCrunch",
+   "published": "2026-12-17T04:53:24Z",
+   "categories": [
+    "ai"
+   ],
+   "rumor": false
+  },
+  {
+   "id": "7c540432e732",
+   "title": "Android 17 QPR3 Beta 6 adds a one-tap kill switch to block Gemini's suggestions",
+   "url": "https://www.androidpolice.com/android-17-qpr3-beta-6-update-adds-one-tap-kill-switch-to-block-gemini/",
+   "source": "Android Police",
+   "published": "2026-12-17T04:45:11Z",
+   "categories": [
+    "ai",
+    "android"
+   ],
+   "rumor": false
+  },
+  {
+   "id": "34b5405e1bef",
+   "title": "Meta caught red-handed secretly destroying rare books to train AI models",
+   "url": "https://www.techradar.com/ai-platforms-assistants/i-cant-get-angrier-meta-caught-red-handed-secretly-destroying-rare-books-to-train-ai-models-and-authors-are-furious",
+   "source": "TechRadar",
+   "published": "2026-12-17T04:30:00Z",
+   "categories": [
+    "ai"
+   ],
+   "rumor": false
+  },
+  {
+   "id": "aee18f8f7547",
+   "title": "Redmi Pad 3 design and key features revealed, launch set for December 18",
+   "url": "https://www.gsmarena.com/redmi_pad_3_design_and_key_features_revealed_launch_set_for_december_18-news-75940.php",
+   "source": "GSMArena",
+   "published": "2026-12-17T04:02:02Z",
+   "categories": [
+    "android"
+   ],
+   "rumor": false
+  },
+  {
+   "id": "87fa9e92353f",
+   "title": "We got new details about GPT-6.3 Astra’s viral phone PIN-guessing trick",
+   "url": "https://www.androidauthority.com/gpt-6-3-astra-phone-pin-guessing-intelligence-interview-3747449/",
+   "source": "Android Authority",
+   "published": "2026-12-17T03:57:28Z",
+   "categories": [
+    "ai",
+    "android"
+   ],
+   "rumor": false
+  },
+  {
+   "id": "79402564d2b4",
+   "title": "US Senate approves ban on cars made by Chinese automakers",
+   "url": "https://www.engadget.com/2348861/senate-approves-ban-on-cars-made-by-chinese-automakers/",
+   "source": "Engadget",
+   "published": "2026-12-17T03:41:54Z",
+   "categories": [],
+   "rumor": false
+  },
+  {
+   "id": "223e8616e122",
+   "title": "Gemini agent is widely rolling out in 4 countries for free",
+   "url": "https://9to5google.com/2026/12/16/gemini-agent-rollout/",
+   "source": "9to5Mac",
+   "published": "2026-12-17T03:34:28Z",
+   "categories": [
+    "ai",
+    "apple"
+   ],
+   "rumor": false
+  },
+  {
+   "id": "61b9d18da3d5",
+   "title": "Samsung squeezed a 70B AI model onto a $249 GPU with a catch — it now predicts text worse than an uncompressed 7B model",
+   "url": "https://www.techradar.com/pro/samsung-squeezed-a-70b-ai-model-onto-a-usd249-gpu-with-a-catch-it-now-predicts-text-worse-than-an-uncompressed-7b-model",
+   "source": "TechRadar",
+   "published": "2026-12-17T02:20:00Z",
+   "categories": [
+    "ai",
+    "android",
+    "chips",
+    "samsung"
+   ],
+   "rumor": false
+  },
+  {
+   "id": "c2433b181813",
+   "title": "Check out the iQOO 16s' camera samples",
+   "url": "https://www.gsmarena.com/iqoo_16s_camera_samples-news-75933.php",
+   "source": "GSMArena",
+   "published": "2026-12-17T02:09:02Z",
+   "categories": [],
+   "rumor": false
+  },
+  {
+   "id": "7b01615bde64",
+   "title": "Everything we know about Exodus, the space RPG from former Mass Effect devs",
+   "url": "https://www.pcgamer.com/games/rpg/exodus-guide/",
+   "source": "PC Gamer",
+   "published": "2026-12-17T01:59:34Z",
+   "categories": [
+    "gaming"
+   ],
+   "rumor": false
+  },
+  {
+   "id": "a7d7332c8987",
+   "title": "Aaron Swartz faced 35 years in prison, Anthropic's CEO only faces a civil suit: inside the double standard behind this week's viral post",
+   "url": "https://www.techradar.com/pro/aaron-swartz-faced-35-years-in-prison-anthropics-ceo-only-faces-a-civil-suit-inside-the-double-standard-behind-this-weeks-viral-post",
+   "source": "TechRadar",
+   "published": "2026-12-17T01:45:00Z",
+   "categories": [
+    "ai"
+   ],
+   "rumor": false
+  },
+  {
+   "id": "46822bbb613e",
+   "title": "The Justice Department was targeted in an AI-powered cyberattack",
+   "url": "https://www.engadget.com/2348824/justice-department-targeted-ai-powered-cyberattack/",
+   "source": "Engadget",
+   "published": "2026-12-17T01:39:32Z",
+   "categories": [
+    "ai"
+   ],
+   "rumor": false
+  },
+  {
+   "id": "fee296bf719f",
+   "title": "Apple’s Vision Pro “feels like a dead product” to its own retail staff",
+   "url": "https://techcrunch.com/2026/12/16/apples-vision-pro-feels-like-a-dead-product-to-its-own-retail-staff/",
+   "source": "TechCrunch",
+   "published": "2026-12-17T01:25:21Z",
+   "categories": [
+    "apple"
+   ],
+   "rumor": false
+  },
+  {
+   "id": "624cc6e8f081",
+   "title": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
+   "url": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
+   "source": "TechCrunch",
+   "published": "2026-12-17T01:09:22Z",
+   "categories": [
+    "ai"
+   ],
+   "rumor": false
+  },
+  {
+   "id": "0b783adde452",
+   "title": "Windows 11 will let you launch your VPN right from the Search bar",
+   "url": "https://www.xda-developers.com/windows-11-will-let-you-launch-your-vpn-right-from-the-search-bar/",
+   "source": "XDA Developers",
+   "published": "2026-12-17T00:34:04Z",
+   "categories": [
+    "chips"
+   ],
+   "rumor": false
+  },
+  {
+   "id": "9a9da087d1ef",
+   "title": "Job seekers admit to using AI to improve their skills before an interview — as recruiters admit they sometimes drop good candidates for struggling in interviews",
+   "url": "https://www.techradar.com/pro/job-seekers-admit-to-using-ai-to-improve-their-skills-before-an-interview-as-recruiters-admit-they-sometimes-drop-good-candidates-for-struggling-in-interviews",
+   "source": "TechRadar",
+   "published": "2026-12-17T00:30:00Z",
+   "categories": [
+    "ai"
+   ],
+   "rumor": false
+  },
+  {
+   "id": "5d5f694a8826",
+   "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
+   "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
+   "source": "TechCrunch",
+   "published": "2026-12-17T00:21:58Z",
+   "categories": [
+    "ai"
+   ],
+   "rumor": false
+  },
+  {
+   "id": "b9ea8160ec54",
+   "title": "Get a free Galaxy A37 5G from Metro",
+   "url": "https://www.androidpolice.com/metro-is-giving-away-a-samsung-galaxy-a37-5g-right-now/",
+   "source": "Android Police",
+   "published": "2026-12-17T00:12:27Z",
+   "categories": [
+    "android",
+    "samsung"
+   ],
+   "rumor": false
+  },
+  {
+   "id": "3a469d41cf9b",
+   "title": "Huawei's Nova 17 SE tipped to pack a massive 10,000mAh battery",
+   "url": "https://www.gsmarena.com/huaweis_nova_17_se_tipped_to_pack_a_massive_10000mah_battery-news-75939.php",
+   "source": "GSMArena",
+   "published": "2026-12-17T00:11:02Z",
+   "categories": [
+    "android"
+   ],
+   "rumor": true
+  },
+  {
+   "id": "55f179308b66",
+   "title": "Muse can now create and edit longer videos",
+   "url": "https://www.engadget.com/2348799/muse-can-now-create-and-edit-longer-videos/",
+   "source": "Engadget",
+   "published": "2026-12-17T00:09:42Z",
+   "categories": [],
+   "rumor": false
+  },
+  {
+   "id": "e7c3e8de1e05",
+   "title": "Apple Arcade keeps getting better with these games for iPhone, iPad, Mac, and more",
+   "url": "https://9to5mac.com/2026/12/16/apple-arcade-games-iphone-ipad-mac/",
+   "source": "9to5Mac",
+   "published": "2026-12-17T00:09:01Z",
+   "categories": [
+    "apple",
+    "gaming"
+   ],
+   "rumor": false
+  },
+  {
+   "id": "b7cc56490205",
+   "title": "I ditched heavy video editors for this free FFmpeg tool, and quick media conversions take seconds",
+   "url": "https://www.xda-developers.com/ditched-heavy-video-editors-free-ffmpeg-tool/",
+   "source": "XDA Developers",
+   "published": "2026-12-17T00:00:21Z",
+   "categories": [],
+   "rumor": false
+  },
+  {
+   "id": "5dbb8160a404",
+   "title": "The easiest way to block ads in Chrome on Android",
+   "url": "https://www.androidpolice.com/block-ads-chrome-with-private-dns/",
+   "source": "Android Police",
+   "published": "2026-12-17T00:00:10Z",
+   "categories": [
+    "android"
+   ],
+   "rumor": false
+  },
+  {
+   "id": "0d6f0a222a52",
+   "title": "SpaceX is backing a new startup launching new heat pumps to cool AI data centers using much less power",
+   "url": "https://www.techradar.com/pro/spacex-is-backing-a-new-startup-launching-new-heat-pumps-to-cool-ai-data-centers-using-much-less-power",
+   "source": "TechRadar",
+   "published": "2026-12-16T23:50:00Z",
+   "categories": [
+    "ai"
+   ],
+   "rumor": false
+  },
+  {
+   "id": "72a5432b13a1",
+   "title": "Wawa Now Has More Than 300 Charging Stations",
+   "url": "https://insideevs.com/news/819136/ionna-ev-wawa-new-station/",
+   "source": "InsideEVs",
+   "published": "2026-12-16T23:47:36Z",
+   "categories": [
+    "evs"
+   ],
+   "rumor": false
+  },
+  {
+   "id": "fe36337c0e8c",
+   "title": "Here’s your first look at Link to Windows turning Android phones into a PC display",
+   "url": "https://www.androidauthority.com/link-to-windows-extend-display-interface-3747436/",
+   "source": "Android Authority",
+   "published": "2026-12-16T23:38:51Z",
+   "categories": [
+    "android",
+    "chips"
+   ],
+   "rumor": false
+  },
+  {
+   "id": "06ab1c8db348",
+   "title": "9to5Mac Daily: December 16, 2026 – iOS 27.4 beta 1 changes, more",
+   "url": "https://9to5mac.com/2026/12/16/daily-december-16-2026/",
+   "source": "9to5Mac",
+   "published": "2026-12-16T23:33:23Z",
+   "categories": [
+    "apple"
+   ],
+   "rumor": false
+  },
+  {
+   "id": "193268dbea16",
+   "title": "Photoshop and Lightroom Now Let You Disable Generative AI",
+   "url": "https://www.macrumors.com/2026/12/16/adobe-disable-generative-ai/",
+   "source": "MacRumors",
+   "published": "2026-12-16T23:24:17Z",
+   "categories": [
+    "ai",
+    "apple"
+   ],
+   "rumor": false
+  },
+  {
+   "id": "0cca003d409c",
+   "title": "Take your gaming on the go with the MSI Claw A8 that's now $300 off",
+   "url": "https://www.xda-developers.com/msi-claw-a8-gaming-handheld-drops-to-999/",
+   "source": "XDA Developers",
+   "published": "2026-12-16T23:11:20Z",
+   "categories": [
+    "gaming"
+   ],
+   "rumor": false
+  },
+  {
+   "id": "77601c357bf3",
+   "title": "Tesla suspends Robotaxi in Round Rock, TX after crash, just 2 weeks into service",
+   "url": "https://electrek.co/2026/12/16/tesla-suspends-robotaxi-in-round-rock-tx-after-crash-just-2-weeks-into-service/",
+   "source": "Electrek",
+   "published": "2026-12-16T23:10:24Z",
+   "categories": [
+    "evs"
+   ],
+   "rumor": false
+  },
+  {
+   "id": "8047306e0f1e",
+   "title": "Rivian Officially Starts Rolling Out Its Answer To Tesla's Full Self-Driving",
+   "url": "https://insideevs.com/news/819135/rivian-point-to-point-launch/",
+   "source": "InsideEVs",
+   "published": "2026-12-16T23:09:52Z",
+   "categories": [
+    "evs"
+   ],
+   "rumor": false
+  },
+  {
+   "id": "0fa758f6bde7",
+   "title": "My 5-year-old laptop is my home server, and it's replaced Google Photos, Netflix and Xbox Cloud Gaming",
+   "url": "https://www.xda-developers.com/my-5-year-old-laptop-is-my-home-server-its-replaced-google-photos-netflix-xbox-cloud-gaming/",
+   "source": "XDA Developers",
+   "published": "2026-12-16T23:01:20Z",
+   "categories": [
+    "android",
+    "chips",
+    "gaming"
+   ],
+   "rumor": false
+  },
+  {
+   "id": "28afe36d21a7",
+   "title": "Android 17 QPR3 Beta adds Proactive Assistance privacy toggle",
+   "url": "https://9to5google.com/2026/12/16/android-17-qpr3-proactive-assistance/",
+   "source": "9to5Google",
+   "published": "2026-12-16T22:58:59Z",
+   "categories": [
+    "android"
+   ],
+   "rumor": false
+  },
+  {
+   "id": "bc02b7abff7a",
+   "title": "‘Apple is committed to this platform’ — what an Apple exec said about Vision Pro’s future in November",
+   "url": "https://www.techradar.com/computing/virtual-reality-augmented-reality/we-are-pushing-forward-spatial-computing-and-apple-is-committed-to-this-platform-apple-exec-in-november-on-the-future-of-vision-pro-as-rumors-of-its-demise-persist",
+   "source": "TechRadar",
+   "published": "2026-12-16T22:58:54Z",
+   "categories": [
+    "apple"
+   ],
+   "rumor": false
+  },
+  {
+   "id": "b094e247b422",
+   "title": "iPadOS 27.3 gives you a new reason to open the Camera app",
+   "url": "https://9to5mac.com/2026/12/16/ipados-27-3-gives-you-a-new-reason-to-open-the-camera-app/",
+   "source": "9to5Mac",
+   "published": "2026-12-16T22:57:19Z",
+   "categories": [
+    "apple"
+   ],
+   "rumor": false
+  },
+  {
+   "id": "45ff54a75960",
+   "title": "Microsoft Cross-Device Resume is working on support for finishing PC tasks on your phone",
+   "url": "https://www.androidauthority.com/cross-device-resume-phone-pc-3747415/",
+   "source": "Android Authority",
+   "published": "2026-12-16T22:56:36Z",
+   "categories": [
+    "android",
+    "chips"
+   ],
+   "rumor": false
+  },
+  {
+   "id": "46501cbc6687",
+   "title": "WoW: Forever sleuth discovers 'Dwarf lips' hidden in elf hair texture, horrifying everyone",
+   "url": "https://www.pcgamer.com/games/world-of-warcraft/wow-forever-sleuth-discovers-dwarf-lips-hidden-in-elf-hair-texture-horrifying-everyone/",
+   "source": "PC Gamer",
+   "published": "2026-12-16T22:36:48Z",
+   "categories": [
+    "gaming"
+   ],
+   "rumor": false
+  },
+  {
+   "id": "81969a28cb02",
+   "title": "Octopus Energy snaps up two solar farms in its $2B US clean energy push",
+   "url": "https://electrek.co/2026/12/16/octopus-energy-snaps-up-two-solar-farms-in-its-2b-us-clean-energy-push/",
+   "source": "Electrek",
+   "published": "2026-12-16T22:35:13Z",
+   "categories": [
+    "evs"
+   ],
+   "rumor": false
+  },
+  {
+   "id": "e794e836ec9f",
+   "title": "Tesla kicks off regulatory push to bring robotaxi service to California",
+   "url": "https://techcrunch.com/2026/12/16/tesla-kicks-off-regulatory-push-to-bring-robotaxi-service-to-california/",
+   "source": "TechCrunch",
+   "published": "2026-12-16T22:30:49Z",
+   "categories": [
+    "evs"
+   ],
+   "rumor": false
+  },
+  {
+   "id": "9a7f0af77a1b",
+   "title": "I replaced Windows 11's File Explorer with a free, GPU-accelerated alternative, and the speed difference is staggering",
+   "url": "https://www.xda-developers.com/i-replaced-windows-11s-file-explorer-with-a-free-gpu-accelerated-alternative-and-the-speed-difference-is-staggering/",
+   "source": "XDA Developers",
+   "published": "2026-12-16T22:30:21Z",
+   "categories": [
+    "chips"
+   ],
+   "rumor": false
+  },
+  {
+   "id": "f6e314069ca4",
+   "title": "Activision's new Halo studio brings back an old Halo veteran to help 'shape the next Halo game'",
+   "url": "https://www.pcgamer.com/games/halo/activisions-new-halo-studio-brings-back-an-old-halo-veteran-to-help-shape-the-next-halo-game/",
+   "source": "PC Gamer",
+   "published": "2026-12-16T22:24:36Z",
+   "categories": [
+    "gaming"
+   ],
+   "rumor": false
+  },
+  {
+   "id": "cc1e56a836eb",
+   "title": "Galaxy S27 Ultra's camera bump now has its exact measurements outed",
+   "url": "https://www.gsmarena.com/galaxy_s27_ultras_camera_bump_now_has_its_exact_measurements_outed-news-75935.php",
+   "source": "GSMArena",
+   "published": "2026-12-16T22:23:02Z",
+   "categories": [
+    "android",
+    "samsung"
+   ],
+   "rumor": false
+  },
+  {
+   "id": "a30581e61be8",
+   "title": "Google backs down and lets schools turn AI off after $1 billion settlement",
+   "url": "https://www.androidauthority.com/google-billion-dollar-search-ai-settlement-3747395/",
+   "source": "Android Authority",
+   "published": "2026-12-16T22:06:57Z",
+   "categories": [
+    "ai",
+    "android"
+   ],
+   "rumor": false
+  },
+  {
+   "id": "9135993ae950",
+   "title": "Google releases Android 17 QPR3 Beta 6 with fixes for replying in notifications and more",
+   "url": "https://www.androidauthority.com/android-17-qpr3-beta-6-3747422/",
+   "source": "Android Authority",
+   "published": "2026-12-16T22:03:02Z",
+   "categories": [
+    "android"
+   ],
+   "rumor": false
+  },
+  {
+   "id": "e0ac5980a4bd",
+   "title": "This Apple Podcasts feature is useful even if you use another podcast app",
+   "url": "https://9to5mac.com/2026/12/16/this-apple-podcasts-feature-is-useful-even-if-you-use-another-podcast-app/",
+   "source": "9to5Mac",
+   "published": "2026-12-16T22:02:57Z",
+   "categories": [
+    "apple"
+   ],
+   "rumor": false
+  },
+  {
+   "id": "8966ef9f3d00",
+   "title": "Four States Sue OpenAI, Anthropic and More Over 'Catastrophic' AI Risks",
+   "url": "https://www.macrumors.com/2026/12/16/ai-risk-lawsuit-states/",
+   "source": "MacRumors",
+   "published": "2026-12-16T22:01:38Z",
+   "categories": [
+    "ai",
+    "apple"
+   ],
+   "rumor": false
+  },
+  {
+   "id": "d475ccd61a36",
+   "title": "Google launches Titanium, its first dedicated frontier cyber model",
+   "url": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
+   "source": "TechCrunch",
+   "published": "2026-12-16T22:01:11Z",
+   "categories": [
+    "android"
+   ],
+   "rumor": false
+  },
+  {
+   "id": "a5e3df354a78",
+   "title": "Why generating passwords with Gemini results in weak passwords",
+   "url": "https://www.androidpolice.com/i-tried-to-create-a-secure-password-with-gemini-ill-never-do-it-again/",
+   "source": "Android Police",
+   "published": "2026-12-16T22:00:10Z",
+   "categories": [
+    "ai",
+    "android"
+   ],
+   "rumor": false
+  },
+  {
+   "id": "33cf2f552ebf",
+   "title": "Moonshots, money, and the minds behind Silicon Valley’s biggest bets: StrictlyVC at Google X",
+   "url": "https://techcrunch.com/2026/12/16/moonshots-money-and-the-minds-behind-silicon-valleys-biggest-bets-strictlyvc-at-google-x/",
+   "source": "TechCrunch",
+   "published": "2026-12-16T21:51:20Z",
+   "categories": [
+    "android",
+    "chips"
+   ],
+   "rumor": false
+  },
+  {
+   "id": "cb5a8a197f91",
+   "title": "Pixel 11 Pro at $594: Mint Mobile's deal is hard to beat",
+   "url": "https://www.androidpolice.com/mint-mobile-has-discounted-the-pixel-11-pro-to-594/",
+   "source": "Android Police",
+   "published": "2026-12-16T21:51:07Z",
+   "categories": [
+    "android"
+   ],
+   "rumor": false
+  },
+  {
+   "id": "a0532e8298bb",
+   "title": "The latest lawsuit against AI companies claims frontier models can cause 'ultrahazardous activity'",
+   "url": "https://www.engadget.com/2348663/the-latest-lawsuit-against-ai-companies-claims-frontier-models-can-cause-ultrahazardous-activity/",
+   "source": "Engadget",
+   "published": "2026-12-16T21:43:25Z",
+   "categories": [
+    "ai"
+   ],
+   "rumor": false
+  },
   {
    "id": "9b99089804d5",
    "title": "BYD’s new Qin Plus EV is bigger, offers more range, and still starts at $15,000",
@@ -6083,775 +6811,6 @@
    ],
    "rumor": false,
    "summary": "Lenovo's Idea Tab Pro Gen 2 is $130 off."
-  },
-  {
-   "id": "037780525afc",
-   "title": "iOS 27.3 Features: Everything New in iOS 27.3",
-   "url": "https://www.macrumors.com/guide/ios-27-3-features/",
-   "source": "MacRumors",
-   "published": "2026-12-15T01:18:21Z",
-   "categories": [
-    "apple"
-   ],
-   "rumor": false,
-   "summary": "A full rundown of everything new in iOS 27.3."
-  },
-  {
-   "id": "2e5b359d8004",
-   "title": "iOS 27.3 Lets You Buy App Subscriptions for Up to 100 People",
-   "url": "https://www.macrumors.com/2026/12/14/ios-27-3-group-subscriptions/",
-   "source": "MacRumors",
-   "published": "2026-12-15T01:12:50Z",
-   "categories": [
-    "apple"
-   ],
-   "rumor": false,
-   "summary": "iOS 27.3 lets one person buy an app subscription for up to 100 people."
-  },
-  {
-   "id": "aa83af113eb3",
-   "title": "Oracle thumbs its nose at AI bears, says it’s ‘fully funded’ through 2030 for its AI build-out",
-   "url": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/",
-   "source": "TechCrunch",
-   "published": "2026-12-15T00:46:47Z",
-   "categories": [
-    "ai"
-   ],
-   "rumor": false,
-   "summary": "Oracle says its AI build-out is fully funded through 2030, pushing back on skeptics."
-  },
-  {
-   "id": "54b291c74150",
-   "title": "Google's Gemini Agent finally brings everything together",
-   "url": "https://www.androidpolice.com/google-rolls-out-gemini-agent/",
-   "source": "Android Police",
-   "published": "2026-12-15T00:42:56Z",
-   "categories": [
-    "ai",
-    "android"
-   ],
-   "rumor": false,
-   "summary": "Google's new Gemini Agent pulls tasks across its apps into one continuous chat."
-  },
-  {
-   "id": "d663f00d91ff",
-   "title": "Baby, it’s cold outside – but it’s warm inside with Briggs & Stratton’s Sequoya Cross",
-   "url": "https://electrek.co/2026/12/14/baby-its-cold-outside-but-its-warm-inside-with-briggs-strattons-sequoya-cross/",
-   "source": "Electrek",
-   "published": "2026-12-15T00:35:44Z",
-   "categories": [
-    "evs"
-   ],
-   "rumor": false,
-   "summary": "Briggs & Stratton's Sequoya Cross is pitched as a cold-weather home backup power system."
-  },
-  {
-   "id": "aeeab9d582ea",
-   "title": "As EV sales, oil costs and wildfires spike, UK gov’t considers.. fewer EVs? (update)",
-   "url": "https://electrek.co/2026/12/14/ev-sales-oil-costs-and-temperatures-are-spiking-so-uk-govt-pushes-more-gas/",
-   "source": "Electrek",
-   "published": "2026-12-15T00:35:00Z",
-   "categories": [
-    "evs"
-   ],
-   "rumor": false,
-   "summary": "The UK government is weighing changes that could mean fewer EVs despite rising EV sales and oil prices."
-  },
-  {
-   "id": "b13643a7929b",
-   "title": "5 of the most common issues with Starlink internet",
-   "url": "https://www.engadget.com/2340121/starlink-internet-common-issues/",
-   "source": "Engadget",
-   "published": "2026-12-15T00:30:00Z",
-   "categories": [],
-   "rumor": false,
-   "summary": "A guide to the most common Starlink problems and how to fix them."
-  },
-  {
-   "id": "eecf8f9dd19e",
-   "title": "OpenAI Launches Skydive for Real-Time Mac Control in ChatGPT",
-   "url": "https://www.macrumors.com/2026/12/14/openai-skydive-real-time-mac-control/",
-   "source": "MacRumors",
-   "published": "2026-12-15T00:29:59Z",
-   "categories": [
-    "ai",
-    "apple"
-   ],
-   "rumor": false,
-   "summary": "OpenAI launched Skydive, real-time Mac control inside ChatGPT."
-  },
-  {
-   "id": "03812e27ba9d",
-   "title": "9to5Mac Daily: December 14, 2026 – iOS 28 and watchOS 28 rumors",
-   "url": "https://9to5mac.com/2026/12/14/daily-december-14-2026/",
-   "source": "9to5Mac",
-   "published": "2026-12-15T00:28:43Z",
-   "categories": [
-    "apple"
-   ],
-   "rumor": true,
-   "summary": "9to5Mac's Dec 14 roundup covers rumors about iOS 28 and watchOS 28."
-  },
-  {
-   "id": "522a067f315a",
-   "title": "Apple Intelligence Finally Launches in China With iOS 27.3",
-   "url": "https://www.macrumors.com/2026/12/14/apple-intelligence-china-ios-27-3-2/",
-   "source": "MacRumors",
-   "published": "2026-12-15T00:23:14Z",
-   "categories": [
-    "apple"
-   ],
-   "rumor": false,
-   "summary": "iOS 27.3 finally brings Apple Intelligence to China, powered locally by Alibaba's Qwen and without Siri AI."
-  },
-  {
-   "id": "de34320eff60",
-   "title": "Lambretta’s just-launched electric scooter may be the best-looking e-moped yet",
-   "url": "https://electrek.co/2026/12/14/lambrettas-just-launched-electric-scooter-may-be-the-best-looking-e-moped-yet/",
-   "source": "Electrek",
-   "published": "2026-12-15T00:19:09Z",
-   "categories": [
-    "evs"
-   ],
-   "rumor": false,
-   "summary": "Lambretta has launched an electric scooter that stands out for its looks."
-  },
-  {
-   "id": "ee000e941a96",
-   "title": "SpaceX's $50 billion Arizona AI data center clears its first hurdle, but the 6GW power question is still wide open",
-   "url": "https://www.techradar.com/pro/spacexs-usd50-billion-arizona-ai-data-center-clears-its-first-hurdle-but-the-6gw-power-question-is-still-wide-open",
-   "source": "TechRadar",
-   "published": "2026-12-15T00:15:00Z",
-   "categories": [
-    "ai"
-   ],
-   "rumor": false,
-   "summary": "SpaceX's $50 billion Arizona AI data center passed a first approval, but how it gets 6GW of power is unresolved."
-  },
-  {
-   "id": "ea08f0eeeb30",
-   "title": "State AGs sue to block federal rule governing sports betting on prediction markets",
-   "url": "https://www.theverge.com/policy/1056094/states-sue-cftc-block-federal-rule",
-   "source": "The Verge",
-   "published": "2026-12-15T00:09:40Z",
-   "categories": [],
-   "rumor": false,
-   "summary": "State attorneys general are suing to block a federal rule on sports betting via prediction markets."
-  },
-  {
-   "id": "9e602ae9aee8",
-   "title": "Apple Among Companies Questioned Over White House Ballroom Donations",
-   "url": "https://www.macrumors.com/2026/12/14/apple-white-house-ballroom-donation-scrutiny/",
-   "source": "MacRumors",
-   "published": "2026-12-15T00:05:29Z",
-   "categories": [
-    "apple"
-   ],
-   "rumor": false,
-   "summary": "Apple is among companies being asked about donations for the White House ballroom."
-  },
-  {
-   "id": "14e4393590f4",
-   "title": "BYD’s 5-minute EV chargers are coming to the UK",
-   "url": "https://electrek.co/2026/12/14/byd-5-minute-ev-chargers-are-coming-to-the-uk/",
-   "source": "Electrek",
-   "published": "2026-12-15T00:00:56Z",
-   "categories": [
-    "evs"
-   ],
-   "rumor": false,
-   "summary": "BYD plans to bring its five-minute EV chargers to the UK."
-  },
-  {
-   "id": "de2832c7e4e9",
-   "title": "I built a Gemini Canvas show tracker that suggests series I actually want to watch, not what streamers push",
-   "url": "https://www.xda-developers.com/building-interactive-show-recommendations-with-gemini-canvas/",
-   "source": "XDA Developers",
-   "published": "2026-12-15T00:00:21Z",
-   "categories": [
-    "ai"
-   ],
-   "rumor": false,
-   "summary": "A writer used Gemini Canvas to build a show tracker with personal recommendations."
-  },
-  {
-   "id": "d45a5373a71a",
-   "title": "I swapped my icon-packed Android home screen for this text-based launcher",
-   "url": "https://www.androidpolice.com/replaced-android-home-screen-minimalist-open-source-launcher/",
-   "source": "Android Police",
-   "published": "2026-12-15T00:00:10Z",
-   "categories": [
-    "android"
-   ],
-   "rumor": false,
-   "summary": "A writer replaced an icon-heavy Android home screen with a text-only launcher."
-  },
-  {
-   "id": "450561f7cb87",
-   "title": "What are considered good specs for a power bank?",
-   "url": "https://www.engadget.com/2339739/power-bank-good-specifications-what-to-look-for/",
-   "source": "Engadget",
-   "published": "2026-12-15T00:00:00Z",
-   "categories": [],
-   "rumor": false,
-   "summary": "What specs to look for when buying a power bank."
-  },
-  {
-   "id": "4b9fd923e111",
-   "title": "What’s new in Android’s December 2026 Google System Updates [U]",
-   "url": "https://9to5google.com/2026/12/14/december-2026-google-system-updates/",
-   "source": "9to5Google",
-   "published": "2026-12-14T23:59:00Z",
-   "categories": [
-    "android"
-   ],
-   "rumor": false,
-   "summary": "A list of what's new in Android's December 2026 Google System Updates."
-  },
-  {
-   "id": "a0583089d150",
-   "title": "Apple Adds App Replacement Option That Could Help EU Browser Makers",
-   "url": "https://www.macrumors.com/2026/12/14/apple-app-replacement-feature/",
-   "source": "MacRumors",
-   "published": "2026-12-14T23:33:26Z",
-   "categories": [
-    "apple"
-   ],
-   "rumor": true,
-   "summary": "Apple added an app replacement option that could help browser makers in the EU."
-  },
-  {
-   "id": "374e4712c758",
-   "title": "4 reasons why an HDMI cable might not always be your best option",
-   "url": "https://www.engadget.com/2340029/reason-using-hdmi-cables-not-always-best-option/",
-   "source": "Engadget",
-   "published": "2026-12-14T23:30:00Z",
-   "categories": [],
-   "rumor": false,
-   "summary": "Four situations where an HDMI cable isn't the best connection."
-  },
-  {
-   "id": "856b1f6a4b91",
-   "title": "Claude Can Now Build Custom Home Screen Widgets for iPhone and iPad",
-   "url": "https://www.macrumors.com/2026/12/14/claude-custom-home-screen-widgets-iphone/",
-   "source": "MacRumors",
-   "published": "2026-12-14T23:17:49Z",
-   "categories": [
-    "ai",
-    "apple"
-   ],
-   "rumor": false,
-   "summary": "Claude can now create custom home screen widgets on iPhone and iPad."
-  },
-  {
-   "id": "2d11116426ae",
-   "title": "Kodiak AI makes the leap to commercial driverless trucking on public highways",
-   "url": "https://techcrunch.com/2026/12/14/kodiak-ai-makes-the-leap-to-commercial-driverless-trucking-on-public-highways/",
-   "source": "TechCrunch",
-   "published": "2026-12-14T23:13:28Z",
-   "categories": [
-    "ai"
-   ],
-   "rumor": false,
-   "summary": "Kodiak AI has started commercial driverless trucking on public highways."
-  },
-  {
-   "id": "0a840f196e1a",
-   "title": "Samsung registers Z Flex, and it could be the name for its rollable phone",
-   "url": "https://www.androidpolice.com/samsungs-rollable-phone-could-be-called-z-flex/",
-   "source": "Android Police",
-   "published": "2026-12-14T23:11:43Z",
-   "categories": [
-    "android",
-    "samsung"
-   ],
-   "rumor": true,
-   "summary": "Samsung has registered the 'Z Flex' name, possibly for a rollable phone."
-  },
-  {
-   "id": "ac1ff925eaf7",
-   "title": "Huawei Pura X Max sales reportedly pass 1.33 million units",
-   "url": "https://www.gsmarena.com/huawei_pura_x_max_sales_reportedly_pass_133_million_units-news-75907.php",
-   "source": "GSMArena",
-   "published": "2026-12-14T23:02:02Z",
-   "categories": [
-    "android"
-   ],
-   "rumor": true,
-   "summary": "Huawei's Pura X Max has reportedly sold more than 1.33 million units."
-  },
-  {
-   "id": "835209f9cca1",
-   "title": "My old mini-PC became a living room console once I swapped emulators for native ports",
-   "url": "https://www.xda-developers.com/i-turned-an-old-mini-pc-into-a-dedicated-retro-console-and-native-pc-ports-changed-everything/",
-   "source": "XDA Developers",
-   "published": "2026-12-14T23:00:22Z",
-   "categories": [
-    "chips"
-   ],
-   "rumor": false,
-   "summary": "An old mini PC became a living room console by switching from emulators to native ports."
-  },
-  {
-   "id": "ba9087f8d078",
-   "title": "How long do SSDs typically last?",
-   "url": "https://www.engadget.com/2339729/how-long-ssd-last-lifespan/",
-   "source": "Engadget",
-   "published": "2026-12-14T23:00:00Z",
-   "categories": [],
-   "rumor": false,
-   "summary": "How long SSDs usually last and what affects their lifespan."
-  },
-  {
-   "id": "6394e720ab63",
-   "title": "Safari in iOS 27.3 Can Tell Websites Not to Sell Your Data",
-   "url": "https://www.macrumors.com/2026/12/14/ios-27-3-global-privacy-control/",
-   "source": "MacRumors",
-   "published": "2026-12-14T22:50:55Z",
-   "categories": [
-    "apple"
-   ],
-   "rumor": false,
-   "summary": "Safari in iOS 27.3 supports Global Privacy Control, telling sites not to sell your data."
-  },
-  {
-   "id": "9875093c79b4",
-   "title": "Apple TV announces new psychological thriller starring and directed by Idris Elba",
-   "url": "https://9to5mac.com/2026/12/14/apple-tv-announces-new-psychological-thriller-starring-and-directed-by-idris-elba/",
-   "source": "9to5Mac",
-   "published": "2026-12-14T22:49:57Z",
-   "categories": [
-    "apple"
-   ],
-   "rumor": false,
-   "summary": "Apple TV ordered a psychological thriller starring and directed by Idris Elba."
-  },
-  {
-   "id": "c3b91643545c",
-   "title": "New York’s largest offshore wind farm is now online",
-   "url": "https://electrek.co/2026/12/14/new-yorks-largest-offshore-wind-farm-is-now-online/",
-   "source": "Electrek",
-   "published": "2026-12-14T22:39:27Z",
-   "categories": [
-    "evs"
-   ],
-   "rumor": false,
-   "summary": "New York's biggest offshore wind farm is now producing power."
-  },
-  {
-   "id": "18f94f6634d1",
-   "title": "Bose QuietComfort Earbuds are $60 off, and they pack active noise cancellation with an IPX4 rating",
-   "url": "https://www.xda-developers.com/bose-quietcomfort-earbuds-are-60-off/",
-   "source": "XDA Developers",
-   "published": "2026-12-14T22:34:20Z",
-   "categories": [],
-   "rumor": false,
-   "summary": "Bose QuietComfort Earbuds are $60 off."
-  },
-  {
-   "id": "3ffb7dd2202a",
-   "title": "Google just changed one rule for Antigravity, and it's a game-changer for Claude Code users",
-   "url": "https://www.xda-developers.com/google-just-changed-one-rule-for-antigravity-game-changer-for-claude-code-users/",
-   "source": "XDA Developers",
-   "published": "2026-12-14T22:30:26Z",
-   "categories": [
-    "ai",
-    "android",
-    "gaming"
-   ],
-   "rumor": false,
-   "summary": "A Google rule change for Antigravity benefits people who also use Claude Code."
-  },
-  {
-   "id": "398871a704c4",
-   "title": "In SCOTUS reply, Apple argues Epic injunction never barred its 27% commission",
-   "url": "https://9to5mac.com/2026/12/14/in-scotus-reply-apple-argues-epic-injunction-never-barred-its-27-commission/",
-   "source": "9to5Mac",
-   "published": "2026-12-14T22:29:32Z",
-   "categories": [
-    "apple"
-   ],
-   "rumor": false,
-   "summary": "In a Supreme Court filing, Apple argues the Epic injunction never barred its 27% commission."
-  },
-  {
-   "id": "deb172d8550e",
-   "title": "New FCC rules will change how Amazon and other retailers list wireless gadgets next year",
-   "url": "https://www.androidauthority.com/marketplaces-fcc-id-rules-for-gadgets-3746376/",
-   "source": "Android Authority",
-   "published": "2026-12-14T22:14:17Z",
-   "categories": [
-    "android"
-   ],
-   "rumor": false,
-   "summary": "New FCC rules will change how retailers like Amazon list wireless devices starting next year."
-  },
-  {
-   "id": "7d0013aa9611",
-   "title": "Claude can now make widgets for your Android home screen",
-   "url": "https://www.androidauthority.com/claude-widget-generator-3746353/",
-   "source": "Android Authority",
-   "published": "2026-12-14T22:10:15Z",
-   "categories": [
-    "ai",
-    "android"
-   ],
-   "rumor": false,
-   "summary": "Claude can now build widgets for the Android home screen."
-  },
-  {
-   "id": "007c7f723ed4",
-   "title": "Kia’s first hydrogen-powered EV spotted, and it’s a Carnival [Images]",
-   "url": "https://electrek.co/2026/12/14/kias-first-hydrogen-powered-ev-carnival-images/",
-   "source": "Electrek",
-   "published": "2026-12-14T22:08:07Z",
-   "categories": [
-    "evs"
-   ],
-   "rumor": true,
-   "summary": "Kia's first hydrogen-powered vehicle has been spotted, based on the Carnival."
-  },
-  {
-   "id": "bd5bf77e14f2",
-   "title": "2026 was the year I finally stopped typing on my Android phone",
-   "url": "https://www.androidpolice.com/2026-year-i-finally-stopped-typing-android-phone/",
-   "source": "Android Police",
-   "published": "2026-12-14T22:00:10Z",
-   "categories": [
-    "android"
-   ],
-   "rumor": false,
-   "summary": "A writer explains how voice input replaced typing on their Android phone in 2026."
-  },
-  {
-   "id": "a97b432fc9f1",
-   "title": "Lumines Arise has absolutely entranced me on Quest, and it’s just the beginning for Camouflaj",
-   "url": "https://9to5google.com/2026/12/14/lumines-arise-has-absolutely-entranced-me-on-quest-and-its-just-the-beginning-for-camouflaj/",
-   "source": "9to5Google",
-   "published": "2026-12-14T22:00:09Z",
-   "categories": [
-    "android"
-   ],
-   "rumor": false,
-   "summary": "A hands-on with Lumines Arise on Quest and what's next for studio Camouflaj."
-  },
-  {
-   "id": "4651dc1606a0",
-   "title": "Gemini for iPhone Gets an Agent That Shops, Calls Businesses, and More",
-   "url": "https://www.macrumors.com/2026/12/14/gemini-ios-agent/",
-   "source": "MacRumors",
-   "published": "2026-12-14T21:55:28Z",
-   "categories": [
-    "ai",
-    "apple"
-   ],
-   "rumor": false,
-   "summary": "The Gemini iPhone app gains an agent that can shop, call businesses and more."
-  },
-  {
-   "id": "ba1182254042",
-   "title": "For gamers: Logitech's G915 X Lightspeed TKL wireless keyboard is now $90 off",
-   "url": "https://www.xda-developers.com/logitech-g915-x-lightspeed-tkl-wireless-keyboard-is-now-90-off/",
-   "source": "XDA Developers",
-   "published": "2026-12-14T21:39:22Z",
-   "categories": [],
-   "rumor": false,
-   "summary": "Logitech's G915 X Lightspeed TKL keyboard is $90 off."
-  },
-  {
-   "id": "23e05a0a597a",
-   "title": "One of the most critical Windows vulnerabilities ever keeps getting hammered",
-   "url": "https://arstechnica.com/security/2026/12/one-of-the-most-critical-windows-vulnerabilities-ever-keeps-getting-hammered/",
-   "source": "Ars Technica",
-   "published": "2026-12-14T21:38:06Z",
-   "categories": [
-    "chips"
-   ],
-   "rumor": false,
-   "summary": "Attackers keep exploiting one of the most severe Windows vulnerabilities on record."
-  },
-  {
-   "id": "9d18a5088235",
-   "title": "Google Calendar now lets you temporarily switch time zones",
-   "url": "https://www.androidauthority.com/google-calendar-temporary-time-zone-switching-3746329/",
-   "source": "Android Authority",
-   "published": "2026-12-14T21:37:37Z",
-   "categories": [
-    "android"
-   ],
-   "rumor": false,
-   "summary": "Google Calendar now lets you switch time zones temporarily."
-  },
-  {
-   "id": "eb81bb46eb71",
-   "title": "Crowning the greatest FPS mode of all time through 1v1 combat—THE FINALS!",
-   "url": "https://www.pcgamer.com/games/fps/crowning-the-greatest-fps-mode-of-all-time-through-1v1-combat-the-finals/",
-   "source": "PC Gamer",
-   "published": "2026-12-14T21:33:23Z",
-   "categories": [
-    "gaming"
-   ],
-   "rumor": false,
-   "summary": "PC Gamer runs a bracket to crown the best FPS mode ever."
-  },
-  {
-   "id": "99b6e453f70c",
-   "title": "Google Messages could soon automatically upscale the low-res photos people send you",
-   "url": "https://www.androidauthority.com/google-messages-upscaling-3746313/",
-   "source": "Android Authority",
-   "published": "2026-12-14T21:32:01Z",
-   "categories": [
-    "android"
-   ],
-   "rumor": true,
-   "summary": "Google Messages may soon upscale low-resolution photos people send you."
-  },
-  {
-   "id": "9e8863d4cbef",
-   "title": "SpaceX's next Starship flight will shut main engines down 1 second earlier",
-   "url": "https://arstechnica.com/space/2026/12/spacex-sets-next-starship-flight-for-sunday-with-tweaks-to-catch-booster/",
-   "source": "Ars Technica",
-   "published": "2026-12-14T21:28:02Z",
-   "categories": [],
-   "rumor": false,
-   "summary": "SpaceX will cut the main engines one second earlier on the next Starship flight to help catch the booster."
-  },
-  {
-   "id": "06e3f3b909d8",
-   "title": "Claude can build widgets for iOS and Android devices",
-   "url": "https://www.engadget.com/2345940/claude-can-build-widgets-for-ios-and-android-devices/",
-   "source": "Engadget",
-   "published": "2026-12-14T21:21:53Z",
-   "categories": [
-    "ai",
-    "android",
-    "apple"
-   ],
-   "rumor": false,
-   "summary": "Claude can now build widgets for iOS and Android."
-  },
-  {
-   "id": "f1ebaea2518b",
-   "title": "Apple’s messy compliance with Russia sanctions hits developers who left country",
-   "url": "https://arstechnica.com/tech-policy/2026/12/apples-messy-compliance-with-russia-sanctions-hits-developers-who-left-country/",
-   "source": "Ars Technica",
-   "published": "2026-12-14T21:18:21Z",
-   "categories": [
-    "apple"
-   ],
-   "rumor": false,
-   "summary": "Apple's handling of Russia sanctions is snagging developers who already left the country."
-  },
-  {
-   "id": "79412b8ce0e4",
-   "title": "iOS 27.3 just upgraded iPhone Duo with three new features",
-   "url": "https://9to5mac.com/2026/12/14/iphone-duo-upgraded-three-new-features-in-ios-27-3/",
-   "source": "9to5Mac",
-   "published": "2026-12-14T21:18:16Z",
-   "categories": [
-    "apple"
-   ],
-   "rumor": false,
-   "summary": "iOS 27.3 adds three new features to the iPhone Duo."
-  },
-  {
-   "id": "e8caa8abe74f",
-   "title": "Here’s your first look at Safety Check in Google Messages",
-   "url": "https://www.androidauthority.com/google-messages-safety-check-first-look-3746316/",
-   "source": "Android Authority",
-   "published": "2026-12-14T21:16:33Z",
-   "categories": [
-    "android"
-   ],
-   "rumor": false,
-   "summary": "An early look at Safety Check in Google Messages."
-  },
-  {
-   "id": "75bab5b73bb3",
-   "title": "Tuta takes on Google Drive and Microsoft OneDrive with quantum-resistant cloud storage, backed by German government funding",
-   "url": "https://www.techradar.com/pro/tuta-takes-on-google-drive-and-microsoft-onedrive-with-quantum-resistant-cloud-storage-backed-by-german-government-funding",
-   "source": "TechRadar",
-   "published": "2026-12-14T21:15:00Z",
-   "categories": [
-    "android"
-   ],
-   "rumor": false,
-   "summary": "Tuta launched quantum-resistant cloud storage, with German government funding, to rival Google Drive and OneDrive."
-  },
-  {
-   "id": "7b20c8fa65c9",
-   "title": "Kodiak launches daily driverless freight runs in Texas",
-   "url": "https://www.theverge.com/transportation/1055949/kodiak-ai-driverless-trucks-ikea-freight-texas",
-   "source": "The Verge",
-   "published": "2026-12-14T21:06:16Z",
-   "categories": [],
-   "rumor": false,
-   "summary": "Kodiak began daily driverless freight runs in Texas."
-  },
-  {
-   "id": "6409ce3ed4a5",
-   "title": "Xcode 27.3 adds GitHub Copilot support, expands agentic coding tools and skills, more",
-   "url": "https://9to5mac.com/2026/12/14/xcode-27-3-adds-github-copilot-to-its-built-in-coding-assistant/",
-   "source": "9to5Mac",
-   "published": "2026-12-14T21:02:11Z",
-   "categories": [
-    "ai",
-    "apple"
-   ],
-   "rumor": false,
-   "summary": "Xcode 27.3 adds GitHub Copilot support and more agentic coding tools."
-  },
-  {
-   "id": "c578056b68e1",
-   "title": "The Witcher 4 Dev Discusses Moving On From Geralt",
-   "url": "https://www.gamespot.com/articles/the-witcher-4-dev-discusses-moving-on-from-geralt/",
-   "source": "GameSpot",
-   "published": "2026-12-14T21:01:22Z",
-   "categories": [
-    "gaming"
-   ],
-   "rumor": false,
-   "summary": "A Witcher 4 developer talks about leaving Geralt behind for the new game."
-  },
-  {
-   "id": "59843569cd5f",
-   "title": "iOS 27.3 is out with face unlock for the iPhone Duo and a new Health app",
-   "url": "https://www.gsmarena.com/ios_273_is_out_with_face_unlock_for_the_iphone_duo_and_a_new_health_app-news-75908.php",
-   "source": "GSMArena",
-   "published": "2026-12-14T21:01:02Z",
-   "categories": [
-    "apple"
-   ],
-   "rumor": false,
-   "summary": "iOS 27.3 is out with face unlock for the iPhone Duo and a redesigned Health app."
-  },
-  {
-   "id": "78da9df48267",
-   "title": "R.I.P. Lee Majors: Remembering our Six Million Dollar Man",
-   "url": "https://arstechnica.com/culture/2026/12/r-i-p-lee-majors-remembering-our-six-million-dollar-man/",
-   "source": "Ars Technica",
-   "published": "2026-12-14T21:00:25Z",
-   "categories": [],
-   "rumor": false,
-   "summary": "Ars Technica remembers Lee Majors, star of The Six Million Dollar Man."
-  },
-  {
-   "id": "394e765f6007",
-   "title": "Where did the Roku Channel go? Here's what you need to know",
-   "url": "https://www.engadget.com/2343082/where-did-the-roku-channel-go/",
-   "source": "Engadget",
-   "published": "2026-12-14T21:00:00Z",
-   "categories": [],
-   "rumor": false,
-   "summary": "What happened to the Roku Channel and how to find it."
-  },
-  {
-   "id": "1d165beb6bd7",
-   "title": "Court docs detail Meta's plans to buy millions of dollars worth of books for AI training",
-   "url": "https://www.engadget.com/2345900/court-docs-detail-meta-plan-to-buy-millions-of-dollars-worth-of-books-for-ai-training/",
-   "source": "Engadget",
-   "published": "2026-12-14T20:55:53Z",
-   "categories": [
-    "ai"
-   ],
-   "rumor": false,
-   "summary": "Court documents show Meta planned to spend millions buying books for AI training."
-  },
-  {
-   "id": "4b9313abd6e6",
-   "title": "Android 18 could separate your voice from device audio in screen recordings",
-   "url": "https://www.androidauthority.com/android-18-beta-1-audio-tracks-screen-recordings-apk-teardown-3746323/",
-   "source": "Android Authority",
-   "published": "2026-12-14T20:54:46Z",
-   "categories": [
-    "android"
-   ],
-   "rumor": true,
-   "summary": "Android 18 may keep your voice separate from device audio in screen recordings."
-  },
-  {
-   "id": "e5a75c64fc58",
-   "title": "The EPA is about to pull the plug on 30 years of environmental records",
-   "url": "https://www.theverge.com/policy/1055987/epa-archive-deadline-protest-letters",
-   "source": "The Verge",
-   "published": "2026-12-14T20:48:44Z",
-   "categories": [],
-   "rumor": false,
-   "summary": "The EPA is set to take down 30 years of environmental records."
-  },
-  {
-   "id": "7fe0a1ba1b25",
-   "title": "OpenAI’s Skydive is so much more than voice control for your Mac — and its demo nearly brought me to tears",
-   "url": "https://www.techradar.com/ai-platforms-assistants/openais-skydive-is-so-much-more-than-voice-control-for-your-mac-and-its-demo-nearly-brought-me-to-tears",
-   "source": "TechRadar",
-   "published": "2026-12-14T20:47:24Z",
-   "categories": [
-    "ai",
-    "apple"
-   ],
-   "rumor": false,
-   "summary": "TechRadar was impressed by OpenAI's Skydive demo, calling it far more than Mac voice control."
-  },
-  {
-   "id": "84ba1eb00f30",
-   "title": "Perplexity raises at $35B valuation with participation from Nvidia",
-   "url": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
-   "source": "TechCrunch",
-   "published": "2026-12-14T20:41:52Z",
-   "categories": [
-    "ai",
-    "chips"
-   ],
-   "rumor": false,
-   "summary": "Perplexity raised money at a $35 billion valuation, with Nvidia participating."
-  },
-  {
-   "id": "92497078219f",
-   "title": "New study reveals how active Apple Watch users really are",
-   "url": "https://9to5mac.com/2026/12/14/new-study-reveals-how-active-apple-watch-users-really-are/",
-   "source": "9to5Mac",
-   "published": "2026-12-14T20:41:29Z",
-   "categories": [
-    "apple"
-   ],
-   "rumor": false,
-   "summary": "A new study looks at how active Apple Watch owners really are."
-  },
-  {
-   "id": "163385636cab",
-   "title": "Lady Gaga answers our Witcher 4 questions: 'We really love the players'",
-   "url": "https://www.pcgamer.com/games/the-witcher/lady-gaga-answers-our-witcher-4-questions-we-really-love-the-players/",
-   "source": "PC Gamer",
-   "published": "2026-12-14T20:38:16Z",
-   "categories": [
-    "gaming"
-   ],
-   "rumor": false,
-   "summary": "Lady Gaga answers questions about her role in The Witcher 4."
-  },
-  {
-   "id": "a53bc5e99090",
-   "title": "The next Lexus LFA may not be 100% electric after all",
-   "url": "https://electrek.co/2026/12/14/next-lexus-lfa-not-100-electric-after-all/",
-   "source": "Electrek",
-   "published": "2026-12-14T20:36:39Z",
-   "categories": [
-    "evs"
-   ],
-   "rumor": true,
-   "summary": "The next Lexus LFA might not be fully electric after all."
-  },
-  {
-   "id": "46cd30052a66",
-   "title": "iOS 27.3 gives Shortcuts app these new and improved features",
-   "url": "https://9to5mac.com/2026/12/14/ios-27-3-gives-shortcuts-app-these-new-and-improved-features/",
-   "source": "9to5Mac",
-   "published": "2026-12-14T20:36:13Z",
-   "categories": [
-    "apple"
-   ],
-   "rumor": false,
-   "summary": "iOS 27.3 adds new and improved features to the Shortcuts app."
   }
  ]
 }

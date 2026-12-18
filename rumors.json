@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17",
+  "updated": "2026-12-18",
   "scale": {
     "Confirmed": "Announced by the company or shown in an official source.",
     "Likely": "Multiple credible outlets or hard evidence (certifications, databases, supply chain), but no official word.",
@@ -720,10 +720,10 @@
         "ai"
       ],
       "status": "Active",
-      "updated": "2026-12-16",
-      "expected": "2027 (reveal no longer planned for 2026)",
+      "updated": "2026-12-18",
+      "expected": "March-April 2027 at earliest (delayed from 2026)",
       "claim": "The first Jony Ive-designed OpenAI device is a hockey-puck-sized speaker with a camera and sensors, priced around $200-$300.",
-      "why": "Form factor and price come from reports and leaks that OpenAI has not confirmed. One piece is firm: a court filing says no shipping before the end of February 2027. Update Dec 12: OpenAI told Fortune it will not reveal the device in 2026; Fortune notes Bloomberg reports it is built around OpenAI's Dots agent. Form factor and price remain unconfirmed. Update Dec 16: Ming-Chi Kuo now says mass production slips from Q1 to Q2 2027, with 6-7 million units planned for 2027; an unofficial render carries the internal names Donut and Dots (GSMArena). Form factor and price are still unconfirmed; stays Rumor.",
+      "why": "Form factor and price come from reports and leaks that OpenAI has not confirmed. One piece is firm: a court filing says no shipping before the end of February 2027. Update Dec 12: OpenAI told Fortune it will not reveal the device in 2026; Fortune notes Bloomberg reports it is built around OpenAI's Dots agent. Form factor and price remain unconfirmed. Update Dec 16: Ming-Chi Kuo now says mass production slips from Q1 to Q2 2027, with 6-7 million units planned for 2027; an unofficial render carries the internal names Donut and Dots (GSMArena). Form factor and price are still unconfirmed; stays Rumor. Update Dec 18: Ars Technica and 9to5Mac report the donut-shaped smart speaker is delayed to March or April 2027 at the earliest due to supply chain issues and Apple trade-secret litigation, will retail above $300 (higher than the earlier $200-$300 rumor), and taps into Dots and Skydive with enterprise use cases under review. OpenAI has not confirmed the hardware; stays Rumor.",
       "sources": [
         {
           "name": "MacRumors",
@@ -744,6 +744,14 @@
         {
           "name": "GSMArena (Dec 15, Kuo)",
           "url": "https://www.gsmarena.com/mingchi_kuo_openais_first_hardware_device_delayed_to_q2-news-75919.php"
+        },
+        {
+          "name": "Ars Technica (Dec 17)",
+          "url": "https://arstechnica.com/gadgets/2026/12/openai-reportedly-delays-smart-speaker-as-it-mulls-potential-business-use/"
+        },
+        {
+          "name": "9to5Mac (Dec 17)",
+          "url": "https://9to5mac.com/2026/12/17/new-details-on-openai-hardware-product-include-release-timing-software-more/"
         }
       ],
       "first_reported": "2026-02-20"
@@ -2486,10 +2494,10 @@
       ],
       "status": "Active",
       "first_reported": "2026-10-27",
-      "updated": "2026-12-01",
+      "updated": "2026-12-18",
       "expected": "Spring 2027 (expected)",
       "claim": "The iPhone 18e will have a 6.12-inch 60Hz LTPS OLED screen, the 2nm A20 chip, a single 48MP rear camera and maybe a 24MP front camera.",
-      "why": "From Weibo tipster Digital Chat Station, relayed by MacRumors and Android Authority. The 60Hz display repeats this leaker's earlier claim and fits Apple's pattern for the 16e and 17e, and the A20 matches what is expected for the standard iPhone 18. The leaker hedged on the front camera, and MacRumors notes 24MP may be a mix-up with the 18MP Center Stage camera. Apple has not announced the phone. Update Nov 4: a second Weibo leaker, Fixed Focus Digital, says a new chip is the only upgrade they can confirm so far and hints the notch may stay. That agrees on the chip but adds nothing on the screen or cameras. Update Nov 15: Fixed Focus Digital now says (Nov 9, via GSMArena and 91mobiles) the 18e gets a 6.3-inch 60Hz OLED, the same size as the iPhone 18, plus the same 4,430 mAh battery and a single 48MP camera. That directly contradicts Digital Chat Station's 6.12-inch claim, so this is re-rated Shaky until the screen size settles; the 60Hz panel, A20-class chip and single 48MP camera are where the leakers agree. Update Dec 1: Fixed Focus Digital adds that the iPhone 18 and 18e both pair the A20 with 9GB of RAM (MacRumors), and Sonny Dickson posted a dummy unit he says shows the 18e swapping the notch for a Dynamic Island, with the 17e's camera layout (9to5Mac). Dummies are often built from leaked drawings and other reports expected the notch to stay, so the details remain contested; stays Shaky.",
+      "why": "From Weibo tipster Digital Chat Station, relayed by MacRumors and Android Authority. The 60Hz display repeats this leaker's earlier claim and fits Apple's pattern for the 16e and 17e, and the A20 matches what is expected for the standard iPhone 18. The leaker hedged on the front camera, and MacRumors notes 24MP may be a mix-up with the 18MP Center Stage camera. Apple has not announced the phone. Update Nov 4: a second Weibo leaker, Fixed Focus Digital, says a new chip is the only upgrade they can confirm so far and hints the notch may stay. That agrees on the chip but adds nothing on the screen or cameras. Update Nov 15: Fixed Focus Digital now says (Nov 9, via GSMArena and 91mobiles) the 18e gets a 6.3-inch 60Hz OLED, the same size as the iPhone 18, plus the same 4,430 mAh battery and a single 48MP camera. That directly contradicts Digital Chat Station's 6.12-inch claim, so this is re-rated Shaky until the screen size settles; the 60Hz panel, A20-class chip and single 48MP camera are where the leakers agree. Update Dec 1: Fixed Focus Digital adds that the iPhone 18 and 18e both pair the A20 with 9GB of RAM (MacRumors), and Sonny Dickson posted a dummy unit he says shows the 18e swapping the notch for a Dynamic Island, with the 17e's camera layout (9to5Mac). Dummies are often built from leaked drawings and other reports expected the notch to stay, so the details remain contested; stays Shaky. Update Dec 18: Vadim Yuryev shared new iPhone 18, 18e and Air 2 dummy units showing the 18e with a 6.3-inch display, Dynamic Island and Camera Control button—nearly identical to the standard iPhone 18 except for a single rear camera (MacRumors, 9to5Mac). Still dummy-based and contested against earlier 6.12-inch/notch leaks; stays Shaky.",
       "sources": [
         {
           "name": "9to5Mac (Dynamic Island dummy, Dec 1)",
@@ -2518,6 +2526,14 @@
         {
           "name": "Android Authority",
           "url": "https://www.androidauthority.com/apple-iphone-18e-leaked-specs-3728368/"
+        },
+        {
+          "name": "MacRumors (Dec 17)",
+          "url": "https://www.macrumors.com/2026/12/17/iphone-18e-larger-display-dynamic-island/"
+        },
+        {
+          "name": "9to5Mac (Dec 18)",
+          "url": "https://9to5mac.com/2026/12/18/iphone-18-iphone-air-2-dummy-leaks/"
         }
       ]
     },
@@ -4645,7 +4661,7 @@
     {
       "status": "Active",
       "first_reported": "2026-11-19",
-      "updated": "2026-12-15",
+      "updated": "2026-12-18",
       "id": "razr-flex-2027-snapdragon-8-gen-5-pro",
       "title": "Motorola Razr Flex 2027 uses an unreleased Snapdragon 8 Gen 5 Pro",
       "rating": "Likely",
@@ -4655,7 +4671,7 @@
       ],
       "expected": "Jan 6, 2027 (CES; Motorola teaser)",
       "claim": "The Razr Flex 2027 (XT2761, codename Parker), a compact wide foldable, runs Android 17 on Qualcomm's unannounced SM8845 Pro chip, with an under-display fingerprint reader and Bluetooth 6.0.",
-      "why": "Android Authority cites a security certification document for the XT2761, a model number already tied to the Razr Flex 27 in UAE filings, and the phone appeared on Motorola's own website earlier this month. A certification listing is good evidence for the chip; the 'Snapdragon 8 Gen 5 Pro' name is the expected branding, not confirmed. A rear photo from Reddit is unverified, and the in-display fingerprint contradicts earlier leaks. Update Nov 20: GSMArena also reports the TrustCB listing (SM8845 Pro, Bluetooth 6.0, face unlock, under-display fingerprint) and notes a tipster says the same chip may be branded Snapdragon 8 Gen 6 in the OnePlus Turbo 7 Pro, so the final name is still open. It expects a mid-December launch. Stays Likely. Update Nov 21: New renders show the Razr Flex in two Pantone finishes (green fabric-like and beige leather-like backs), and their source claims a US price around $1,700. Earlier leaks pointed to mid-December, but a test version of Motorola's Australian support site hinted at a 2027 debut (GSMArena). The price and timing are unverified; the chip claim stays Likely. Update Dec 1: alleged real-life photos show the Razr Flex in Pantone Coriander with a pill-shaped two-camera bar, a curved cover screen and a barely visible inner crease; GSMArena now expects an unveiling at CES 2027 and lists rumored specs (6.92-inch inner and 4.97-inch cover screens, 5,000mAh, 50MP main and ultrawide). The photos are unverified and add nothing on the chip; stays Likely. Update Dec 4: official-looking renders from Android Headlines show the name 'Razr Flex 27', a blue 'Pantone Botanical Garden' and a white version with textured backs, and an extra button on top, possibly an AI key (9to5Google, GSMArena). Nothing new on the chip; stays Likely. Update Dec 7: Evan Blass posted 18 more renders in green and white, showing a landscape cover-screen mode for desk use, and the phone is rumored to have a 6.92-inch inner and 4.97-inch cover screen with a 5,000mAh battery (Android Authority). Nothing new on the chip; stays Likely. Update Dec 15: Motorola officially teased a Jan 6, 2027 CES unveiling ('a whole new way to flex'), and new Reddit photos show it beside the iPhone Duo. GSMArena's spec list now says Snapdragon 8 Gen 5; Motorola has not named the chip. Stays Likely.",
+      "why": "Android Authority cites a security certification document for the XT2761, a model number already tied to the Razr Flex 27 in UAE filings, and the phone appeared on Motorola's own website earlier this month. A certification listing is good evidence for the chip; the 'Snapdragon 8 Gen 5 Pro' name is the expected branding, not confirmed. A rear photo from Reddit is unverified, and the in-display fingerprint contradicts earlier leaks. Update Nov 20: GSMArena also reports the TrustCB listing (SM8845 Pro, Bluetooth 6.0, face unlock, under-display fingerprint) and notes a tipster says the same chip may be branded Snapdragon 8 Gen 6 in the OnePlus Turbo 7 Pro, so the final name is still open. It expects a mid-December launch. Stays Likely. Update Nov 21: New renders show the Razr Flex in two Pantone finishes (green fabric-like and beige leather-like backs), and their source claims a US price around $1,700. Earlier leaks pointed to mid-December, but a test version of Motorola's Australian support site hinted at a 2027 debut (GSMArena). The price and timing are unverified; the chip claim stays Likely. Update Dec 1: alleged real-life photos show the Razr Flex in Pantone Coriander with a pill-shaped two-camera bar, a curved cover screen and a barely visible inner crease; GSMArena now expects an unveiling at CES 2027 and lists rumored specs (6.92-inch inner and 4.97-inch cover screens, 5,000mAh, 50MP main and ultrawide). The photos are unverified and add nothing on the chip; stays Likely. Update Dec 4: official-looking renders from Android Headlines show the name 'Razr Flex 27', a blue 'Pantone Botanical Garden' and a white version with textured backs, and an extra button on top, possibly an AI key (9to5Google, GSMArena). Nothing new on the chip; stays Likely. Update Dec 7: Evan Blass posted 18 more renders in green and white, showing a landscape cover-screen mode for desk use, and the phone is rumored to have a 6.92-inch inner and 4.97-inch cover screen with a 5,000mAh battery (Android Authority). Nothing new on the chip; stays Likely. Update Dec 15: Motorola officially teased a Jan 6, 2027 CES unveiling ('a whole new way to flex'), and new Reddit photos show it beside the iPhone Duo. GSMArena's spec list now says Snapdragon 8 Gen 5; Motorola has not named the chip. Stays Likely. Update Dec 18: Evan Blass confirms the chip is the unannounced SM8845 Pro (3.4GHz, Adreno A829), tipped to be branded 'Snapdragon 8 Gen 5 Advanced' rather than 'Pro', and US pricing leaked at $1,799.99 (12/256GB) and $1,999.99 (12/512GB) (Android Authority, GSMArena). Stays Likely ahead of the Jan 6 CES reveal.",
       "sources": [
         {
           "name": "GSMArena (live images, Dec 1)",
@@ -4684,6 +4700,14 @@
         {
           "name": "GSMArena (Dec 15, CES date)",
           "url": "https://www.gsmarena.com/motorola_razr_flex_27_set_for_ces_2027_debut_new_leaked_images_compare_it_with_iphone_duo-news-75912.php"
+        },
+        {
+          "name": "Android Authority (Dec 18, chip)",
+          "url": "https://www.androidauthority.com/motorola-razr-flex-2027-snapdragon-8-gen-5-advanced-leak-3747988/"
+        },
+        {
+          "name": "Android Authority (Dec 18, US pricing)",
+          "url": "https://www.androidauthority.com/motorola-razr-flex-27-us-price-leak-3748132/"
         }
       ]
     },
@@ -5300,17 +5324,17 @@
     {
       "status": "Active",
       "first_reported": "2026-11-24",
-      "updated": "2026-11-24",
+      "updated": "2026-12-18",
       "id": "galaxy-s27-lpddr6-top-models-only",
       "title": "Only three Galaxy S27 configurations get LPDDR6 RAM and UFS 5.0 storage",
-      "rating": "Rumor",
+      "rating": "Shaky",
       "categories": [
         "samsung",
         "android"
       ],
       "expected": "Galaxy S27 launch (early 2027)",
       "claim": "LPDDR6 and UFS 5.0 go only into the 16GB/1TB S27 Pro and the 12GB/512GB and 16GB/1TB S27 Ultra; every other S27, S27+, S27 Pro and base S27 Ultra (12GB/256GB) uses LPDDR5X and UFS 4.1.",
-      "why": "From tipster Meeco's claimed 'final' configuration list, relayed by Android Headlines, SamMobile and Digital Trends; outlets tie it to AI-driven memory shortages and costs. It is one leaker and Samsung has not commented. Rumor.",
+      "why": "From tipster Meeco's claimed 'final' configuration list, relayed by Android Headlines, SamMobile and Digital Trends; outlets tie it to AI-driven memory shortages and costs. It is one leaker and Samsung has not commented. Rumor. Update Dec 18: Ice Universe now claims the entire Galaxy S27 lineup will skip LPDDR6 RAM and UFS 5.0 storage, sticking with LPDDR5X and UFS 4.0 across all models due to rising memory costs (Android Authority, SamMobile). That directly contradicts Meeco's three-configuration claim, so re-rated Shaky.",
       "sources": [
         {
           "name": "Android Headlines",
@@ -5323,6 +5347,14 @@
         {
           "name": "Digital Trends",
           "url": "https://www.digitaltrends.com/phones/the-base-galaxy-s27-ultra-could-miss-out-on-samsungs-faster-ram-and-storage/"
+        },
+        {
+          "name": "Android Authority (Dec 18)",
+          "url": "https://www.androidauthority.com/samsung-galaxy-s27-ram-storage-leak-3748135/"
+        },
+        {
+          "name": "SamMobile (Dec 18)",
+          "url": "https://www.sammobile.com/news/galaxy-s27-series-may-not-come-with-upgraded-ram-and-storage/"
         }
       ]
     },
@@ -6333,19 +6365,23 @@
       ]
     },
     {
-      "status": "Active",
+      "status": "Resolved",
       "first_reported": "2026-12-02",
-      "updated": "2026-12-17",
+      "updated": "2026-12-18",
       "id": "redmi-pad-3-certified",
       "title": "Redmi Pad 3 is close to launch with a 10,000mAh battery and a 4G option",
       "rating": "Confirmed",
       "categories": [
         "android"
       ],
-      "expected": "Dec 18, 2026 (China, per GSMArena; pre-orders open)",
+      "expected": "Released Dec 18, 2026 (China)",
       "claim": "The Redmi Pad 3 comes in Wi-Fi and 4G versions with a 10,000mAh battery, 18W charging, IP52, and 4/128GB, 6/128GB and 8/256GB configurations, with a 15W charger in the box in India.",
       "why": "Certifications from India's BIS, Indonesia's SDPPI, the UAE's TDRA, Thailand's NBTC and TUV (GSMArena) show the tablet exists and is near launch. The memory configurations and charger details come from reports rather than Xiaomi, and there is no date or price, so it is Likely rather than Confirmed. Update Dec 17: Xiaomi officially revealed the Redmi Pad 3 in China with a 10,000mAh battery, an 11-inch 2.5K LCD and a metal body, and opened pre-orders; GSMArena reports a Dec 18 launch. The tablet and battery are now official, so Confirmed; RAM options, IP52 and charging are still unconfirmed.",
       "sources": [
+        {
+          "name": "Gizmochina (Dec 18, launch)",
+          "url": "https://www.gizmochina.com/2026/12/18/redmi-pad-3-launched-10000mah-battery-ai-study-features/"
+        },
         {
           "name": "GSMArena (Dec 17, official)",
           "url": "https://www.gsmarena.com/redmi_pad_3_design_and_key_features_revealed_launch_set_for_december_18-news-75940.php"
@@ -6354,7 +6390,8 @@
           "name": "GSMArena",
           "url": "https://www.gsmarena.com/redmi_pad_3_gets_certified_on_its_way_to_launch-news-75724.php"
         }
-      ]
+      ],
+      "outcome": "Mostly correct. Xiaomi launched the Redmi Pad 3 in China on Dec 18, 2026 starting at CNY 1,799 with the rumored 10,000mAh battery, 18W charging (15W brick in box), 6/128GB and 8/256GB tiers (plus 8/128GB instead of 4/128GB), and an 11-inch 2.5K 90Hz LCD. The China release is Wi-Fi-only; the certified 4G model (26104RPF2G) is slated for global markets later, and IP52 was not confirmed for China (Gizmochina, IT Home)."
     },
     {
       "status": "Active",
@@ -7871,21 +7908,29 @@
     {
       "id": "galaxy-s27-pro-6-5-inch-display",
       "title": "Galaxy S27 Pro has a 6.5-inch screen with the Ultra's slimmer bezels",
-      "rating": "Rumor",
+      "rating": "Likely",
       "categories": [
         "samsung",
         "android"
       ],
       "status": "Active",
       "first_reported": "2026-12-16",
-      "updated": "2026-12-16",
+      "updated": "2026-12-18",
       "expected": "Galaxy S27 launch, Jan-Feb 2027",
       "claim": "The Galaxy S27 Pro uses a 6.48-inch display (marketed as 6.5 inches) in a 154.06 x 73.77mm body and inherits the S27 Ultra's slimmer bezels, rather than the 6.6-inch panel reported earlier.",
-      "why": "From production CAD schematics published by Diamond Glass, a glass-treatment firm, relayed by Android Headlines. An accessory maker's CAD is decent evidence but not official and contradicts an earlier 6.6-inch report; Samsung has not commented. Rumor.",
+      "why": "From production CAD schematics published by Diamond Glass, a glass-treatment firm, relayed by Android Headlines. An accessory maker's CAD is decent evidence but not official and contradicts an earlier 6.6-inch report; Samsung has not commented. Rumor. Update Dec 18: GSMArena relays the production CAD dimensions and Android Authority reports the Galaxy S27 Pro also gets the S27 Ultra's same M16 OLED panel alongside the slimmer bezels. Converging leaks lift this to Likely.",
       "sources": [
         {
           "name": "Android Headlines (Dec 16)",
           "url": "https://www.androidheadlines.com/2026/12/samsung-galaxy-s27-pro-will-have-a-6-5-inch-display-and-s27-ultra-level-bezels.html"
+        },
+        {
+          "name": "GSMArena (Dec 17, CAD)",
+          "url": "https://www.gsmarena.com/samsung_galaxy_s27_pro_dimensions_and_screen_size_leak_viaproduction_cad_files-news-75959.php"
+        },
+        {
+          "name": "Android Authority (Dec 18, M16 OLED)",
+          "url": "https://www.androidauthority.com/samsung-galaxy-s27-pro-display-m16-oled-bezels-ultra-leak-3748044/"
         }
       ]
     },
@@ -8055,6 +8100,132 @@
         {
           "name": "GSMArena (Dec 16)",
           "url": "https://www.gsmarena.com/huaweis_nova_17_se_tipped_to_pack_a_massive_10000mah_battery-news-75939.php"
+        }
+      ]
+    },
+    {
+      "id": "pixel-11a-tensor-g6-retail-leak",
+      "title": "Google Pixel 11a skips Tensor G5 for Tensor G6 with a 3,300-nit display",
+      "rating": "Likely",
+      "categories": [
+        "android",
+        "chips"
+      ],
+      "status": "Active",
+      "first_reported": "2026-12-18",
+      "updated": "2026-12-18",
+      "expected": "Feb-Mar 2027",
+      "claim": "The Pixel 11a runs Google's Tensor G6 chip with 8GB RAM, a 6.3-inch 3,300-nit Actua display, an autofocus selfie camera and 36+ hours of battery life in four colors (green, pink, silver, black).",
+      "why": "Spotted on a live interactive retail display at an Australian JB Hi-Fi store and posted to Reddit, corroborated by The Verge, Android Authority and 9to5Google. Official-looking retail signage is strong evidence, though Google has not announced the phone or pricing (expected around $599). Likely.",
+      "sources": [
+        {
+          "name": "The Verge (Dec 18)",
+          "url": "https://www.theverge.com/tech/1059042/google-pixel-11a-tensor-g6-processor-battery-life-leak"
+        },
+        {
+          "name": "Android Authority (Dec 18)",
+          "url": "https://www.androidauthority.com/google-pixel-11a-retail-leak-specs-3748143/"
+        },
+        {
+          "name": "9to5Google (Dec 18)",
+          "url": "https://9to5google.com/2026/12/18/pixel-11a-may-have-just-been-leaked-by-an-australian-electronics-store/"
+        }
+      ]
+    },
+    {
+      "id": "samsung-android-xr-display-glasses-oct-2027",
+      "title": "Samsung's display-equipped Android XR glasses ('Haean') target October 2027",
+      "rating": "Rumor",
+      "categories": [
+        "samsung",
+        "android"
+      ],
+      "status": "Active",
+      "first_reported": "2026-12-18",
+      "updated": "2026-12-18",
+      "expected": "October 2027",
+      "claim": "Samsung's second pair of Android XR smart glasses (codename Haean, model SM-O500), adding a built-in display—potentially RGB OLEDoS instead of microLED—targets an October 2027 launch.",
+      "why": "Reported by Android Authority and SamMobile following Samsung's camera-only Intelligent Eyewear launch. Model number and codename add detail, but display tech and a 10-month-out window remain unconfirmed by Samsung. Rumor.",
+      "sources": [
+        {
+          "name": "Android Authority (Dec 18)",
+          "url": "https://www.androidauthority.com/samsung-android-xr-smart-glasses-with-screens-3748106/"
+        },
+        {
+          "name": "SamMobile (Dec 18)",
+          "url": "https://www.sammobile.com/news/samsung-intelligent-eyewear-smart-glasses-display-launch-2027/"
+        }
+      ]
+    },
+    {
+      "id": "iphone-18-no-camera-bump",
+      "title": "Standard iPhone 18 ditches the pill-shaped camera bump for flush-mounted lenses",
+      "rating": "Rumor",
+      "categories": [
+        "apple"
+      ],
+      "status": "Active",
+      "first_reported": "2026-12-18",
+      "updated": "2026-12-18",
+      "expected": "Spring 2027",
+      "claim": "The standard iPhone 18 drops the raised pill-shaped camera island in favor of two separate lenses protruding directly from a flat glass back panel.",
+      "why": "Shown on alleged dummy units posted by Vadim Yuryev and covered by MacRumors and 9to5Mac, alongside matching iPhone 18e and dual-camera iPhone Air 2 dummies. Dummy units often reflect leaked CADs but can miss final industrial design details; Apple has not commented. Rumor.",
+      "sources": [
+        {
+          "name": "MacRumors (Dec 17)",
+          "url": "https://www.macrumors.com/2026/12/17/iphone-18-dummy-no-camera-bump/"
+        },
+        {
+          "name": "9to5Mac (Dec 18)",
+          "url": "https://9to5mac.com/2026/12/18/iphone-18-iphone-air-2-dummy-leaks/"
+        }
+      ]
+    },
+    {
+      "id": "nubia-z90-global-jan-14",
+      "title": "nubia Z90 launches globally on Jan 14, 2027 with 200MP camera and 7,100mAh battery",
+      "rating": "Rumor",
+      "categories": [
+        "android"
+      ],
+      "status": "Active",
+      "first_reported": "2026-12-18",
+      "updated": "2026-12-18",
+      "expected": "Jan 14, 2027",
+      "claim": "The global nubia Z90 mirrors China's NaviX Ultra with a Snapdragon 8 Elite Gen 5, 6.78-inch 144Hz LTPO OLED, 200MP main camera, 7,100mAh battery and 80W wired / 50W wireless charging in four colors (Black, Blue, White, Starry Night).",
+      "why": "Tipped via GSMArena and Notebookcheck with specific colorways and slightly trimmed 80W wired charging (down from 90W in China). Unconfirmed by nubia; Rumor.",
+      "sources": [
+        {
+          "name": "GSMArena (Dec 18)",
+          "url": "https://www.gsmarena.com/nubia_z90_leak_reveals_colors_and_specs_global_launch_date_tipped-news-75957.php"
+        },
+        {
+          "name": "Notebookcheck (Dec 18)",
+          "url": "https://www.notebookcheck.net/Nubia-Z90-to-launch-soon-with-200-MP-camera-7-100-mAh-battery-and-Snapdragon-8-Elite-Gen-5.1480797.0.html"
+        }
+      ]
+    },
+    {
+      "id": "oppo-reno17-india-january-2027",
+      "title": "Oppo Reno17 and Reno17c launch in India in the second week of January 2027, skipping the Pro",
+      "rating": "Likely",
+      "categories": [
+        "android"
+      ],
+      "status": "Active",
+      "first_reported": "2026-12-18",
+      "updated": "2026-12-18",
+      "expected": "Second week of January 2027 (India)",
+      "claim": "Oppo will launch the Reno17 and Reno17c in India in the second week of January 2027 while skipping the Reno17 Pro in the country.",
+      "why": "Oppo has officially begun teasing the Reno17 series in India (Gadgets 360), while GSMArena and 91mobiles tip the exact second-week-of-January window and the Reno17/17c-only lineup. Official teasers confirm the India launch is imminent, though the date and Pro omission are unconfirmed; Likely.",
+      "sources": [
+        {
+          "name": "GSMArena (Dec 18)",
+          "url": "https://www.gsmarena.com/oppo_reno17_is_coming_to_india_alongside_the_reno17c_heres_when-news-75965.php"
+        },
+        {
+          "name": "Gadgets 360 (Dec 18)",
+          "url": "https://www.gadgets360.com/mobiles/news/oppo-reno-17-17c-india-launch-teaser-features-specifications-12482129"
         }
       ]
     }

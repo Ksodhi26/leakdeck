@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17",
+  "updated": "2026-12-18",
   "items": [
     {
       "id": "gtc-berlin-2026",
@@ -1286,7 +1286,7 @@
       "status": "Estimated",
       "price": "",
       "summary": "A court filing says OpenAI's first device won't ship before the end of February 2027; rumors point to a smart speaker with a camera.",
-      "details": "OpenAI earlier said it would unveil a product in late 2026, which is a reveal, not a shipping date. Pricing and form factor are unconfirmed. Update Dec 12: OpenAI confirmed to Fortune that it will not unveil the device in 2026 as planned; the first look moves to 2027. On the GPT-6.3 press call Sam Altman said leaks 'could start to happen' and asked reporters not to cover them. Update Dec 15: Ming-Chi Kuo now expects mass production of OpenAI's speaker to slip from Q1 to Q2 2027, with 6-7 million units planned in 2027 (GSMArena).",
+      "details": "OpenAI earlier said it would unveil a product in late 2026, which is a reveal, not a shipping date. Pricing and form factor are unconfirmed. Update Dec 12: OpenAI confirmed to Fortune that it will not unveil the device in 2026 as planned; the first look moves to 2027. On the GPT-6.3 press call Sam Altman said leaks 'could start to happen' and asked reporters not to cover them. Update Dec 15: Ming-Chi Kuo now expects mass production of OpenAI's speaker to slip from Q1 to Q2 2027, with 6-7 million units planned in 2027 (GSMArena). Update Dec 18: Ars Technica and 9to5Mac report OpenAI delayed the donut-shaped smart speaker to March or April 2027 at the earliest due to supply chain complexities and Apple trade-secret litigation; it is now expected above $300, built around Dots agents and ChatGPT, with at least one enterprise use case under review.",
       "sources": [
         {
           "name": "Business Insider",
@@ -1307,6 +1307,14 @@
         {
           "name": "GSMArena (Dec 15, Kuo)",
           "url": "https://www.gsmarena.com/mingchi_kuo_openais_first_hardware_device_delayed_to_q2-news-75919.php"
+        },
+        {
+          "name": "Ars Technica (Dec 17)",
+          "url": "https://arstechnica.com/gadgets/2026/12/openai-reportedly-delays-smart-speaker-as-it-mulls-potential-business-use/"
+        },
+        {
+          "name": "9to5Mac (Dec 17)",
+          "url": "https://9to5mac.com/2026/12/17/new-details-on-openai-hardware-product-include-release-timing-software-more/"
         }
       ]
     },
@@ -5385,7 +5393,7 @@
       "status": "Expected",
       "price": "From 169,900 AED (SU7 Standard) to 375,900 AED (SU7 Ultra)",
       "summary": "Xiaomi's cars go on sale outside China for the first time, in the UAE through distributor Gargash Prime Automotive.",
-      "details": "13 variants of the SU7 sedan, YU7 SUV and Skynomad extended-range SUV are listed. First deliveries of the SU7 Standard and Ultra, YU7 Standard and Skynomad N70 Pro are scheduled for December 2026, with the remaining variants in February 2027 (CarNewsChina via Electrek). Lei Jun said at the APEC CEO Summit on Nov 17 that Xiaomi will enter Western car markets next year. Update Dec 1: Gargash Prime's site still lists the YU7 Standard as 'December 2026, built to order'; no deliveries have been reported yet. Update Dec 10: still no reports of first UAE deliveries. Update Dec 12: still no reports of first UAE deliveries found. Update Dec 13: still no reports of first UAE deliveries found. Update Dec 14: still no reports of first UAE deliveries found. Update Dec 15: still no reports of first UAE deliveries. GQ Middle East (Dec 15) says four versions are due in December, but now lists the remaining nine for April 2027 rather than February. Update Dec 16: still no reports of first UAE deliveries. Update Dec 17: still no reports of first UAE deliveries; Gargash Prime's listing still shows the YU7 Standard as December 2026.",
+      "details": "13 variants of the SU7 sedan, YU7 SUV and Skynomad extended-range SUV are listed. First deliveries of the SU7 Standard and Ultra, YU7 Standard and Skynomad N70 Pro are scheduled for December 2026, with the remaining variants in February 2027 (CarNewsChina via Electrek). Lei Jun said at the APEC CEO Summit on Nov 17 that Xiaomi will enter Western car markets next year. Update Dec 1: Gargash Prime's site still lists the YU7 Standard as 'December 2026, built to order'; no deliveries have been reported yet. Update Dec 10: still no reports of first UAE deliveries. Update Dec 12: still no reports of first UAE deliveries found. Update Dec 13: still no reports of first UAE deliveries found. Update Dec 14: still no reports of first UAE deliveries found. Update Dec 15: still no reports of first UAE deliveries. GQ Middle East (Dec 15) says four versions are due in December, but now lists the remaining nine for April 2027 rather than February. Update Dec 16: still no reports of first UAE deliveries. Update Dec 17: still no reports of first UAE deliveries; Gargash Prime's listing still shows the YU7 Standard as December 2026. Update Dec 18: still no reports of first UAE deliveries; separately, TechRadar reports Xiaomi is posting UK job listings ahead of a planned late-2027 right-hand-drive launch for the SU7, YU7 and SkyNomad.",
       "sources": [
         {
           "name": "Electrek",
@@ -5398,6 +5406,10 @@
         {
           "name": "GQ Middle East (Dec 15)",
           "url": "https://www.gqmiddleeast.com/article/xiaomi-cars-uae-release"
+        },
+        {
+          "name": "TechRadar (Dec 18, UK prep)",
+          "url": "https://www.techradar.com/transport/hybrid-electric-vehicles/xiaomi-gears-up-to-launch-its-evs-in-the-uk-and-it-could-be-a-serious-new-bmw-audi-and-porsche-rival"
         }
       ]
     },
@@ -7230,12 +7242,12 @@
       ],
       "type": "Software",
       "date": "2026-12-16",
-      "date_label": "Select owners from the week of Dec 14, 2026; broader R2 and Gen 2 R1 rollout by mid-2027 (Rivian)",
+      "date_label": "Rolling out from Dec 16, 2026 (Early Access Program in CA and FL; broad rollout mid-2027)",
       "precision": "window",
-      "status": "Confirmed",
+      "status": "Released",
       "price": "Autonomy+: $2,500 one-time or $49.99/month (included on R2 Performance Launch Edition)",
       "summary": "Rivian's hands-free Point to Point assistant steers, handles stoplights and intersections and drives to a destination under driver supervision.",
-      "details": "Announced Dec 9 alongside Rivian's Autonomy & AI Day. Point to Point lets the car accelerate, steer and handle traffic lights and intersections on the way to a set destination while the driver supervises. Rivian says it reaches select owners starting next week, with a broader rollout to the R2 and second-generation R1 by mid-2027. It is part of the Autonomy+ package ($2,500 once or $49.99 a month) and is included on the R2 Performance Launch Edition (CNBC). It runs on Rivian's 'Large Driving Model', trained on data from customer cars plus about 100 expert-driven vehicles; Rivian says passing Point to Point testing hit the second milestone of Uber's planned investment (TechCrunch). Update Dec 14: no reports yet of owners receiving it. The first wave is limited to members of Rivian's invitation-only Autonomy Early Access Program, starting with owners in California and Florida; Gen 1 vehicles, Canadian owners and Autonomy+ trial users are excluded (ShiftDelete, citing Rivian's support page). Update Dec 15: no reports yet of early-access owners receiving Point to Point. Separately, Rivian is taking $8,000 off the R1 Quad and including Autonomy+ (Electrek). Update Dec 16: Rivian has published a US 'R1 Point to Point Early Access Guide' (December 2026) for software version 2026.46 on 2025-2027 R1s, but we have not yet seen reports of owners using it.",
+      "details": "Announced Dec 9 alongside Rivian's Autonomy & AI Day. Point to Point lets the car accelerate, steer and handle traffic lights and intersections on the way to a set destination while the driver supervises. Rivian says it reaches select owners starting next week, with a broader rollout to the R2 and second-generation R1 by mid-2027. It is part of the Autonomy+ package ($2,500 once or $49.99 a month) and is included on the R2 Performance Launch Edition (CNBC). It runs on Rivian's 'Large Driving Model', trained on data from customer cars plus about 100 expert-driven vehicles; Rivian says passing Point to Point testing hit the second milestone of Uber's planned investment (TechCrunch). Update Dec 14: no reports yet of owners receiving it. The first wave is limited to members of Rivian's invitation-only Autonomy Early Access Program, starting with owners in California and Florida; Gen 1 vehicles, Canadian owners and Autonomy+ trial users are excluded (ShiftDelete, citing Rivian's support page). Update Dec 15: no reports yet of early-access owners receiving Point to Point. Separately, Rivian is taking $8,000 off the R1 Quad and including Autonomy+ (Electrek). Update Dec 16: Rivian has published a US 'R1 Point to Point Early Access Guide' (December 2026) for software version 2026.46 on 2025-2027 R1s, but we have not yet seen reports of owners using it. Update Dec 18: Rivian Chief Software Officer Wassym Bensaid and Rivian's Dec 16 blog post and support guide confirmed Point to Point officially began rolling out Dec 16 via software update 2026.46 to a first wave of Autonomy Early Access Program participants on Gen 2 (2025+) R1 and R2 vehicles in California and Florida. Activation is staged per vehicle (with an email notice once enabled and latest maps required), expanding to all enrolled participants in early 2027 and broadly across the US and Canada by mid-2027 (Rivian, InsideEVs, RivianTrackr).",
       "sources": [
         {
           "name": "CNBC (Dec 9)",
@@ -7260,6 +7272,18 @@
         {
           "name": "Rivian (R1 Point to Point Early Access Guide, 2026.46)",
           "url": "https://assets.ctfassets.net/2md5qhoeajym/RCNfd4wcoOQjlY2INPSJJ/3bc61a08b24258754917b57484386641/r1-autonomy-early-access-guide-og-en-us-2026460.pdf"
+        },
+        {
+          "name": "Rivian (Dec 16, launch FAQ)",
+          "url": "https://rivian.com/stories/point-to-point-questions-answered"
+        },
+        {
+          "name": "InsideEVs (Dec 16)",
+          "url": "https://insideevs.com/news/819135/rivian-point-to-point-launch/"
+        },
+        {
+          "name": "RivianTrackr (Dec 16)",
+          "url": "https://riviantrackr.com/news/rivian-point-to-point-rollout-2026-46/"
         }
       ]
     },
@@ -7987,7 +8011,7 @@
       "status": "Confirmed",
       "price": "",
       "summary": "Motorola has confirmed it will unveil a new foldable, expected to be its first wide-screen 'Razr Flex 27', on Jan 6 at CES 2027.",
-      "details": "A Motorola social post teases 'a whole new way to flex' for Jan 6, 2027, at CES. Motorola has not confirmed the name or specs. Leaks point to a 6.92-inch inner and 4.97-inch cover screen, a 5,000mAh battery, dual 50MP cameras and three colors; new Reddit photos show it smaller than the iPhone Duo (GSMArena). See our rumor tracker for the chip.",
+      "details": "A Motorola social post teases 'a whole new way to flex' for Jan 6, 2027, at CES. Motorola has not confirmed the name or specs. Leaks point to a 6.92-inch inner and 4.97-inch cover screen, a 5,000mAh battery, dual 50MP cameras and three colors; new Reddit photos show it smaller than the iPhone Duo (GSMArena). See our rumor tracker for the chip. Update Dec 18: US pricing leaked at $1,799.99 (12/256GB) and $1,999.99 (12/512GB)—$100 under Samsung's Galaxy Z Fold 8 Wide—alongside a report that it uses an unannounced Snapdragon 8 Gen 5 Advanced (SM8845 Pro) chip (Android Authority).",
       "sources": [
         {
           "name": "GSMArena (Dec 15)",
@@ -7996,6 +8020,10 @@
         {
           "name": "Android Authority (Dec 15)",
           "url": "https://www.androidauthority.com/motorola-razr-flex-2027-vs-iphone-duo-images-3746402/"
+        },
+        {
+          "name": "Android Authority (Dec 18, US pricing)",
+          "url": "https://www.androidauthority.com/motorola-razr-flex-27-us-price-leak-3748132/"
         }
       ]
     },
@@ -8098,7 +8126,7 @@
       "status": "Confirmed",
       "price": "",
       "summary": "Xiaomi has confirmed the Redmi Note 18 series for Dec 22 in China, including the first China-market Note Pro Max.",
-      "details": "Xiaomi announced the date on Weibo and opened pre-reservations on its online store. The Note 18 Pro Max is shown in two colors with a patterned back and a square dual-camera module; the standard Note 18 appears in silver with two rear cameras. Leaks (not confirmed) point to a 10,000mAh battery on the Pro Max and 8,888mAh on the base model (GSMArena). Update Dec 17: Xiaomi's Weibo teasers confirm a flat 1.5K display on the Note 18 Pro with up to 3,500 nits peak and 1 nit minimum brightness, IP66/IP68/IP69 ratings, and Sunny Sky (white) and Warm Clouds (blue) colors for the Pro Max; the event starts at 7 PM China time. Chips, batteries and prices are still unannounced (Gadgets 360).",
+      "details": "Xiaomi announced the date on Weibo and opened pre-reservations on its online store. The Note 18 Pro Max is shown in two colors with a patterned back and a square dual-camera module; the standard Note 18 appears in silver with two rear cameras. Leaks (not confirmed) point to a 10,000mAh battery on the Pro Max and 8,888mAh on the base model (GSMArena). Update Dec 17: Xiaomi's Weibo teasers confirm a flat 1.5K display on the Note 18 Pro with up to 3,500 nits peak and 1 nit minimum brightness, IP66/IP68/IP69 ratings, and Sunny Sky (white) and Warm Clouds (blue) colors for the Pro Max; the event starts at 7 PM China time. Chips, batteries and prices are still unannounced (Gadgets 360). Update Dec 18: Xiaomi confirmed a 10,080mAh battery, photochromic back panel and IP69K water resistance for the Note 18 Pro Max ahead of the Dec 22 launch (Smartprix, The Tech Outlook).",
       "sources": [
         {
           "name": "Gadgets 360 (Dec 17, teasers)",
@@ -8107,6 +8135,10 @@
         {
           "name": "GSMArena (Dec 16)",
           "url": "https://www.gsmarena.com/redmi_note_18_series_to_debut_next_week_will_include_a_pro_max_variant-news-75925.php"
+        },
+        {
+          "name": "Smartprix (Dec 18)",
+          "url": "https://www.smartprix.com/bytes/redmi-note-18-series-launch-date-confirmed-first-ever-pro-max-model-coming/"
         }
       ]
     },
@@ -8229,13 +8261,21 @@
       ],
       "type": "Tablet",
       "date": "2026-12-18",
-      "date_label": "Dec 18, 2026 (China, per GSMArena; pre-orders open)",
+      "date_label": "Dec 18, 2026 (China; on sale)",
       "precision": "day",
-      "status": "Expected",
-      "price": "",
-      "summary": "Xiaomi has shown the Redmi Pad 3, with an 11-inch 2.5K LCD and a 10,000mAh battery, and opened pre-orders in China.",
-      "details": "Redmi revealed the design (metal unibody, pill-shaped single camera, a new Pink color) and confirmed an 11-inch 2.5K LCD with 600 nits peak brightness and TUV eye-care certifications, plus a 10,000mAh battery rated for up to 13 hours of video. Pre-orders are open on Xiaomi's China store. GSMArena gives a Dec 18 debut but also says it arrives 'next week' alongside the Redmi Note 18 series (Dec 22), so the exact date is not certain. Up to 8GB of RAM, 256GB of storage and IP52 are rumored, not confirmed.",
+      "status": "Released",
+      "price": "From CNY 1,799 (~$268; CNY 1,529.15 with China national subsidy)",
+      "summary": "Xiaomi launched the Redmi Pad 3 in China on Dec 18 with an 11-inch 2.5K 90Hz LCD, MediaTek Helio G100-Ultra+ and a 10,000mAh battery, starting at CNY 1,799.",
+      "details": "Redmi opened China sales on Dec 18 at 10 AM China time in grey, silver and pink. Specs include an 11-inch 2560x1600 90Hz LCD (600 nits peak, stylus support), MediaTek Helio G100-Ultra+, 6GB or 8GB LPDDR4X RAM, 128GB or 256GB UFS 2.2 storage (microSD up to 2TB), a 10,000mAh battery with 18W charging (15W adapter in the box), quad Dolby Atmos speakers, a 3.5mm jack, 8MP rear and 5MP front cameras, and HyperOS 3 with Xiaomi Education Center AI study tools. Pricing is CNY 1,799 (6/128GB; CNY 1,529.15 with national subsidy until Dec 24), CNY 1,999 (8/128GB) and CNY 2,499 (8/256GB). The China model is Wi-Fi-only; global Wi-Fi and 4G models have cleared certifications overseas without announced dates (Gizmochina, IT Home).",
       "sources": [
+        {
+          "name": "Gizmochina (Dec 18, launch)",
+          "url": "https://www.gizmochina.com/2026/12/18/redmi-pad-3-launched-10000mah-battery-ai-study-features/"
+        },
+        {
+          "name": "IT Home (Dec 18)",
+          "url": "https://www.ithome.com/1/043/893.htm"
+        },
         {
           "name": "GSMArena (Dec 17)",
           "url": "https://www.gsmarena.com/redmi_pad_3_design_and_key_features_revealed_launch_set_for_december_18-news-75940.php"
@@ -8283,6 +8323,175 @@
         {
           "name": "PC Gamer (Dec 16)",
           "url": "https://www.pcgamer.com/games/fps/marathon-is-getting-a-free-starter-edition-in-early-2027/"
+        }
+      ]
+    },
+    {
+      "id": "mistral-5-flash-nano",
+      "name": "Mistral 5 Flash and Mistral 5 Nano",
+      "brand": "Mistral AI",
+      "categories": [
+        "ai"
+      ],
+      "type": "AI model",
+      "date": "2026-12-17",
+      "date_label": "Dec 17, 2026 (open weights and API)",
+      "precision": "day",
+      "status": "Released",
+      "price": "Open weights (modified MIT); API $0.21/M input (Flash), $0.105/M (Nano)",
+      "summary": "Mistral released two open-weight MoE models co-pretrained with NVIDIA—422B Mistral 5 Flash and 95B Mistral 5 Nano—targeting Chinese open-AI rivals.",
+      "details": "Released Dec 17 under a modified MIT license on Hugging Face and in Mistral's API with 1M-token context windows. Mistral 5 Flash (422B total, 24B active) scores 40 on the Artificial Analysis Intelligence Index, the highest of any non-Chinese open-weight model; Mistral 5 Nano (95B total, 7B active) fits on a single H100 GPU (Mistral AI, TechCrunch, Artificial Analysis).",
+      "sources": [
+        {
+          "name": "Mistral AI (Dec 17)",
+          "url": "https://mistral.ai/news/mistral-5/"
+        },
+        {
+          "name": "TechCrunch (Dec 17)",
+          "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/"
+        },
+        {
+          "name": "Artificial Analysis (Dec 17)",
+          "url": "https://artificialanalysis.ai/articles/mistral-5-flash-and-nano"
+        }
+      ]
+    },
+    {
+      "id": "thinking-machines-inkling-interaction",
+      "name": "Thinking Machines Inkling Interaction (limited preview)",
+      "brand": "Thinking Machines Lab",
+      "categories": [
+        "ai"
+      ],
+      "type": "AI model",
+      "date": "2026-12-17",
+      "date_label": "Dec 17, 2026 (US limited preview)",
+      "precision": "day",
+      "status": "Released",
+      "price": "Free US preview (15 six-minute sessions/day); API waitlist",
+      "summary": "Thinking Machines Lab launched a limited public preview of Inkling Interaction, its real-time voice, video and screen-sharing AI model.",
+      "details": "Roughly seven months after first demoing it, Thinking Machines Lab opened a free US web playground for Inkling Interaction (~410B parameters), allowing up to 15 six-minute sessions daily. The model listens and speaks simultaneously, decides when to interject or stay silent, and forks parallel branches for tool calls; developer API access is waitlist-only with a wider rollout planned in the coming months (Thinking Machines Lab, TechCrunch).",
+      "sources": [
+        {
+          "name": "Thinking Machines Lab (Dec 17)",
+          "url": "https://thinkingmachines.ai/news/inkling-interaction/"
+        },
+        {
+          "name": "TechCrunch (Dec 17)",
+          "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/"
+        }
+      ]
+    },
+    {
+      "id": "chatgpt-apple-watch",
+      "name": "ChatGPT for Apple Watch (with Dots support)",
+      "brand": "OpenAI",
+      "categories": [
+        "ai",
+        "apple"
+      ],
+      "type": "Software",
+      "date": "2026-12-18",
+      "date_label": "Dec 18, 2026 (watchOS 26+)",
+      "precision": "day",
+      "status": "Released",
+      "price": "Included with ChatGPT Plus, Pro or Business",
+      "summary": "OpenAI rolled out its first official ChatGPT app for Apple Watch, letting paid users message, dictate to or call their Dots personal agents.",
+      "details": "Requires watchOS 26 or later and a paid ChatGPT subscription (Plus, Pro or Business). Users can read messages from their Dot, dictate replies, or place a voice call directly from the Apple Watch, alongside a Mac menu bar update for Dots (9to5Mac, Engadget).",
+      "sources": [
+        {
+          "name": "9to5Mac (Dec 17)",
+          "url": "https://9to5mac.com/2026/12/17/chatgpt-apple-watch-dots-mac-menu-bar/"
+        },
+        {
+          "name": "Engadget (Dec 18)",
+          "url": "https://www.engadget.com/2350205/chatgpt-apple-watch-openai-dots-personal-agents/"
+        }
+      ]
+    },
+    {
+      "id": "android-18-beta-2",
+      "name": "Android 18 Beta 2",
+      "brand": "Google",
+      "categories": [
+        "android"
+      ],
+      "type": "Software",
+      "date": "2026-12-17",
+      "date_label": "Dec 17, 2026 (Pixel 7 and newer)",
+      "precision": "day",
+      "status": "Released",
+      "price": "Free",
+      "summary": "Google released Android 18 Beta 2 for Pixel 7 and newer with app icon badge counts, 11 bug fixes and early Pixel HiLight code.",
+      "details": "Build DP21.261204.009 rolls out to enrolled Pixel 7 and newer devices, adding numeric app icon badges, fixing 11 issues (including launcher crashes, lock screen glitches and Teams onboarding), and surfacing work-in-progress features such as Pixel HiLight, controller-as-mouse-cursor support and stylus barrel-roll gestures (Android Developers, Android Authority, Android Police).",
+      "sources": [
+        {
+          "name": "Android Developers (Dec 17)",
+          "url": "https://developer.android.com/about/versions/18/release-notes"
+        },
+        {
+          "name": "Android Authority (Dec 17)",
+          "url": "https://www.androidauthority.com/android-18-beta-2-whats-new-3747950/"
+        },
+        {
+          "name": "Android Police (Dec 18)",
+          "url": "https://www.androidpolice.com/android-18-beta-2-roll-out/"
+        }
+      ]
+    },
+    {
+      "id": "zelda-movie-nintendo-direct",
+      "name": "The Legend of Zelda (Movie) Nintendo Direct",
+      "brand": "Nintendo",
+      "categories": [
+        "gaming"
+      ],
+      "type": "Event",
+      "date": "2026-12-22",
+      "date_label": "Dec 22, 2026, 6 AM PT / 9 AM ET",
+      "precision": "day",
+      "status": "Confirmed",
+      "price": "",
+      "summary": "Nintendo confirmed a dedicated Dec 22 Nintendo Direct showing the first footage of the live-action Legend of Zelda movie.",
+      "details": "The livestream will debut the first look and footage of the live-action Legend of Zelda film ahead of its March 26, 2027 worldwide theatrical release. Nintendo says no game information will be included (Nintendo, The Verge, GameSpot).",
+      "sources": [
+        {
+          "name": "Nintendo (official)",
+          "url": "https://www.nintendo.com/us/nintendo-direct/12-22-2026/"
+        },
+        {
+          "name": "The Verge (Dec 18)",
+          "url": "https://www.theverge.com/games/1059045/legend-of-zelda-movie-trailer-date"
+        },
+        {
+          "name": "GameSpot (Dec 18)",
+          "url": "https://www.gamespot.com/articles/the-legend-of-zelda-movie-is-getting-its-own-nintendo-direct-next-week/"
+        }
+      ]
+    },
+    {
+      "id": "honor-magic9-pro-max",
+      "name": "Honor Magic9 Pro Max",
+      "brand": "Honor",
+      "categories": [
+        "android"
+      ],
+      "type": "Phone",
+      "date": "2027-01-15",
+      "date_label": "Early 2027 (pre-orders opening soon; exact date unannounced)",
+      "precision": "window",
+      "status": "Expected",
+      "price": "",
+      "summary": "Honor officially detailed the Magic9 Pro Max with an ARRI camera partnership, dual 200MP cameras, Snapdragon 8 Elite Gen 6 and an 8,000mAh battery.",
+      "details": "Announced Dec 18 via an Honor press release highlighting '9 breakthroughs', including an ARRI cinematic imaging partnership, dual 200MP cameras, Qualcomm's Snapdragon 8 Elite Gen 6, an 8,000mAh battery and a 6.8-inch display rated up to 10,000 nits peak. Pre-orders are opening soon, though Honor has not yet confirmed the launch date, markets or pricing (PR Newswire, GSMArena).",
+      "sources": [
+        {
+          "name": "PR Newswire (Dec 18)",
+          "url": "https://www.prnewswire.co.uk/news-releases/honor-announces-9-breakthroughs-of-the-upcoming-honor-magic9-pro-max-302970497.html"
+        },
+        {
+          "name": "GSMArena (Dec 18)",
+          "url": "https://www.gsmarena.com/honor_magic9_pro_max_key_features-news-75971.php"
         }
       ]
     }

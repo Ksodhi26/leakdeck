@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18",
+  "updated": "2026-12-19",
   "scale": {
     "Confirmed": "Announced by the company or shown in an official source.",
     "Likely": "Multiple credible outlets or hard evidence (certifications, databases, supply chain), but no official word.",
@@ -806,10 +806,10 @@
         "chips"
       ],
       "status": "Active",
-      "updated": "2026-11-03",
+      "updated": "2026-12-19",
       "expected": "Next Xbox 2028 (reported); PS6 launch undecided",
       "claim": "Sony's PS6 and Microsoft's next Xbox (Project Helix) will launch later than planned because of high memory prices.",
-      "why": "Sony's CEO said the PS6 launch date is still undecided because of the component shortage, and Microsoft's new CEO admitted the next Xbox is affected. The 2028-2029 timeframe for PS6 is a report, not a statement. On Oct 20 Fortune reported, citing people familiar with Microsoft's plans, that the Project Helix console is planned for 2028, with a next-gen Xbox handheld possibly by the end of 2027; see our separate price rumor. Update Nov 3 (reconciling with our PS6 reveal rumor): a separate insider claim puts a PS6 announcement in early March 2027. That does not contradict this rumor: an announcement says little about the launch date, and Sony still says the PS6 launch timing is undecided. We keep this Likely because both companies have tied their plans to the memory shortage, but the 2028-2029 PS6 window remains a report, not a fact.",
+      "why": "Sony's CEO said the PS6 launch date is still undecided because of the component shortage, and Microsoft's new CEO admitted the next Xbox is affected. The 2028-2029 timeframe for PS6 is a report, not a statement. On Oct 20 Fortune reported, citing people familiar with Microsoft's plans, that the Project Helix console is planned for 2028, with a next-gen Xbox handheld possibly by the end of 2027; see our separate price rumor. Update Nov 3 (reconciling with our PS6 reveal rumor): a separate insider claim puts a PS6 announcement in early March 2027. That does not contradict this rumor: an announcement says little about the launch date, and Sony still says the PS6 launch timing is undecided. We keep this Likely because both companies have tied their plans to the memory shortage, but the 2028-2029 PS6 window remains a report, not a fact. Update Dec 18: in a conversation with Mizuho Securities posted on Sony's site, Sony CEO Hiroki Totoki said 'We have not yet decided on what timing we will launch the new console, or at what prices,' and said the PS5, which has passed 100 million units sold, is the priority while Sony deals with rising component costs (TechRadar). That supports a delay but gives no date, so it stays Likely.",
       "sources": [
         {
           "name": "TechRadar",
@@ -830,6 +830,10 @@
         {
           "name": "IBTimes UK (Nov 2)",
           "url": "https://www.ibtimes.co.uk/playstation-6-march-2027-reveal-price-rumours-1829691"
+        },
+        {
+          "name": "TechRadar (Dec 18, Totoki)",
+          "url": "https://www.techradar.com/gaming/it-doesnt-seem-likely-the-ps6-will-launch-in-2027-sony-ceo-says-the-ps5-is-doing-very-well-and-is-the-priority-but-we-have-to-watch-closely-what-prices-we-charge-customers-and-how-the-market-responds"
         }
       ],
       "first_reported": "2025-12-29"
@@ -2710,10 +2714,10 @@
       ],
       "status": "Active",
       "first_reported": "2026-10-30",
-      "updated": "2026-11-29",
+      "updated": "2026-12-19",
       "expected": "Spring 2027 with iPhone 18 (rumored)",
       "claim": "The iPhone Air 2 launches next spring with a 6.55-inch flat 120Hz OLED, a 2nm A20-series chip, 48MP wide and 48MP ultrawide rear cameras and a bigger battery than the first Air.",
-      "why": "From tipster Digital Chat Station, relayed by GSMArena; it repeats earlier leaks of a second rear camera and a spring launch. DCS is reliable on Chinese phones but less proven on Apple, and the 5.2mm thickness and battery figures come from other, separate leaks. Apple has said nothing. Update Nov 10: tipster Smart Pikachu posted alleged iPhone Air 2 dummy units on Weibo showing two rear cameras and a slimmer body. Dummies are usually built from leaked CAD files, so they back the design but not the chip or screen specs. Update Nov 18: Korea's ETNews reports the Air 2 keeps the first Air's display specs so Apple can use existing OLED inventory, with Samsung Display the only supplier and panel production starting in late December or early January for a March launch (MacRumors). That supports the spring timing and an unchanged screen, but says nothing about the chip or cameras, so it stays a Rumor. Update Nov 20: Sonny Dickson posted new dummy units of the Air 2 and iPhone 18 showing two horizontally placed rear cameras on the Air's wide plateau (MacRumors). It is more support for the dual-camera design only; chip, screen and battery claims are unchanged, so it stays a Rumor. Update Nov 24: CAD files seen by Engadget, from a source with an accurate record on iPhone colors, show the Air 2 staying 5.6mm thick with two horizontally aligned rear lenses in a camera module that grows from 3.45mm to 3.8mm. That backs Gurman, Digital Chat Station and Jeff Pu on a second camera, but not the 48MP ultrawide resolution, chip or battery, so the full claim stays a Rumor. Update Nov 29: A South Korean tipster, relayed by GSMArena, says Apple is not adding a second speaker or making the Air 2 thinner; it keeps the current thickness but gets a bigger battery and a second (ultrawide) camera. That is consistent with the CAD leak on thickness and the dual-camera design; the chip and ultrawide resolution remain unverified, so it stays a Rumor.",
+      "why": "From tipster Digital Chat Station, relayed by GSMArena; it repeats earlier leaks of a second rear camera and a spring launch. DCS is reliable on Chinese phones but less proven on Apple, and the 5.2mm thickness and battery figures come from other, separate leaks. Apple has said nothing. Update Nov 10: tipster Smart Pikachu posted alleged iPhone Air 2 dummy units on Weibo showing two rear cameras and a slimmer body. Dummies are usually built from leaked CAD files, so they back the design but not the chip or screen specs. Update Nov 18: Korea's ETNews reports the Air 2 keeps the first Air's display specs so Apple can use existing OLED inventory, with Samsung Display the only supplier and panel production starting in late December or early January for a March launch (MacRumors). That supports the spring timing and an unchanged screen, but says nothing about the chip or cameras, so it stays a Rumor. Update Nov 20: Sonny Dickson posted new dummy units of the Air 2 and iPhone 18 showing two horizontally placed rear cameras on the Air's wide plateau (MacRumors). It is more support for the dual-camera design only; chip, screen and battery claims are unchanged, so it stays a Rumor. Update Nov 24: CAD files seen by Engadget, from a source with an accurate record on iPhone colors, show the Air 2 staying 5.6mm thick with two horizontally aligned rear lenses in a camera module that grows from 3.45mm to 3.8mm. That backs Gurman, Digital Chat Station and Jeff Pu on a second camera, but not the 48MP ultrawide resolution, chip or battery, so the full claim stays a Rumor. Update Nov 29: A South Korean tipster, relayed by GSMArena, says Apple is not adding a second speaker or making the Air 2 thinner; it keeps the current thickness but gets a bigger battery and a second (ultrawide) camera. That is consistent with the CAD leak on thickness and the dual-camera design; the chip and ultrawide resolution remain unverified, so it stays a Rumor. Update Dec 18: dummy units shared by YouTuber Max Tech show the Air 2's camera bump with the second camera is noticeably thicker than the first Air's, and he suggests the chassis will be thicker than the original 5.6mm. The camera island is narrower and shorter, and the Air 2 reuses the iPhone Duo's camera layout, flash and microphone (GSMArena). Dummies back the dual-camera design; the thicker body conflicts with earlier CAD leaks of an unchanged 5.6mm, and chip and resolution claims remain unverified, so it stays a Rumor.",
       "sources": [
         {
           "name": "GSMArena (Nov 29, Korean tipster)",
@@ -2742,6 +2746,10 @@
         {
           "name": "GSMArena",
           "url": "https://www.gsmarena.com/iphone_air_2_specs_surface_again_in_new_leak-news-75274.php"
+        },
+        {
+          "name": "GSMArena (Dec 18, dummy units)",
+          "url": "https://www.gsmarena.com/iphone_air_2_18_and_18e_dummy_units_detail_their_design_changes-news-75984.php"
         }
       ]
     },
@@ -3318,10 +3326,10 @@
       ],
       "status": "Active",
       "first_reported": "2026-11-04",
-      "updated": "2026-11-20",
+      "updated": "2026-12-19",
       "expected": "Early 2027 (speculation; possibly with Galaxy S27)",
       "claim": "Samsung will launch ear-hook fitness earbuds, model SM-R545 and codenamed Galaxy T1, in several markets including the US.",
-      "why": "The earbuds passed the FCC on Nov 4 (IDs ZCASMR545L and ZCASMR545R, case EP-QR545) after certifications in China, South Korea and Indonesia, and the filings mention a 'T1 Project'. That is strong evidence a product is coming, as Android Authority reports. The retail name, price and early-2027 timing are not confirmed; earlier leaks of a 595mAh case and a fit test come from software code. Update Nov 19: SammyGuru found the earbuds in the One UI 9.5 beta under the name Galaxy Buds Active: in-ear with ear hooks, IP68, ANC, 360 Audio (no head tracking), up to 96kHz audio and Auracast, apparently without wear detection (Android Authority). Samsung's own software naming them makes the product even more certain, but price and date are still unknown, so it stays Likely. Update Nov 20: GSMArena adds that the One UI 9.5 code lists adjustable ANC, 96kHz Ultra High Quality audio, Auto Switch and a fit test, but no in-ear detection, and notes they appear in the same beta as the Galaxy Studio headphones expected with the S27. Still no date or price; stays Likely.",
+      "why": "The earbuds passed the FCC on Nov 4 (IDs ZCASMR545L and ZCASMR545R, case EP-QR545) after certifications in China, South Korea and Indonesia, and the filings mention a 'T1 Project'. That is strong evidence a product is coming, as Android Authority reports. The retail name, price and early-2027 timing are not confirmed; earlier leaks of a 595mAh case and a fit test come from software code. Update Nov 19: SammyGuru found the earbuds in the One UI 9.5 beta under the name Galaxy Buds Active: in-ear with ear hooks, IP68, ANC, 360 Audio (no head tracking), up to 96kHz audio and Auracast, apparently without wear detection (Android Authority). Samsung's own software naming them makes the product even more certain, but price and date are still unknown, so it stays Likely. Update Nov 20: GSMArena adds that the One UI 9.5 code lists adjustable ANC, 96kHz Ultra High Quality audio, Auto Switch and a fit test, but no in-ear detection, and notes they appear in the same beta as the Galaxy Studio headphones expected with the S27. Still no date or price; stays Likely. Update Dec 18: Samsung's Galaxy Buds Active (the Galaxy T1 ear-hook earbuds) and Galaxy Studio headphones both appeared on the Bluetooth SIG certification platform, a sign they are moving closer to release; the listings add no specs, and price and date are still unknown (SamMobile). Stays Likely.",
       "sources": [
         {
           "name": "Android Authority (Buds Active in One UI 9.5)",
@@ -3338,6 +3346,10 @@
         {
           "name": "GSMArena (feature leak)",
           "url": "https://www.gsmarena.com/samsungs_galaxy_buds_active_sport_earbuds_leak_with_highend_features-news-75554.php"
+        },
+        {
+          "name": "SamMobile (Dec 18, Bluetooth SIG)",
+          "url": "https://www.sammobile.com/news/galaxy-buds-active-galaxy-studio-clear-another-hurdle-launch/"
         }
       ]
     },
@@ -4550,7 +4562,7 @@
     {
       "status": "Active",
       "first_reported": "2026-11-19",
-      "updated": "2026-11-20",
+      "updated": "2026-12-19",
       "id": "samsung-origin-android-laptops",
       "title": "Samsung readies 14- and 16-inch Android laptops codenamed 'Origin' with Snapdragon X Elite",
       "rating": "Likely",
@@ -4561,7 +4573,7 @@
       ],
       "expected": "Around or after the Galaxy S27 launch (early 2027, speculation)",
       "claim": "Samsung is building two Wi-Fi-only Android laptops, codenamed origin14 and origin16 (model numbers XE940XSA and XE960XSA), with a 12-core Snapdragon X Elite; the 16-inch model may have a touchscreen.",
-      "why": "Android Authority found the codenames, model numbers and chip profile in Samsung's own One UI 9.5 beta code, and an XE940XSA running Android 17 on a Snapdragon X Elite appeared on Geekbench in October. That is hard evidence of real devices. The branding (Googlebook or not), price and launch timing are unknown; the timing is Android Authority's guess. Update Nov 20: SamMobile found One UI 9.5 code showing Samsung will push its own Googlebook OS firmware updates to the Origin laptops, with a Samsung setup wizard, RAM Plus and McAfee scans but no Maintenance Mode. More evidence the laptops are real; still no name, price or date, so it stays Likely.",
+      "why": "Android Authority found the codenames, model numbers and chip profile in Samsung's own One UI 9.5 beta code, and an XE940XSA running Android 17 on a Snapdragon X Elite appeared on Geekbench in October. That is hard evidence of real devices. The branding (Googlebook or not), price and launch timing are unknown; the timing is Android Authority's guess. Update Nov 20: SamMobile found One UI 9.5 code showing Samsung will push its own Googlebook OS firmware updates to the Origin laptops, with a Samsung setup wizard, RAM Plus and McAfee scans but no Maintenance Mode. More evidence the laptops are real; still no name, price or date, so it stays Likely. Update Dec 18: a trade listing shows the 16-inch Origin with a 60.60Wh rated battery (likely marketed around 61.8Wh), and the 14-inch XE940XSA appeared in Korea's RRA database with 6GHz radio support, meaning Wi-Fi 6E or Wi-Fi 7 (SamMobile). More evidence the laptops are real; still no name, price or date, so it stays Likely.",
       "sources": [
         {
           "name": "Android Authority",
@@ -4570,13 +4582,17 @@
         {
           "name": "SamMobile (own firmware updates)",
           "url": "https://www.sammobile.com/news/one-ui-9-5-beta-samsung-distribute-own-firmware-updates-googlebook-laptops/"
+        },
+        {
+          "name": "SamMobile (Dec 18, battery and connectivity)",
+          "url": "https://www.sammobile.com/news/new-samsung-googlebook-leak-reveals-battery-connectivity-details/"
         }
       ]
     },
     {
       "status": "Active",
       "first_reported": "2026-11-19",
-      "updated": "2026-11-19",
+      "updated": "2026-12-19",
       "id": "samsung-galaxy-studio-headphones",
       "title": "Samsung's Galaxy Studio over-ear headphones have an 870mAh battery, ANC and wired audio",
       "rating": "Likely",
@@ -4585,7 +4601,7 @@
       ],
       "expected": "Not announced (no date)",
       "claim": "Samsung's upcoming Galaxy Studio headphones have an 870mAh battery, USB-C charging and wired audio (plus 3.5mm support), ANC, wear detection, touch controls, 360 Audio with head tracking, Auracast and Samsung Find.",
-      "why": "SammyGuru found the headphones and their feature list in Samsung's One UI 9.5 firmware, reported by SamMobile, Android Authority and The Verge. Firmware references are strong evidence that the product exists, but whether it has a dedicated 3.5mm port is unclear, and price and launch date are unknown.",
+      "why": "SammyGuru found the headphones and their feature list in Samsung's One UI 9.5 firmware, reported by SamMobile, Android Authority and The Verge. Firmware references are strong evidence that the product exists, but whether it has a dedicated 3.5mm port is unclear, and price and launch date are unknown. Update Dec 18: Samsung's Galaxy Buds Active (the Galaxy T1 ear-hook earbuds) and Galaxy Studio headphones both appeared on the Bluetooth SIG certification platform, a sign they are moving closer to release; the listings add no specs, and price and date are still unknown (SamMobile). Stays Likely.",
       "sources": [
         {
           "name": "SamMobile",
@@ -4594,6 +4610,10 @@
         {
           "name": "The Verge",
           "url": "https://www.theverge.com/gadgets/1037474/samsungs-over-ear-studio-headphones-leak-in-one-ui-beta"
+        },
+        {
+          "name": "SamMobile (Dec 18, Bluetooth SIG)",
+          "url": "https://www.sammobile.com/news/galaxy-buds-active-galaxy-studio-clear-another-hurdle-launch/"
         }
       ]
     },
@@ -6822,7 +6842,7 @@
     {
       "status": "Active",
       "first_reported": "2026-12-06",
-      "updated": "2026-12-14",
+      "updated": "2026-12-19",
       "id": "honor-x10-note-7-5-inch",
       "title": "Honor X10 Note: a 7.5-inch 16:9 phone with an 8,800mAh battery, launching in December",
       "rating": "Confirmed",
@@ -6831,7 +6851,7 @@
       ],
       "expected": "Late December 2026 (China; pre-orders open)",
       "claim": "Honor will launch the X10 Note in China this month: a wide 7.5-inch 1080p LTPS LCD phone (16:9, centered punch-hole) with an entry-level 5G Snapdragon chip, SIM support, a 50MP rear camera and an 8,800mAh battery.",
-      "why": "Photos of the device on a store display appeared on Weibo on Dec 5, and Honor's general manager for tablets and IoT reshared them and replied that 'it is a phone itself', which confirms the product is real. The specs and December timing come from tipster Digital Chat Station (Gizmochina, IT Home). Honor has not announced it or a price, so Likely rather than Confirmed. Update Dec 14: Honor opened pre-orders in China (its store and JD.com) for the device, officially named Honor Tablet X10 Note, confirming the 7.5-inch LCD and 50MP rear camera, with sales expected at the end of December (GSMArena). The product, size and timing are now official, so Confirmed; the chip and 8,800mAh battery still come from Digital Chat Station. Note Honor sells it under its tablet brand.",
+      "why": "Photos of the device on a store display appeared on Weibo on Dec 5, and Honor's general manager for tablets and IoT reshared them and replied that 'it is a phone itself', which confirms the product is real. The specs and December timing come from tipster Digital Chat Station (Gizmochina, IT Home). Honor has not announced it or a price, so Likely rather than Confirmed. Update Dec 14: Honor opened pre-orders in China (its store and JD.com) for the device, officially named Honor Tablet X10 Note, confirming the 7.5-inch LCD and 50MP rear camera, with sales expected at the end of December (GSMArena). The product, size and timing are now official, so Confirmed; the chip and 8,800mAh battery still come from Digital Chat Station. Note Honor sells it under its tablet brand. Update Dec 19: Honor confirmed on Weibo a 9,000mAh battery, above the 8,800mAh from Digital Chat Station's leak, plus anti-fraud protection, remote assistance, and drop and water resistance, in Obsidian Black, Moon Shadow White and Lucky Red (GSMArena). The chip is still unconfirmed.",
       "sources": [
         {
           "name": "GSMArena (Dec 14, pre-orders)",
@@ -6844,6 +6864,10 @@
         {
           "name": "IT Home (Chinese)",
           "url": "https://www.ithome.com/1/037/459.htm"
+        },
+        {
+          "name": "GSMArena (Dec 19, confirmed details)",
+          "url": "https://www.gsmarena.com/honor_confirms_key_details_about_the_upcoming_tablet_x10_note-news-75981.php"
         }
       ]
     },
@@ -7318,10 +7342,10 @@
         "chips",
         "gaming"
       ],
-      "status": "Active",
+      "status": "Resolved",
       "first_reported": "2026-12-11",
-      "updated": "2026-12-11",
-      "expected": "Shipments late December 2026 or early January 2027 (China, reported)",
+      "updated": "2026-12-19",
+      "expected": "On sale in China Dec 2026 (limited run)",
       "claim": "NVIDIA has agreed with some board partners to resume making and selling the 8GB GeForce RTX 3070 Ti, with shipments in China from late December or early January.",
       "why": "Single sourced to China's Board Channels forum, relayed by VideoCardz, TechRadar and others. It follows the RTX 3060's unannounced comeback earlier this year, which did happen, and building Ampere on Samsung 8nm would avoid using TSMC capacity, so it is plausible. NVIDIA has not commented, and there is no word on other regions or pricing. Rumor.",
       "sources": [
@@ -7332,8 +7356,13 @@
         {
           "name": "TechRadar (Dec 10)",
           "url": "https://www.techradar.com/computing/gpu/nvidias-next-trick-is-to-resurrect-the-rtx-3070-ti-rumor-claims-are-more-past-gen-gpus-coming-as-band-aids-for-the-rtx-5000-stock-shortage"
+        },
+        {
+          "name": "Tom's Hardware (Dec 18, Gainward sale)",
+          "url": "https://www.tomshardware.com/pc-components/gpus/nvidias-rtx-3070-ti-is-officially-back-from-the-dead-in-a-limited-run-and-it-costs-more-than-the-rtx-5060"
         }
-      ]
+      ],
+      "outcome": "Partly correct. The RTX 3070 Ti is back on sale in China: Gainward is selling a limited-run RTX 3070 Ti 追风 (Chasing Wind) X3 OC for RMB 3,648. But production was not restarted. The cards use leftover GA102 chips (the die from the RTX 3080 Ti, relabeled) with 2022 date codes, and reports now say the card is not back in production (Tom's Hardware, Dec 18)."
     },
     {
       "id": "iphone-air-3-not-on-roadmap",
@@ -8226,6 +8255,87 @@
         {
           "name": "Gadgets 360 (Dec 18)",
           "url": "https://www.gadgets360.com/mobiles/news/oppo-reno-17-17c-india-launch-teaser-features-specifications-12482129"
+        }
+      ]
+    },
+    {
+      "id": "oneplus-16r-rebadged-turbo-7-pro",
+      "title": "OnePlus 16R is a rebadged OnePlus Turbo 7 Pro with Snapdragon 8 Gen 5 and an 8,700mAh battery",
+      "rating": "Rumor",
+      "categories": [
+        "android"
+      ],
+      "status": "Active",
+      "first_reported": "2026-12-19",
+      "updated": "2026-12-19",
+      "expected": "Not announced",
+      "claim": "The global OnePlus 16R (model CPH2945) is a rebadged version of China's Turbo 7 Pro, with the Snapdragon 8 Gen 5, an 8,700mAh battery, 100W wired charging with wired reverse charging, a 200MP main camera and an 8MP ultrawide.",
+      "why": "Firmware findings by leaker Abhishek Yadav, reported by Android Authority, list the Turbo 7 Pro's model number alongside CPH2945. The Snapdragon 8 Gen 5 would match the OnePlus 15R's chip, while the 8,700mAh battery would be up from 7,400mAh. The cameras contradict an earlier leak of three 50MP rear cameras, and OnePlus has said nothing. Rumor.",
+      "sources": [
+        {
+          "name": "Android Authority (Dec 18)",
+          "url": "https://www.androidauthority.com/oneplus-16r-specs-firmware-leak-3748480/"
+        }
+      ]
+    },
+    {
+      "id": "samsung-galaxy-s27-fe",
+      "title": "Samsung is developing a Galaxy S27 FE (SM-S751U)",
+      "rating": "Rumor",
+      "categories": [
+        "samsung",
+        "android"
+      ],
+      "status": "Active",
+      "first_reported": "2026-12-19",
+      "updated": "2026-12-19",
+      "expected": "Unknown (S26 FE launched in late summer 2026)",
+      "claim": "Samsung's next Fan Edition phone, the Galaxy S27 FE, is in development under model number SM-S751U.",
+      "why": "SammyGuru found an unnamed Samsung phone with model number SM-S751U in customs trade records; the Galaxy S26 FE is SM-S741, and the 'U' suffix suggests a US carrier version. The records show only the model number, with no specs, and Samsung has not commented. Rumor.",
+      "sources": [
+        {
+          "name": "Android Authority (Dec 18)",
+          "url": "https://www.androidauthority.com/galaxy-s27-fe-trade-records-3748470/"
+        }
+      ]
+    },
+    {
+      "id": "iqoo-wide-screen-bar-phone",
+      "title": "iQOO is making a 7-inch wide-screen bar phone with a 2:1 display",
+      "rating": "Rumor",
+      "categories": [
+        "android"
+      ],
+      "status": "Active",
+      "first_reported": "2026-12-19",
+      "updated": "2026-12-19",
+      "expected": "Not announced",
+      "claim": "iQOO will launch a wide-screen candybar phone with a 7-inch 2K display in an 18:9 / 2:1 aspect ratio, an ultra-high refresh rate and ultra-narrow symmetrical bezels made with LIPO technology, as part of a sub-series rather than the iQOO 17 line.",
+      "why": "A single Chinese rumor relayed by GSMArena, whose source cautions that these are early details. iQOO has not commented. Rumor.",
+      "sources": [
+        {
+          "name": "GSMArena (Dec 18)",
+          "url": "https://www.gsmarena.com/iqoo_is_joining_the_wide_screen_craze_new_rumor_claims-news-75988.php"
+        }
+      ]
+    },
+    {
+      "id": "amd-medusa-point-22-core-radeon-960m",
+      "title": "AMD's flagship 'Medusa Point' mobile APU has 22 cores and Radeon 960M graphics",
+      "rating": "Rumor",
+      "categories": [
+        "chips"
+      ],
+      "status": "Active",
+      "first_reported": "2026-12-19",
+      "updated": "2026-12-19",
+      "expected": "Ryzen AI 500 series (not announced)",
+      "claim": "AMD's next-generation Zen 6 'Medusa Point' mobile flagship has 22 CPU cores and 44 threads with integrated Radeon 960M graphics, and is about 30% faster than the previous Gorgon Point flagship in multi-core tests.",
+      "why": "An AMD engineering sample ('100-000001709-21_N_QQ', system MDS28) appeared on Geekbench with 22 cores/44 threads, scoring 3,105 single-core and 21,277 multi-core, about 30% above the Ryzen AI 9 HX 470. The OpenCL listing names Radeon 960M Graphics, and the GFX115E identifier suggests RDNA 3.5. The Medusa Point link is Tom's Hardware's inference from an engineering sample, and AMD has not announced it. Rumor.",
+      "sources": [
+        {
+          "name": "Tom's Hardware (Dec 18)",
+          "url": "https://www.tomshardware.com/pc-components/cpus/amds-22-core-medusa-point-apu-surfaces-with-radeon-960m-graphics-zen-6-engineering-sample-beats-last-gen-ryzen-ai-400-by-30-percent-in-published-multi-core-geekbench-result"
         }
       ]
     }

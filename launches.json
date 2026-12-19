@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18",
+  "updated": "2026-12-19",
   "items": [
     {
       "id": "gtc-berlin-2026",
@@ -7927,17 +7927,21 @@
       "status": "Expected",
       "price": "",
       "summary": "Honor's Tablet X10 Note, a phone-sized 7.5-inch 'phablet' with SIM support, is up for pre-order in China ahead of sales expected at the end of December.",
-      "details": "Honor opened pre-orders on its China store and JD.com in mid-December; the listings confirm a 7.5-inch LCD and a 50MP rear camera in three colors. Tipster Digital Chat Station adds the Snapdragon 4 Gen 2, a 16:9 screen, an 8,800mAh battery and stylus support (unconfirmed). Sales are expected toward the end of the month; no price yet (GSMArena). See our rumor tracker for the earlier leak.",
+      "details": "Honor opened pre-orders on its China store and JD.com in mid-December; the listings confirm a 7.5-inch LCD and a 50MP rear camera in three colors. Tipster Digital Chat Station adds the Snapdragon 4 Gen 2, a 16:9 screen, an 8,800mAh battery and stylus support (unconfirmed). Sales are expected toward the end of the month; no price yet (GSMArena). See our rumor tracker for the earlier leak. Update Dec 19: Honor confirmed on Weibo that the Tablet X10 Note has a 9,000mAh battery (not the leaked 8,800mAh) and a 7.5-inch eye-care display, plus anti-fraud protection and remote assistance so family members can help each other. Honor says it is drop-resistant and waterproof, and lists Obsidian Black, Moon Shadow White and Lucky Red colors with a 50MP rear camera; reservations are open on Honor's store, JD.com and Tmall (GSMArena).",
       "sources": [
         {
           "name": "GSMArena (Dec 14, pre-orders)",
           "url": "https://www.gsmarena.com/honor_tablet_x10_note_to_debut_soon_with_a_75inch_display_preorders_go_live-news-75898.php"
+        },
+        {
+          "name": "GSMArena (Dec 19, confirmed details)",
+          "url": "https://www.gsmarena.com/honor_confirms_key_details_about_the_upcoming_tablet_x10_note-news-75981.php"
         }
       ]
     },
     {
       "id": "openai-skydive-mac",
-      "name": "OpenAI Skydive (real-time computer use in ChatGPT for Mac)",
+      "name": "OpenAI Skydive (real-time computer use in ChatGPT for Mac and Windows)",
       "brand": "OpenAI",
       "categories": [
         "ai",
@@ -7950,7 +7954,7 @@
       "status": "Released",
       "price": "ChatGPT Pro ($100+/month) and Business Premium; uses the shared allowance",
       "summary": "Skydive lets you talk to ChatGPT on a Mac while it points at controls or clicks, types and works through tasks for you in real time.",
-      "details": "Launched Dec 14 in the ChatGPT desktop app for Mac. OpenAI says it is 17x faster than its existing voice mode and can click up to 300 times a minute in its fastest setting, running on GPT-6.3 Astra with a new real-time safety system. It is compute-hungry: TechCrunch reports the $100 Pro plan covers about 5 hours a week and the $500 plan about 25 hours before the allowance runs out (TechCrunch, The Verge, OpenAI release notes).",
+      "details": "Launched Dec 14 in the ChatGPT desktop app for Mac. OpenAI says it is 17x faster than its existing voice mode and can click up to 300 times a minute in its fastest setting, running on GPT-6.3 Astra with a new real-time safety system. It is compute-hungry: TechCrunch reports the $100 Pro plan covers about 5 hours a week and the $500 plan about 25 hours before the allowance runs out (TechCrunch, The Verge, OpenAI release notes). Update Dec 18: Skydive is now also available in the ChatGPT desktop app for Windows. Until Jan 2, 2027, ChatGPT Plus and Business Standard subscribers can try Skydive for free for one hour per week (The Verge).",
       "sources": [
         {
           "name": "TechCrunch (Dec 14)",
@@ -7963,6 +7967,10 @@
         {
           "name": "OpenAI ChatGPT release notes",
           "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
+        },
+        {
+          "name": "The Verge (Dec 18, Windows)",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control"
         }
       ]
     },
@@ -8126,7 +8134,7 @@
       "status": "Confirmed",
       "price": "",
       "summary": "Xiaomi has confirmed the Redmi Note 18 series for Dec 22 in China, including the first China-market Note Pro Max.",
-      "details": "Xiaomi announced the date on Weibo and opened pre-reservations on its online store. The Note 18 Pro Max is shown in two colors with a patterned back and a square dual-camera module; the standard Note 18 appears in silver with two rear cameras. Leaks (not confirmed) point to a 10,000mAh battery on the Pro Max and 8,888mAh on the base model (GSMArena). Update Dec 17: Xiaomi's Weibo teasers confirm a flat 1.5K display on the Note 18 Pro with up to 3,500 nits peak and 1 nit minimum brightness, IP66/IP68/IP69 ratings, and Sunny Sky (white) and Warm Clouds (blue) colors for the Pro Max; the event starts at 7 PM China time. Chips, batteries and prices are still unannounced (Gadgets 360). Update Dec 18: Xiaomi confirmed a 10,080mAh battery, photochromic back panel and IP69K water resistance for the Note 18 Pro Max ahead of the Dec 22 launch (Smartprix, The Tech Outlook).",
+      "details": "Xiaomi announced the date on Weibo and opened pre-reservations on its online store. The Note 18 Pro Max is shown in two colors with a patterned back and a square dual-camera module; the standard Note 18 appears in silver with two rear cameras. Leaks (not confirmed) point to a 10,000mAh battery on the Pro Max and 8,888mAh on the base model (GSMArena). Update Dec 17: Xiaomi's Weibo teasers confirm a flat 1.5K display on the Note 18 Pro with up to 3,500 nits peak and 1 nit minimum brightness, IP66/IP68/IP69 ratings, and Sunny Sky (white) and Warm Clouds (blue) colors for the Pro Max; the event starts at 7 PM China time. Chips, batteries and prices are still unannounced (Gadgets 360). Update Dec 18: Xiaomi confirmed a 10,080mAh battery, photochromic back panel and IP69K water resistance for the Note 18 Pro Max ahead of the Dec 22 launch (Smartprix, The Tech Outlook). Update Dec 19: Redmi confirmed three phones in the series and more Note 18 Pro Max details: 67W charging, 22.5W reverse wired charging, and a battery rated for at least 1,600 charge cycles before dropping below 80%, with a free replacement if that happens within four years (China only). It adds a Crystal Red color whose back reveals a star-like texture, a 1.5K AMOLED protected by Gorilla Glass Victus 2, and IP66/IP68/IP69/IP69K ratings (GSMArena).",
       "sources": [
         {
           "name": "Gadgets 360 (Dec 17, teasers)",
@@ -8139,6 +8147,10 @@
         {
           "name": "Smartprix (Dec 18)",
           "url": "https://www.smartprix.com/bytes/redmi-note-18-series-launch-date-confirmed-first-ever-pro-max-model-coming/"
+        },
+        {
+          "name": "GSMArena (Dec 19, Pro Max specs)",
+          "url": "https://www.gsmarena.com/redmi_note_18_pro_max_has_its_battery_capacity_officially_confirmed-news-75987.php"
         }
       ]
     },
@@ -8492,6 +8504,110 @@
         {
           "name": "GSMArena (Dec 18)",
           "url": "https://www.gsmarena.com/honor_magic9_pro_max_key_features-news-75971.php"
+        }
+      ]
+    },
+    {
+      "id": "gemini-helium",
+      "name": "Gemini Helium",
+      "brand": "Google",
+      "categories": [
+        "ai"
+      ],
+      "type": "AI model",
+      "date": "2026-12-18",
+      "date_label": "Dec 18, 2026 (rolling out globally)",
+      "precision": "day",
+      "status": "Released",
+      "price": "$1.50 / $7.50 per million input / output tokens",
+      "summary": "Google released Gemini Helium, a faster, more efficient lightweight model that replaces the month-old Gemini 4 Hydrogen, as Google drops version numbers from model names.",
+      "details": "Helium is built for high-volume workloads, parallel subagents and complex everyday tasks, and is the default model behind the new Gemini Agent. Google says it matches Hydrogen's top intelligence score while using over 40% fewer output tokens, cuts live coding costs by 20-30% at medium thinking, and scores 55 vs 50 for Hydrogen on the Artificial Analysis Intelligence Index. Pricing stays the same as Hydrogen, and the model has a 1M-token context window. Google says it is dropping generation numbers from model names to make it easier to pick the right model (9to5Google, Ars Technica, Android Authority).",
+      "sources": [
+        {
+          "name": "9to5Google (Dec 18)",
+          "url": "https://9to5google.com/2026/12/18/gemini-helium/"
+        },
+        {
+          "name": "Ars Technica (Dec 18)",
+          "url": "https://arstechnica.com/ai/2026/12/google-drops-ai-version-numbers-announces-gemini-helium-as-new-lightweight-option/"
+        },
+        {
+          "name": "Android Authority (Dec 18)",
+          "url": "https://www.androidauthority.com/google-introduces-gemini-helium-3748410/"
+        }
+      ]
+    },
+    {
+      "id": "chatgpt-gpt-live-1-2-video",
+      "name": "ChatGPT GPT-Live-1.2 with live video and screen sharing",
+      "brand": "OpenAI",
+      "categories": [
+        "ai"
+      ],
+      "type": "AI feature",
+      "date": "2026-12-18",
+      "date_label": "Dec 18, 2026 (iOS and Android)",
+      "precision": "day",
+      "status": "Released",
+      "price": "Live video and screen sharing for Plus, Pro, Business and Enterprise; Free and Go get GPT-Live-1.2 Quip",
+      "summary": "OpenAI's GPT-Live-1.2 voice model adds live video and screen sharing, so ChatGPT can listen, talk and see at the same time.",
+      "details": "GPT-Live-1.2 is the first OpenAI voice model with native full-duplex video: it processes speech and camera or screen frames continuously while deciding when to speak. Live video and screen sharing are available on iOS and Android for ChatGPT Plus, Pro, Business and Enterprise users, and the model is also the default voice in Codex and Dots calls. Free and Go users get GPT-Live-1.2 Quip, which improves intelligence and audio perception but lacks full-duplex video. OpenAI also added 15 new voices, for 41 across 11 languages (MacRumors, 9to5Mac, TechCrunch).",
+      "sources": [
+        {
+          "name": "MacRumors (Dec 18)",
+          "url": "https://www.macrumors.com/2026/12/18/chatgpt-voice-live-video/"
+        },
+        {
+          "name": "9to5Mac (Dec 18)",
+          "url": "https://9to5mac.com/2026/12/18/chatgpt-voice-iphone-gpt-live-video-screen-sharing/"
+        },
+        {
+          "name": "TechCrunch (Dec 18)",
+          "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/"
+        }
+      ]
+    },
+    {
+      "id": "rivian-r2-canada",
+      "name": "Rivian R2 (Canada)",
+      "brand": "Rivian",
+      "categories": [
+        "evs"
+      ],
+      "type": "Car",
+      "date": "2027-07-01",
+      "date_label": "Mid-2027 (Canada)",
+      "precision": "window",
+      "status": "Confirmed",
+      "price": "Not announced (Canada)",
+      "summary": "Rivian's Chief Software Officer says the R2 electric SUV will reach Canadian customers in mid-2027, with no Canadian price given.",
+      "details": "Chief Software Officer Wassym Bensaid replied on X on Dec 18 that 'R2 will be available for our Canadian customers mid 2027.' Rivian's Canadian site once listed the R2 for 2026 from C$66,500, but in February the launch moved to 2027 and the price was pulled. Every R2 is built in Normal, Illinois, and Canada has a 25% tariff on US-built vehicles, which Electrek says could push Canadian prices well above US levels (Electrek).",
+      "sources": [
+        {
+          "name": "Electrek (Dec 18)",
+          "url": "https://electrek.co/2026/12/18/rivian-r2-canada-mid-2027-price-tariff/"
+        }
+      ]
+    },
+    {
+      "id": "eve-thermostat",
+      "name": "Eve Thermostat",
+      "brand": "Eve",
+      "categories": [
+        "apple"
+      ],
+      "type": "Gadget",
+      "date": "2027-01-04",
+      "date_label": "Jan 4, 2027 (shipping starts; Eve Store first)",
+      "precision": "day",
+      "status": "Confirmed",
+      "price": "$129.95 (US), CA$189.95 (Canada)",
+      "summary": "Eve's Matter-over-Thread thermostat supports Apple Home's Adaptive Temperature and Clean Energy Guidance and starts shipping Jan 4, 2027 for $129.95.",
+      "details": "Announced Dec 18. Eve Thermostat works with the Home app's Adaptive Temperature, including Predict Arrival, and Clean Energy Guidance in the contiguous US. It needs the Eve app, the Home app and an Apple home hub that acts as a Thread border router (Apple HomeView, HomePod mini, second-generation HomePod or select Apple TV 4K); Adaptive Temperature requires iOS 26 or watchOS 26 for everyone in the home. No Eve account, cloud or subscription is required. It launches first through the Eve Store, with Amazon and other retailers later in Q1; an optional $24.95 Power Kit adds a C-wire for compatible systems (9to5Mac).",
+      "sources": [
+        {
+          "name": "9to5Mac (Dec 18)",
+          "url": "https://9to5mac.com/2026/12/18/eve-thermostat-apple-home-adaptive-temperature/"
         }
       ]
     }

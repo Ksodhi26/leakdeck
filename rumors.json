@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19",
+  "updated": "2026-12-20",
   "scale": {
     "Confirmed": "Announced by the company or shown in an official source.",
     "Likely": "Multiple credible outlets or hard evidence (certifications, databases, supply chain), but no official word.",
@@ -3504,7 +3504,7 @@
     {
       "status": "Active",
       "first_reported": "2026-11-05",
-      "updated": "2026-11-05",
+      "updated": "2026-12-20",
       "id": "redmi-turbo-6-max-11000mah",
       "title": "Redmi Turbo 6 Max packs an 11,000mAh battery",
       "rating": "Rumor",
@@ -3513,11 +3513,15 @@
       ],
       "expected": "Not announced (global version expected as Poco X9 Pro Max)",
       "claim": "The Redmi Turbo 6 Max will have an 11,000mAh (40.72Wh) battery, a 7-inch 2K 185Hz OLED and a Dimensity 9500s chip.",
-      "why": "A tipster GSMArena calls reliable described a Dimensity performance phone with a 7-inch 2K screen and an 11,000mAh battery without naming it; the match to the Turbo 6 Max is GSMArena's inference from earlier leaks. That would be a big step from the Turbo 5 Max's 9,000mAh. Xiaomi has not announced the phone, and global Poco versions often ship with smaller batteries.",
+      "why": "A tipster GSMArena calls reliable described a Dimensity performance phone with a 7-inch 2K screen and an 11,000mAh battery without naming it; the match to the Turbo 6 Max is GSMArena's inference from earlier leaks. That would be a big step from the Turbo 5 Max's 9,000mAh. Xiaomi has not announced the phone, and global Poco versions often ship with smaller batteries. Update Dec 20: Digital Chat Station now reports the phone may actually launch as the Redmi Turbo 6 Pro Max (aligning with the expected global Poco X9 Pro Max name), while reiterating the 7-inch 2K 185Hz screen, Dimensity 9 series chip, super-large battery with 100W charging, ultrasonic fingerprint sensor and metal frame (GSMArena, Dec 19).",
       "sources": [
         {
           "name": "GSMArena",
           "url": "https://www.gsmarena.com/redmi_turbo_6_maxs_battery_capacity_leaks_and_its_huge-news-75348.php"
+        },
+        {
+          "name": "GSMArena (Dec 19, Pro Max naming)",
+          "url": "https://www.gsmarena.com/redmi_turbo_6_max_may_not_be_called_that_after_all-news-75989.php"
         }
       ]
     },
@@ -3788,24 +3792,33 @@
       "outcome": "Mostly correct. The X500 (INR 1,19,999), X500 Pro (INR 1,49,999), 512GB X500 Pro Max (INR 1,79,999) and the INR 2,29,999 kit (sold as the Photography Kit) were exactly right, and the late-November launch happened on Nov 26. The one miss: the 256GB X500 Pro Max costs INR 1,64,999, not 1,59,999."
     },
     {
-      "status": "Active",
+      "status": "Resolved",
       "first_reported": "2026-11-11",
-      "updated": "2026-11-11",
+      "updated": "2026-12-20",
       "id": "oppo-a7-ultra-12000mah",
       "title": "Oppo A7 Ultra launches in December with a 12,000mAh battery",
-      "rating": "Rumor",
+      "rating": "Confirmed",
       "categories": [
         "android"
       ],
-      "expected": "December 2026 (China, tipster)",
+      "expected": "Dec 24, 2026 (China, official)",
       "claim": "Oppo will launch an A7 Ultra in December with a 12,000mAh battery and a large horizontal rear camera module.",
       "why": "The battery has hard evidence behind it: an Oppo phone numbered PNC110 appeared in China's MIIT database with a 12,000mAh cell, and updated MIIT images show a purple phone with a horizontal camera bar. The A7 Ultra name and December timing come only from tipster Digital Chat Station, who is usually reliable on Chinese phones, so linking PNC110 to the A7 Ultra is still an inference. Oppo has said nothing.",
       "sources": [
         {
           "name": "GSMArena",
           "url": "https://www.gsmarena.com/oppo_a7_ultra_tipped_to_launch_next_month_with_a_12000mah_battery-news-75437.php"
+        },
+        {
+          "name": "GizChina (Dec 18, official date)",
+          "url": "https://www.gizchina.com/oppo-phones-2/oppo-a7-ultra-arrives-december-24-with-a-12000mah-battery-outlasting-the-10080mah-redmi-note-18-pro-max-on-paper"
+        },
+        {
+          "name": "Tech Prolonged (Dec 19, official)",
+          "url": "https://techprolonged.com/2026/12/oppo-a7-ultra-with-12000mah-battery-launches-on-24-december/"
         }
-      ]
+      ],
+      "outcome": "Correct. Oppo officially announced the A7 Ultra for a December 24, 2026 launch in China with a 12,000mAh-class (11,900mAh typical) battery, 80W fast charging, Glacier battery management chip, heavy-duty drop resistance and a wide horizontal rear camera bar, with pre-orders open (GizChina / Tech Prolonged, Dec 18-19)."
     },
     {
       "status": "Active",
@@ -8336,6 +8349,26 @@
         {
           "name": "Tom's Hardware (Dec 18)",
           "url": "https://www.tomshardware.com/pc-components/cpus/amds-22-core-medusa-point-apu-surfaces-with-radeon-960m-graphics-zen-6-engineering-sample-beats-last-gen-ryzen-ai-400-by-30-percent-in-published-multi-core-geekbench-result"
+        }
+      ]
+    },
+    {
+      "id": "peugeot-e-t16-hyper-hatch-production",
+      "title": "Peugeot plans to put its 805 hp e-T16 electric rally hyper hatch into series production",
+      "rating": "Rumor",
+      "categories": [
+        "evs"
+      ],
+      "status": "Active",
+      "first_reported": "2026-12-20",
+      "updated": "2026-12-20",
+      "expected": "Not announced",
+      "claim": "Peugeot is building a business case to put its 805 hp all-wheel-drive e-T16 electric rally concept into regular series production, targeting 0-62 mph in 2.5 seconds and a 193 mph top speed.",
+      "why": "Reported by UK outlet Autocar and relayed by Electrek (Dec 20). The e-T16 concept debuted at the October Paris Motor Show at ~1,630 kg with near-50:50 weight distribution and inboard double-wishbone suspension, following Renault's 580 hp R5 Turbo 3E. Peugeot has not confirmed production or pricing, and a business case is still far from a green light, so it stays a Rumor.",
+      "sources": [
+        {
+          "name": "Electrek (Dec 20, via Autocar)",
+          "url": "https://electrek.co/2026/12/20/rumor-peugeot-plans-to-make-its-805-hp-reborn-rally-racer-a-reality/"
         }
       ]
     }

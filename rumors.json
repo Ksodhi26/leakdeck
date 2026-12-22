@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21",
+  "updated": "2026-12-22",
   "scale": {
     "Confirmed": "Announced by the company or shown in an official source.",
     "Likely": "Multiple credible outlets or hard evidence (certifications, databases, supply chain), but no official word.",
@@ -126,14 +126,18 @@
       ],
       "status": "Active",
       "first_reported": "2026-11-06",
-      "updated": "2026-11-07",
-      "expected": "Not announced (Oppo foldables usually launch early in the year)",
+      "updated": "2026-12-22",
+      "expected": "After Chinese New Year (Feb 6, 2027) to end of March 2027 in China, per tipster; Europe timing not announced",
       "claim": "Oppo's next book-style foldable, the Find N7, will be sold in Europe, a first for an Oppo-branded foldable.",
-      "why": "Oppo reportedly confirmed European availability to creator Nixanbal (via GSMArena and 9to5Google). It comes from the company, but second-hand and without a date or price; a March 2027 timing is only an inference from past launches. The rumored wide form factor is not part of this claim.",
+      "why": "Oppo reportedly confirmed European availability to creator Nixanbal (via GSMArena and 9to5Google). It comes from the company, but second-hand and without a date or price; a March 2027 timing is only an inference from past launches. The rumored wide form factor is not part of this claim. Update Dec 22: GSMArena again says the Find N7 is officially headed to Europe after the Find N6 skipped it, and Digital Chat Station says its China launch is tentatively set for after Chinese New Year, sometime between Feb 7 and Mar 31, 2027. Stays Likely (GSMArena).",
       "sources": [
         {
           "name": "9to5Google",
           "url": "https://9to5google.com/2026/11/06/oppo-find-n7-global-launch-confirmed/"
+        },
+        {
+          "name": "GSMArena (Dec 22, timing)",
+          "url": "https://www.gsmarena.com/oppos_new_launch_plans_for_the_find_n7_the_pocket_camera_and_the_wide_candybar_leak-news-76012.php"
         }
       ]
     },
@@ -1699,9 +1703,9 @@
         "android",
         "chips"
       ],
-      "status": "Active",
+      "status": "Resolved",
       "first_reported": "2026-10-20",
-      "updated": "2026-10-20",
+      "updated": "2026-12-22",
       "expected": "Galaxy S27 launch (early 2027)",
       "claim": "Exynos versions of the Galaxy S27 will use a new 4nm Samsung M2700 modem with Release 18 support, better satellite connectivity and idle power use on par with rivals; the Galaxy S28 follows with a 2nm M2800.",
       "why": "Reported by Korean outlet The Elec from an unnamed source, relayed by Android Authority and SamMobile. The Elec has a decent supply-chain record, but no performance figures were given and Samsung has not commented.",
@@ -1709,8 +1713,17 @@
         {
           "name": "Android Authority (citing The Elec)",
           "url": "https://www.androidauthority.com/samsung-galaxy-s27-cellular-upgrade-modem-3725448/"
+        },
+        {
+          "name": "Android Authority (Dec 22, official)",
+          "url": "https://www.androidauthority.com/samsung-exynos-modem-2700-3749078/"
+        },
+        {
+          "name": "SamMobile (Dec 22, official)",
+          "url": "https://www.sammobile.com/news/samsung-exynos-modem-2700-galaxy-s27-smaller-more-power-efficient/"
         }
-      ]
+      ],
+      "outcome": "Mostly correct. Samsung announced the Exynos Modem 2700 on Dec 22: a 4nm modem with improved satellite connectivity, expected in some Galaxy S27 phones, and Samsung calls it smaller and more efficient. But Samsung says it supports 3GPP Release 19 (with 5G NR-NTN and LTE satellite), not the Release 18 in the report, and the Galaxy S28's M2800 is still unconfirmed (Android Authority, SamMobile)."
     },
     {
       "id": "xiaomi-18-pro-europe-prices",
@@ -4069,7 +4082,7 @@
     {
       "status": "Active",
       "first_reported": "2026-11-13",
-      "updated": "2026-11-14",
+      "updated": "2026-12-22",
       "id": "oppo-fuyao-gimbal-camera-2026",
       "title": "Oppo's 'Fuyao' pocket gimbal camera debuts by the end of 2026",
       "rating": "Rumor",
@@ -4078,7 +4091,7 @@
       ],
       "expected": "By end of 2026 (tipster)",
       "claim": "Oppo will launch a pocket gimbal camera, codenamed Fuyao, before the end of 2026; its wide-screen foldable (likely Find N7) with a 2nm Snapdragon chip and a 16:9 'Reno X' bar phone are also near launch.",
-      "why": "From Weibo tipster Digital Chat Station, relayed by GSMArena and Android Headlines. Earlier rumors gave the camera a 200MP 1/1.12-inch sensor and Hasselblad branding. Digital Chat Station has a decent record on Oppo, but this is one tipster with no official teaser, and the year-end timing leaves little room.",
+      "why": "From Weibo tipster Digital Chat Station, relayed by GSMArena and Android Headlines. Earlier rumors gave the camera a 200MP 1/1.12-inch sensor and Hasselblad branding. Digital Chat Station has a decent record on Oppo, but this is one tipster with no official teaser, and the year-end timing leaves little room. Update Dec 22: Digital Chat Station now says the Pocket gimbal camera needs more polishing and may only arrive after Chinese New Year (Feb 6, 2027), which would miss the end-of-2026 timing. Not resolved yet because 2026 is not over and Oppo has not announced a date (GSMArena).",
       "sources": [
         {
           "name": "GSMArena",
@@ -4087,6 +4100,10 @@
         {
           "name": "Android Headlines",
           "url": "https://www.androidheadlines.com/2026/11/oppo-is-working-on-three-first-of-a-kind-products-wide-foldable-a-wide-phone-and-a-gimbal-camera.html"
+        },
+        {
+          "name": "GSMArena (Dec 22, delay report)",
+          "url": "https://www.gsmarena.com/oppos_new_launch_plans_for_the_find_n7_the_pocket_camera_and_the_wide_candybar_leak-news-76012.php"
         }
       ]
     },
@@ -5735,9 +5752,9 @@
       ]
     },
     {
-      "status": "Active",
+      "status": "Resolved",
       "first_reported": "2026-11-26",
-      "updated": "2026-12-17",
+      "updated": "2026-12-22",
       "id": "redmi-note-18-5g-45w-certified",
       "title": "Redmi Note 18 5G passes 3C certification with 45W charging",
       "rating": "Likely",
@@ -5759,8 +5776,17 @@
         {
           "name": "GSMArena (Dec 16, launch date)",
           "url": "https://www.gsmarena.com/redmi_note_18_series_to_debut_next_week_will_include_a_pro_max_variant-news-75925.php"
+        },
+        {
+          "name": "CNMO (Chinese, Dec 22 launch)",
+          "url": "https://phone.cnmo.com/news/825171.html"
+        },
+        {
+          "name": "ShiftDelete (Dec 22, launch)",
+          "url": "https://shiftdelete.net/en/redmi-note-18-pro-max-launch-price-specs-china"
         }
-      ]
+      ],
+      "outcome": "Correct. Xiaomi launched the Redmi Note 18 in China on Dec 22 with an 8,888mAh battery and 45W wired charging (plus 22.5W reverse charging), alongside the Snapdragon 4 Gen 4 and a 7-inch AMOLED, from 1,499 yuan (CNMO, ShiftDelete, TechRaman)."
     },
     {
       "status": "Active",
@@ -5986,7 +6012,7 @@
     {
       "status": "Active",
       "first_reported": "2026-11-27",
-      "updated": "2026-11-27",
+      "updated": "2026-12-22",
       "id": "oppo-three-wide-phones-2027",
       "title": "Oppo plans three wide-screen candybar phones in 2027",
       "rating": "Rumor",
@@ -5995,11 +6021,15 @@
       ],
       "expected": "2027 (one late in the year; no dates)",
       "claim": "Oppo has three wide phones planned for 2027: a 6.35-inch Find X10-series flagship with a Dimensity 9-series chip, a slim photography-focused model (possibly Reno X), and a successor to the first model late in the year.",
-      "why": "From Digital Chat Station on Weibo via GSMArena. DCS has a decent record on Chinese phones, and several brands are reportedly chasing the wide format after Huawei's Pura X, but names and timing are vague and Oppo has said nothing. Rumor.",
+      "why": "From Digital Chat Station on Weibo via GSMArena. DCS has a decent record on Chinese phones, and several brands are reportedly chasing the wide format after Huawei's Pura X, but names and timing are vague and Oppo has said nothing. Rumor. Update Dec 22: Digital Chat Station says Oppo's 6.35-inch wide candybar phone is tentatively set to launch after Chinese New Year (Feb 6, 2027), and that Oppo is considering upgrading it from the Dimensity 9600M to the 2nm Dimensity 9600 Pro, with a 9600M version kept as an A/B test. Stays a Rumor (GSMArena).",
       "sources": [
         {
           "name": "GSMArena",
           "url": "https://www.gsmarena.com/oppo_is_planning_three_wide_candybar_phones_for_2027-news-75664.php"
+        },
+        {
+          "name": "GSMArena (Dec 22)",
+          "url": "https://www.gsmarena.com/oppos_new_launch_plans_for_the_find_n7_the_pocket_camera_and_the_wide_candybar_leak-news-76012.php"
         }
       ]
     },
@@ -6228,7 +6258,7 @@
     {
       "status": "Active",
       "first_reported": "2026-11-30",
-      "updated": "2026-12-17",
+      "updated": "2026-12-22",
       "id": "honor-x90-pro-max-13500mah",
       "title": "Honor X90 Pro Max brings a 13,500mAh battery in December",
       "rating": "Likely",
@@ -6237,7 +6267,7 @@
       ],
       "expected": "Pre-orders open in China; launch date not announced",
       "claim": "Honor's next big-battery phone is called the X90 Pro Max and launches in China in December with a nearly 7-inch 1.5K display, a 13,500mAh battery with 90W wired charging and a mid-range chip.",
-      "why": "From tipster Digital Chat Station, relayed by GSMArena; the same tipster leaked the 13,500mAh X-series phone earlier this month. DCS has a good record on Chinese phones, but it is one leaker and Honor has announced nothing. The X80 Pro Max launched in June with 11,000mAh, so a bigger cell fits the trend. Rumor. Update Dec 17: Honor officially teased the X90 Pro Max on Weibo and opened pre-orders in China (red with a gold frame and a koi engraving), confirming the name and an imminent launch. No date or specs yet, so the 13,500mAh battery and 90W charging are still the tipster's; re-rated Likely (GSMArena).",
+      "why": "From tipster Digital Chat Station, relayed by GSMArena; the same tipster leaked the 13,500mAh X-series phone earlier this month. DCS has a good record on Chinese phones, but it is one leaker and Honor has announced nothing. The X80 Pro Max launched in June with 11,000mAh, so a bigger cell fits the trend. Rumor. Update Dec 17: Honor officially teased the X90 Pro Max on Weibo and opened pre-orders in China (red with a gold frame and a koi engraving), confirming the name and an imminent launch. No date or specs yet, so the 13,500mAh battery and 90W charging are still the tipster's; re-rated Likely (GSMArena). Update Dec 22: Honor showed the X90 Pro Max in white, black and the koi-engraved red, still without specs. A tipster's spec list repeats the 13,500mAh battery and 90W charging and adds a 6.96-inch 120Hz 1.5K screen, Dimensity 7550 Elite and five memory options (GSMArena). Tech-ish notes a tipster said on Dec 13 that the launch slipped to January 2027, and Honor's reservation notice runs to a placeholder date of Jan 20, 2027. Stays Likely.",
       "sources": [
         {
           "name": "GSMArena (Dec 17, pre-order)",
@@ -6246,6 +6276,14 @@
         {
           "name": "GSMArena",
           "url": "https://www.gsmarena.com/honor_x90_pro_max_specifications_and_launch_timeline_leak-news-75692.php"
+        },
+        {
+          "name": "GSMArena (Dec 21, colors and specs)",
+          "url": "https://www.gsmarena.com/honor_shows_off_the_x90_pro_maxs_colors_while_a_live_image_leaks-news-76006.php"
+        },
+        {
+          "name": "Tech-ish (Dec 21)",
+          "url": "https://tech-ish.com/2026/12/21/honor-x90-pro-max-reservations-battery-leak/"
         }
       ]
     },
@@ -8218,16 +8256,16 @@
     {
       "id": "iphone-18-no-camera-bump",
       "title": "Standard iPhone 18 ditches the pill-shaped camera bump for flush-mounted lenses",
-      "rating": "Rumor",
+      "rating": "Likely",
       "categories": [
         "apple"
       ],
       "status": "Active",
       "first_reported": "2026-12-18",
-      "updated": "2026-12-18",
+      "updated": "2026-12-22",
       "expected": "Spring 2027",
       "claim": "The standard iPhone 18 drops the raised pill-shaped camera island in favor of two separate lenses protruding directly from a flat glass back panel.",
-      "why": "Shown on alleged dummy units posted by Vadim Yuryev and covered by MacRumors and 9to5Mac, alongside matching iPhone 18e and dual-camera iPhone Air 2 dummies. Dummy units often reflect leaked CADs but can miss final industrial design details; Apple has not commented. Rumor.",
+      "why": "Shown on alleged dummy units posted by Vadim Yuryev and covered by MacRumors and 9to5Mac, alongside matching iPhone 18e and dual-camera iPhone Air 2 dummies. Dummy units often reflect leaked CADs but can miss final industrial design details; Apple has not commented. Rumor. Update Dec 22: Leaker Fixed Focus Digital says Apple plans a thin, flat sheet of glass for the back of the standard iPhone 18 to cut costs, letting it share a manufacturing process (and possibly the same rear panel) with the iPhone 18e, and says dummies outside China match. 9to5Mac notes the cost rationale fits the design and calls the leak likely accurate, though an earlier November dummy kept the pill-shaped bump. Re-rated Likely.",
       "sources": [
         {
           "name": "MacRumors (Dec 17)",
@@ -8236,6 +8274,14 @@
         {
           "name": "9to5Mac (Dec 18)",
           "url": "https://9to5mac.com/2026/12/18/iphone-18-iphone-air-2-dummy-leaks/"
+        },
+        {
+          "name": "MacRumors (Dec 21, sculpted glass)",
+          "url": "https://www.macrumors.com/2026/12/21/iphone-18-to-drop-sculpted-glass-back/"
+        },
+        {
+          "name": "9to5Mac (Dec 22, cost cutting)",
+          "url": "https://9to5mac.com/2026/12/22/iphone-18-camera-changes-intended-to-cut-costs-says-leaker/"
         }
       ]
     },
@@ -8404,11 +8450,15 @@
       "updated": "2026-12-21",
       "expected": "Not announced (future Galaxy Watch, possibly Watch Ultra 3)",
       "claim": "Samsung's mobile division is testing Micro LED watch panels from Samsung Display, which could bring higher brightness and no burn-in, and the Galaxy Watch Ultra 3 could be the first model to use one.",
-      "why": "Reported by SamMobile and relayed by Android Authority. Samsung Display's prototype panel reaches 6,000 nits and is in trial production, and Samsung Display took a stake in ams Osram for Micro LED chips. Cost and yields are still hurdles, and no model or date is set, so Rumor.",
+      "why": "Reported by SamMobile and relayed by Android Authority. Samsung Display's prototype panel reaches 6,000 nits and is in trial production, and Samsung Display took a stake in ams Osram for Micro LED chips. Cost and yields are still hurdles, and no model or date is set, so Rumor. Update Dec 22: GSMArena relayed the same Korean report, adding that Samsung Display finished a pilot line for smartwatch Micro LED panels this year and is running trial production, while noting Micro LED still draws more power than OLED and costs much more. No model or date; stays a Rumor.",
       "sources": [
         {
           "name": "SamMobile (Dec 21)",
           "url": "https://www.sammobile.com/news/major-galaxy-watch-upgrade-micro-led-screens/"
+        },
+        {
+          "name": "GSMArena (Dec 21)",
+          "url": "https://www.gsmarena.com/the_next_galaxy_watch_could_ditch_oled_for_something_brighter-news-76010.php"
         }
       ]
     },
@@ -8453,6 +8503,71 @@
         {
           "name": "TechNode (Dec 21)",
           "url": "https://technode.com/2026/12/21/moonshot-ai-reportedly-begins-testing-kimi-k3-2-flash-with-1-million-token-context-window/"
+        }
+      ]
+    },
+    {
+      "id": "honor-flagship-magnetic-charging-feb-2027",
+      "title": "An Honor flagship launching in late February 2027 gets MagSafe-style magnetic wireless charging",
+      "rating": "Rumor",
+      "categories": [
+        "android"
+      ],
+      "status": "Active",
+      "first_reported": "2026-12-22",
+      "updated": "2026-12-22",
+      "expected": "Late February 2027 (tipster)",
+      "claim": "An upcoming Honor flagship due in late February 2027 will be Honor's first phone with built-in MagSafe-style magnets for wireless charging, using inner and outer magnetic rings rather than Apple's single large ring, likely under the Qi2 Magnetic Power Profile.",
+      "why": "From Weibo tipster Fixed Focus Digital, relayed by Android Authority and GSMArena. The post did not name the brand, but the emoji and comments point to Honor, and the model is unnamed; Android Authority speculates it could be a Magic V7 foldable. One tipster, no confirmation from Honor, so Rumor.",
+      "sources": [
+        {
+          "name": "Android Authority (Dec 22)",
+          "url": "https://www.androidauthority.com/honor-flagship-phone-magnets-qi-2-3749022/"
+        },
+        {
+          "name": "GSMArena (Dec 22)",
+          "url": "https://www.gsmarena.com/honors_next_flagship_tipped_to_feature_magnetic_wireless_charging_support-news-76021.php"
+        }
+      ]
+    },
+    {
+      "id": "googlebook-mini-pc-lime",
+      "title": "Google is developing a Googlebook OS mini PC, codenamed 'Google Lime'",
+      "rating": "Rumor",
+      "categories": [
+        "chips",
+        "android"
+      ],
+      "status": "Active",
+      "first_reported": "2026-12-21",
+      "updated": "2026-12-21",
+      "expected": "Unknown",
+      "claim": "Google is working on a desktop/mini PC version of its Googlebook platform, codenamed 'Google Lime', built on the 'Fatcat' reference baseboard used by Googlebooks, with no battery and output to an external monitor over USB-C.",
+      "why": "Chrome Unboxed found Chromium Gerrit changes describing 'Google Lime' as a 'desktop/mini PC variant on the Fatcat baseboard', omitting laptop-only parts like touchscreens and touchpads, relayed by Android Authority. Code references show development work, not a product plan, and there are no specs, maker or date. Rumor.",
+      "sources": [
+        {
+          "name": "Android Authority (Dec 21)",
+          "url": "https://www.androidauthority.com/googlebook-os-mini-pc-evidence-3748896/"
+        }
+      ]
+    },
+    {
+      "id": "xbox-elite-3-swappable-faceplates",
+      "title": "Microsoft's Xbox Elite Series 3 controller gets swappable faceplates and a cloud-gaming pairing button",
+      "rating": "Likely",
+      "categories": [
+        "gaming"
+      ],
+      "status": "Active",
+      "first_reported": "2026-12-21",
+      "updated": "2026-12-21",
+      "expected": "Not announced",
+      "claim": "The Xbox Elite Series 3 controller has swappable faceplates, including Xbox 25th anniversary, Fable and Halo designs, plus two scroll wheels on the bottom, a built-in OLED status screen and a pairing button that can connect directly to Xbox Cloud Gaming servers.",
+      "why": "Windows Central published renders from sources it describes as verified but unauthorized, relayed by The Verge; they match earlier Reddit findings of swappable faceplates in Xbox Design Lab source code. Repeated, consistent leaks from different places make this Likely, but Microsoft has not announced the controller, a price or a date.",
+      "sources": [
+        {
+          "name": "The Verge (Dec 21)",
+          "url": "https://www.theverge.com/tech/1060167/microsoft-xbox-elite-3-controller-gamepad-leak-customizable-faceplate"
         }
       ]
     }

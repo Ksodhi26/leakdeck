@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22",
+  "updated": "2026-12-23",
   "scale": {
     "Confirmed": "Announced by the company or shown in an official source.",
     "Likely": "Multiple credible outlets or hard evidence (certifications, databases, supply chain), but no official word.",
@@ -8568,6 +8568,164 @@
         {
           "name": "The Verge (Dec 21)",
           "url": "https://www.theverge.com/tech/1060167/microsoft-xbox-elite-3-controller-gamepad-leak-customizable-faceplate"
+        }
+      ]
+    },
+    {
+      "id": "spacex-broadcom-custom-ai-chip",
+      "title": "SpaceX is co-developing a custom AI chip with Broadcom",
+      "rating": "Shaky",
+      "categories": [
+        "ai",
+        "chips"
+      ],
+      "status": "Active",
+      "first_reported": "2026-12-23",
+      "updated": "2026-12-23",
+      "expected": "Mid-2028 to 2029 production (reported)",
+      "claim": "SpaceX is reportedly designing a ground-based custom AI chip with Broadcom to reduce Nvidia reliance, with TSMC (not Musk's Terafab) handling fabrication starting as early as mid-2028 or 2029.",
+      "why": "Reuters cited two people briefed on the plans (relayed by TechRadar on Dec 23), but Elon Musk directly dismissed the report on X with 'Not true' without saying which details he disputes. Conflicting Reuters sources and an explicit denial from Musk put this at Shaky.",
+      "sources": [
+        {
+          "name": "TechRadar (Dec 23)",
+          "url": "https://www.techradar.com/pro/spacex-is-reportedly-working-on-its-own-ai-chip-with-broadcom-but-elon-musk-says-its-not-true-at-least-for-now"
+        }
+      ]
+    },
+    {
+      "id": "intel-crescent-island-china-22b",
+      "title": "Chinese cloud giants commit $16B-$22B for over 2 million Intel Crescent Island AI GPUs",
+      "rating": "Rumor",
+      "categories": [
+        "chips",
+        "ai"
+      ],
+      "status": "Active",
+      "first_reported": "2026-12-22",
+      "updated": "2026-12-23",
+      "expected": "Unconfirmed delivery timeline",
+      "claim": "Alibaba, ByteDance, and Tencent have reportedly made purchase commitments worth $16 billion to $22 billion for more than two million Intel Crescent Island (GPU D270) AI accelerators.",
+      "why": "Reported by Reuters and relayed by Tom's Hardware and GSMArena (Dec 22). Neither Intel nor the Chinese cloud providers have confirmed the commitments, and supply capacity plus US/China export-import restrictions could still block deliveries, so it stays a Rumor.",
+      "sources": [
+        {
+          "name": "Tom's Hardware (Dec 22)",
+          "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/intel-reportedly-lands-up-to-usd22-billion-in-crescent-island-ai-gpu-commitments-from-chinese-cloud-giants-alibaba-bytedance-and-tencent-said-to-want-over-two-million-accelerators"
+        },
+        {
+          "name": "GSMArena (Dec 22)",
+          "url": "https://www.gsmarena.com/chinas_ai_giants_are_reportedly_lining_up_for_intel_chips_instead_of_nvidias-news-76024.php"
+        }
+      ]
+    },
+    {
+      "id": "motorola-moto-ai-pin-ces-2027",
+      "title": "Motorola's Moto AI Pin wearable 4K camera has an automatic privacy lens cover",
+      "rating": "Likely",
+      "categories": [
+        "ai",
+        "android"
+      ],
+      "status": "Active",
+      "first_reported": "2026-12-22",
+      "updated": "2026-12-23",
+      "expected": "CES 2027 teaser ('Coming Soon')",
+      "claim": "Motorola is preparing a wearable 4K camera pin (worn as a necklace or clipped to clothing) in two colors that feeds visual context to its Qira AI assistant, with an automatic closing lens cover and recording indicator light.",
+      "why": "Leaked renders and Lenovo CES 2027 marketing materials listing the device as 'Coming Soon' were reported by Mixed and relayed by Android Authority and 9to5Google (Dec 22). Product renders and CES material references make the hardware Likely, though pricing and launch timing remain unannounced.",
+      "sources": [
+        {
+          "name": "Android Authority (Dec 22)",
+          "url": "https://www.androidauthority.com/moto-ai-pin-leak-3749394/"
+        },
+        {
+          "name": "9to5Google (Dec 22)",
+          "url": "https://9to5google.com/2026/12/22/leaked-motorola-moto-ai-pin-uses-a-physical-cover-to-block-the-camera/"
+        }
+      ]
+    },
+    {
+      "id": "redmi-note-18-global-rebrand",
+      "title": "Redmi Note 18 series skips the Note 18 name globally, with Pro Max staying China-only",
+      "rating": "Rumor",
+      "categories": [
+        "android"
+      ],
+      "status": "Active",
+      "first_reported": "2026-12-23",
+      "updated": "2026-12-23",
+      "expected": "2027 (no global dates announced)",
+      "claim": "Outside China, the vanilla Redmi Note 18 will reportedly launch as the Poco M9 Pro, the Note 18 Pro as the Redmi Note 17S Pro 5G with a slightly trimmed 9,140mAh battery (45W charging), and the 10,080mAh Note 18 Pro Max will remain China-exclusive.",
+      "why": "Single X tipster relayed by GSMArena (Dec 23). Rebranding and trimmed global batteries fit Xiaomi's usual playbook, but Xiaomi has confirmed nothing, so it is a Rumor.",
+      "sources": [
+        {
+          "name": "GSMArena (Dec 23)",
+          "url": "https://www.gsmarena.com/heres_what_the_redmi_note_18_devices_will_allegedly_be_called_outside_of_china-news-76030.php"
+        }
+      ]
+    },
+    {
+      "id": "nothing-surprise-budget-phone-india-dec-2026",
+      "title": "Nothing may launch a surprise sub-INR 25,000 phone in India before year-end",
+      "rating": "Shaky",
+      "categories": [
+        "android"
+      ],
+      "status": "Active",
+      "first_reported": "2026-12-23",
+      "updated": "2026-12-23",
+      "expected": "Before end of December 2026 (tipster)",
+      "claim": "Nothing is reportedly preparing to launch a budget smartphone priced under INR 25,000 (~$270) in India before the end of 2026, potentially the Phone (5a) Lite seen in a DevCheck listing.",
+      "why": "Single X tipster relayed by GSMArena (Dec 23) with no name, specs, official teasers, or exact date and barely a week left in December, making an imminent 2026 launch Shaky.",
+      "sources": [
+        {
+          "name": "GSMArena (Dec 23)",
+          "url": "https://www.gsmarena.com/a_surprise_nothing_phone_could_land_before_the_end_of_the_year-news-76029.php"
+        }
+      ]
+    },
+    {
+      "id": "samsung-galaxy-s27-ocean-mode-4k-video",
+      "title": "Galaxy S27 expands Samsung's underwater Ocean Mode to 4K 60fps video",
+      "rating": "Likely",
+      "categories": [
+        "samsung",
+        "android"
+      ],
+      "status": "Active",
+      "first_reported": "2026-12-22",
+      "updated": "2026-12-23",
+      "expected": "Galaxy S27 series launch (early 2027)",
+      "claim": "Samsung is developing underwater video recording for Ocean Mode—supporting up to 4K at 60fps on the primary camera and 30fps on the ultrawide—expected to debut with the Galaxy S27 series.",
+      "why": "Uncovered in an Expert RAW APK teardown by Android Authority (Dec 22) and also covered by Android Police (Dec 23). First-party app code evidence makes the feature Likely, though Samsung has not announced it.",
+      "sources": [
+        {
+          "name": "Android Authority (Dec 22)",
+          "url": "https://www.androidauthority.com/galaxy-s27-expert-raw-underwater-video-recording-3749364/"
+        },
+        {
+          "name": "Android Police (Dec 23)",
+          "url": "https://www.androidpolice.com/samsung-ocean-mode-4k-video-support/"
+        }
+      ]
+    },
+    {
+      "id": "samsung-bixby-app-automations",
+      "title": "Samsung is building Bixby App automations to tap and swipe through 22 apps for you",
+      "rating": "Likely",
+      "categories": [
+        "samsung",
+        "ai",
+        "android"
+      ],
+      "status": "Active",
+      "first_reported": "2026-12-23",
+      "updated": "2026-12-23",
+      "expected": "Unannounced (in development)",
+      "claim": "Samsung is developing a Bixby 'App automation' feature that operates apps on a user's behalf—with built-in instructions for 22 apps including Amazon, DoorDash, Uber, and WhatsApp—using Gemini 3.5 Flash, GPT-4o, and on-device Gemma 3 models.",
+      "why": "Found in first-party app code by Android Authority (Dec 23). Specific app instructions and model references in Samsung's own code make the feature Likely, though launch timing and device eligibility are unconfirmed.",
+      "sources": [
+        {
+          "name": "Android Authority (Dec 23)",
+          "url": "https://www.androidauthority.com/bixby-app-automation-3749477/"
         }
       ]
     }

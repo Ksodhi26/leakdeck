@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22",
+  "updated": "2026-12-23",
   "items": [
     {
       "id": "gtc-berlin-2026",
@@ -2046,12 +2046,12 @@
       ],
       "type": "Car",
       "date": "2026-12-31",
-      "date_label": "December 2026 (estimated first deliveries in Austin; invite-only orders opened Nov 13)",
+      "date_label": "Dec 23, 2026 (first autonomous private delivery scheduled in Austin; invite-only orders opened Nov 13)",
       "precision": "window",
       "status": "Confirmed",
       "price": "$29,990 plus a required $299/month Autonomy Subscription",
       "summary": "Tesla is inviting select customers to buy the steering-wheel-free Cybercab for $29,990, with a required $299-a-month subscription and first deliveries estimated for December in Austin.",
-      "details": "Tesla engineering VP Lars Moravy said current Cybercab production goes to Tesla's own robotaxi fleet, with customer deliveries starting small later. Musk said most Cybercabs will still be Tesla-owned and sold as transport-as-a-service. NHTSA opened an investigation in September into whether the Cybercab meets federal safety standards, which could affect the plan. On the same call CFO Vaibhav Taneja said Cybercab robotaxi service expands from Austin to Dallas next month and to more cities by year-end. Treat Tesla timelines with caution. Update Nov 13: Tesla's Robotaxi account on X said select customers are being invited to buy the Cybercab for personal use. The order page shown in screenshots lists $29,990 before taxes, a $1,000 non-refundable deposit and estimated delivery in December 2026 in Austin. A $299-per-month Autonomy Subscription is required for the car to operate (one month included), and it works only in Tesla's supported Robotaxi service areas, currently cities in Texas and Florida. It is unclear when or whether sales open to the general public, and NHTSA has not yet ruled on whether a car without pedals meets federal safety standards. Update Dec 4: at the Dec 3 shareholder meeting Musk said Tesla will sell only 'a few' Cybercabs this month, partly over a bet with YouTuber MKBHD, because the software that lets an owner recover a stuck car (it has no wheel or pedals) is not finished and should land 'in a week or two'. He expects sales to scale sometime in 2027. Update Dec 11: Tesla launched driverless Cybercab rides in Miami through the Robotaxi app, its second state after Texas; Florida DMV data shows 215 Cybercabs registered there (InsideEVs). This is fleet service, not the customer sales tracked here; no customer deliveries reported yet. Update Dec 21: A teardown of Tesla's iPhone app (v4.64.0) found options for what a privately owned Cybercab does after drop-off: find parking, stay parked, go home (optionally via a charger) or 'Circle nearby'. That may be the owner-recovery software Musk mentioned, but it is not confirmed and no customer deliveries have been reported (InsideEVs). Update Dec 22: The Wall Street Journal identified Austin buyer Matt Holm, who runs the local Tesla owners' club, as being in line to be the first private Cybercab owner, and said Tesla has pushed back his delivery at least twice; the contract limits the car to personal, non-commercial use (Electrek, Dec 21). Holm said on Dec 21 that he received wiring instructions to pay and expected delivery within 24 to 48 hours (Not a Tesla App), and later that day that the wire had been sent. No customer handover has been documented yet.",
+      "details": "Tesla engineering VP Lars Moravy said current Cybercab production goes to Tesla's own robotaxi fleet, with customer deliveries starting small later. Musk said most Cybercabs will still be Tesla-owned and sold as transport-as-a-service. NHTSA opened an investigation in September into whether the Cybercab meets federal safety standards, which could affect the plan. On the same call CFO Vaibhav Taneja said Cybercab robotaxi service expands from Austin to Dallas next month and to more cities by year-end. Treat Tesla timelines with caution. Update Nov 13: Tesla's Robotaxi account on X said select customers are being invited to buy the Cybercab for personal use. The order page shown in screenshots lists $29,990 before taxes, a $1,000 non-refundable deposit and estimated delivery in December 2026 in Austin. A $299-per-month Autonomy Subscription is required for the car to operate (one month included), and it works only in Tesla's supported Robotaxi service areas, currently cities in Texas and Florida. It is unclear when or whether sales open to the general public, and NHTSA has not yet ruled on whether a car without pedals meets federal safety standards. Update Dec 4: at the Dec 3 shareholder meeting Musk said Tesla will sell only 'a few' Cybercabs this month, partly over a bet with YouTuber MKBHD, because the software that lets an owner recover a stuck car (it has no wheel or pedals) is not finished and should land 'in a week or two'. He expects sales to scale sometime in 2027. Update Dec 11: Tesla launched driverless Cybercab rides in Miami through the Robotaxi app, its second state after Texas; Florida DMV data shows 215 Cybercabs registered there (InsideEVs). This is fleet service, not the customer sales tracked here; no customer deliveries reported yet. Update Dec 21: A teardown of Tesla's iPhone app (v4.64.0) found options for what a privately owned Cybercab does after drop-off: find parking, stay parked, go home (optionally via a charger) or 'Circle nearby'. That may be the owner-recovery software Musk mentioned, but it is not confirmed and no customer deliveries have been reported (InsideEVs). Update Dec 22: The Wall Street Journal identified Austin buyer Matt Holm, who runs the local Tesla owners' club, as being in line to be the first private Cybercab owner, and said Tesla has pushed back his delivery at least twice; the contract limits the car to personal, non-commercial use (Electrek, Dec 21). Holm said on Dec 21 that he received wiring instructions to pay and expected delivery within 24 to 48 hours (Not a Tesla App), and later that day that the wire had been sent. No customer handover has been documented yet. Update Dec 23: Austin buyer Matt Holm said Tesla called him on Dec 22 to schedule the first private Cybercab handover for Wednesday, Dec 23, with the car set to drive itself autonomously to a private meeting point while Tesla brings handover paperwork (Teslarati, EV). Tesla has not officially announced or confirmed completion of the delivery yet.",
       "sources": [
         {
           "name": "Electrek (Nov 13, orders open)",
@@ -2096,6 +2096,14 @@
         {
           "name": "Not a Tesla App (Dec 21, wiring instructions)",
           "url": "https://www.notateslaapp.com/news/5227/tesla-expected-to-deliver-first-cybercab-in-next-48-hours"
+        },
+        {
+          "name": "Teslarati (Dec 22)",
+          "url": "https://www.teslarati.com/tesla-cybercab-deliveries-starting-autonomous-vehicle-makes-its-way-first-customer/"
+        },
+        {
+          "name": "EV (Dec 23)",
+          "url": "https://eletric-vehicles.com/tesla/tesla-cybercab-set-to-drive-itself-to-first-private-buyers-on-dec-23/"
         }
       ]
     },
@@ -8550,12 +8558,12 @@
       ],
       "type": "Phone",
       "date": "2027-01-15",
-      "date_label": "Early 2027 (pre-orders opening soon; exact date unannounced)",
+      "date_label": "UAE pre-orders opened Dec 22, 2026; broader release early 2027",
       "precision": "window",
       "status": "Expected",
-      "price": "",
+      "price": "AED 4,499 (~$1,225) in UAE",
       "summary": "Honor officially detailed the Magic9 Pro Max with an ARRI camera partnership, dual 200MP cameras, Snapdragon 8 Elite Gen 6 and an 8,000mAh battery.",
-      "details": "Announced Dec 18 via an Honor press release highlighting '9 breakthroughs', including an ARRI cinematic imaging partnership, dual 200MP cameras, Qualcomm's Snapdragon 8 Elite Gen 6, an 8,000mAh battery and a 6.8-inch display rated up to 10,000 nits peak. Pre-orders are opening soon, though Honor has not yet confirmed the launch date, markets or pricing (PR Newswire, GSMArena).",
+      "details": "Announced Dec 18 via an Honor press release highlighting '9 breakthroughs', including an ARRI cinematic imaging partnership, dual 200MP cameras, Qualcomm's Snapdragon 8 Elite Gen 6, an 8,000mAh battery and a 6.8-inch display rated up to 10,000 nits peak. Pre-orders are opening soon, though Honor has not yet confirmed the launch date, markets or pricing (PR Newswire, GSMArena). Update Dec 22: Following an imaging event in Abu Dhabi, Honor opened Middle East pre-orders in the UAE and neighboring markets starting at AED 4,499 (~$1,225) in Shadow Black, Glacier Silver, and Moss Green, bundled with gifts worth AED 2,797 including the Teleconverter G500 (GSMArena).",
       "sources": [
         {
           "name": "PR Newswire (Dec 18)",
@@ -8564,6 +8572,10 @@
         {
           "name": "GSMArena (Dec 18)",
           "url": "https://www.gsmarena.com/honor_magic9_pro_max_key_features-news-75971.php"
+        },
+        {
+          "name": "GSMArena (Dec 22, Middle East pre-orders)",
+          "url": "https://www.gsmarena.com/honor_brings_its_arrituned_magic9_pro_max_to_the_middle_east-news-76023.php"
         }
       ]
     },
@@ -8685,7 +8697,7 @@
       "status": "Confirmed",
       "price": "",
       "summary": "Oppo's first A-series 'Ultra' phone launches Dec 24 in China with a 12,000mAh-class battery, 80W charging and drop-resistant design.",
-      "details": "Oppo officially announced the December 24 launch date in China and opened pre-reservations, offering a two-year battery warranty for early buyers. The phone carries a 12,000mAh-class battery (11,900mAh typical, 11,460-11,640mAh rated) — the largest Oppo has put in a phone — paired with 80W fast charging, Oppo's Glacier battery management chip, a wide horizontal rear camera bar and heavy-duty drop resistance rated for 10,000 drops. Processor, display specs and pricing are yet to be announced. Update Dec 21: Oppo opened an A7 Ultra microsite on its China website and confirmed IP69K dust and water resistance, 50MP rear and front cameras, ColorOS 17, three colors (Snow White, Glowing Red and Sand Moon Ash) and five memory options from 6GB/256GB to 12GB/512GB; the chipset and price are still unannounced (The Tech Outlook). Update Dec 22: GSMArena reports Oppo says the 12,000mAh battery (11,640mAh rated) should keep at least 80% capacity after about 1,500 cycles, or roughly seven years at one full charge every two days, and that the drop resistance is certified by Guinness World Records; ColorOS 17 is based on Android 17. The chipset and price are still unannounced ahead of the Dec 24 launch.",
+      "details": "Oppo officially announced the December 24 launch date in China and opened pre-reservations, offering a two-year battery warranty for early buyers. The phone carries a 12,000mAh-class battery (11,900mAh typical, 11,460-11,640mAh rated) — the largest Oppo has put in a phone — paired with 80W fast charging, Oppo's Glacier battery management chip, a wide horizontal rear camera bar and heavy-duty drop resistance rated for 10,000 drops. Processor, display specs and pricing are yet to be announced. Update Dec 21: Oppo opened an A7 Ultra microsite on its China website and confirmed IP69K dust and water resistance, 50MP rear and front cameras, ColorOS 17, three colors (Snow White, Glowing Red and Sand Moon Ash) and five memory options from 6GB/256GB to 12GB/512GB; the chipset and price are still unannounced (The Tech Outlook). Update Dec 22: GSMArena reports Oppo says the 12,000mAh battery (11,640mAh rated) should keep at least 80% capacity after about 1,500 cycles, or roughly seven years at one full charge every two days, and that the drop resistance is certified by Guinness World Records; ColorOS 17 is based on Android 17. The chipset and price are still unannounced ahead of the Dec 24 launch. Update Dec 23: Ahead of tomorrow's Dec 24 China launch, Oppo highlighted its Guinness World Record drop-resistance stunt, dropping the A7 Ultra from the edge of space (GSMArena).",
       "sources": [
         {
           "name": "GizChina (Dec 18)",
@@ -8702,6 +8714,10 @@
         {
           "name": "GSMArena (Dec 22)",
           "url": "https://www.gsmarena.com/oppo_a7_ultras_launch_date_is_set_and_its_battery_is_huge-news-76014.php"
+        },
+        {
+          "name": "GSMArena (Dec 23, drop stunt)",
+          "url": "https://www.gsmarena.com/oppo_dropped_the_a7_ultra_from_the_edge_of_space_for_a_guinness_record-news-76036.php"
         }
       ]
     },
@@ -9073,6 +9089,149 @@
         {
           "name": "GSMArena (Dec 22)",
           "url": "https://www.gsmarena.com/redmi_note_17_aura_edition_launch_confirmed_design_revealed-news-76018.php"
+        }
+      ]
+    },
+    {
+      "id": "gm-onstar-gemini-assistant",
+      "name": "GM OnStar AI Assistant (powered by Google Gemini)",
+      "brand": "General Motors / Google",
+      "categories": [
+        "evs",
+        "ai",
+        "android"
+      ],
+      "type": "AI feature",
+      "date": "2026-12-22",
+      "date_label": "Dec 22, 2026 (rolling out to 2027 Cadillac LYRIQ)",
+      "precision": "day",
+      "status": "Released",
+      "price": "Included with OnStar Basics",
+      "summary": "GM and Google launched the Gemini-powered OnStar AI Assistant with offline support, rolling out first to the 2027 Cadillac LYRIQ.",
+      "details": "Built on Google's Gemini and trained on GM vehicle information, the OnStar AI Assistant controls in-car features and continues working in connectivity dead zones. It is included at no extra cost with OnStar Basics, rolling out to 2027 Cadillac LYRIQ drivers first, with Chevrolet Silverado and GMC Sierra trucks expected to follow in 2027 (Android Authority, Electrek).",
+      "sources": [
+        {
+          "name": "Android Authority (Dec 22)",
+          "url": "https://www.androidauthority.com/gm-onstar-ai-assistant-google-gemini-3749444/"
+        },
+        {
+          "name": "Electrek (Dec 22)",
+          "url": "https://electrek.co/2026/12/22/gm-starts-bringing-new-ai-assistant-to-cadillac-lyriq-drivers/"
+        }
+      ]
+    },
+    {
+      "id": "apple-us-assembled-mac-mini",
+      "name": "US-assembled Mac mini (Houston)",
+      "brand": "Apple",
+      "categories": [
+        "apple",
+        "chips"
+      ],
+      "type": "Gadget",
+      "date": "2026-12-22",
+      "date_label": "Dec 22, 2026 (first US customer shipments)",
+      "precision": "day",
+      "status": "Released",
+      "price": "",
+      "summary": "Apple began shipping its first Houston-assembled Mac mini units to US customers.",
+      "details": "The first Mac mini units undergoing final assembly at Apple's Houston facility began reaching US customers on Dec 22. Apple describes the operation as final assembly using globally sourced components, following its February 2026 US manufacturing pledge (TechRadar).",
+      "sources": [
+        {
+          "name": "TechRadar (Dec 22)",
+          "url": "https://www.techradar.com/pro/apple-starts-shipping-its-first-us-made-mac-minis-in-what-it-says-marks-a-new-chapter-in-its-american-manufacturing"
+        }
+      ]
+    },
+    {
+      "id": "grok-bot-imessage",
+      "name": "Grok Bot for iMessage (with group chats)",
+      "brand": "xAI",
+      "categories": [
+        "ai",
+        "apple"
+      ],
+      "type": "AI feature",
+      "date": "2026-12-22",
+      "date_label": "Dec 22, 2026",
+      "precision": "day",
+      "status": "Released",
+      "price": "",
+      "summary": "xAI brought Grok Bot to Apple's iMessage with support for direct messages and group chats.",
+      "details": "Users can text Grok Bot directly in Apple's Messages app or add it to iMessage group chats to look up recommendations, run polls, and assist with group planning (9to5Mac).",
+      "sources": [
+        {
+          "name": "9to5Mac (Dec 22)",
+          "url": "https://9to5mac.com/2026/12/22/grok-bot-imessage-group-chats/"
+        }
+      ]
+    },
+    {
+      "id": "cognition-devin-ios",
+      "name": "Devin AI coding agent for iPhone and iPad",
+      "brand": "Cognition",
+      "categories": [
+        "ai",
+        "apple"
+      ],
+      "type": "AI app",
+      "date": "2026-12-22",
+      "date_label": "Dec 22, 2026 (iOS and iPadOS)",
+      "precision": "day",
+      "status": "Released",
+      "price": "",
+      "summary": "Cognition launched its AI coding agent Devin on iPhone and iPad for mobile coding sessions and PR reviews.",
+      "details": "The iOS and iPadOS release lets developers kick off Devin coding sessions from mobile, receive notifications when the agent needs input, and review and merge pull requests without returning to a desktop computer (TechCrunch).",
+      "sources": [
+        {
+          "name": "TechCrunch (Dec 22)",
+          "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/"
+        }
+      ]
+    },
+    {
+      "id": "lm-studio-bionic-ios",
+      "name": "LM Studio Bionic for iPhone and iPad",
+      "brand": "LM Studio",
+      "categories": [
+        "ai",
+        "apple"
+      ],
+      "type": "AI app",
+      "date": "2026-12-22",
+      "date_label": "Dec 22, 2026 (iOS and iPadOS)",
+      "precision": "day",
+      "status": "Released",
+      "price": "",
+      "summary": "LM Studio brought its agentic AI app Bionic to iPhone and iPad for coding, research, and document workflows.",
+      "details": "Following its desktop debut, LM Studio launched Bionic on iOS and iPadOS on Dec 22, giving mobile users access to its agentic AI workflows for coding, research, and working with documents and files (9to5Mac).",
+      "sources": [
+        {
+          "name": "9to5Mac (Dec 22)",
+          "url": "https://9to5mac.com/2026/12/22/lm-studio-brings-its-agentic-ai-app-bionic-to-the-iphone-and-ipad/"
+        }
+      ]
+    },
+    {
+      "id": "asus-rog-oled-monitors-ces-2027",
+      "name": "Asus next-gen ROG OLED gaming monitors (5 models at CES 2027)",
+      "brand": "Asus",
+      "categories": [
+        "gaming",
+        "chips"
+      ],
+      "type": "Gadget",
+      "date": "2027-01-06",
+      "date_label": "CES 2027 (Jan 6-9, 2027; teased Dec 22)",
+      "precision": "window",
+      "status": "Confirmed",
+      "price": "",
+      "summary": "Asus teased five next-gen ROG OLED gaming monitors for CES 2027 with Tandem RGB QD-OLED and WOLED panels up to 1,800 nits and 720Hz-750Hz.",
+      "details": "Ahead of CES 2027, Asus previewed five new ROG OLED monitors headlined by the 31.5-inch 4K Tandem RGB QD-OLED ROG Swift OLED PG32UCDN and Strix OLED XG32UCDMG, featuring ROG ThermalBridge cooling and up to 1,800 nits peak brightness, alongside high-refresh WOLED models reaching up to 720Hz-750Hz. Pricing and release dates are expected at CES (Tom's Hardware).",
+      "sources": [
+        {
+          "name": "Tom's Hardware (Dec 22)",
+          "url": "https://www.tomshardware.com/monitors/gaming-monitors/asus-teases-5-new-next-gen-rog-oled-gaming-monitors-ahead-of-ces-tandem-rgb-qd-oled-and-woled-up-to-720-hz-and-1-800-nits-peak-brightness"
         }
       ]
     }

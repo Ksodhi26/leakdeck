@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23",
+  "updated": "2026-12-24",
   "items": [
     {
       "id": "gtc-berlin-2026",
@@ -2045,13 +2045,13 @@
         "ai"
       ],
       "type": "Car",
-      "date": "2026-12-31",
-      "date_label": "Dec 23, 2026 (first autonomous private delivery scheduled in Austin; invite-only orders opened Nov 13)",
-      "precision": "window",
-      "status": "Confirmed",
+      "date": "2026-12-23",
+      "date_label": "Dec 23, 2026 (first private delivery in Austin; invite-only orders opened Nov 13)",
+      "precision": "day",
+      "status": "Released",
       "price": "$29,990 plus a required $299/month Autonomy Subscription",
-      "summary": "Tesla is inviting select customers to buy the steering-wheel-free Cybercab for $29,990, with a required $299-a-month subscription and first deliveries estimated for December in Austin.",
-      "details": "Tesla engineering VP Lars Moravy said current Cybercab production goes to Tesla's own robotaxi fleet, with customer deliveries starting small later. Musk said most Cybercabs will still be Tesla-owned and sold as transport-as-a-service. NHTSA opened an investigation in September into whether the Cybercab meets federal safety standards, which could affect the plan. On the same call CFO Vaibhav Taneja said Cybercab robotaxi service expands from Austin to Dallas next month and to more cities by year-end. Treat Tesla timelines with caution. Update Nov 13: Tesla's Robotaxi account on X said select customers are being invited to buy the Cybercab for personal use. The order page shown in screenshots lists $29,990 before taxes, a $1,000 non-refundable deposit and estimated delivery in December 2026 in Austin. A $299-per-month Autonomy Subscription is required for the car to operate (one month included), and it works only in Tesla's supported Robotaxi service areas, currently cities in Texas and Florida. It is unclear when or whether sales open to the general public, and NHTSA has not yet ruled on whether a car without pedals meets federal safety standards. Update Dec 4: at the Dec 3 shareholder meeting Musk said Tesla will sell only 'a few' Cybercabs this month, partly over a bet with YouTuber MKBHD, because the software that lets an owner recover a stuck car (it has no wheel or pedals) is not finished and should land 'in a week or two'. He expects sales to scale sometime in 2027. Update Dec 11: Tesla launched driverless Cybercab rides in Miami through the Robotaxi app, its second state after Texas; Florida DMV data shows 215 Cybercabs registered there (InsideEVs). This is fleet service, not the customer sales tracked here; no customer deliveries reported yet. Update Dec 21: A teardown of Tesla's iPhone app (v4.64.0) found options for what a privately owned Cybercab does after drop-off: find parking, stay parked, go home (optionally via a charger) or 'Circle nearby'. That may be the owner-recovery software Musk mentioned, but it is not confirmed and no customer deliveries have been reported (InsideEVs). Update Dec 22: The Wall Street Journal identified Austin buyer Matt Holm, who runs the local Tesla owners' club, as being in line to be the first private Cybercab owner, and said Tesla has pushed back his delivery at least twice; the contract limits the car to personal, non-commercial use (Electrek, Dec 21). Holm said on Dec 21 that he received wiring instructions to pay and expected delivery within 24 to 48 hours (Not a Tesla App), and later that day that the wire had been sent. No customer handover has been documented yet. Update Dec 23: Austin buyer Matt Holm said Tesla called him on Dec 22 to schedule the first private Cybercab handover for Wednesday, Dec 23, with the car set to drive itself autonomously to a private meeting point while Tesla brings handover paperwork (Teslarati, EV). Tesla has not officially announced or confirmed completion of the delivery yet.",
+      "summary": "Tesla delivered its first Cybercab to a private buyer, Austin's Matt Holm, on Dec 23; the $29,990 two-seater drove itself to his home and needs a $299-a-month Autonomy Subscription.",
+      "details": "Tesla engineering VP Lars Moravy said current Cybercab production goes to Tesla's own robotaxi fleet, with customer deliveries starting small later. Musk said most Cybercabs will still be Tesla-owned and sold as transport-as-a-service. NHTSA opened an investigation in September into whether the Cybercab meets federal safety standards, which could affect the plan. On the same call CFO Vaibhav Taneja said Cybercab robotaxi service expands from Austin to Dallas next month and to more cities by year-end. Treat Tesla timelines with caution. Update Nov 13: Tesla's Robotaxi account on X said select customers are being invited to buy the Cybercab for personal use. The order page shown in screenshots lists $29,990 before taxes, a $1,000 non-refundable deposit and estimated delivery in December 2026 in Austin. A $299-per-month Autonomy Subscription is required for the car to operate (one month included), and it works only in Tesla's supported Robotaxi service areas, currently cities in Texas and Florida. It is unclear when or whether sales open to the general public, and NHTSA has not yet ruled on whether a car without pedals meets federal safety standards. Update Dec 4: at the Dec 3 shareholder meeting Musk said Tesla will sell only 'a few' Cybercabs this month, partly over a bet with YouTuber MKBHD, because the software that lets an owner recover a stuck car (it has no wheel or pedals) is not finished and should land 'in a week or two'. He expects sales to scale sometime in 2027. Update Dec 11: Tesla launched driverless Cybercab rides in Miami through the Robotaxi app, its second state after Texas; Florida DMV data shows 215 Cybercabs registered there (InsideEVs). This is fleet service, not the customer sales tracked here; no customer deliveries reported yet. Update Dec 21: A teardown of Tesla's iPhone app (v4.64.0) found options for what a privately owned Cybercab does after drop-off: find parking, stay parked, go home (optionally via a charger) or 'Circle nearby'. That may be the owner-recovery software Musk mentioned, but it is not confirmed and no customer deliveries have been reported (InsideEVs). Update Dec 22: The Wall Street Journal identified Austin buyer Matt Holm, who runs the local Tesla owners' club, as being in line to be the first private Cybercab owner, and said Tesla has pushed back his delivery at least twice; the contract limits the car to personal, non-commercial use (Electrek, Dec 21). Holm said on Dec 21 that he received wiring instructions to pay and expected delivery within 24 to 48 hours (Not a Tesla App), and later that day that the wire had been sent. No customer handover has been documented yet. Update Dec 23: Austin buyer Matt Holm said Tesla called him on Dec 22 to schedule the first private Cybercab handover for Wednesday, Dec 23, with the car set to drive itself autonomously to a private meeting point while Tesla brings handover paperwork (Teslarati, EV). Tesla has not officially announced or confirmed completion of the delivery yet. Update Dec 23 (delivery): Tesla delivered its first Cybercab to a private customer on Wednesday, Dec 23, when the car drove itself from Giga Texas to the Austin home of buyer Matt Holm, founder of the Tesla Owners Club of Austin. Musk called it the 'first Cybercab delivery to an external customer' and said 'It delivered itself, naturally'; Tesla's AI chief Ashok Elluswamy shared Holm's 'Arrived!' video. The Cybercab stopped on the street, and Holm then moved it into his driveway with an onscreen joystick at walking speed (Electrek). Neither Musk nor Elluswamy said whether a chase car or remote operator was involved. The Verge lists the price as $29,995, while TechCrunch and Electrek give $29,990, plus the required $299-a-month subscription; owners are limited to Tesla's robotaxi service areas (Austin, Dallas and Miami) and personal use. MKBHD, the other identified buyer, posted that his Cybercab is due for delivery next week, before the Dec 31 deadline of his bet with Musk (The Verge, TechCrunch, Electrek).",
       "sources": [
         {
           "name": "Electrek (Nov 13, orders open)",
@@ -2104,6 +2104,18 @@
         {
           "name": "EV (Dec 23)",
           "url": "https://eletric-vehicles.com/tesla/tesla-cybercab-set-to-drive-itself-to-first-private-buyers-on-dec-23/"
+        },
+        {
+          "name": "The Verge (Dec 23, first delivery)",
+          "url": "https://www.theverge.com/transportation/1062349/tesla-first-autonomous-cybercab-private-delivery-austin-mkbhd-bet"
+        },
+        {
+          "name": "TechCrunch (Dec 23, first delivery)",
+          "url": "https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/"
+        },
+        {
+          "name": "Electrek (Dec 23, first delivery)",
+          "url": "https://electrek.co/2026/12/23/tesla-first-cybercab-delivery-mkbhd-bet-stunt/"
         }
       ]
     },
@@ -8692,12 +8704,12 @@
       ],
       "type": "Phone",
       "date": "2026-12-24",
-      "date_label": "Dec 24, 2026 (China; pre-orders open)",
+      "date_label": "Dec 24, 2026 (China launch; on sale Dec 26)",
       "precision": "day",
-      "status": "Confirmed",
-      "price": "",
-      "summary": "Oppo's first A-series 'Ultra' phone launches Dec 24 in China with a 12,000mAh-class battery, 80W charging and drop-resistant design.",
-      "details": "Oppo officially announced the December 24 launch date in China and opened pre-reservations, offering a two-year battery warranty for early buyers. The phone carries a 12,000mAh-class battery (11,900mAh typical, 11,460-11,640mAh rated) — the largest Oppo has put in a phone — paired with 80W fast charging, Oppo's Glacier battery management chip, a wide horizontal rear camera bar and heavy-duty drop resistance rated for 10,000 drops. Processor, display specs and pricing are yet to be announced. Update Dec 21: Oppo opened an A7 Ultra microsite on its China website and confirmed IP69K dust and water resistance, 50MP rear and front cameras, ColorOS 17, three colors (Snow White, Glowing Red and Sand Moon Ash) and five memory options from 6GB/256GB to 12GB/512GB; the chipset and price are still unannounced (The Tech Outlook). Update Dec 22: GSMArena reports Oppo says the 12,000mAh battery (11,640mAh rated) should keep at least 80% capacity after about 1,500 cycles, or roughly seven years at one full charge every two days, and that the drop resistance is certified by Guinness World Records; ColorOS 17 is based on Android 17. The chipset and price are still unannounced ahead of the Dec 24 launch. Update Dec 23: Ahead of tomorrow's Dec 24 China launch, Oppo highlighted its Guinness World Record drop-resistance stunt, dropping the A7 Ultra from the edge of space (GSMArena).",
+      "status": "Released",
+      "price": "From 3,099 yuan (6GB+256GB) or 3,299 yuan (8GB+256GB); from 2,549.15 yuan after launch discount and subsidy",
+      "summary": "Oppo launched the A7 Ultra in China on Dec 24 with a 12,000mAh battery, 80W charging, a Dimensity 7400 Max chip and drop-resistant design, from 3,299 yuan; sales start Dec 26.",
+      "details": "Oppo officially announced the December 24 launch date in China and opened pre-reservations, offering a two-year battery warranty for early buyers. The phone carries a 12,000mAh-class battery (11,900mAh typical, 11,460-11,640mAh rated) — the largest Oppo has put in a phone — paired with 80W fast charging, Oppo's Glacier battery management chip, a wide horizontal rear camera bar and heavy-duty drop resistance rated for 10,000 drops. Processor, display specs and pricing are yet to be announced. Update Dec 21: Oppo opened an A7 Ultra microsite on its China website and confirmed IP69K dust and water resistance, 50MP rear and front cameras, ColorOS 17, three colors (Snow White, Glowing Red and Sand Moon Ash) and five memory options from 6GB/256GB to 12GB/512GB; the chipset and price are still unannounced (The Tech Outlook). Update Dec 22: GSMArena reports Oppo says the 12,000mAh battery (11,640mAh rated) should keep at least 80% capacity after about 1,500 cycles, or roughly seven years at one full charge every two days, and that the drop resistance is certified by Guinness World Records; ColorOS 17 is based on Android 17. The chipset and price are still unannounced ahead of the Dec 24 launch. Update Dec 23: Ahead of tomorrow's Dec 24 China launch, Oppo highlighted its Guinness World Record drop-resistance stunt, dropping the A7 Ultra from the edge of space (GSMArena). Update Dec 24 (launch): Oppo launched the A7 Ultra in China on the afternoon of Dec 24. It runs the MediaTek Dimensity 7400 Max, has a 6.78-inch flat display, 50MP front and rear cameras (the rear one with OIS), the 12,000mAh battery with 80W wired and up to 27W reverse charging, IP69K/IP69/IP68/IP66 protection and ColorOS 17, in Snow White, Glowing Red and Sand Moon Ash. Listed prices are 3,099 yuan for 6GB+256GB, 3,299 yuan for 8GB+256GB, 3,599 yuan for 12GB+256GB, 3,799 yuan for 8GB+512GB and 3,999 yuan for 12GB+512GB. Pre-orders are open and sales start Dec 26 online and in stores; a 300-yuan launch discount plus China's subsidy brings the lowest price to 2,549.15 yuan (Sina, PConline/PCPOP).",
       "sources": [
         {
           "name": "GizChina (Dec 18)",
@@ -8718,6 +8730,22 @@
         {
           "name": "GSMArena (Dec 23, drop stunt)",
           "url": "https://www.gsmarena.com/oppo_dropped_the_a7_ultra_from_the_edge_of_space_for_a_guinness_record-news-76036.php"
+        },
+        {
+          "name": "Sina Tech (Dec 24, launch, Chinese)",
+          "url": "https://finance.sina.com.cn/tech/mobile/n/n/2026-12-24/doc-inkffnei7050388.shtml"
+        },
+        {
+          "name": "Sina Finance (Dec 24, launch, Chinese)",
+          "url": "https://finance.sina.com.cn/jjxw/2026-12-24/doc-inkffwtw7358197.shtml"
+        },
+        {
+          "name": "PCPOP (Dec 24, prices, Chinese)",
+          "url": "https://www.pcpop.com/article/6967944.shtml"
+        },
+        {
+          "name": "My Mobile India (Dec 24, Dimensity 7400 Max)",
+          "url": "https://www.mymobileindia.com/oppo-a7-ultra-launched-in-china-with-12000mah-battery-dimensity-7400-max-soc-and-50mp-ois-camera/"
         }
       ]
     },
@@ -9232,6 +9260,163 @@
         {
           "name": "Tom's Hardware (Dec 22)",
           "url": "https://www.tomshardware.com/monitors/gaming-monitors/asus-teases-5-new-next-gen-rog-oled-gaming-monitors-ahead-of-ces-tandem-rgb-qd-oled-and-woled-up-to-720-hz-and-1-800-nits-peak-brightness"
+        }
+      ]
+    },
+    {
+      "id": "nothing-phone-4c-india",
+      "name": "Nothing Phone (4c) (India)",
+      "brand": "Nothing",
+      "categories": [
+        "android"
+      ],
+      "type": "Phone",
+      "date": "2026-12-28",
+      "date_label": "Dec 28, 2026 (India)",
+      "precision": "day",
+      "status": "Confirmed",
+      "price": "Expected under INR 25,000 (Nothing co-founder)",
+      "summary": "Nothing confirmed the Phone (4c) for Dec 28 in India, its first phone without the transparent design and pitched at buyers under INR 25,000.",
+      "details": "Nothing India posted the Dec 28 date on X with an official teaser showing a white phone with an opaque back and a diagonal pill-shaped camera module holding two lenses, a flash and a microphone. Nothing co-founder Akis Evangelidis said the company took 'a more minimal approach' to design for the first time, for this segment only, keeping Nothing cues such as a golf-ball-like texture and a playful camera module, and pointed to two-thirds of India's phone market sitting below INR 25,000. Specs are not official: leaks point to a plastic frame, a 6.7-inch 120Hz screen, a Dimensity 6000-series chip (a DevCheck listing for model A036 shows the Dimensity 6300), 4GB of RAM, 128GB of storage, a 50MP main camera and a battery of at least 5,000mAh. The Phone (4c) is the budget phone a tipster said Nothing would launch in India before year-end (GSMArena, The Hindu, Beebom).",
+      "sources": [
+        {
+          "name": "The Hindu (Dec 28 confirmed)",
+          "url": "https://www.thehindu.com/sci-tech/technology/gadgets/nothing-to-launch-phone-4c-for-under-25k-buyers-in-india-on-dec-28/article71852139.ece"
+        },
+        {
+          "name": "Beebom (official teaser and date)",
+          "url": "https://gadgets.beebom.com/news/nothing-phone-4c-launch-date-in-india-confirmed"
+        },
+        {
+          "name": "GSMArena (Dec 23, leak)",
+          "url": "https://www.gsmarena.com/nothing_phone_4c_leaks_ahead_of_its_imminent_unveiling-news-76042.php"
+        }
+      ]
+    },
+    {
+      "id": "redmi-watch-6-lite-india",
+      "name": "Redmi Watch 6 Lite (India)",
+      "brand": "Xiaomi",
+      "categories": [
+        "android"
+      ],
+      "type": "Wearable",
+      "date": "2027-01-05",
+      "date_label": "Jan 5, 2027 (India, with the Redmi Note 17 Aura Edition)",
+      "precision": "day",
+      "status": "Confirmed",
+      "price": "",
+      "summary": "Xiaomi will launch the Redmi Watch 6 Lite in India on Jan 5 alongside the Redmi Note 17 Aura Edition, in two colors.",
+      "details": "Redmi India announced the Jan 5, 2027 launch on X on Dec 22, and Xiaomi's Indian promo page says the watch comes in two colors there. Xiaomi has not listed India specs or a price. The global Redmi Watch 6 Lite has a 1.96-inch always-on AMOLED display (410 x 502, 1,500 nits peak), 5ATM water resistance, built-in GNSS, Bluetooth calling, 150+ sports modes, heart-rate, SpO2, sleep and stress tracking, and a 470mAh battery rated for up to 18 days of light use; it weighs 27.8g without the strap (GSMArena).",
+      "sources": [
+        {
+          "name": "GSMArena (Dec 23)",
+          "url": "https://www.gsmarena.com/xiaomi_redmi_watch_6_lite_india_launch_date-news-76031.php"
+        }
+      ]
+    },
+    {
+      "id": "huawei-nova-17-series-china",
+      "name": "Huawei nova 17 series (China)",
+      "brand": "Huawei",
+      "categories": [
+        "android"
+      ],
+      "type": "Phone",
+      "date": "2027-01-05",
+      "date_label": "Jan 5, 2027 (China)",
+      "precision": "day",
+      "status": "Confirmed",
+      "price": "",
+      "summary": "Huawei confirmed its nova 17 series will debut in China on Jan 5 and showed the wide-screen nova 17 View, which is already up for pre-order.",
+      "details": "Huawei confirmed the Jan 5 China debut in an official Weibo post and revealed the design of the wide-screen nova 17 View, which has a horizontal pill-shaped rear camera module with three sensors and a flash, comes in Black, Burgundy and White, and is listed with 12GB of RAM and 512GB of storage; pre-orders are open in China. Huawei has only confirmed the View so far. Leaks say the lineup also includes the nova 17 and a nova 17 SE with a 10,000mAh battery, up from 8,500mAh on the nova 16 SE (GSMArena).",
+      "sources": [
+        {
+          "name": "GSMArena (Dec 24, official date and View)",
+          "url": "https://www.gsmarena.com/huawei_nova_17_view_design_revealed_ahead_of_january_5_debut-news-76046.php"
+        },
+        {
+          "name": "GSMArena (Dec 23, date tip)",
+          "url": "https://www.gsmarena.com/huawei_nova_17_series_launch_date_tipped-news-76032.php"
+        }
+      ]
+    },
+    {
+      "id": "silksong-steelslayer",
+      "name": "Hollow Knight: Silksong - Steelslayer (free expansion)",
+      "brand": "Team Cherry",
+      "categories": [
+        "gaming"
+      ],
+      "type": "Game",
+      "date": "2027-12-31",
+      "date_label": "2027 (announced Dec 23, 2026; no date yet)",
+      "precision": "window",
+      "status": "Confirmed",
+      "price": "Free",
+      "summary": "Team Cherry announced Steelslayer, Silksong's second free expansion, led by Steel Assassin Sharpe, for 2027.",
+      "details": "Less than two weeks after the free Sea of Sorrow expansion launched on Dec 11, Team Cherry announced on Dec 23 that its second expansion, Steelslayer, will arrive in 2027, free for all players. It is led by Steel Assassin Sharpe, a Kickstarter backer character conceived by Jaspal Boodram, and promises new boss fights, new tools and new music by Christopher Larkin. No month or date has been given. The same update brought a small Sea of Sorrow fix patch to PC, with consoles to follow in early 2027 (PC Gamer).",
+      "sources": [
+        {
+          "name": "PC Gamer (Dec 23)",
+          "url": "https://www.pcgamer.com/games/action/team-cherry-delivers-for-the-holidays-a-new-silksong-expansion-is-coming-next-year/"
+        }
+      ]
+    },
+    {
+      "id": "kimi-k3-2-flash",
+      "name": "Kimi K3.2 Flash",
+      "brand": "Moonshot AI",
+      "categories": [
+        "ai"
+      ],
+      "type": "AI model",
+      "date": "2026-12-22",
+      "date_label": "Dec 22, 2026 (Kimi apps; API and weights to follow)",
+      "precision": "day",
+      "status": "Released",
+      "price": "Free to try in Kimi apps; API pricing reported at $0.30 per million input and $1.20 per million output tokens",
+      "summary": "Moonshot released Kimi K3.2 Flash, its first Flash-tier model, with a 1M-token context and image and video input, rolling out in the Kimi apps.",
+      "details": "Moonshot AI released Kimi K3.2 Flash on Tuesday, Dec 22, as its first smaller, high-efficiency Flash model, built for speed and low cost on everyday work such as summarization, extraction, light coding and browser tasks. It has a 1-million-token context window and handles image and video input natively, and Moonshot tuned it for Chinese AI chips including Huawei's Ascend 950DT and Alibaba T-Head's Zhenwu. Moonshot says its flagship K3.1 Pro is still stronger on complex tasks and pitches Flash as the model that Pro can direct as parallel subagents. It began rolling out in Kimi Work, Kimi Code, Kimi.com and the Kimi mobile app, with all users expected to get access within 24 hours; Moonshot plans to release the weights and API access in the coming weeks. Moonshot notes the model tends to over-explain, and Artificial Analysis found it very verbose (TechNode, SiliconANGLE).",
+      "sources": [
+        {
+          "name": "TechNode (Dec 22, launch)",
+          "url": "https://technode.com/2026/12/22/moonshot-ai-launches-kimi-k3-2-flash-with-support-for-huawei-and-alibaba-chips/"
+        },
+        {
+          "name": "SiliconANGLE (Dec 22)",
+          "url": "https://siliconangle.com/2026/12/22/moonshot-launches-kimi-k3-2-flash-the-companys-first-small-model-for-everyday-work/"
+        },
+        {
+          "name": "TechNode (Dec 23, benchmark)",
+          "url": "https://technode.com/2026/12/23/kimi-k3-2-flash-matches-moonshots-flagship-model-and-beats-deepseek-in-ai-benchmark/"
+        }
+      ]
+    },
+    {
+      "id": "gigabyte-aorus-master-ryzen-ai-ces-2027",
+      "name": "Gigabyte AORUS Master gaming laptop with next-gen AMD Ryzen AI (CES 2027 reveal)",
+      "brand": "Gigabyte",
+      "categories": [
+        "chips",
+        "gaming"
+      ],
+      "type": "Laptop",
+      "date": "2027-01-05",
+      "date_label": "Jan 5, 2027, 4 PM PT (Gigabyte CES 2027 online event)",
+      "precision": "day",
+      "status": "Confirmed",
+      "price": "",
+      "summary": "Gigabyte's AORUS brand teased a new AORUS Master gaming laptop with a next-generation AMD Ryzen AI processor ahead of its Jan 5 CES 2027 event.",
+      "details": "AORUS posted a teaser on Dec 22 showing an AORUS Master laptop with light bars and the words 'Next-Gen Ryzen AI Processor', saying it comes 'into view ahead of CES 2027'. Gigabyte's CES 2027 online event is on Jan 5 at 4 PM PT. Gigabyte has not named the chip; outlets expect AMD's Ryzen AI 400/500-class 'Medusa Point' Zen 6 laptop processors. Screen size, graphics, price and sale date are unannounced. AORUS also teased an ultra-thin AORUS Master with Intel on Dec 16 (Wccftech, Tech Prolonged).",
+      "sources": [
+        {
+          "name": "Wccftech (Dec 23)",
+          "url": "https://wccftech.com/gigabyte-teases-amd-next-gen-ryzen-ai-processor-powered-aorus-master-laptop/"
+        },
+        {
+          "name": "Tech Prolonged (Dec 23)",
+          "url": "https://techprolonged.com/2026/12/gigabyte-teases-aorus-master-laptop-with-next-gen-amd-ryzen-ai-chip/"
         }
       ]
     }

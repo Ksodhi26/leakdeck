@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23",
+  "updated": "2026-12-24",
   "scale": {
     "Confirmed": "Announced by the company or shown in an official source.",
     "Likely": "Multiple credible outlets or hard evidence (certifications, databases, supply chain), but no official word.",
@@ -126,10 +126,10 @@
       ],
       "status": "Active",
       "first_reported": "2026-11-06",
-      "updated": "2026-12-22",
+      "updated": "2026-12-24",
       "expected": "After Chinese New Year (Feb 6, 2027) to end of March 2027 in China, per tipster; Europe timing not announced",
       "claim": "Oppo's next book-style foldable, the Find N7, will be sold in Europe, a first for an Oppo-branded foldable.",
-      "why": "Oppo reportedly confirmed European availability to creator Nixanbal (via GSMArena and 9to5Google). It comes from the company, but second-hand and without a date or price; a March 2027 timing is only an inference from past launches. The rumored wide form factor is not part of this claim. Update Dec 22: GSMArena again says the Find N7 is officially headed to Europe after the Find N6 skipped it, and Digital Chat Station says its China launch is tentatively set for after Chinese New Year, sometime between Feb 7 and Mar 31, 2027. Stays Likely (GSMArena).",
+      "why": "Oppo reportedly confirmed European availability to creator Nixanbal (via GSMArena and 9to5Google). It comes from the company, but second-hand and without a date or price; a March 2027 timing is only an inference from past launches. The rumored wide form factor is not part of this claim. Update Dec 22: GSMArena again says the Find N7 is officially headed to Europe after the Find N6 skipped it, and Digital Chat Station says its China launch is tentatively set for after Chinese New Year, sometime between Feb 7 and Mar 31, 2027. Stays Likely (GSMArena). Update Dec 23: Digital Chat Station says the Find N7 will be a wide foldable with a 7.6-inch inner display, close in size to the Galaxy Z Fold 8 and iPhone Duo, arriving 'after the New Year', likely February or March 2027, and 9to5Google notes Oppo has confirmed a proper global (Europe) launch after the Find N5 and N6 were sold in very limited regions. Still no Europe date; stays Likely (9to5Google).",
       "sources": [
         {
           "name": "9to5Google",
@@ -138,6 +138,10 @@
         {
           "name": "GSMArena (Dec 22, timing)",
           "url": "https://www.gsmarena.com/oppos_new_launch_plans_for_the_find_n7_the_pocket_camera_and_the_wide_candybar_leak-news-76012.php"
+        },
+        {
+          "name": "9to5Google (Dec 23)",
+          "url": "https://9to5google.com/2026/12/23/oppo-find-n7-launch-date-wide-shape-report/"
         }
       ]
     },
@@ -268,14 +272,18 @@
       ],
       "status": "Active",
       "first_reported": "2026-11-06",
-      "updated": "2026-11-06",
-      "expected": "2027 (leak; no date)",
+      "updated": "2026-12-24",
+      "expected": "Q2 2027 (April-June, tipster)",
       "claim": "Honor is working on a second-generation Robot Phone that could launch in 2027.",
-      "why": "Android Authority reported a leak on Nov 6 that a Robot Phone 2 is in the works for next year. Honor has not confirmed a sequel, and the original Robot Phone details and sales traction are still thin in English coverage, so this stays a single-source Rumor.",
+      "why": "Android Authority reported a leak on Nov 6 that a Robot Phone 2 is in the works for next year. Honor has not confirmed a sequel, and the original Robot Phone details and sales traction are still thin in English coverage, so this stays a single-source Rumor. Update Dec 23: a Weibo tipster says the Robot Phone 2 is already in development and tentatively scheduled for Q2 2027 (April to June), will not slip as late as the first generation did, and will fix many of the original's pain points without saying which. Still one line of sourcing and nothing from Honor, so it stays a Rumor (GSMArena).",
       "sources": [
         {
           "name": "Android Authority",
           "url": "https://www.androidauthority.com/honor-robot-phone-2-leak-3732477/"
+        },
+        {
+          "name": "GSMArena (Dec 23, Q2 2027 timing)",
+          "url": "https://www.gsmarena.com/heres_when_honor_plans_to_launch_the_robot_phone_2-news-76038.php"
         }
       ]
     },
@@ -2271,10 +2279,10 @@
       ],
       "status": "Active",
       "first_reported": "2026-08-01",
-      "updated": "2026-12-10",
+      "updated": "2026-12-24",
       "expected": "Late 2026 or early 2027 (unconfirmed)",
       "claim": "Samsung will launch a Galaxy Fit 4 (SM-R391) fitness band with a near-identical design to the Fit 3, in black, white and light blue, at a similar low price.",
-      "why": "Android Authority obtained 360-degree videos of the band in three colors and earlier found Samsung documents naming SM-R391 as 'FIT4'; a Samsung app teardown also showed renders. The hardware is well evidenced, but specs beyond Bluetooth LE and a Goodix optical sensor, the price (the Fit 3 was about $60) and the launch date are unknown; reports range from late 2026 to early 2027. Update Oct 30: a SammyGuru teardown of the Galaxy Fit 4 Manager app, reported by Android Authority, lists nearly the same health features as the Fit 3 (sleep coaching, SpO2, snoring detection, auto workout tracking), the same tile-based UI with up to 12 tiles, and 258 x 428 watch-face assets that suggest a slightly taller screen. Update Oct 31: GSMArena, citing the same SammyGuru teardown, reads the watch-face colors as black, silver and light green cases and found no sign of GPS. Still no launch date or price from Samsung. Update Nov 5: SamMobile found a Wallet section in the leaked Galaxy Fit 4 Manager plugin, pointing to NFC payments through Samsung Wallet (a first for the Fit line), plus Modes and Routines support, photo watch faces and what looks like a speaker for calls. Samsung still has not announced it. Update Nov 23: Samsung lists the Galaxy Fit 4 above the Fit 3 in one of its own device promotion documents (SammyGuru via SamMobile), the first official mention. That confirms the band exists, so this moves to Confirmed; the leaked features, price and date are still unofficial. Update Nov 24: Dealabs reports a European price of EUR 79.90, EUR 10 more than the Fit 3 (via SamMobile). The price is a leak; the band's existence stays Confirmed. Update Dec 10: a French retailer listing shows Aqua Green, Black and Silver and suggests a launch is close (SammyGuru via SamMobile); an earlier leak gives a 230mAh battery. Still no date from Samsung; stays Confirmed for existence.",
+      "why": "Android Authority obtained 360-degree videos of the band in three colors and earlier found Samsung documents naming SM-R391 as 'FIT4'; a Samsung app teardown also showed renders. The hardware is well evidenced, but specs beyond Bluetooth LE and a Goodix optical sensor, the price (the Fit 3 was about $60) and the launch date are unknown; reports range from late 2026 to early 2027. Update Oct 30: a SammyGuru teardown of the Galaxy Fit 4 Manager app, reported by Android Authority, lists nearly the same health features as the Fit 3 (sleep coaching, SpO2, snoring detection, auto workout tracking), the same tile-based UI with up to 12 tiles, and 258 x 428 watch-face assets that suggest a slightly taller screen. Update Oct 31: GSMArena, citing the same SammyGuru teardown, reads the watch-face colors as black, silver and light green cases and found no sign of GPS. Still no launch date or price from Samsung. Update Nov 5: SamMobile found a Wallet section in the leaked Galaxy Fit 4 Manager plugin, pointing to NFC payments through Samsung Wallet (a first for the Fit line), plus Modes and Routines support, photo watch faces and what looks like a speaker for calls. Samsung still has not announced it. Update Nov 23: Samsung lists the Galaxy Fit 4 above the Fit 3 in one of its own device promotion documents (SammyGuru via SamMobile), the first official mention. That confirms the band exists, so this moves to Confirmed; the leaked features, price and date are still unofficial. Update Nov 24: Dealabs reports a European price of EUR 79.90, EUR 10 more than the Fit 3 (via SamMobile). The price is a leak; the band's existence stays Confirmed. Update Dec 10: a French retailer listing shows Aqua Green, Black and Silver and suggests a launch is close (SammyGuru via SamMobile); an earlier leak gives a 230mAh battery. Still no date from Samsung; stays Confirmed for existence. Update Dec 23: Azerbaijani retailers Seven Space and Baku Electronics list the Galaxy Fit 4 with images and specs, and Seven Space is taking orders: a 1.7-inch AMOLED (428 x 258), 32MB of RAM, a 237mAh battery, 5ATM water resistance, 43.5 x 28.4 x 9.9mm and 17.4g, at AZN 159.99 (about $94). That is in line with the earlier EUR 79.90 Europe leak once regional pricing is considered. Samsung still has not announced a date; stays Confirmed for existence (SamMobile, Android Authority, Android Police).",
       "sources": [
         {
           "name": "SamMobile (EUR 79.90 price leak)",
@@ -2311,6 +2319,18 @@
         {
           "name": "SamMobile (Dec 10)",
           "url": "https://www.sammobile.com/news/galaxy-fit-4-leak-reveals-three-color-options-hints-imminent-launch/"
+        },
+        {
+          "name": "SamMobile (Dec 23, retail listing)",
+          "url": "https://www.sammobile.com/news/galaxy-fit-4-listing-reveals-design-features-price/"
+        },
+        {
+          "name": "Android Authority (Dec 23, retail listing)",
+          "url": "https://www.androidauthority.com/galaxy-fit-4-early-retail-listing-3749822/"
+        },
+        {
+          "name": "Android Police (Dec 23, retail listing)",
+          "url": "https://www.androidpolice.com/galaxy-fit-4-shows-up-on-retail-website-showing-off-images-and-specs/"
         }
       ]
     },
@@ -2700,14 +2720,14 @@
     {
       "id": "samsung-17-inch-foldable-tablet",
       "title": "Samsung is developing a 17-inch tablet that folds down to 8 inches",
-      "rating": "Shaky",
+      "rating": "Debunked",
       "categories": [
         "samsung",
         "android"
       ],
-      "status": "Active",
+      "status": "Resolved",
       "first_reported": "2026-10-30",
-      "updated": "2026-10-30",
+      "updated": "2026-12-24",
       "expected": "No timeline",
       "claim": "Samsung has started developing a foldable tablet with a 17-inch screen that folds into an 8-inch device, after testing several versions.",
       "why": "A single social-media post from tipster @kro_roe, relayed by SamMobile, which itself calls it far-fetched. There is no timeline, no detail on the design (a wrap-around screen or an inner screen plus cover screen) and no corroboration. Samsung Display has shown large foldable concepts for years without products following.",
@@ -2715,8 +2735,13 @@
         {
           "name": "SamMobile",
           "url": "https://www.sammobile.com/news/samsung-allegedly-developing-foldable-tablet-that-shrinks-from-17-to-8-inches/"
+        },
+        {
+          "name": "SamMobile (Dec 23, reportedly cancelled)",
+          "url": "https://www.sammobile.com/news/samsungs-17-inch-foldable-tablet-reportedly-gets-cancelled/"
         }
-      ]
+      ],
+      "outcome": "Cancelled, per the same tipster. On Dec 23 the tipster who first claimed Samsung was developing the 17-inch foldable tablet (8 inches folded) said Samsung has scrapped the project because of sluggish tablet sales, with no word on whether it could be revived. Samsung never announced or confirmed the device, and it is still reportedly working on the Galaxy Z TriFold 2 (SamMobile)."
     },
     {
       "id": "iphone-air-2-specs",
@@ -3603,7 +3628,7 @@
     {
       "status": "Active",
       "first_reported": "2026-11-09",
-      "updated": "2026-11-15",
+      "updated": "2026-12-24",
       "id": "vivo-12000mah-battery",
       "title": "vivo has a 12,000mAh-plus phone battery in mass production",
       "rating": "Rumor",
@@ -3612,7 +3637,7 @@
       ],
       "expected": "Unknown (no phone named)",
       "claim": "vivo is already mass-producing a phone battery of 12,000mAh or more, with an even larger cell in development for a new large-screen device.",
-      "why": "From a single Weibo post reported by IT Home and relayed by Gizchina. It names no phone or date and does not say whether 12,000mAh is the rated or typical capacity, which can differ noticeably. Chinese brands are clearly racing past 10,000mAh, so it is plausible, but vivo has not confirmed it. Update Nov 15: Digital Chat Station also says vivo is mass-producing the cell and gives its rated capacity as 11,970mAh (so roughly 12,000mAh typical), and that vivo is testing even larger batteries for big-screen devices (via GSMArena's week 46 recap). Still no phone or date; it stays a Rumor.",
+      "why": "From a single Weibo post reported by IT Home and relayed by Gizchina. It names no phone or date and does not say whether 12,000mAh is the rated or typical capacity, which can differ noticeably. Chinese brands are clearly racing past 10,000mAh, so it is plausible, but vivo has not confirmed it. Update Nov 15: Digital Chat Station also says vivo is mass-producing the cell and gives its rated capacity as 11,970mAh (so roughly 12,000mAh typical), and that vivo is testing even larger batteries for big-screen devices (via GSMArena's week 46 recap). Still no phone or date; it stays a Rumor. Update Dec 23: Digital Chat Station posted about a roughly 15,000mAh battery alongside 'NPI' (new product introduction) without naming the maker; commenters link it to vivo, possibly the larger big-screen cell he mentioned in November, but that connection is unconfirmed. He also reportedly says Honor is assessing 15,000mAh mass production for 2027. No phone or date yet, so the 12,000mAh claim stays a Rumor (Android Authority).",
       "sources": [
         {
           "name": "GSMArena (week 46 recap, DCS: 11,970mAh rated)",
@@ -3621,6 +3646,10 @@
         {
           "name": "Gizchina",
           "url": "https://www.gizchina.com/vivo-phones/phones-with-12000mah-batteries-are-near-vivo-leak-says"
+        },
+        {
+          "name": "Android Authority (Dec 23, 15,000mAh)",
+          "url": "https://www.androidauthority.com/vivo-15000mah-battery-phone-leak-3749587/"
         }
       ]
     },
@@ -8182,20 +8211,28 @@
     {
       "id": "huawei-nova-17-series-january",
       "title": "Huawei Nova 17 series launches in January with a 10,000mAh Nova 17 SE and a wide 'Nova 17 View'",
-      "rating": "Rumor",
+      "rating": "Likely",
       "categories": [
         "android"
       ],
       "status": "Active",
       "first_reported": "2026-12-17",
-      "updated": "2026-12-17",
-      "expected": "January 2027 (China, tipster)",
+      "updated": "2026-12-24",
+      "expected": "Jan 5, 2027 (China; confirmed by Huawei)",
       "claim": "Huawei's Nova 17 series launches in China in January 2027 with three models: the Nova 17, the Nova 17 SE with a 10,000mAh battery (up from 8,500mAh), and a new wide-screen model, possibly called the Nova 17 View.",
-      "why": "From Weibo tipster Fixed Focus Digital, relayed by GSMArena. The tipster has a decent record on Chinese phones and Huawei's Nova line updates often, but it is one source and Huawei has announced nothing; the 'View' name is a further rumor. Rumor.",
+      "why": "From Weibo tipster Fixed Focus Digital, relayed by GSMArena. The tipster has a decent record on Chinese phones and Huawei's Nova line updates often, but it is one source and Huawei has announced nothing; the 'View' name is a further rumor. Rumor. Update Dec 23: a Weibo tipster said the nova 17 series, earlier expected in December, will debut on Jan 5 (GSMArena). Update Dec 24: Huawei confirmed in an official Weibo post that the nova 17 series debuts in China on Jan 5 and revealed the wide-screen nova 17 View, which is open for pre-order in Black, Burgundy and White with 12GB/512GB. The January timing and the View model are now official, but Huawei has not yet confirmed the nova 17 or the nova 17 SE or its 10,000mAh battery, so this moves to Likely and stays open until the Jan 5 launch (GSMArena).",
       "sources": [
         {
           "name": "GSMArena (Dec 16)",
           "url": "https://www.gsmarena.com/huaweis_nova_17_se_tipped_to_pack_a_massive_10000mah_battery-news-75939.php"
+        },
+        {
+          "name": "GSMArena (Dec 23, Jan 5 tip)",
+          "url": "https://www.gsmarena.com/huawei_nova_17_series_launch_date_tipped-news-76032.php"
+        },
+        {
+          "name": "GSMArena (Dec 24, official date and View)",
+          "url": "https://www.gsmarena.com/huawei_nova_17_view_design_revealed_ahead_of_january_5_debut-news-76046.php"
         }
       ]
     },
@@ -8489,13 +8526,13 @@
     {
       "id": "kimi-k3-2-flash-testing",
       "title": "Moonshot AI is testing Kimi K3.2 Flash, its first Flash-tier model, with a 1M-token context",
-      "rating": "Rumor",
+      "rating": "Confirmed",
       "categories": [
         "ai"
       ],
-      "status": "Active",
+      "status": "Resolved",
       "first_reported": "2026-12-18",
-      "updated": "2026-12-21",
+      "updated": "2026-12-24",
       "expected": "December 2026 (reported for Kimi K3.2)",
       "claim": "Moonshot AI has deployed Kimi K3.2 Flash for testing with early users; it keeps a 1 million-token context window and supports image, video and reasoning.",
       "why": "From tech tipster @lyraxana on X, whose post shows a tracker alert with the model ID kimi-k3.2-flash, relayed by TechNode and PANews. The same tipster earlier said Kimi K3.2 reached its final development stage with a December release. Moonshot has not announced it, so Rumor.",
@@ -8503,8 +8540,17 @@
         {
           "name": "TechNode (Dec 21)",
           "url": "https://technode.com/2026/12/21/moonshot-ai-reportedly-begins-testing-kimi-k3-2-flash-with-1-million-token-context-window/"
+        },
+        {
+          "name": "TechNode (Dec 22, launch)",
+          "url": "https://technode.com/2026/12/22/moonshot-ai-launches-kimi-k3-2-flash-with-support-for-huawei-and-alibaba-chips/"
+        },
+        {
+          "name": "SiliconANGLE (Dec 22)",
+          "url": "https://siliconangle.com/2026/12/22/moonshot-launches-kimi-k3-2-flash-the-companys-first-small-model-for-everyday-work/"
         }
-      ]
+      ],
+      "outcome": "Correct. Moonshot AI released Kimi K3.2 Flash on Dec 22, 2026, as its first Flash-series model, with a 1-million-token context window and native image and video input, rolling out across Kimi Work, Kimi Code, Kimi.com and the Kimi app; API access and open weights are promised in the coming weeks (TechNode, SiliconANGLE)."
     },
     {
       "id": "honor-flagship-magnetic-charging-feb-2027",
@@ -8665,13 +8711,13 @@
     {
       "id": "nothing-surprise-budget-phone-india-dec-2026",
       "title": "Nothing may launch a surprise sub-INR 25,000 phone in India before year-end",
-      "rating": "Shaky",
+      "rating": "Confirmed",
       "categories": [
         "android"
       ],
-      "status": "Active",
+      "status": "Resolved",
       "first_reported": "2026-12-23",
-      "updated": "2026-12-23",
+      "updated": "2026-12-24",
       "expected": "Before end of December 2026 (tipster)",
       "claim": "Nothing is reportedly preparing to launch a budget smartphone priced under INR 25,000 (~$270) in India before the end of 2026, potentially the Phone (5a) Lite seen in a DevCheck listing.",
       "why": "Single X tipster relayed by GSMArena (Dec 23) with no name, specs, official teasers, or exact date and barely a week left in December, making an imminent 2026 launch Shaky.",
@@ -8679,8 +8725,21 @@
         {
           "name": "GSMArena (Dec 23)",
           "url": "https://www.gsmarena.com/a_surprise_nothing_phone_could_land_before_the_end_of_the_year-news-76029.php"
+        },
+        {
+          "name": "The Hindu (Dec 24, Dec 28 launch)",
+          "url": "https://www.thehindu.com/sci-tech/technology/gadgets/nothing-to-launch-phone-4c-for-under-25k-buyers-in-india-on-dec-28/article71852139.ece"
+        },
+        {
+          "name": "Beebom (Dec 24, official teaser)",
+          "url": "https://gadgets.beebom.com/news/nothing-phone-4c-launch-date-in-india-confirmed"
+        },
+        {
+          "name": "GSMArena (Dec 23, Phone (4c) leak)",
+          "url": "https://www.gsmarena.com/nothing_phone_4c_leaks_ahead_of_its_imminent_unveiling-news-76042.php"
         }
-      ]
+      ],
+      "outcome": "Correct. Nothing confirmed on Dec 24 that it will launch the Phone (4c) in India on Dec 28, before the end of 2026, and co-founder Akis Evangelidis pitched it at the two-thirds of India's phone market below INR 25,000, so a sub-INR 25,000 price is expected though not yet announced. The phone drops Nothing's transparent design for an opaque back with a diagonal camera module (The Hindu, Beebom, GSMArena)."
     },
     {
       "id": "samsung-galaxy-s27-ocean-mode-4k-video",
@@ -8726,6 +8785,103 @@
         {
           "name": "Android Authority (Dec 23)",
           "url": "https://www.androidauthority.com/bixby-app-automation-3749477/"
+        }
+      ]
+    },
+    {
+      "id": "moto-g88-specs",
+      "title": "Moto G88 gets a new square metal camera island, Snapdragon 6 Gen 5 and a 6,500mAh battery",
+      "rating": "Likely",
+      "categories": [
+        "android"
+      ],
+      "status": "Active",
+      "first_reported": "2026-12-23",
+      "updated": "2026-12-24",
+      "expected": "2027 (no date; the G87 launched in May 2026)",
+      "claim": "Motorola's next G-series phone, the Moto G88, drops the G series' blended camera island for a square metallic one and has a Snapdragon 6 Gen 5, a 6.8-inch 144Hz AMOLED, a 50MP main camera with OIS and a 6,500mAh battery with 45W charging.",
+      "why": "Evan Blass shared an official-looking render, with 'Moto G88' in its alt text, and then posted a full spec sheet listing up to 6GB of RAM and 256GB of storage, an 8MP ultrawide, a 50MP selfie camera, Android 17, IP69, Gorilla Glass 7i and Pantone Arctic Ice and Dark Olive colors. Blass has a strong record with official renders, and a Snapdragon 6 Gen 5 Moto G had already appeared on Geekbench, but Motorola has not announced it and no launch date is known. Likely.",
+      "sources": [
+        {
+          "name": "GSMArena (Dec 24, specs)",
+          "url": "https://www.gsmarena.com/moto_g88s_complete_specs_and_colors_revealed_in_new_leak-news-76045.php"
+        },
+        {
+          "name": "Android Authority (Dec 23, design)",
+          "url": "https://www.androidauthority.com/moto-g88-design-leak-3749742/"
+        },
+        {
+          "name": "GSMArena (Dec 23, render)",
+          "url": "https://www.gsmarena.com/new_moto_g_leaks_in_officiallooking_image-news-76039.php"
+        }
+      ]
+    },
+    {
+      "id": "huawei-mate-90-pro-max-wind-edition",
+      "title": "Huawei Mate 90 Pro Max Wind Edition with a built-in cooling fan launches soon in China",
+      "rating": "Rumor",
+      "categories": [
+        "android"
+      ],
+      "status": "Active",
+      "first_reported": "2026-12-24",
+      "updated": "2026-12-24",
+      "expected": "Soon (tipster; reportedly already on offline pre-order)",
+      "claim": "Huawei will soon launch a Mate 90 Pro Max Wind Edition in China, based on the Mate 90 Pro Max with an active cooling fan hidden in the rear camera module.",
+      "why": "From a Chinese tipster relayed by GSMArena, who says the phone is already available for pre-order through offline channels. Huawei did sell a Mate 80 Pro Max Wind Edition with a fan earlier in 2026, which makes a successor plausible, but this is a single source with no specs, images or date, and Huawei has not announced it. Rumor.",
+      "sources": [
+        {
+          "name": "GSMArena (Dec 24)",
+          "url": "https://www.gsmarena.com/huawei_mate_90_pro_max_with_active_cooling_fan_said_to_launch_soon-news-76044.php"
+        }
+      ]
+    },
+    {
+      "id": "galaxy-xcover-8-bluetooth-sig",
+      "title": "Galaxy XCover 8 keeps the rugged XCover 7 look and is headed to international and US markets",
+      "rating": "Likely",
+      "categories": [
+        "samsung",
+        "android"
+      ],
+      "status": "Active",
+      "first_reported": "2026-12-23",
+      "updated": "2026-12-24",
+      "expected": "Not announced",
+      "claim": "Samsung's rugged Galaxy XCover 8 will launch internationally and in the US (carrier-locked and unlocked) with a design close to the XCover 7, including thick bezels and a single rear camera.",
+      "why": "Bluetooth SIG listings show three XCover 8 model numbers, SM-G586B, SM-G586U and SM-G586U1, which match Samsung's international, US carrier and US unlocked variants (via SammyGuru). Leaked case images show a rugged body like the XCover 7. Certification listings are hard evidence that the phone exists and is headed to those markets, but Samsung has not announced it, and little else is known beyond a reported 5MP selfie camera and 15W charging. Likely.",
+      "sources": [
+        {
+          "name": "SamMobile (Dec 23)",
+          "url": "https://www.sammobile.com/news/galaxy-xcover-8-availability-details-more-design-images-leak/"
+        }
+      ]
+    },
+    {
+      "id": "iphone-duo-2-camera-plateau",
+      "title": "iPhone Duo 2 gets a redesigned, iPhone 18 Pro-style camera plateau",
+      "rating": "Rumor",
+      "categories": [
+        "apple"
+      ],
+      "status": "Active",
+      "first_reported": "2026-12-23",
+      "updated": "2026-12-24",
+      "expected": "Fall 2027",
+      "claim": "Apple's second-generation foldable, the iPhone Duo 2, will have a redesigned rear camera plateau resembling the iPhone 18 Pro's, possibly stretching across the back, and the new design would rule out attaching a MagSafe Wallet.",
+      "why": "From Weibo leaker Fixed Focus Digital, relayed by MacRumors, GSMArena and 9to5Mac. He says the plateau on a Duo 2 prototype looks like the iPhone 18 Pro's but did not say whether it adds a third camera; outlets assume it may mean a full-width plateau. He cautions the device is still at the 'P2' prototype stage and the design could change, and it is a single source, so Rumor.",
+      "sources": [
+        {
+          "name": "MacRumors (Dec 23)",
+          "url": "https://www.macrumors.com/2026/12/23/iphone-duo-2-rumored-to-get-new-camera-plateau/"
+        },
+        {
+          "name": "GSMArena (Dec 23)",
+          "url": "https://www.gsmarena.com/iphone_duo_2_to_get_a_redesigned_camera_island-news-76043.php"
+        },
+        {
+          "name": "9to5Mac (Dec 23)",
+          "url": "https://9to5mac.com/2026/12/23/leaks-reveal-new-iphone-duo-2-and-iphone-20-pro-changes/"
         }
       ]
     }

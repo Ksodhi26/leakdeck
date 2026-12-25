@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24",
+  "updated": "2026-12-25",
   "items": [
     {
       "id": "gtc-berlin-2026",
@@ -7957,13 +7957,13 @@
         "android"
       ],
       "type": "Phone",
-      "date": "2026-12-25",
-      "date_label": "Late December 2026 (China; reported Dec 25 or Dec 30; pre-orders open)",
-      "precision": "window",
-      "status": "Expected",
-      "price": "",
-      "summary": "Honor's Tablet X10 Note, a phone-sized 7.5-inch 'phablet' with SIM support, is up for pre-order in China ahead of sales expected at the end of December.",
-      "details": "Honor opened pre-orders on its China store and JD.com in mid-December; the listings confirm a 7.5-inch LCD and a 50MP rear camera in three colors. Tipster Digital Chat Station adds the Snapdragon 4 Gen 2, a 16:9 screen, an 8,800mAh battery and stylus support (unconfirmed). Sales are expected toward the end of the month; no price yet (GSMArena). See our rumor tracker for the earlier leak. Update Dec 19: Honor confirmed on Weibo that the Tablet X10 Note has a 9,000mAh battery (not the leaked 8,800mAh) and a 7.5-inch eye-care display, plus anti-fraud protection and remote assistance so family members can help each other. Honor says it is drop-resistant and waterproof, and lists Obsidian Black, Moon Shadow White and Lucky Red colors with a 50MP rear camera; reservations are open on Honor's store, JD.com and Tmall (GSMArena). Update Dec 21: New official teasers confirm a SIM slot, 5G, an earpiece for calls, a 400% volume mode, and IP68/IP69/IP69K dust and water resistance with SGS five-star drop certification, alongside the 9,000mAh battery. Gizmochina now says sales are expected to start Dec 25, while earlier reservation listings pointed to Dec 30; Honor has not given a price, and the chip (Snapdragon SM4450P or 4 Gen 4 in leaks) is unconfirmed (Gizmochina).",
+      "date": "2026-12-30",
+      "date_label": "Dec 30, 2026 (China first sale, 10:08; pre-sales opened Dec 25)",
+      "precision": "day",
+      "status": "Confirmed",
+      "price": "From 1,899 yuan (6GB/128GB); 2,099 yuan (6GB/256GB); 2,399 yuan (8GB/256GB); 2,799 yuan (8GB/512GB). National subsidy brings it to 1,614.15 yuan and up in some regions",
+      "summary": "Honor opened pre-sales for the Tablet X10 Note, its 7.5-inch phone-tablet with SIM support, in China on Dec 25 from 1,899 yuan, with the first sale set for Dec 30.",
+      "details": "Honor opened pre-orders on its China store and JD.com in mid-December; the listings confirm a 7.5-inch LCD and a 50MP rear camera in three colors. Tipster Digital Chat Station adds the Snapdragon 4 Gen 2, a 16:9 screen, an 8,800mAh battery and stylus support (unconfirmed). Sales are expected toward the end of the month; no price yet (GSMArena). See our rumor tracker for the earlier leak. Update Dec 19: Honor confirmed on Weibo that the Tablet X10 Note has a 9,000mAh battery (not the leaked 8,800mAh) and a 7.5-inch eye-care display, plus anti-fraud protection and remote assistance so family members can help each other. Honor says it is drop-resistant and waterproof, and lists Obsidian Black, Moon Shadow White and Lucky Red colors with a 50MP rear camera; reservations are open on Honor's store, JD.com and Tmall (GSMArena). Update Dec 21: New official teasers confirm a SIM slot, 5G, an earpiece for calls, a 400% volume mode, and IP68/IP69/IP69K dust and water resistance with SGS five-star drop certification, alongside the 9,000mAh battery. Gizmochina now says sales are expected to start Dec 25, while earlier reservation listings pointed to Dec 30; Honor has not given a price, and the chip (Snapdragon SM4450P or 4 Gen 4 in leaks) is unconfirmed (Gizmochina). Update Dec 25: pre-sales opened on JD.com. IT Home reports a Dec 30 first sale, pricing from 1,899 yuan: 1,899 yuan (6GB/128GB), 2,099 yuan (6GB/256GB), 2,399 yuan (8GB/256GB) and 2,799 yuan (8GB/512GB), or as low as 1,614.15 yuan after the national subsidy in some regions. CNMO says sales officially start Dec 30 at 10:08 and lists subsidized prices of 1,614.15, 1,784.15, 2,039.15 and 2,379.15 yuan for the four versions. IT Home lists the Snapdragon 4 Gen 4, a 7.5-inch 16:9 1080p 120Hz LTPS LCD, a 9,000mAh battery with 45W charging, 5G dual SIM, NFC and a 50MP rear camera, in a 177 x 101 x 7.9 mm, 278 g body. It is not on sale yet, so it stays unreleased.",
       "sources": [
         {
           "name": "GSMArena (Dec 14, pre-orders)",
@@ -7976,6 +7976,14 @@
         {
           "name": "Gizmochina (Dec 21, teasers)",
           "url": "https://www.gizmochina.com/2026/12/21/honor-tablet-x10-note-teaser-confirms-a-7-5-inch-screen-and-400-volume-mode/"
+        },
+        {
+          "name": "IT Home via iFeng (Chinese, Dec 25, pre-sale and prices)",
+          "url": "https://tech.ifeng.com/c/8z8gvPwvr5l"
+        },
+        {
+          "name": "CNMO via NetEase (Chinese, Dec 25, Dec 30 10:08 sale)",
+          "url": "https://www.163.com/dy/article/LF069T1F051191D6.html"
         }
       ]
     },
@@ -9417,6 +9425,149 @@
         {
           "name": "Tech Prolonged (Dec 23)",
           "url": "https://techprolonged.com/2026/12/gigabyte-teases-aorus-master-laptop-with-next-gen-amd-ryzen-ai-chip/"
+        }
+      ]
+    },
+    {
+      "id": "gac-aion-n60-510-pro-china",
+      "name": "GAC Aion N60 510 Pro (China)",
+      "brand": "GAC Aion",
+      "categories": [
+        "evs"
+      ],
+      "type": "Car",
+      "date": "2026-12-25",
+      "date_label": "Dec 25, 2026 (China)",
+      "precision": "day",
+      "status": "Released",
+      "price": "99,800 yuan limited-time launch price (guide price 109,800 yuan)",
+      "summary": "GAC Aion launched the N60 510 Pro, a new entry version of its N60 electric SUV, in China on Dec 25 at a 99,800 yuan limited-time price.",
+      "details": "The 510 Pro is a new entry trim of the Aion N60. Its guide price is 109,800 yuan, with a limited-time launch price of 99,800 yuan. It uses a 57.4 kWh LFP battery for 510 km CLTC range, a 165 kW front motor and 30-80% fast charging in about 23 minutes. Unlike the Ultra versions, it drops the roof lidar and uses standard L2 driver assistance. Launch offers include a 5-year or 450,000 km battery warranty extension across the N60 range (PCauto via Sina).",
+      "sources": [
+        {
+          "name": "PCauto via Sina Auto (Chinese, Dec 25 launch)",
+          "url": "https://k.sina.cn/article_2298836177_890574d102001nx79.html"
+        },
+        {
+          "name": "Sina Auto (Chinese, Dec 25, no lidar)",
+          "url": "https://k.sina.cn/article_2742193304_a3728c9800101mv7b.html"
+        }
+      ]
+    },
+    {
+      "id": "oppo-reno17-f-indonesia",
+      "name": "Oppo Reno17 F (Indonesia)",
+      "brand": "Oppo",
+      "categories": [
+        "android"
+      ],
+      "type": "Phone",
+      "date": "2026-12-23",
+      "date_label": "Dec 23, 2026 (Indonesia launch)",
+      "precision": "day",
+      "status": "Released",
+      "price": "From Rp8,999,000 promo (8GB/128GB; Rp9,499,000 normal); 8GB/256GB Rp9,999,000 promo (Rp10,999,000 normal)",
+      "summary": "Oppo launched the Reno17 F 5G in Indonesia alongside the Reno17 5G, with a 7,000mAh battery, 80W charging and a 50MP periscope camera, from a Rp8,999,000 promo price.",
+      "details": "Oppo introduced the Reno17 series in Indonesia on Dec 23, 2026, with the Reno17 F as the lower-priced model (TODAY Explainer). The Reno17 F 5G has a 6.57-inch 120Hz AMOLED screen, the Dimensity 7360 MAX, a 50MP main camera with OIS, an 8MP ultrawide, a 50MP 3.5x periscope and a 50MP selfie camera, plus a 7,000mAh battery with 80W charging and ColorOS 17. The Reno17 5G has an 8,000mAh battery and starts at a Rp12,999,000 promo price. Pre-orders are open through Oppo Store and official online stores (Pantau, review1st).",
+      "sources": [
+        {
+          "name": "Pantau (Dec 24, Indonesia prices)",
+          "url": "https://www.pantau.com/teknologi-sains/387808/oppo-reno17-series-hadir-di-indonesia-dengan-kamera-50-mp-dan-baterai-hingga-8000-mah-harga-mulai-rp89-juta"
+        },
+        {
+          "name": "TODAY Explainer (Dec 25, Dec 23 launch)",
+          "url": "https://todayexplainer.com/oppo-reno-17-series-launches-in-indonesia-with-an-8000mah-battery/"
+        },
+        {
+          "name": "review1st (Dec 25, prices and specs)",
+          "url": "https://review1st.com/news/harga-oppo-reno17-series-indonesia/"
+        }
+      ]
+    },
+    {
+      "id": "tencent-hy4-1-flash-open-weights",
+      "name": "Tencent Hy4.1 flash (open weights)",
+      "brand": "Tencent",
+      "categories": [
+        "ai"
+      ],
+      "type": "AI model",
+      "date": "2026-12-24",
+      "date_label": "Dec 24, 2026 (open-weight release)",
+      "precision": "day",
+      "status": "Released",
+      "price": "Open weights; API $0.07 input / $0.281 output per 1M tokens",
+      "summary": "Tencent Hunyuan released Hy4.1 flash as an open-weight multimodal MoE model on Dec 24, with 220B total and 12B active parameters and a 1M-token context window.",
+      "details": "Hy4.1 flash takes text and images and is aimed at office work, frontend code and computer use. Weights are published in BF16 and INT4 on Hugging Face, ModelScope and AtomGit, with official GGUF builds, under the Tencent Hy License, and vLLM and SGLang support it. Tencent kept the Hy4 flash API price of $0.07 input and $0.281 output per 1M tokens. The Hugging Face repository was last updated Dec 24 (AI Model DB, FOSS Post, Hugging Face).",
+      "sources": [
+        {
+          "name": "Hugging Face: tencent/Hy4.1-flash",
+          "url": "https://huggingface.co/tencent/Hy4.1-flash"
+        },
+        {
+          "name": "AI Model DB (Dec 24 release)",
+          "url": "https://aimodeldb.com/news/2026-12-tencent-hy4-1-flash-open-weight"
+        },
+        {
+          "name": "FOSS Post (Dec 25)",
+          "url": "https://fosspost.org/blog/tencent-releases-hy4-1-flash-open-weight-model-with-1m-token-context/"
+        }
+      ]
+    },
+    {
+      "id": "zai-glm-5-4-open-weights",
+      "name": "Z.ai GLM-5.4 (open weights)",
+      "brand": "Z.ai",
+      "categories": [
+        "ai"
+      ],
+      "type": "AI model",
+      "date": "2026-12-23",
+      "date_label": "Dec 23, 2026 (open-weight release)",
+      "precision": "day",
+      "status": "Released",
+      "price": "Open weights; API $1.40 input / $4.40 output per 1M tokens",
+      "summary": "Z.ai released open weights for GLM-5.4, its 750B-parameter Loop Transformer flagship, on Dec 23, with SGLang, vLLM and Transformers support.",
+      "details": "GLM-5.4 was previously available through Z.ai's API after its November announcement. The open weights are on Hugging Face as zai-org/GLM-5.4 under the GLM-5.4 License, which requires a security review for Model-as-a-Service businesses above $1 billion in revenue. It supports a 1M-token context and text, image, video and file inputs. The Hugging Face repository was last updated Dec 23 (AI Model DB, Hugging Face).",
+      "sources": [
+        {
+          "name": "Hugging Face: zai-org/GLM-5.4",
+          "url": "https://huggingface.co/zai-org/GLM-5.4"
+        },
+        {
+          "name": "AI Model DB (Dec 23 release)",
+          "url": "https://aimodeldb.com/news/2026-12-zai-glm-5-4-open-weight"
+        },
+        {
+          "name": "Z.ai GLM-5.4 docs",
+          "url": "https://docs.z.ai/guides/llm/GLM-5.4"
+        }
+      ]
+    },
+    {
+      "id": "byd-intelligent-driving-event-dec-27",
+      "name": "BYD intelligent driving launch event",
+      "brand": "BYD",
+      "categories": [
+        "evs",
+        "ai"
+      ],
+      "type": "Event",
+      "date": "2026-12-27",
+      "date_label": "Dec 27, 2026, 7 PM China time",
+      "precision": "day",
+      "status": "Confirmed",
+      "price": "",
+      "summary": "BYD has scheduled an intelligent-driving launch event for Dec 27 at 7 PM China time, teasing L3 autonomous-driving tests and its God's Eye driver-assist scale.",
+      "details": "BYD's official Weibo said its intelligent technology launch event will be held Dec 27 at 19:00, with the tagline 'beyond expectations' (PCauto via NetEase). On Dec 25 BYD posted two teaser images: one about fleet road tests of 120 km/h L3 autonomous driving on highways, and one saying more than 4.41 million BYD vehicles with God's Eye or Huawei Qiankun driver assistance had been sold by Nov 30, with God's Eye generating over 270 million km of data a day. Sina reports the event is an intelligent-driving themed launch in Hefei; BYD has not detailed what it will announce.",
+      "sources": [
+        {
+          "name": "PCauto via NetEase (Chinese, Dec 25)",
+          "url": "https://www.163.com/dy/article/LF0FULGJ05279745.html"
+        },
+        {
+          "name": "Sina Auto (Chinese, Dec 25, Hefei event)",
+          "url": "https://k.sina.cn/article_1779884443_6a16e19b020035yi8.html"
         }
       ]
     }

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24",
+  "updated": "2026-12-25",
   "scale": {
     "Confirmed": "Announced by the company or shown in an official source.",
     "Likely": "Multiple credible outlets or hard evidence (certifications, databases, supply chain), but no official word.",
@@ -126,10 +126,10 @@
       ],
       "status": "Active",
       "first_reported": "2026-11-06",
-      "updated": "2026-12-24",
+      "updated": "2026-12-25",
       "expected": "After Chinese New Year (Feb 6, 2027) to end of March 2027 in China, per tipster; Europe timing not announced",
       "claim": "Oppo's next book-style foldable, the Find N7, will be sold in Europe, a first for an Oppo-branded foldable.",
-      "why": "Oppo reportedly confirmed European availability to creator Nixanbal (via GSMArena and 9to5Google). It comes from the company, but second-hand and without a date or price; a March 2027 timing is only an inference from past launches. The rumored wide form factor is not part of this claim. Update Dec 22: GSMArena again says the Find N7 is officially headed to Europe after the Find N6 skipped it, and Digital Chat Station says its China launch is tentatively set for after Chinese New Year, sometime between Feb 7 and Mar 31, 2027. Stays Likely (GSMArena). Update Dec 23: Digital Chat Station says the Find N7 will be a wide foldable with a 7.6-inch inner display, close in size to the Galaxy Z Fold 8 and iPhone Duo, arriving 'after the New Year', likely February or March 2027, and 9to5Google notes Oppo has confirmed a proper global (Europe) launch after the Find N5 and N6 were sold in very limited regions. Still no Europe date; stays Likely (9to5Google).",
+      "why": "Oppo reportedly confirmed European availability to creator Nixanbal (via GSMArena and 9to5Google). It comes from the company, but second-hand and without a date or price; a March 2027 timing is only an inference from past launches. The rumored wide form factor is not part of this claim. Update Dec 22: GSMArena again says the Find N7 is officially headed to Europe after the Find N6 skipped it, and Digital Chat Station says its China launch is tentatively set for after Chinese New Year, sometime between Feb 7 and Mar 31, 2027. Stays Likely (GSMArena). Update Dec 23: Digital Chat Station says the Find N7 will be a wide foldable with a 7.6-inch inner display, close in size to the Galaxy Z Fold 8 and iPhone Duo, arriving 'after the New Year', likely February or March 2027, and 9to5Google notes Oppo has confirmed a proper global (Europe) launch after the Find N5 and N6 were sold in very limited regions. Still no Europe date; stays Likely (9to5Google). Update Dec 24: Digital Chat Station says the wide Find N7, internally codenamed Skylark, has entered trial production and will use a dual-cell battery rated at 6,770mAh and marketed around 7,000mAh, up from an earlier 6,500mAh leak. He repeats a 7.6-inch inner display and a 5.5-inch cover screen, and GSMArena again notes Oppo has confirmed a European launch. Europe timing is still unannounced, so it stays Likely (GSMArena).",
       "sources": [
         {
           "name": "9to5Google",
@@ -142,6 +142,10 @@
         {
           "name": "9to5Google (Dec 23)",
           "url": "https://9to5google.com/2026/12/23/oppo-find-n7-launch-date-wide-shape-report/"
+        },
+        {
+          "name": "GSMArena (Dec 24, battery and trial production)",
+          "url": "https://www.gsmarena.com/oppo_find_n7_could_pack_a_bigger_battery_than_earlier_leaks_suggested-news-76048.php"
         }
       ]
     },
@@ -2970,10 +2974,10 @@
       ],
       "status": "Active",
       "first_reported": "2026-11-01",
-      "updated": "2026-12-14",
+      "updated": "2026-12-25",
       "expected": "First half of 2027 (reported)",
       "claim": "Apple will release three iPads in the first half of 2027: an iPad Air with an OLED screen, an iPad Pro with a new chip and vapor-chamber cooling, and a base iPad with the A19, 8GB of RAM (enabling Apple Intelligence), the N1 wireless chip and the C1X modem.",
-      "why": "From Bloomberg's Mark Gurman (Power On, Nov 1), who called this autumn's MacBook Pro, iPad mini and iMac line-up correctly. Chip choices beyond the base iPad's A19 (M5 for the Air, M6 or later for the Pro) are outlets' expectations, not part of the report. One strong source and no supply-chain confirmation yet, so it stays a Rumor. Update Nov 6: Korean industry sources (via GSMArena and SamMobile) independently put the first OLED iPad Air in the first half of 2027, with Samsung Display supplying most panels alongside BOE and 4-5 million Air units forecast for 2027. Supply-chain backing for the headline OLED Air moves this to Likely; the iPad Pro and base iPad details are still Gurman-only. Update Nov 10: DigiTimes (via MacRumors) also says both iPad Air sizes move to OLED in the first half of 2027, using the iPad mini's single-stack LTPS panel design (earlier DigiTimes reporting said it stays at 60Hz), with Samsung Display the main supplier and BOE still qualifying. Another supply-chain source for the OLED Air; stays Likely. Update Nov 22: Gurman says the low-end iPad (A19, 8GB of RAM, N1 wireless chip, optional C1X modem) and the OLED iPad Air are aimed at the iOS 27.4 cycle in February-March, with new M6 iPad Pros later in the first half (GSMArena, 9to5Mac). More detail from the same reporter; stays Likely. Update Dec 2: The Elec, via MacRumors, says BOE started 'risk production' of 11-inch iPad Air OLED panels in October at its B12 Chongqing fab, aiming for a January shipment before it has Apple's approval. Samsung Display remains the main approved supplier. This is more supply-chain evidence of an OLED Air in the first half of 2027; stays Likely. Update Dec 7: Gurman again says the base iPad, iPad Air and iPad Pro all arrive in the first half of 2027, but the Air and Pro may come in a second wave because their overseas production ramp is behind the budget products (9to5Mac). Stays Likely. Update Dec 13: Gurman now places the base iPad (A19, 8GB RAM, C1X on cellular models) in the launches planned by March 2027 (GSMArena). Stays Likely. Gurman also expects two new Apple Pencil models alongside the three iPads (MacRumors).",
+      "why": "From Bloomberg's Mark Gurman (Power On, Nov 1), who called this autumn's MacBook Pro, iPad mini and iMac line-up correctly. Chip choices beyond the base iPad's A19 (M5 for the Air, M6 or later for the Pro) are outlets' expectations, not part of the report. One strong source and no supply-chain confirmation yet, so it stays a Rumor. Update Nov 6: Korean industry sources (via GSMArena and SamMobile) independently put the first OLED iPad Air in the first half of 2027, with Samsung Display supplying most panels alongside BOE and 4-5 million Air units forecast for 2027. Supply-chain backing for the headline OLED Air moves this to Likely; the iPad Pro and base iPad details are still Gurman-only. Update Nov 10: DigiTimes (via MacRumors) also says both iPad Air sizes move to OLED in the first half of 2027, using the iPad mini's single-stack LTPS panel design (earlier DigiTimes reporting said it stays at 60Hz), with Samsung Display the main supplier and BOE still qualifying. Another supply-chain source for the OLED Air; stays Likely. Update Nov 22: Gurman says the low-end iPad (A19, 8GB of RAM, N1 wireless chip, optional C1X modem) and the OLED iPad Air are aimed at the iOS 27.4 cycle in February-March, with new M6 iPad Pros later in the first half (GSMArena, 9to5Mac). More detail from the same reporter; stays Likely. Update Dec 2: The Elec, via MacRumors, says BOE started 'risk production' of 11-inch iPad Air OLED panels in October at its B12 Chongqing fab, aiming for a January shipment before it has Apple's approval. Samsung Display remains the main approved supplier. This is more supply-chain evidence of an OLED Air in the first half of 2027; stays Likely. Update Dec 7: Gurman again says the base iPad, iPad Air and iPad Pro all arrive in the first half of 2027, but the Air and Pro may come in a second wave because their overseas production ramp is behind the budget products (9to5Mac). Stays Likely. Update Dec 13: Gurman now places the base iPad (A19, 8GB RAM, C1X on cellular models) in the launches planned by March 2027 (GSMArena). Stays Likely. Gurman also expects two new Apple Pencil models alongside the three iPads (MacRumors). Update Dec 24: ZDNet Korea, via MacRumors, says BOE has begun mass-producing OLED panels for the next 11-inch iPad Air after receiving Apple's approval. BOE started processing glass in October while still awaiting approval, and mass production is now underway in Chongqing after Apple rejected BOE's plan to split the work between two factories. Samsung is expected to share 11-inch orders and supply all 13-inch panels. Both new iPad Air models are still expected in the first half of 2027, so this stays Likely (MacRumors).",
       "sources": [
         {
           "name": "MacRumors (Dec 13, Apple Pencils)",
@@ -3018,6 +3022,10 @@
         {
           "name": "9to5Mac (Gurman, Dec 7)",
           "url": "https://9to5mac.com/2026/12/07/new-apple-products-launching-early-next-year/"
+        },
+        {
+          "name": "MacRumors (Dec 24, BOE mass production)",
+          "url": "https://www.macrumors.com/2026/12/24/oled-displays-for-ipad-air-enter-production/"
         }
       ]
     },
@@ -3628,7 +3636,7 @@
     {
       "status": "Active",
       "first_reported": "2026-11-09",
-      "updated": "2026-12-24",
+      "updated": "2026-12-25",
       "id": "vivo-12000mah-battery",
       "title": "vivo has a 12,000mAh-plus phone battery in mass production",
       "rating": "Rumor",
@@ -3637,7 +3645,7 @@
       ],
       "expected": "Unknown (no phone named)",
       "claim": "vivo is already mass-producing a phone battery of 12,000mAh or more, with an even larger cell in development for a new large-screen device.",
-      "why": "From a single Weibo post reported by IT Home and relayed by Gizchina. It names no phone or date and does not say whether 12,000mAh is the rated or typical capacity, which can differ noticeably. Chinese brands are clearly racing past 10,000mAh, so it is plausible, but vivo has not confirmed it. Update Nov 15: Digital Chat Station also says vivo is mass-producing the cell and gives its rated capacity as 11,970mAh (so roughly 12,000mAh typical), and that vivo is testing even larger batteries for big-screen devices (via GSMArena's week 46 recap). Still no phone or date; it stays a Rumor. Update Dec 23: Digital Chat Station posted about a roughly 15,000mAh battery alongside 'NPI' (new product introduction) without naming the maker; commenters link it to vivo, possibly the larger big-screen cell he mentioned in November, but that connection is unconfirmed. He also reportedly says Honor is assessing 15,000mAh mass production for 2027. No phone or date yet, so the 12,000mAh claim stays a Rumor (Android Authority).",
+      "why": "From a single Weibo post reported by IT Home and relayed by Gizchina. It names no phone or date and does not say whether 12,000mAh is the rated or typical capacity, which can differ noticeably. Chinese brands are clearly racing past 10,000mAh, so it is plausible, but vivo has not confirmed it. Update Nov 15: Digital Chat Station also says vivo is mass-producing the cell and gives its rated capacity as 11,970mAh (so roughly 12,000mAh typical), and that vivo is testing even larger batteries for big-screen devices (via GSMArena's week 46 recap). Still no phone or date; it stays a Rumor. Update Dec 23: Digital Chat Station posted about a roughly 15,000mAh battery alongside 'NPI' (new product introduction) without naming the maker; commenters link it to vivo, possibly the larger big-screen cell he mentioned in November, but that connection is unconfirmed. He also reportedly says Honor is assessing 15,000mAh mass production for 2027. No phone or date yet, so the 12,000mAh claim stays a Rumor (Android Authority). Update Dec 24: Digital Chat Station again says vivo is testing a 15,000mAh smartphone battery, after saying last month that its 12,000mAh cell (11,970mAh rated) had entered mass production. No phone name or date is given, so the 12,000mAh claim stays a Rumor (GSMArena).",
       "sources": [
         {
           "name": "GSMArena (week 46 recap, DCS: 11,970mAh rated)",
@@ -3650,6 +3658,10 @@
         {
           "name": "Android Authority (Dec 23, 15,000mAh)",
           "url": "https://www.androidauthority.com/vivo-15000mah-battery-phone-leak-3749587/"
+        },
+        {
+          "name": "GSMArena (Dec 24, 15,000mAh test)",
+          "url": "https://www.gsmarena.com/vivo_15000_mah_smartphone_battery_development-news-76050.php"
         }
       ]
     },
@@ -4621,7 +4633,7 @@
     {
       "status": "Active",
       "first_reported": "2026-11-19",
-      "updated": "2026-12-19",
+      "updated": "2026-12-25",
       "id": "samsung-origin-android-laptops",
       "title": "Samsung readies 14- and 16-inch Android laptops codenamed 'Origin' with Snapdragon X Elite",
       "rating": "Likely",
@@ -4632,7 +4644,7 @@
       ],
       "expected": "Around or after the Galaxy S27 launch (early 2027, speculation)",
       "claim": "Samsung is building two Wi-Fi-only Android laptops, codenamed origin14 and origin16 (model numbers XE940XSA and XE960XSA), with a 12-core Snapdragon X Elite; the 16-inch model may have a touchscreen.",
-      "why": "Android Authority found the codenames, model numbers and chip profile in Samsung's own One UI 9.5 beta code, and an XE940XSA running Android 17 on a Snapdragon X Elite appeared on Geekbench in October. That is hard evidence of real devices. The branding (Googlebook or not), price and launch timing are unknown; the timing is Android Authority's guess. Update Nov 20: SamMobile found One UI 9.5 code showing Samsung will push its own Googlebook OS firmware updates to the Origin laptops, with a Samsung setup wizard, RAM Plus and McAfee scans but no Maintenance Mode. More evidence the laptops are real; still no name, price or date, so it stays Likely. Update Dec 18: a trade listing shows the 16-inch Origin with a 60.60Wh rated battery (likely marketed around 61.8Wh), and the 14-inch XE940XSA appeared in Korea's RRA database with 6GHz radio support, meaning Wi-Fi 6E or Wi-Fi 7 (SamMobile). More evidence the laptops are real; still no name, price or date, so it stays Likely.",
+      "why": "Android Authority found the codenames, model numbers and chip profile in Samsung's own One UI 9.5 beta code, and an XE940XSA running Android 17 on a Snapdragon X Elite appeared on Geekbench in October. That is hard evidence of real devices. The branding (Googlebook or not), price and launch timing are unknown; the timing is Android Authority's guess. Update Nov 20: SamMobile found One UI 9.5 code showing Samsung will push its own Googlebook OS firmware updates to the Origin laptops, with a Samsung setup wizard, RAM Plus and McAfee scans but no Maintenance Mode. More evidence the laptops are real; still no name, price or date, so it stays Likely. Update Dec 18: a trade listing shows the 16-inch Origin with a 60.60Wh rated battery (likely marketed around 61.8Wh), and the 14-inch XE940XSA appeared in Korea's RRA database with 6GHz radio support, meaning Wi-Fi 6E or Wi-Fi 7 (SamMobile). More evidence the laptops are real; still no name, price or date, so it stays Likely. Update Dec 24: Android Police reports a first look at Samsung's rumored Android laptop, from an image SammyGuru found on Safety Korea, South Korea's product-safety portal. The report says there will reportedly be two models and that the design looks familiar, but Samsung has not announced a name, price or date, so it stays Likely.",
       "sources": [
         {
           "name": "Android Authority",
@@ -4645,6 +4657,10 @@
         {
           "name": "SamMobile (Dec 18, battery and connectivity)",
           "url": "https://www.sammobile.com/news/new-samsung-googlebook-leak-reveals-battery-connectivity-details/"
+        },
+        {
+          "name": "Android Police (Dec 24, first look)",
+          "url": "https://www.androidpolice.com/samsungs-android-laptop-breaks-cover/"
         }
       ]
     },
@@ -6246,7 +6262,7 @@
     {
       "status": "Active",
       "first_reported": "2026-11-28",
-      "updated": "2026-11-28",
+      "updated": "2026-12-25",
       "id": "honor-magic10-pro-max-triple-200mp",
       "title": "Honor Magic10 Pro Max is tested with three 200MP cameras, including a 200MP ultrawide",
       "rating": "Rumor",
@@ -6255,11 +6271,15 @@
       ],
       "expected": "2027 (Magic9 Pro Max launched about two months ago)",
       "claim": "Honor is evaluating the Magic10 Pro Max with three 200MP large-sensor cameras, including a 1/1.5-inch 200MP ultrawide.",
-      "why": "From Digital Chat Station on Weibo, relayed by GSMArena. DCS is a prolific and often accurate tipster, but 'being evaluated' is not a final spec and the phone is far off. Fits earlier 200MP Magic10 rumors (see the Magic10 LOFIC entry). Rumor.",
+      "why": "From Digital Chat Station on Weibo, relayed by GSMArena. DCS is a prolific and often accurate tipster, but 'being evaluated' is not a final spec and the phone is far off. Fits earlier 200MP Magic10 rumors (see the Magic10 LOFIC entry). Rumor. Update Dec 24: Tipster Smart Pikachu says on Weibo that two more manufacturers are testing 200MP ultrawide cameras. The only brand named in the post is Honor, via an Honor Magic10 hashtag, which GSMArena reads as pointing to the Magic10 Pro Max. That lines up with Digital Chat Station's late-November claim of three 200MP cameras and a 1/1.5-inch ultrawide. Testing is not a shipping spec, and the post does not name the model, so it stays a Rumor (GSMArena).",
       "sources": [
         {
           "name": "GSMArena",
           "url": "https://www.gsmarena.com/honor_magic10_pro_max_could_have_three_200mp_cameras-news-75663.php"
+        },
+        {
+          "name": "GSMArena (Dec 24, 200MP ultrawide testing)",
+          "url": "https://www.gsmarena.com/the_honor_magic10_pro_max_could_join_a_very_exclusive_camera_club-news-76053.php"
         }
       ]
     },
@@ -6930,16 +6950,16 @@
     {
       "status": "Active",
       "first_reported": "2026-12-06",
-      "updated": "2026-12-21",
+      "updated": "2026-12-25",
       "id": "honor-x10-note-7-5-inch",
       "title": "Honor X10 Note: a 7.5-inch 16:9 phone with an 8,800mAh battery, launching in December",
       "rating": "Confirmed",
       "categories": [
         "android"
       ],
-      "expected": "Late December 2026 (China; reported Dec 25 or Dec 30; pre-orders open)",
+      "expected": "Dec 30, 2026 (China first sale, 10:08; pre-sales opened Dec 25)",
       "claim": "Honor will launch the X10 Note in China this month: a wide 7.5-inch 1080p LTPS LCD phone (16:9, centered punch-hole) with an entry-level 5G Snapdragon chip, SIM support, a 50MP rear camera and an 8,800mAh battery.",
-      "why": "Photos of the device on a store display appeared on Weibo on Dec 5, and Honor's general manager for tablets and IoT reshared them and replied that 'it is a phone itself', which confirms the product is real. The specs and December timing come from tipster Digital Chat Station (Gizmochina, IT Home). Honor has not announced it or a price, so Likely rather than Confirmed. Update Dec 14: Honor opened pre-orders in China (its store and JD.com) for the device, officially named Honor Tablet X10 Note, confirming the 7.5-inch LCD and 50MP rear camera, with sales expected at the end of December (GSMArena). The product, size and timing are now official, so Confirmed; the chip and 8,800mAh battery still come from Digital Chat Station. Note Honor sells it under its tablet brand. Update Dec 19: Honor confirmed on Weibo a 9,000mAh battery, above the 8,800mAh from Digital Chat Station's leak, plus anti-fraud protection, remote assistance, and drop and water resistance, in Obsidian Black, Moon Shadow White and Lucky Red (GSMArena). The chip is still unconfirmed. Update Dec 21: Honor's latest official teasers add a SIM slot, 5G, an earpiece, a 400% volume mode and IP68/IP69/IP69K ratings; Gizmochina says sales are now expected Dec 25, while earlier listings said Dec 30. Still not on sale, so it stays Active and Confirmed; the chip remains unconfirmed.",
+      "why": "Photos of the device on a store display appeared on Weibo on Dec 5, and Honor's general manager for tablets and IoT reshared them and replied that 'it is a phone itself', which confirms the product is real. The specs and December timing come from tipster Digital Chat Station (Gizmochina, IT Home). Honor has not announced it or a price, so Likely rather than Confirmed. Update Dec 14: Honor opened pre-orders in China (its store and JD.com) for the device, officially named Honor Tablet X10 Note, confirming the 7.5-inch LCD and 50MP rear camera, with sales expected at the end of December (GSMArena). The product, size and timing are now official, so Confirmed; the chip and 8,800mAh battery still come from Digital Chat Station. Note Honor sells it under its tablet brand. Update Dec 19: Honor confirmed on Weibo a 9,000mAh battery, above the 8,800mAh from Digital Chat Station's leak, plus anti-fraud protection, remote assistance, and drop and water resistance, in Obsidian Black, Moon Shadow White and Lucky Red (GSMArena). The chip is still unconfirmed. Update Dec 21: Honor's latest official teasers add a SIM slot, 5G, an earpiece, a 400% volume mode and IP68/IP69/IP69K ratings; Gizmochina says sales are now expected Dec 25, while earlier listings said Dec 30. Still not on sale, so it stays Active and Confirmed; the chip remains unconfirmed. Update Dec 25: Honor opened pre-sales, with the first sale set for Dec 30 (10:08, per CNMO) from 1,899 yuan, or 1,614.15 yuan after the national subsidy in some regions; versions run up to 2,799 yuan (8GB/512GB). IT Home lists the Snapdragon 4 Gen 4, matching one of the earlier chip leaks, a 7.5-inch 16:9 1080p 120Hz LCD and the 9,000mAh battery. The device is not on sale until Dec 30, so this stays Active and Confirmed.",
       "sources": [
         {
           "name": "GSMArena (Dec 14, pre-orders)",
@@ -6960,6 +6980,14 @@
         {
           "name": "Gizmochina (Dec 21, teasers)",
           "url": "https://www.gizmochina.com/2026/12/21/honor-tablet-x10-note-teaser-confirms-a-7-5-inch-screen-and-400-volume-mode/"
+        },
+        {
+          "name": "IT Home via iFeng (Chinese, Dec 25, pre-sale and prices)",
+          "url": "https://tech.ifeng.com/c/8z8gvPwvr5l"
+        },
+        {
+          "name": "CNMO via NetEase (Chinese, Dec 25, Dec 30 10:08 sale)",
+          "url": "https://www.163.com/dy/article/LF069T1F051191D6.html"
         }
       ]
     },
@@ -8299,10 +8327,10 @@
       ],
       "status": "Active",
       "first_reported": "2026-12-18",
-      "updated": "2026-12-22",
+      "updated": "2026-12-25",
       "expected": "Spring 2027",
       "claim": "The standard iPhone 18 drops the raised pill-shaped camera island in favor of two separate lenses protruding directly from a flat glass back panel.",
-      "why": "Shown on alleged dummy units posted by Vadim Yuryev and covered by MacRumors and 9to5Mac, alongside matching iPhone 18e and dual-camera iPhone Air 2 dummies. Dummy units often reflect leaked CADs but can miss final industrial design details; Apple has not commented. Rumor. Update Dec 22: Leaker Fixed Focus Digital says Apple plans a thin, flat sheet of glass for the back of the standard iPhone 18 to cut costs, letting it share a manufacturing process (and possibly the same rear panel) with the iPhone 18e, and says dummies outside China match. 9to5Mac notes the cost rationale fits the design and calls the leak likely accurate, though an earlier November dummy kept the pill-shaped bump. Re-rated Likely.",
+      "why": "Shown on alleged dummy units posted by Vadim Yuryev and covered by MacRumors and 9to5Mac, alongside matching iPhone 18e and dual-camera iPhone Air 2 dummies. Dummy units often reflect leaked CADs but can miss final industrial design details; Apple has not commented. Rumor. Update Dec 22: Leaker Fixed Focus Digital says Apple plans a thin, flat sheet of glass for the back of the standard iPhone 18 to cut costs, letting it share a manufacturing process (and possibly the same rear panel) with the iPhone 18e, and says dummies outside China match. 9to5Mac notes the cost rationale fits the design and calls the leak likely accurate, though an earlier November dummy kept the pill-shaped bump. Re-rated Likely. Update Dec 24: Sonny Dickson posted a higher-quality side-by-side of iPhone 18, iPhone 18e and iPhone Air 2 dummies. The iPhone 18 and 18e show separate lenses protruding from the back rather than a shared pill-shaped island, while the Air 2 keeps a wide plateau. Dummy units can still differ from final hardware, so this stays Likely (9to5Mac, MacRumors).",
       "sources": [
         {
           "name": "MacRumors (Dec 17)",
@@ -8319,6 +8347,14 @@
         {
           "name": "9to5Mac (Dec 22, cost cutting)",
           "url": "https://9to5mac.com/2026/12/22/iphone-18-camera-changes-intended-to-cut-costs-says-leaker/"
+        },
+        {
+          "name": "9to5Mac (Dec 24, dummy models)",
+          "url": "https://9to5mac.com/2026/12/24/our-best-look-yet-at-the-minimalist-iphone-18-and-18e-designs/"
+        },
+        {
+          "name": "MacRumors (Dec 24, side-by-side)",
+          "url": "https://www.macrumors.com/2026/12/24/leak-shows-iphone-18-18e-and-air-2-designs/"
         }
       ]
     },
@@ -8882,6 +8918,46 @@
         {
           "name": "9to5Mac (Dec 23)",
           "url": "https://9to5mac.com/2026/12/23/leaks-reveal-new-iphone-duo-2-and-iphone-20-pro-changes/"
+        }
+      ]
+    },
+    {
+      "id": "oneplus-16r-realme-17-ultra-twins",
+      "title": "OnePlus 16R and Realme 17 Ultra are near-twins, split mainly by battery and a Plus Key",
+      "rating": "Rumor",
+      "categories": [
+        "android"
+      ],
+      "status": "Active",
+      "first_reported": "2026-12-25",
+      "updated": "2026-12-25",
+      "expected": "Not announced",
+      "claim": "The OnePlus 16R and Realme 17 Ultra will share most hardware, with the 16R getting a 9,000mAh battery, a Plus Key and a Turbo 7 Pro-style camera module, while the 17 Ultra gets an 8,700mAh battery, no Plus Key and a slightly different camera module.",
+      "why": "A tipster on X, relayed by GSMArena, says the two phones share a 6.78-inch flat 1.5K OLED at up to 185Hz, the Snapdragon 8 Gen 5, a 200MP main camera, a 50MP 3.5x telephoto, 100W charging and a boxed case with a built-in fan. The battery split conflicts with an earlier OnePlus 16R leak of an 8,700mAh cell, and neither company has confirmed specs or timing. One tipster, so Rumor.",
+      "sources": [
+        {
+          "name": "GSMArena (Dec 25)",
+          "url": "https://www.gsmarena.com/the_realme_17_ultra_and_oneplus_16r_to_be_almost_identical-news-76057.php"
+        }
+      ]
+    },
+    {
+      "id": "iphone-20-thinner-magsafe-rings",
+      "title": "Standard iPhone 20 is thinner than the iPhone 18, with a bigger battery and two-ring MagSafe",
+      "rating": "Rumor",
+      "categories": [
+        "apple"
+      ],
+      "status": "Active",
+      "first_reported": "2026-12-24",
+      "updated": "2026-12-25",
+      "expected": "Spring 2028, if Apple keeps its split launch schedule",
+      "claim": "Apple's standard iPhone 20 could be thinner and lighter than the iPhone 18, with a higher-capacity battery and a MagSafe system that uses two concentric magnet rings instead of one.",
+      "why": "From Weibo leaker Fixed Focus Digital, relayed by MacRumors. He says the design, purportedly codenamed X4425, is still awaiting engineering validation, and that the redesign aims to make the phone thinner and strengthen the magnetic hold. He previously suggested the standard iPhone 20 would largely keep the iPhone 18's look. One source and an unvalidated design, so Rumor.",
+      "sources": [
+        {
+          "name": "MacRumors (Dec 24)",
+          "url": "https://www.macrumors.com/2026/12/24/iphone-20-thinner-with-bigger-battery-and-magsafe/"
         }
       ]
     }

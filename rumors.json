@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25",
+  "updated": "2026-12-26",
   "scale": {
     "Confirmed": "Announced by the company or shown in an official source.",
     "Likely": "Multiple credible outlets or hard evidence (certifications, databases, supply chain), but no official word.",
@@ -2283,10 +2283,10 @@
       ],
       "status": "Active",
       "first_reported": "2026-08-01",
-      "updated": "2026-12-24",
+      "updated": "2026-12-26",
       "expected": "Late 2026 or early 2027 (unconfirmed)",
       "claim": "Samsung will launch a Galaxy Fit 4 (SM-R391) fitness band with a near-identical design to the Fit 3, in black, white and light blue, at a similar low price.",
-      "why": "Android Authority obtained 360-degree videos of the band in three colors and earlier found Samsung documents naming SM-R391 as 'FIT4'; a Samsung app teardown also showed renders. The hardware is well evidenced, but specs beyond Bluetooth LE and a Goodix optical sensor, the price (the Fit 3 was about $60) and the launch date are unknown; reports range from late 2026 to early 2027. Update Oct 30: a SammyGuru teardown of the Galaxy Fit 4 Manager app, reported by Android Authority, lists nearly the same health features as the Fit 3 (sleep coaching, SpO2, snoring detection, auto workout tracking), the same tile-based UI with up to 12 tiles, and 258 x 428 watch-face assets that suggest a slightly taller screen. Update Oct 31: GSMArena, citing the same SammyGuru teardown, reads the watch-face colors as black, silver and light green cases and found no sign of GPS. Still no launch date or price from Samsung. Update Nov 5: SamMobile found a Wallet section in the leaked Galaxy Fit 4 Manager plugin, pointing to NFC payments through Samsung Wallet (a first for the Fit line), plus Modes and Routines support, photo watch faces and what looks like a speaker for calls. Samsung still has not announced it. Update Nov 23: Samsung lists the Galaxy Fit 4 above the Fit 3 in one of its own device promotion documents (SammyGuru via SamMobile), the first official mention. That confirms the band exists, so this moves to Confirmed; the leaked features, price and date are still unofficial. Update Nov 24: Dealabs reports a European price of EUR 79.90, EUR 10 more than the Fit 3 (via SamMobile). The price is a leak; the band's existence stays Confirmed. Update Dec 10: a French retailer listing shows Aqua Green, Black and Silver and suggests a launch is close (SammyGuru via SamMobile); an earlier leak gives a 230mAh battery. Still no date from Samsung; stays Confirmed for existence. Update Dec 23: Azerbaijani retailers Seven Space and Baku Electronics list the Galaxy Fit 4 with images and specs, and Seven Space is taking orders: a 1.7-inch AMOLED (428 x 258), 32MB of RAM, a 237mAh battery, 5ATM water resistance, 43.5 x 28.4 x 9.9mm and 17.4g, at AZN 159.99 (about $94). That is in line with the earlier EUR 79.90 Europe leak once regional pricing is considered. Samsung still has not announced a date; stays Confirmed for existence (SamMobile, Android Authority, Android Police).",
+      "why": "Android Authority obtained 360-degree videos of the band in three colors and earlier found Samsung documents naming SM-R391 as 'FIT4'; a Samsung app teardown also showed renders. The hardware is well evidenced, but specs beyond Bluetooth LE and a Goodix optical sensor, the price (the Fit 3 was about $60) and the launch date are unknown; reports range from late 2026 to early 2027. Update Oct 30: a SammyGuru teardown of the Galaxy Fit 4 Manager app, reported by Android Authority, lists nearly the same health features as the Fit 3 (sleep coaching, SpO2, snoring detection, auto workout tracking), the same tile-based UI with up to 12 tiles, and 258 x 428 watch-face assets that suggest a slightly taller screen. Update Oct 31: GSMArena, citing the same SammyGuru teardown, reads the watch-face colors as black, silver and light green cases and found no sign of GPS. Still no launch date or price from Samsung. Update Nov 5: SamMobile found a Wallet section in the leaked Galaxy Fit 4 Manager plugin, pointing to NFC payments through Samsung Wallet (a first for the Fit line), plus Modes and Routines support, photo watch faces and what looks like a speaker for calls. Samsung still has not announced it. Update Nov 23: Samsung lists the Galaxy Fit 4 above the Fit 3 in one of its own device promotion documents (SammyGuru via SamMobile), the first official mention. That confirms the band exists, so this moves to Confirmed; the leaked features, price and date are still unofficial. Update Nov 24: Dealabs reports a European price of EUR 79.90, EUR 10 more than the Fit 3 (via SamMobile). The price is a leak; the band's existence stays Confirmed. Update Dec 10: a French retailer listing shows Aqua Green, Black and Silver and suggests a launch is close (SammyGuru via SamMobile); an earlier leak gives a 230mAh battery. Still no date from Samsung; stays Confirmed for existence. Update Dec 23: Azerbaijani retailers Seven Space and Baku Electronics list the Galaxy Fit 4 with images and specs, and Seven Space is taking orders: a 1.7-inch AMOLED (428 x 258), 32MB of RAM, a 237mAh battery, 5ATM water resistance, 43.5 x 28.4 x 9.9mm and 17.4g, at AZN 159.99 (about $94). That is in line with the earlier EUR 79.90 Europe leak once regional pricing is considered. Samsung still has not announced a date; stays Confirmed for existence (SamMobile, Android Authority, Android Police). Update Dec 25: a leaked 82-page user manual adds a Mindfulness section with mood check-ins and guided breathing, SOS location sharing that sends updates every 15 minutes for up to 24 hours, Samsung Cloud backup and restore, and 5ATM/IPX8/IP6X ratings (SamMobile). Separate leaked images show the Aqua Green and Silver colors from more angles. Samsung still has not announced it; stays Confirmed for existence.",
       "sources": [
         {
           "name": "SamMobile (EUR 79.90 price leak)",
@@ -2335,6 +2335,14 @@
         {
           "name": "Android Police (Dec 23, retail listing)",
           "url": "https://www.androidpolice.com/galaxy-fit-4-shows-up-on-retail-website-showing-off-images-and-specs/"
+        },
+        {
+          "name": "SamMobile (Dec 25, manual)",
+          "url": "https://www.sammobile.com/news/galaxy-fit-4-user-manual-leak-reveals-new-features-over-fit-3/"
+        },
+        {
+          "name": "SamMobile (Dec 25, colors)",
+          "url": "https://www.sammobile.com/news/new-galaxy-fit-4-leak-better-look-aqua-green-silver-colors/"
         }
       ]
     },
@@ -4267,7 +4275,7 @@
     {
       "status": "Active",
       "first_reported": "2026-11-16",
-      "updated": "2026-11-17",
+      "updated": "2026-12-26",
       "id": "iphone-20-pro-curved-glass",
       "title": "The 'iPhone 20 Pro' uses iPhone Air-style glass that curves on all four sides",
       "rating": "Rumor",
@@ -4276,7 +4284,7 @@
       ],
       "expected": "Fall 2027 (20th-anniversary iPhones)",
       "claim": "Apple's 2027 anniversary Pro iPhones use the same glass material as the iPhone Air, shaped with more curvature so the front and back curve on all four edges around a thin polished metal frame.",
-      "why": "From Weibo leaker Fixed Focus Digital, relayed by MacRumors, who earlier said Apple modified iPhone Air production equipment to make more rounded glass. The broad direction matches Bloomberg's Mark Gurman, who has reported glass curving into the sides on the anniversary Pro models. The material detail and the 'iPhone 20 Pro' name rest on one leaker, and Apple's naming is unknown, so it is a Rumor. Update Nov 17: Ice Universe posted videos of an 'approved' quad-curved cover glass sample and screen protectors with very thin borders and a Dynamic Island cutout (MacRumors, GSMArena). MacRumors notes such parts are often early manufacturing tests built from rumors rather than Apple's final specs, and they say nothing about the glass material, so this stays a Rumor.",
+      "why": "From Weibo leaker Fixed Focus Digital, relayed by MacRumors, who earlier said Apple modified iPhone Air production equipment to make more rounded glass. The broad direction matches Bloomberg's Mark Gurman, who has reported glass curving into the sides on the anniversary Pro models. The material detail and the 'iPhone 20 Pro' name rest on one leaker, and Apple's naming is unknown, so it is a Rumor. Update Nov 17: Ice Universe posted videos of an 'approved' quad-curved cover glass sample and screen protectors with very thin borders and a Dynamic Island cutout (MacRumors, GSMArena). MacRumors notes such parts are often early manufacturing tests built from rumors rather than Apple's final specs, and they say nothing about the glass material, so this stays a Rumor. Update Dec 25: Ice Universe posted images of alleged Foxconn front glass panels curved on all four sides, this time with a single pill-shaped cutout for the front camera and Face ID, unlike the two separate cutouts in the November video (GSMArena). Still one tipster and possibly early test parts; stays Rumor.",
       "sources": [
         {
           "name": "MacRumors (screen protectors)",
@@ -4289,6 +4297,10 @@
         {
           "name": "GSMArena (front glass video)",
           "url": "https://www.gsmarena.com/new_leak_offers_a_first_look_at_the_iphone_20_pros_front_glass-news-75503.php"
+        },
+        {
+          "name": "GSMArena (Dec 25)",
+          "url": "https://www.gsmarena.com/heres_another_look_at_the_iphone_20_pros_quadcurved_front_glass-news-76062.php"
         }
       ]
     },
@@ -4633,7 +4645,7 @@
     {
       "status": "Active",
       "first_reported": "2026-11-19",
-      "updated": "2026-12-25",
+      "updated": "2026-12-26",
       "id": "samsung-origin-android-laptops",
       "title": "Samsung readies 14- and 16-inch Android laptops codenamed 'Origin' with Snapdragon X Elite",
       "rating": "Likely",
@@ -4644,7 +4656,7 @@
       ],
       "expected": "Around or after the Galaxy S27 launch (early 2027, speculation)",
       "claim": "Samsung is building two Wi-Fi-only Android laptops, codenamed origin14 and origin16 (model numbers XE940XSA and XE960XSA), with a 12-core Snapdragon X Elite; the 16-inch model may have a touchscreen.",
-      "why": "Android Authority found the codenames, model numbers and chip profile in Samsung's own One UI 9.5 beta code, and an XE940XSA running Android 17 on a Snapdragon X Elite appeared on Geekbench in October. That is hard evidence of real devices. The branding (Googlebook or not), price and launch timing are unknown; the timing is Android Authority's guess. Update Nov 20: SamMobile found One UI 9.5 code showing Samsung will push its own Googlebook OS firmware updates to the Origin laptops, with a Samsung setup wizard, RAM Plus and McAfee scans but no Maintenance Mode. More evidence the laptops are real; still no name, price or date, so it stays Likely. Update Dec 18: a trade listing shows the 16-inch Origin with a 60.60Wh rated battery (likely marketed around 61.8Wh), and the 14-inch XE940XSA appeared in Korea's RRA database with 6GHz radio support, meaning Wi-Fi 6E or Wi-Fi 7 (SamMobile). More evidence the laptops are real; still no name, price or date, so it stays Likely. Update Dec 24: Android Police reports a first look at Samsung's rumored Android laptop, from an image SammyGuru found on Safety Korea, South Korea's product-safety portal. The report says there will reportedly be two models and that the design looks familiar, but Samsung has not announced a name, price or date, so it stays Likely.",
+      "why": "Android Authority found the codenames, model numbers and chip profile in Samsung's own One UI 9.5 beta code, and an XE940XSA running Android 17 on a Snapdragon X Elite appeared on Geekbench in October. That is hard evidence of real devices. The branding (Googlebook or not), price and launch timing are unknown; the timing is Android Authority's guess. Update Nov 20: SamMobile found One UI 9.5 code showing Samsung will push its own Googlebook OS firmware updates to the Origin laptops, with a Samsung setup wizard, RAM Plus and McAfee scans but no Maintenance Mode. More evidence the laptops are real; still no name, price or date, so it stays Likely. Update Dec 18: a trade listing shows the 16-inch Origin with a 60.60Wh rated battery (likely marketed around 61.8Wh), and the 14-inch XE940XSA appeared in Korea's RRA database with 6GHz radio support, meaning Wi-Fi 6E or Wi-Fi 7 (SamMobile). More evidence the laptops are real; still no name, price or date, so it stays Likely. Update Dec 24: Android Police reports a first look at Samsung's rumored Android laptop, from an image SammyGuru found on Safety Korea, South Korea's product-safety portal. The report says there will reportedly be two models and that the design looks familiar, but Samsung has not announced a name, price or date, so it stays Likely. Update Dec 25: SamMobile reports the Safety Korea listing shows the 14-inch XE940XSA's front design, with a grey finish and a plain Samsung-branded lid like the Galaxy Book series, and repeats earlier reports of 16GB of RAM and 65W charging. Still no name, price or date; stays Likely.",
       "sources": [
         {
           "name": "Android Authority",
@@ -4661,6 +4673,10 @@
         {
           "name": "Android Police (Dec 24, first look)",
           "url": "https://www.androidpolice.com/samsungs-android-laptop-breaks-cover/"
+        },
+        {
+          "name": "SamMobile (Dec 25, design)",
+          "url": "https://www.sammobile.com/news/new-leak-samsungs-14-inch-origin-googlebook-laptop-reveals-design/"
         }
       ]
     },
@@ -4728,7 +4744,7 @@
     {
       "status": "Active",
       "first_reported": "2026-11-19",
-      "updated": "2026-12-01",
+      "updated": "2026-12-26",
       "id": "honor-magic-v7-wide-foldable",
       "title": "Honor Magic V7 is a wide foldable, with no regular-shaped Magic V model next year",
       "rating": "Likely",
@@ -4737,7 +4753,7 @@
       ],
       "expected": "March 2027 (Honor CEO, reported)",
       "claim": "Honor's next book-style foldable, the Magic V7, uses a wide form factor, and Honor won't release a conventional tall foldable alongside it.",
-      "why": "From a tipster on X, reported by GSMArena. An earlier leak described an Honor wide foldable with a Snapdragon 8 Elite Gen 6, a 7.6-inch inner screen, a 5.5-inch cover screen and over 7,000mAh from CNY 9,999, but it did not name the model. Honor has not announced anything. Update Nov 21: Digital Chat Station says Honor's wide foldable, which he links to the Magic V7 name only via earlier rumors, will most likely launch after Chinese New Year in early February, and that a non-folding wide phone is tentatively planned for the first half of 2027 (GSMArena). A second leaker supports a wide foldable existing, but the name is still unconfirmed. Stays Rumor. Update Nov 24 (re-rated Rumor -> Likely): at the Honor 700 launch, CEO Li Jian reportedly said Honor's first wide foldable will debut in March 2027 with a crease-free display, and urged buyers considering the iPhone Duo to wait (GSMArena). A company statement that a wide foldable is coming makes the core claim Likely. The Magic V7 name and the claim that no conventional foldable comes alongside are still unconfirmed, and March is later than the 'early February' leak. Update Dec 1: a Weibo tipster says Honor is testing a variable-aperture main camera on a Magic V7 prototype, with the Magic10 series to follow later in 2027 (GSMArena). That uses the Magic V7 name for the March foldable again but is not confirmation from Honor; the rating stays Likely.",
+      "why": "From a tipster on X, reported by GSMArena. An earlier leak described an Honor wide foldable with a Snapdragon 8 Elite Gen 6, a 7.6-inch inner screen, a 5.5-inch cover screen and over 7,000mAh from CNY 9,999, but it did not name the model. Honor has not announced anything. Update Nov 21: Digital Chat Station says Honor's wide foldable, which he links to the Magic V7 name only via earlier rumors, will most likely launch after Chinese New Year in early February, and that a non-folding wide phone is tentatively planned for the first half of 2027 (GSMArena). A second leaker supports a wide foldable existing, but the name is still unconfirmed. Stays Rumor. Update Nov 24 (re-rated Rumor -> Likely): at the Honor 700 launch, CEO Li Jian reportedly said Honor's first wide foldable will debut in March 2027 with a crease-free display, and urged buyers considering the iPhone Duo to wait (GSMArena). A company statement that a wide foldable is coming makes the core claim Likely. The Magic V7 name and the claim that no conventional foldable comes alongside are still unconfirmed, and March is later than the 'early February' leak. Update Dec 1: a Weibo tipster says Honor is testing a variable-aperture main camera on a Magic V7 prototype, with the Magic10 series to follow later in 2027 (GSMArena). That uses the Magic V7 name for the March foldable again but is not confirmation from Honor; the rating stays Likely. Update Dec 26: a Weibo tipster says the Magic V7's camera module matches the Magic8 Pro Air's, most likely its design rather than its cameras, that its battery is the largest in the industry (an earlier leak said over 7,000mAh), and that its crease is comparable to the Huawei Mate X8's or possibly gone entirely (GSMArena). Still no word from Honor on specs; stays Likely.",
       "sources": [
         {
           "name": "GSMArena (variable aperture, Dec 1)",
@@ -4754,6 +4770,10 @@
         {
           "name": "GSMArena (DCS timing)",
           "url": "https://www.gsmarena.com/honor_reportedly_has_a_13500_mah_phone_coming_and_the_power3_isnt_far_behind-news-75577.php"
+        },
+        {
+          "name": "GSMArena (Dec 26)",
+          "url": "https://www.gsmarena.com/honors_first_wide_foldable_may_borrow_a_familiar_camera_island_design-news-76064.php"
         }
       ]
     },
@@ -6036,7 +6056,7 @@
     {
       "status": "Active",
       "first_reported": "2026-11-27",
-      "updated": "2026-11-27",
+      "updated": "2026-12-26",
       "id": "galaxy-a38-dimensity-7500",
       "title": "Galaxy A38 switches to MediaTek's Dimensity 7500",
       "rating": "Likely",
@@ -6046,11 +6066,15 @@
       ],
       "expected": "Early 2027 (Galaxy A38 launch, no date)",
       "claim": "The global Galaxy A38 (SM-A386B) uses the MediaTek Dimensity 7500 instead of an Exynos chip, with at least a 6GB RAM version, running Android 17 with One UI 9.",
-      "why": "A Geekbench listing for SM-A386B (928 single-core, 2,687 multi-core) shows the chip, reported by GSMArena. Benchmark listings are usually reliable for chipsets, but this is a prototype and Samsung sometimes uses different chips by region, so Likely rather than Confirmed.",
+      "why": "A Geekbench listing for SM-A386B (928 single-core, 2,687 multi-core) shows the chip, reported by GSMArena. Benchmark listings are usually reliable for chipsets, but this is a prototype and Samsung sometimes uses different chips by region, so Likely rather than Confirmed. Update Dec 25: the Galaxy A38 appeared on Geekbench again, now with 8GB of RAM instead of 6GB, again showing the Dimensity 7500 and Android 17, with scores of 1,102 single-core and 3,411 multi-core (GSMArena). More benchmark evidence for the chip; stays Likely.",
       "sources": [
         {
           "name": "GSMArena",
           "url": "https://www.gsmarena.com/samsung_galaxy_a38_runs_geekbench_confirms_its_chipset-news-75662.php"
+        },
+        {
+          "name": "GSMArena (Dec 25, 8GB listing)",
+          "url": "https://www.gsmarena.com/samsung_galaxy_a38_8gb_ram_key_specs_geekbench-news-76061.php"
         }
       ]
     },
@@ -6950,7 +6974,7 @@
     {
       "status": "Active",
       "first_reported": "2026-12-06",
-      "updated": "2026-12-25",
+      "updated": "2026-12-26",
       "id": "honor-x10-note-7-5-inch",
       "title": "Honor X10 Note: a 7.5-inch 16:9 phone with an 8,800mAh battery, launching in December",
       "rating": "Confirmed",
@@ -6959,7 +6983,7 @@
       ],
       "expected": "Dec 30, 2026 (China first sale, 10:08; pre-sales opened Dec 25)",
       "claim": "Honor will launch the X10 Note in China this month: a wide 7.5-inch 1080p LTPS LCD phone (16:9, centered punch-hole) with an entry-level 5G Snapdragon chip, SIM support, a 50MP rear camera and an 8,800mAh battery.",
-      "why": "Photos of the device on a store display appeared on Weibo on Dec 5, and Honor's general manager for tablets and IoT reshared them and replied that 'it is a phone itself', which confirms the product is real. The specs and December timing come from tipster Digital Chat Station (Gizmochina, IT Home). Honor has not announced it or a price, so Likely rather than Confirmed. Update Dec 14: Honor opened pre-orders in China (its store and JD.com) for the device, officially named Honor Tablet X10 Note, confirming the 7.5-inch LCD and 50MP rear camera, with sales expected at the end of December (GSMArena). The product, size and timing are now official, so Confirmed; the chip and 8,800mAh battery still come from Digital Chat Station. Note Honor sells it under its tablet brand. Update Dec 19: Honor confirmed on Weibo a 9,000mAh battery, above the 8,800mAh from Digital Chat Station's leak, plus anti-fraud protection, remote assistance, and drop and water resistance, in Obsidian Black, Moon Shadow White and Lucky Red (GSMArena). The chip is still unconfirmed. Update Dec 21: Honor's latest official teasers add a SIM slot, 5G, an earpiece, a 400% volume mode and IP68/IP69/IP69K ratings; Gizmochina says sales are now expected Dec 25, while earlier listings said Dec 30. Still not on sale, so it stays Active and Confirmed; the chip remains unconfirmed. Update Dec 25: Honor opened pre-sales, with the first sale set for Dec 30 (10:08, per CNMO) from 1,899 yuan, or 1,614.15 yuan after the national subsidy in some regions; versions run up to 2,799 yuan (8GB/512GB). IT Home lists the Snapdragon 4 Gen 4, matching one of the earlier chip leaks, a 7.5-inch 16:9 1080p 120Hz LCD and the 9,000mAh battery. The device is not on sale until Dec 30, so this stays Active and Confirmed.",
+      "why": "Photos of the device on a store display appeared on Weibo on Dec 5, and Honor's general manager for tablets and IoT reshared them and replied that 'it is a phone itself', which confirms the product is real. The specs and December timing come from tipster Digital Chat Station (Gizmochina, IT Home). Honor has not announced it or a price, so Likely rather than Confirmed. Update Dec 14: Honor opened pre-orders in China (its store and JD.com) for the device, officially named Honor Tablet X10 Note, confirming the 7.5-inch LCD and 50MP rear camera, with sales expected at the end of December (GSMArena). The product, size and timing are now official, so Confirmed; the chip and 8,800mAh battery still come from Digital Chat Station. Note Honor sells it under its tablet brand. Update Dec 19: Honor confirmed on Weibo a 9,000mAh battery, above the 8,800mAh from Digital Chat Station's leak, plus anti-fraud protection, remote assistance, and drop and water resistance, in Obsidian Black, Moon Shadow White and Lucky Red (GSMArena). The chip is still unconfirmed. Update Dec 21: Honor's latest official teasers add a SIM slot, 5G, an earpiece, a 400% volume mode and IP68/IP69/IP69K ratings; Gizmochina says sales are now expected Dec 25, while earlier listings said Dec 30. Still not on sale, so it stays Active and Confirmed; the chip remains unconfirmed. Update Dec 25: Honor opened pre-sales, with the first sale set for Dec 30 (10:08, per CNMO) from 1,899 yuan, or 1,614.15 yuan after the national subsidy in some regions; versions run up to 2,799 yuan (8GB/512GB). IT Home lists the Snapdragon 4 Gen 4, matching one of the earlier chip leaks, a 7.5-inch 16:9 1080p 120Hz LCD and the 9,000mAh battery. The device is not on sale until Dec 30, so this stays Active and Confirmed. Update Dec 26: GSMArena reports pre-orders have opened in China ahead of the Dec 30 first sale, from CNY 1,899 to CNY 2,799, or CNY 1,614.15 with the subsidy in some regions. The listing adds 750-nit peak brightness, a 5MP selfie camera, a side-mounted fingerprint scanner and IP66/IP68/IP69/IP69K ratings. Still not on sale, so it stays Active and Confirmed.",
       "sources": [
         {
           "name": "GSMArena (Dec 14, pre-orders)",
@@ -6988,6 +7012,10 @@
         {
           "name": "CNMO via NetEase (Chinese, Dec 25, Dec 30 10:08 sale)",
           "url": "https://www.163.com/dy/article/LF069T1F051191D6.html"
+        },
+        {
+          "name": "GSMArena (Dec 26, pre-orders and specs)",
+          "url": "https://www.gsmarena.com/the_honor_tablet_x10_note_is_going_on_sale_before_the_year_ends-news-76063.php"
         }
       ]
     },
@@ -7497,14 +7525,18 @@
       ],
       "status": "Active",
       "first_reported": "2026-12-11",
-      "updated": "2026-12-11",
+      "updated": "2026-12-26",
       "expected": "iPhone Air 2 expected first half of 2027; no Air 3 planned through 2028 (leaker)",
       "claim": "Apple has no third-generation iPhone Air among its planned 2027-2028 devices, so the Air line could end after the iPhone Air 2.",
-      "why": "Weibo leaker Fixed Focus Digital says there is no model identifier for an iPhone Air 3 in Apple's 2027-2028 plans (via MacRumors). It fits Digital Chat Station's June claim that the Air 3 had not reached prototyping and reports of weak iPhone Air demand. But a missing identifier could also mean a longer refresh cycle, and Apple has said nothing. One leaker; Rumor.",
+      "why": "Weibo leaker Fixed Focus Digital says there is no model identifier for an iPhone Air 3 in Apple's 2027-2028 plans (via MacRumors). It fits Digital Chat Station's June claim that the Air 3 had not reached prototyping and reports of weak iPhone Air demand. But a missing identifier could also mean a longer refresh cycle, and Apple has said nothing. One leaker; Rumor. Update Dec 25: the same tipster, Fixed Focus Digital, claims Apple's shipment plan through September 2027 calls for 45 million iPhone 18 units but only 9 million iPhone Air 2 units, a modest target that fits reports of weak Air demand (GSMArena). Same single leaker; stays Rumor.",
       "sources": [
         {
           "name": "MacRumors (Dec 11)",
           "url": "https://www.macrumors.com/2026/12/11/iphone-air-3-missing-apple-roadmap/"
+        },
+        {
+          "name": "GSMArena (Dec 25)",
+          "url": "https://www.gsmarena.com/apple_reportedly_isnt_expecting_the_iphone_air_2_to_sell_very_well-news-76054.php"
         }
       ]
     },
@@ -8958,6 +8990,68 @@
         {
           "name": "MacRumors (Dec 24)",
           "url": "https://www.macrumors.com/2026/12/24/iphone-20-thinner-with-bigger-battery-and-magsafe/"
+        }
+      ]
+    },
+    {
+      "id": "iqoo-16r-china-dimensity-9500m",
+      "title": "iQOO 16R launches in China on Jan 13 with Dimensity 9500M and a 9,100mAh battery",
+      "rating": "Rumor",
+      "categories": [
+        "android",
+        "chips"
+      ],
+      "status": "Active",
+      "first_reported": "2026-12-26",
+      "updated": "2026-12-26",
+      "expected": "Jan 13, 2027 (China, listing)",
+      "claim": "An iQOO 16R listed by China Telecom launches in China on Jan 13, 2027, with MediaTek's Dimensity 9500M, a 9,100mAh battery with 100W charging, a 6.59-inch display, 12GB or 16GB of RAM and a 200MP main camera.",
+      "why": "A tipster on X shared a China Telecom listing with official images, relayed by GSMArena. The listing also shows 256GB or 512GB storage, 50MP and 8MP rear cameras, a 32MP selfie camera and Android 17. This appears to be a different phone from the iQOO 16s, which launched with the Snapdragon 8s Gen 4 and a 7,650mAh battery, and earlier leaks pointed to a Snapdragon chip for a 16R. A carrier listing is strong evidence, but iQOO has not announced it and the naming is muddled, so it is a Rumor.",
+      "sources": [
+        {
+          "name": "GSMArena (Dec 26)",
+          "url": "https://www.gsmarena.com/iqoo_16r_shows_up_in_a_carrier_listing_with_a_huge_battery-news-76067.php"
+        }
+      ]
+    },
+    {
+      "id": "samsung-galaxy-book-7-pro-miit",
+      "title": "Samsung Galaxy Book 7 Pro comes in 14- and 16-inch models",
+      "rating": "Likely",
+      "categories": [
+        "samsung"
+      ],
+      "status": "Active",
+      "first_reported": "2026-12-25",
+      "updated": "2026-12-25",
+      "expected": "CES 2027 or IFA 2027 (unclear)",
+      "claim": "Samsung's next Windows laptops include 14-inch and 16-inch Galaxy Book 7 Pro models, with model numbers NP940XKA and NP960XKA.",
+      "why": "Both model numbers appeared in China's MIIT certification database, relayed by SammyGuru and SamMobile. The listings identify them as wireless LAN and Bluetooth devices with Wi-Fi bands up to 160MHz, both using the BE211D2W wireless module, but reveal nothing about processors, memory, displays or batteries. Certification databases are hard evidence that the hardware exists, so Likely; Samsung has not announced them, and SamMobile says it is unclear whether the Galaxy Book 7 series debuts at CES 2027 or IFA 2027.",
+      "sources": [
+        {
+          "name": "SamMobile (Dec 25)",
+          "url": "https://www.sammobile.com/news/galaxy-book-7-pro-14-inch-16-inch-models-leak/"
+        }
+      ]
+    },
+    {
+      "id": "oneplus-n7-lite-dimensity-6360",
+      "title": "OnePlus N7 Lite moves to 5G with an 8,000mAh battery and 45W charging",
+      "rating": "Rumor",
+      "categories": [
+        "android",
+        "chips"
+      ],
+      "status": "Active",
+      "first_reported": "2026-12-25",
+      "updated": "2026-12-25",
+      "expected": "Unknown",
+      "claim": "The OnePlus N7 Lite, successor to the 4G-only N6 Lite, uses MediaTek's Dimensity 6360 5G, an 8,000mAh battery with 45W charging, a 120Hz FHD+ LCD and a 13MP main camera.",
+      "why": "From a tipster, relayed by GSMArena, which also showed leaked images. The N6 Lite used a Unisoc T7250, a 7,000mAh battery with 15W charging and an HD+ LCD. The tip adds a depth camera, Black as the only color so far, and no price or timing. One source, and OnePlus has not announced it, so it is a Rumor.",
+      "sources": [
+        {
+          "name": "GSMArena (Dec 25)",
+          "url": "https://www.gsmarena.com/the_oneplus_n7_lite_could_fix_its_predecessors_biggest_limitation-news-76059.php"
         }
       ]
     }

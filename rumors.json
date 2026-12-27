@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "scale": {
     "Confirmed": "Announced by the company or shown in an official source.",
     "Likely": "Multiple credible outlets or hard evidence (certifications, databases, supply chain), but no official word.",
@@ -8,6 +8,47 @@
     "Debunked": "Contradicted by the company or by clear evidence."
   },
   "items": [
+    {
+      "id": "galaxy-s27-ultra-colors-blass",
+      "title": "Galaxy S27 Ultra comes in Aqua Blue, Blue Black, Cream, Pink Vanilla and Raspberry",
+      "rating": "Rumor",
+      "categories": [
+        "samsung",
+        "android"
+      ],
+      "status": "Active",
+      "first_reported": "2026-12-27",
+      "updated": "2026-12-27",
+      "expected": "February 2027 (leak)",
+      "claim": "The Galaxy S27 Ultra will be offered in five colors: Aqua Blue, Blue Black, Cream, Pink Vanilla and Raspberry.",
+      "why": "From leaker Evan Blass on X, relayed by 9to5Google, which notes that Aqua Blue and Raspberry sound close to the iPhone 18 Pro's Glacier and Burgundy. Blass has a strong record on Samsung leaks, but these are color names only, with no images, and Samsung has said nothing. An earlier wallpaper leak suggested a similar mix of cream, blues, pink and burgundy for the series. Blass also says the S27 Unpacked will be in February. Rumor.",
+      "sources": [
+        {
+          "name": "9to5Google (Dec 27)",
+          "url": "https://9to5google.com/2026/12/26/samsung-galaxy-s27-ultra-colors-leak/"
+        }
+      ]
+    },
+    {
+      "id": "redmi-turbo-6-specs",
+      "title": "Redmi Turbo 6 gets a Snapdragon 7 Gen 4, a 9,000mAh-class battery and a 200MP camera",
+      "rating": "Rumor",
+      "categories": [
+        "android"
+      ],
+      "status": "Active",
+      "first_reported": "2026-12-27",
+      "updated": "2026-12-27",
+      "expected": "Early 2027 (Turbo 6 Max rumored for January)",
+      "claim": "The standard Redmi Turbo 6 will have a 6.59-inch 1.5K display, the Snapdragon 7 Gen 4 chip, a battery in the 9,000mAh class with 100W charging, and a 200MP main camera in a dual-camera setup, with 8GB/256GB to 12GB/512GB memory options and black, white and green colors.",
+      "why": "From Weibo tipster Digital Chat Station, relayed by GSMArena. He says the chip is a step down from the Dimensity 9500s expected in the Turbo 6 Max and that the phone seems aimed more at offline retail than the online performance crowd. It is one source, no launch date was given, and Xiaomi has not announced the phone. Rumor.",
+      "sources": [
+        {
+          "name": "GSMArena (Dec 27)",
+          "url": "https://www.gsmarena.com/redmi_turbo_6_specs_leak-news-76071.php"
+        }
+      ]
+    },
     {
       "id": "oppo-find-x10-ultra-suspended",
       "title": "Oppo has suspended the Find X10 Ultra",
@@ -534,10 +575,10 @@
         "android"
       ],
       "status": "Active",
-      "updated": "2026-12-04",
+      "updated": "2026-12-27",
       "expected": "Jan-Feb 2027",
       "claim": "Samsung will hold its Galaxy S27 Unpacked in late February 2027, possibly on Feb 24.",
-      "why": "This is an estimate extrapolated from past schedules (Jan 17, 2024; Jan 22, 2025; Feb 25, 2026) and early One UI 9.5 firmware testing, not a leak from Samsung. Samsung usually sends invitations about two weeks before the show. Re-rated Shaky on Oct 19: Korean tipster Lanzuk, who has a solid Samsung record, now says Samsung is aiming for early January 2027, which contradicts the late-February guess. Update Dec 4: a Greek price leak (via GSMArena) now says a February announcement with sales at month's end, which fits this window, but it gives no exact date and other leaks say January. Stays Shaky.",
+      "why": "This is an estimate extrapolated from past schedules (Jan 17, 2024; Jan 22, 2025; Feb 25, 2026) and early One UI 9.5 firmware testing, not a leak from Samsung. Samsung usually sends invitations about two weeks before the show. Re-rated Shaky on Oct 19: Korean tipster Lanzuk, who has a solid Samsung record, now says Samsung is aiming for early January 2027, which contradicts the late-February guess. Update Dec 4: a Greek price leak (via GSMArena) now says a February announcement with sales at month's end, which fits this window, but it gives no exact date and other leaks say January. Stays Shaky. Update Dec 27: leaker Evan Blass says the Galaxy S27 Unpacked will be in February, without giving a date (9to5Google). That supports a February event over early January, but not the Feb 24 date specifically, so this stays Shaky.",
       "sources": [
         {
           "name": "WhenCount",
@@ -558,6 +599,10 @@
         {
           "name": "GSMArena (Dec 4)",
           "url": "https://www.gsmarena.com/samsung_galaxy_s27_series_specs_and_pricing_details_leak-news-75764.php"
+        },
+        {
+          "name": "9to5Google (Dec 27, Blass: February)",
+          "url": "https://9to5google.com/2026/12/26/samsung-galaxy-s27-ultra-colors-leak/"
         }
       ],
       "first_reported": null
@@ -1436,10 +1481,10 @@
       ],
       "status": "Active",
       "first_reported": "2026-10-19",
-      "updated": "2026-12-04",
+      "updated": "2026-12-27",
       "expected": "Early Jan 2027 (leak)",
       "claim": "Samsung plans to launch the Galaxy S27, S27+, S27 Pro and S27 Ultra in early January 2027, a few weeks earlier than the S25 and S26.",
-      "why": "From Korean tipster Lanzuk on Naver, who has a solid track record on Samsung, relayed by SamMobile and GSMArena. The leak says major hardware is finalized but Samsung is still deciding whether the Pro and Ultra get LPDDR6 and UFS 5.0 because of memory prices. GSMArena reads it more loosely as a return to the usual January-February window. Samsung has not announced anything. Update Dec 4: newer leaks disagree. A Greek leak with full European prices (via GSMArena) says the S27 series is announced in February and goes on sale at the end of that month, like the S26. Tipster Abhishek Yadav says 'by the end of January', but SamMobile's owner disputed that and Yadav conceded his source was unsure (Android Authority). Conflicting reports, so re-rated Rumor to Shaky.",
+      "why": "From Korean tipster Lanzuk on Naver, who has a solid track record on Samsung, relayed by SamMobile and GSMArena. The leak says major hardware is finalized but Samsung is still deciding whether the Pro and Ultra get LPDDR6 and UFS 5.0 because of memory prices. GSMArena reads it more loosely as a return to the usual January-February window. Samsung has not announced anything. Update Dec 4: newer leaks disagree. A Greek leak with full European prices (via GSMArena) says the S27 series is announced in February and goes on sale at the end of that month, like the S26. Tipster Abhishek Yadav says 'by the end of January', but SamMobile's owner disputed that and Yadav conceded his source was unsure (Android Authority). Conflicting reports, so re-rated Rumor to Shaky. Update Dec 27: leaker Evan Blass also says the S27 series Unpacked will be in February (9to5Google), adding to the reports against an early-January launch. Stays Shaky.",
       "sources": [
         {
           "name": "SamMobile",
@@ -1456,6 +1501,10 @@
         {
           "name": "Android Authority (Dec 4)",
           "url": "https://www.androidauthority.com/samsung-galaxy-s27-a18-5g-launch-rumor-3742875/"
+        },
+        {
+          "name": "9to5Google (Dec 27, Blass: February)",
+          "url": "https://9to5google.com/2026/12/26/samsung-galaxy-s27-ultra-colors-leak/"
         }
       ]
     },
@@ -3327,14 +3376,18 @@
       ],
       "status": "Active",
       "first_reported": "2026-11-03",
-      "updated": "2026-11-04",
+      "updated": "2026-12-27",
       "expected": "March-April 2027 (expected)",
       "claim": "The Galaxy A58 (SM-A5860) supports 45W wired charging, the same as the A57, and comes without a charger in the box in China.",
-      "why": "From China's 3C certification, reported by GSMArena. Certification listings are hard evidence for charging specs, but Samsung has not announced the phone, and the launch window and battery size are not confirmed. Separate leaks claim the A58 keeps the A57's camera setup.",
+      "why": "From China's 3C certification, reported by GSMArena. Certification listings are hard evidence for charging specs, but Samsung has not announced the phone, and the launch window and battery size are not confirmed. Separate leaks claim the A58 keeps the A57's camera setup. Update Dec 27: the SM-A5860 has also passed China's MIIT certification, which confirms 5G but lists no battery or charging details (GSMArena). No change to the charging claim; stays Likely.",
       "sources": [
         {
           "name": "GSMArena",
           "url": "https://www.gsmarena.com/samsung_galaxy_a58_charging_speed_3c_certification-news-75327.php"
+        },
+        {
+          "name": "GSMArena (Dec 26, MIIT)",
+          "url": "https://www.gsmarena.com/samsung_galaxy_a58_miit_certification-news-76072.php"
         }
       ]
     },
@@ -3885,7 +3938,7 @@
     {
       "status": "Active",
       "first_reported": "2026-11-11",
-      "updated": "2026-11-11",
+      "updated": "2026-12-27",
       "id": "honor-widescreen-8000mah",
       "title": "Honor is testing a 6.39-inch wide-screen phone with a 200MP camera and 8,000mAh battery",
       "rating": "Shaky",
@@ -3894,11 +3947,19 @@
       ],
       "expected": "Unknown (engineering sample)",
       "claim": "A wide-screen phone with a 6.39-inch display, a Snapdragon chip, a 200MP main camera, a periscope telephoto and at least 8,000mAh of battery is in development, apparently from Honor.",
-      "why": "Digital Chat Station posted the specs on Weibo but did not name the brand; GSMArena reads Honor from the emoji he used. The specs may be solid, but the brand is a guess and the device is an early engineering sample, so this is Shaky. It joins similar wide-screen reports about Oppo, vivo, Xiaomi, OnePlus and Huawei's OSTA.",
+      "why": "Digital Chat Station posted the specs on Weibo but did not name the brand; GSMArena reads Honor from the emoji he used. The specs may be solid, but the brand is a guess and the device is an early engineering sample, so this is Shaky. It joins similar wide-screen reports about Oppo, vivo, Xiaomi, OnePlus and Huawei's OSTA. Update Dec 27: GSMArena reports that Honor's 800 series will include a flat, wide-screen phone, though the source gives no name or specs; commenters speculate about a 2K 165/185Hz screen, a Snapdragon 8 Elite Gen 5 and a first-half 2027 debut. Separately, the Honor 800 and a new Honor 800 Pro Max appeared in the GSMA IMEI database under international-style NX9 model numbers (Gizmochina). The link between the November engineering sample and the 800 series is still not confirmed, so this stays Shaky.",
       "sources": [
         {
           "name": "GSMArena",
           "url": "https://www.gsmarena.com/honor_said_to_be_testing_a_widescreen_phone_with_an_8000mah_battery-news-75432.php"
+        },
+        {
+          "name": "GSMArena (Dec 27, Honor 800 wide-screen)",
+          "url": "https://www.gsmarena.com/honor_800_series_wide_screen_smartphone-news-76074.php"
+        },
+        {
+          "name": "Gizmochina (Dec 27, IMEI listing)",
+          "url": "https://www.gizmochina.com/2026/12/27/honor-800-and-honor-800-pro-max-show-up-in-imei-database/"
         }
       ]
     },
@@ -4078,7 +4139,7 @@
     {
       "status": "Active",
       "first_reported": "2026-11-12",
-      "updated": "2026-11-14",
+      "updated": "2026-12-27",
       "id": "galaxy-s27-five-colors",
       "title": "Galaxy S27 series comes in five colors: white, dark blue, light blue, pink and burgundy",
       "rating": "Rumor",
@@ -4088,7 +4149,7 @@
       ],
       "expected": "Galaxy S27 launch (early 2027)",
       "claim": "Samsung will offer the Galaxy S27 series in five colors matching leaked stock wallpapers: white/cream, dark blue, light blue, pink and burgundy.",
-      "why": "Based on five color-matched stock wallpapers from what SammyGuru says are leaked firmware files, relayed by SamMobile, Android Authority and Android Police. Samsung usually ships wallpapers that match its phone colors, but wallpapers are not a color list, which models get which colors is unknown, and Samsung has said nothing.",
+      "why": "Based on five color-matched stock wallpapers from what SammyGuru says are leaked firmware files, relayed by SamMobile, Android Authority and Android Police. Samsung usually ships wallpapers that match its phone colors, but wallpapers are not a color list, which models get which colors is unknown, and Samsung has said nothing. Update Dec 27: leaker Evan Blass lists five Galaxy S27 Ultra colors: Aqua Blue, Blue Black, Cream, Pink Vanilla and Raspberry (9to5Google). The names line up loosely with the wallpaper-based palette in this claim, but they are names only, with no images, and Samsung has not confirmed them. Stays Rumor.",
       "sources": [
         {
           "name": "SamMobile",
@@ -4101,6 +4162,10 @@
         {
           "name": "Android Police",
           "url": "https://www.androidpolice.com/samsung-might-leaked-galaxy-s27-most-eye-catching-feature-colors/"
+        },
+        {
+          "name": "9to5Google (Dec 27, Evan Blass colors)",
+          "url": "https://9to5google.com/2026/12/26/samsung-galaxy-s27-ultra-colors-leak/"
         }
       ]
     },
@@ -8277,10 +8342,10 @@
       ],
       "status": "Active",
       "first_reported": "2026-12-17",
-      "updated": "2026-12-24",
+      "updated": "2026-12-27",
       "expected": "Jan 5, 2027 (China; confirmed by Huawei)",
       "claim": "Huawei's Nova 17 series launches in China in January 2027 with three models: the Nova 17, the Nova 17 SE with a 10,000mAh battery (up from 8,500mAh), and a new wide-screen model, possibly called the Nova 17 View.",
-      "why": "From Weibo tipster Fixed Focus Digital, relayed by GSMArena. The tipster has a decent record on Chinese phones and Huawei's Nova line updates often, but it is one source and Huawei has announced nothing; the 'View' name is a further rumor. Rumor. Update Dec 23: a Weibo tipster said the nova 17 series, earlier expected in December, will debut on Jan 5 (GSMArena). Update Dec 24: Huawei confirmed in an official Weibo post that the nova 17 series debuts in China on Jan 5 and revealed the wide-screen nova 17 View, which is open for pre-order in Black, Burgundy and White with 12GB/512GB. The January timing and the View model are now official, but Huawei has not yet confirmed the nova 17 or the nova 17 SE or its 10,000mAh battery, so this moves to Likely and stays open until the Jan 5 launch (GSMArena).",
+      "why": "From Weibo tipster Fixed Focus Digital, relayed by GSMArena. The tipster has a decent record on Chinese phones and Huawei's Nova line updates often, but it is one source and Huawei has announced nothing; the 'View' name is a further rumor. Rumor. Update Dec 23: a Weibo tipster said the nova 17 series, earlier expected in December, will debut on Jan 5 (GSMArena). Update Dec 24: Huawei confirmed in an official Weibo post that the nova 17 series debuts in China on Jan 5 and revealed the wide-screen nova 17 View, which is open for pre-order in Black, Burgundy and White with 12GB/512GB. The January timing and the View model are now official, but Huawei has not yet confirmed the nova 17 or the nova 17 SE or its 10,000mAh battery, so this moves to Likely and stays open until the Jan 5 launch (GSMArena). Update Dec 27: a Weibo tipster now says the nova 17 SE will have a 12,000mAh battery, up from the 10,000mAh previously rumored, which would be the largest Huawei has used in a phone; the nova 17 and nova 17 View are both said to exceed 7,000mAh. The same tipster lists black, white and red for the SE and View, and black, white and two gradients for the nova 17 (GSMArena). Still unconfirmed by Huawei, so it stays Likely until the Jan 5 launch.",
       "sources": [
         {
           "name": "GSMArena (Dec 16)",
@@ -8293,6 +8358,10 @@
         {
           "name": "GSMArena (Dec 24, official date and View)",
           "url": "https://www.gsmarena.com/huawei_nova_17_view_design_revealed_ahead_of_january_5_debut-news-76046.php"
+        },
+        {
+          "name": "GSMArena (Dec 27, 12,000mAh SE tip)",
+          "url": "https://www.gsmarena.com/huawei_nova_17_se_battery_tipped_to_reach_a_new_record_for_the_brand-news-76070.php"
         }
       ]
     },

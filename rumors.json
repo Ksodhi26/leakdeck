@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "scale": {
     "Confirmed": "Announced by the company or shown in an official source.",
     "Likely": "Multiple credible outlets or hard evidence (certifications, databases, supply chain), but no official word.",
@@ -2817,10 +2817,10 @@
       ],
       "status": "Active",
       "first_reported": "2026-10-30",
-      "updated": "2026-12-19",
+      "updated": "2026-12-29",
       "expected": "Spring 2027 with iPhone 18 (rumored)",
       "claim": "The iPhone Air 2 launches next spring with a 6.55-inch flat 120Hz OLED, a 2nm A20-series chip, 48MP wide and 48MP ultrawide rear cameras and a bigger battery than the first Air.",
-      "why": "From tipster Digital Chat Station, relayed by GSMArena; it repeats earlier leaks of a second rear camera and a spring launch. DCS is reliable on Chinese phones but less proven on Apple, and the 5.2mm thickness and battery figures come from other, separate leaks. Apple has said nothing. Update Nov 10: tipster Smart Pikachu posted alleged iPhone Air 2 dummy units on Weibo showing two rear cameras and a slimmer body. Dummies are usually built from leaked CAD files, so they back the design but not the chip or screen specs. Update Nov 18: Korea's ETNews reports the Air 2 keeps the first Air's display specs so Apple can use existing OLED inventory, with Samsung Display the only supplier and panel production starting in late December or early January for a March launch (MacRumors). That supports the spring timing and an unchanged screen, but says nothing about the chip or cameras, so it stays a Rumor. Update Nov 20: Sonny Dickson posted new dummy units of the Air 2 and iPhone 18 showing two horizontally placed rear cameras on the Air's wide plateau (MacRumors). It is more support for the dual-camera design only; chip, screen and battery claims are unchanged, so it stays a Rumor. Update Nov 24: CAD files seen by Engadget, from a source with an accurate record on iPhone colors, show the Air 2 staying 5.6mm thick with two horizontally aligned rear lenses in a camera module that grows from 3.45mm to 3.8mm. That backs Gurman, Digital Chat Station and Jeff Pu on a second camera, but not the 48MP ultrawide resolution, chip or battery, so the full claim stays a Rumor. Update Nov 29: A South Korean tipster, relayed by GSMArena, says Apple is not adding a second speaker or making the Air 2 thinner; it keeps the current thickness but gets a bigger battery and a second (ultrawide) camera. That is consistent with the CAD leak on thickness and the dual-camera design; the chip and ultrawide resolution remain unverified, so it stays a Rumor. Update Dec 18: dummy units shared by YouTuber Max Tech show the Air 2's camera bump with the second camera is noticeably thicker than the first Air's, and he suggests the chassis will be thicker than the original 5.6mm. The camera island is narrower and shorter, and the Air 2 reuses the iPhone Duo's camera layout, flash and microphone (GSMArena). Dummies back the dual-camera design; the thicker body conflicts with earlier CAD leaks of an unchanged 5.6mm, and chip and resolution claims remain unverified, so it stays a Rumor.",
+      "why": "From tipster Digital Chat Station, relayed by GSMArena; it repeats earlier leaks of a second rear camera and a spring launch. DCS is reliable on Chinese phones but less proven on Apple, and the 5.2mm thickness and battery figures come from other, separate leaks. Apple has said nothing. Update Nov 10: tipster Smart Pikachu posted alleged iPhone Air 2 dummy units on Weibo showing two rear cameras and a slimmer body. Dummies are usually built from leaked CAD files, so they back the design but not the chip or screen specs. Update Nov 18: Korea's ETNews reports the Air 2 keeps the first Air's display specs so Apple can use existing OLED inventory, with Samsung Display the only supplier and panel production starting in late December or early January for a March launch (MacRumors). That supports the spring timing and an unchanged screen, but says nothing about the chip or cameras, so it stays a Rumor. Update Nov 20: Sonny Dickson posted new dummy units of the Air 2 and iPhone 18 showing two horizontally placed rear cameras on the Air's wide plateau (MacRumors). It is more support for the dual-camera design only; chip, screen and battery claims are unchanged, so it stays a Rumor. Update Nov 24: CAD files seen by Engadget, from a source with an accurate record on iPhone colors, show the Air 2 staying 5.6mm thick with two horizontally aligned rear lenses in a camera module that grows from 3.45mm to 3.8mm. That backs Gurman, Digital Chat Station and Jeff Pu on a second camera, but not the 48MP ultrawide resolution, chip or battery, so the full claim stays a Rumor. Update Nov 29: A South Korean tipster, relayed by GSMArena, says Apple is not adding a second speaker or making the Air 2 thinner; it keeps the current thickness but gets a bigger battery and a second (ultrawide) camera. That is consistent with the CAD leak on thickness and the dual-camera design; the chip and ultrawide resolution remain unverified, so it stays a Rumor. Update Dec 18: dummy units shared by YouTuber Max Tech show the Air 2's camera bump with the second camera is noticeably thicker than the first Air's, and he suggests the chassis will be thicker than the original 5.6mm. The camera island is narrower and shorter, and the Air 2 reuses the iPhone Duo's camera layout, flash and microphone (GSMArena). Dummies back the dual-camera design; the thicker body conflicts with earlier CAD leaks of an unchanged 5.6mm, and chip and resolution claims remain unverified, so it stays a Rumor. Update Dec 29: UBI Research now expects both Samsung Display and LG Display to supply the Air 2's OLED panels starting in January, and says Apple is using leftover first-generation Air panels, which would suggest a similar 6.5-inch 120Hz display (MacRumors). Stays a Rumor.",
       "sources": [
         {
           "name": "GSMArena (Nov 29, Korean tipster)",
@@ -2853,6 +2853,10 @@
         {
           "name": "GSMArena (Dec 18, dummy units)",
           "url": "https://www.gsmarena.com/iphone_air_2_18_and_18e_dummy_units_detail_their_design_changes-news-75984.php"
+        },
+        {
+          "name": "MacRumors (Dec 29)",
+          "url": "https://www.macrumors.com/2026/12/29/iphone-air-2-displays-split-2027/"
         }
       ]
     },
@@ -3733,7 +3737,7 @@
     {
       "status": "Active",
       "first_reported": "2026-11-10",
-      "updated": "2026-12-03",
+      "updated": "2026-12-29",
       "id": "galaxy-s27-camera-sensors",
       "title": "Galaxy S27 cameras: Ultra drops to a single 5x telephoto, S27 Pro gets a 10MP 3x zoom",
       "rating": "Likely",
@@ -3743,7 +3747,7 @@
       ],
       "expected": "Galaxy S27 launch (early 2027)",
       "claim": "The Galaxy S27 and S27+ keep a 50MP main, 12MP ultrawide and 10MP 3x camera; the S27 Pro and Ultra share a 200MP ISOCELL HP6 main, a 50MP ultrawide and a 16MP selfie camera, but the Pro gets only a 10MP 3x telephoto and the Ultra a single 50MP 5x telephoto.",
-      "why": "From SammyGuru, relayed by Android Authority and GSMArena, with specific sensor part numbers. It fits Ice Universe's August claim that the Ultra has only three rear cameras, and on Nov 10 he said the fourth camera shown on dummy units shared by Sonny Dickson 'does not exist'. The Pro's 10MP 3x camera contradicts earlier leaks of 50MP 5x or 3.5x options. One sourced leak, Samsung has said nothing, so it is a Rumor. Update Nov 16: Ice Universe posted what he calls the '100% confirmed' final camera layout for the S27 Pro and Ultra: a wide rectangular island with two large stacked lenses and one smaller lens, which fits three rear cameras. SamMobile's summary lists the Pro's 3x zoom as 12MP rather than 10MP, so the Pro telephoto spec is still unsettled. It stays a Rumor. Update Nov 28: A tipster on X says the S27 Ultra's main camera is much better for night photos and video, with no samples (GSMArena). It doesn't change the hardware claim here, which stays a Rumor. Update Nov 29: Ice Universe posted a video of what he says is the S27 Ultra's design, showing a large camera island with two vertically stacked lenses and a third under the flash, i.e. no 3x telephoto (PhoneArena). It fits the three-camera claim but is still leaker material; stays a Rumor. Update Nov 30: Ice Universe says One UI 9.5's Camera app has a 4640x3480 (about 16MP) front-camera mode for the S27 Pro and Ultra, falling back to 12MP, and that on a real unit the 5x telephoto and flash are recessed with no raised rings (SamMobile, Sammy Fans). Still leaker and code material; stays a Rumor. Update Dec 3: GalaxyClub, which has a good Samsung record, says the S27 Pro's 3x camera uses Samsung's 12MP S5K3LD sensor run as a 10MP camera, the same setup Samsung markets as 10MP on the S26 Ultra and S27/S27+, which reconciles the 10MP and 12MP reports (SamMobile, Android Authority). Separately, Ice Universe says One UI 9.5 Beta 2 code shows the S27 Ultra offering 3x as an in-sensor crop from the 200MP main camera, which fits the Ultra having no dedicated 3x lens (GSMArena). With a second credible outlet matching the layout, this moves from Rumor to Likely; Samsung has said nothing.",
+      "why": "From SammyGuru, relayed by Android Authority and GSMArena, with specific sensor part numbers. It fits Ice Universe's August claim that the Ultra has only three rear cameras, and on Nov 10 he said the fourth camera shown on dummy units shared by Sonny Dickson 'does not exist'. The Pro's 10MP 3x camera contradicts earlier leaks of 50MP 5x or 3.5x options. One sourced leak, Samsung has said nothing, so it is a Rumor. Update Nov 16: Ice Universe posted what he calls the '100% confirmed' final camera layout for the S27 Pro and Ultra: a wide rectangular island with two large stacked lenses and one smaller lens, which fits three rear cameras. SamMobile's summary lists the Pro's 3x zoom as 12MP rather than 10MP, so the Pro telephoto spec is still unsettled. It stays a Rumor. Update Nov 28: A tipster on X says the S27 Ultra's main camera is much better for night photos and video, with no samples (GSMArena). It doesn't change the hardware claim here, which stays a Rumor. Update Nov 29: Ice Universe posted a video of what he says is the S27 Ultra's design, showing a large camera island with two vertically stacked lenses and a third under the flash, i.e. no 3x telephoto (PhoneArena). It fits the three-camera claim but is still leaker material; stays a Rumor. Update Nov 30: Ice Universe says One UI 9.5's Camera app has a 4640x3480 (about 16MP) front-camera mode for the S27 Pro and Ultra, falling back to 12MP, and that on a real unit the 5x telephoto and flash are recessed with no raised rings (SamMobile, Sammy Fans). Still leaker and code material; stays a Rumor. Update Dec 3: GalaxyClub, which has a good Samsung record, says the S27 Pro's 3x camera uses Samsung's 12MP S5K3LD sensor run as a 10MP camera, the same setup Samsung markets as 10MP on the S26 Ultra and S27/S27+, which reconciles the 10MP and 12MP reports (SamMobile, Android Authority). Separately, Ice Universe says One UI 9.5 Beta 2 code shows the S27 Ultra offering 3x as an in-sensor crop from the 200MP main camera, which fits the Ultra having no dedicated 3x lens (GSMArena). With a second credible outlet matching the layout, this moves from Rumor to Likely; Samsung has said nothing. Update Dec 29: Android Authority reports a leaker's claim that the S27 Ultra's 3x shots, cropped without a dedicated 3x camera, are heavily overprocessed. It does not change the reported camera layout; stays Likely.",
       "sources": [
         {
           "name": "SamMobile (Nov 30)",
@@ -3788,6 +3792,10 @@
         {
           "name": "GSMArena (Ultra 3x in-sensor crop)",
           "url": "https://www.gsmarena.com/galaxy_s27_ultra_could_use_insensor_crop_for_3x_zoom-news-75749.php"
+        },
+        {
+          "name": "Android Authority (Dec 29)",
+          "url": "https://www.androidauthority.com/samsung-galaxy-s27-ultra-bad-3x-photos-3750496/"
         }
       ]
     },
@@ -3942,16 +3950,16 @@
     {
       "status": "Active",
       "first_reported": "2026-11-11",
-      "updated": "2026-12-27",
+      "updated": "2026-12-29",
       "id": "honor-widescreen-8000mah",
       "title": "Honor is testing a 6.39-inch wide-screen phone with a 200MP camera and 8,000mAh battery",
-      "rating": "Shaky",
+      "rating": "Rumor",
       "categories": [
         "android"
       ],
       "expected": "Unknown (engineering sample)",
       "claim": "A wide-screen phone with a 6.39-inch display, a Snapdragon chip, a 200MP main camera, a periscope telephoto and at least 8,000mAh of battery is in development, apparently from Honor.",
-      "why": "Digital Chat Station posted the specs on Weibo but did not name the brand; GSMArena reads Honor from the emoji he used. The specs may be solid, but the brand is a guess and the device is an early engineering sample, so this is Shaky. It joins similar wide-screen reports about Oppo, vivo, Xiaomi, OnePlus and Huawei's OSTA. Update Dec 27: GSMArena reports that Honor's 800 series will include a flat, wide-screen phone, though the source gives no name or specs; commenters speculate about a 2K 165/185Hz screen, a Snapdragon 8 Elite Gen 5 and a first-half 2027 debut. Separately, the Honor 800 and a new Honor 800 Pro Max appeared in the GSMA IMEI database under international-style NX9 model numbers (Gizmochina). The link between the November engineering sample and the 800 series is still not confirmed, so this stays Shaky.",
+      "why": "Digital Chat Station posted the specs on Weibo but did not name the brand; GSMArena reads Honor from the emoji he used. The specs may be solid, but the brand is a guess and the device is an early engineering sample, so this is Shaky. It joins similar wide-screen reports about Oppo, vivo, Xiaomi, OnePlus and Huawei's OSTA. Update Dec 27: GSMArena reports that Honor's 800 series will include a flat, wide-screen phone, though the source gives no name or specs; commenters speculate about a 2K 165/185Hz screen, a Snapdragon 8 Elite Gen 5 and a first-half 2027 debut. Separately, the Honor 800 and a new Honor 800 Pro Max appeared in the GSMA IMEI database under international-style NX9 model numbers (Gizmochina). The link between the November engineering sample and the 800 series is still not confirmed, so this stays Shaky. Update Dec 29: Android Authority reports that Honor is working on a wide-screen slab phone, potentially in the Honor 800 series, with a 6.39-inch OLED, an 8,000mAh battery, a Snapdragon 8 Elite series chip and possibly a rear display. This links the earlier wide-screen specs to Honor more directly, though Honor has not confirmed anything. Re-rated from Shaky to Rumor.",
       "sources": [
         {
           "name": "GSMArena",
@@ -3964,6 +3972,10 @@
         {
           "name": "Gizmochina (Dec 27, IMEI listing)",
           "url": "https://www.gizmochina.com/2026/12/27/honor-800-and-honor-800-pro-max-show-up-in-imei-database/"
+        },
+        {
+          "name": "Android Authority (Dec 29)",
+          "url": "https://www.androidauthority.com/honor-800-wide-screen-phone-rear-display-3750445/"
         }
       ]
     },
@@ -4714,7 +4726,7 @@
     {
       "status": "Active",
       "first_reported": "2026-11-19",
-      "updated": "2026-12-26",
+      "updated": "2026-12-29",
       "id": "samsung-origin-android-laptops",
       "title": "Samsung readies 14- and 16-inch Android laptops codenamed 'Origin' with Snapdragon X Elite",
       "rating": "Likely",
@@ -4725,7 +4737,7 @@
       ],
       "expected": "Around or after the Galaxy S27 launch (early 2027, speculation)",
       "claim": "Samsung is building two Wi-Fi-only Android laptops, codenamed origin14 and origin16 (model numbers XE940XSA and XE960XSA), with a 12-core Snapdragon X Elite; the 16-inch model may have a touchscreen.",
-      "why": "Android Authority found the codenames, model numbers and chip profile in Samsung's own One UI 9.5 beta code, and an XE940XSA running Android 17 on a Snapdragon X Elite appeared on Geekbench in October. That is hard evidence of real devices. The branding (Googlebook or not), price and launch timing are unknown; the timing is Android Authority's guess. Update Nov 20: SamMobile found One UI 9.5 code showing Samsung will push its own Googlebook OS firmware updates to the Origin laptops, with a Samsung setup wizard, RAM Plus and McAfee scans but no Maintenance Mode. More evidence the laptops are real; still no name, price or date, so it stays Likely. Update Dec 18: a trade listing shows the 16-inch Origin with a 60.60Wh rated battery (likely marketed around 61.8Wh), and the 14-inch XE940XSA appeared in Korea's RRA database with 6GHz radio support, meaning Wi-Fi 6E or Wi-Fi 7 (SamMobile). More evidence the laptops are real; still no name, price or date, so it stays Likely. Update Dec 24: Android Police reports a first look at Samsung's rumored Android laptop, from an image SammyGuru found on Safety Korea, South Korea's product-safety portal. The report says there will reportedly be two models and that the design looks familiar, but Samsung has not announced a name, price or date, so it stays Likely. Update Dec 25: SamMobile reports the Safety Korea listing shows the 14-inch XE940XSA's front design, with a grey finish and a plain Samsung-branded lid like the Galaxy Book series, and repeats earlier reports of 16GB of RAM and 65W charging. Still no name, price or date; stays Likely.",
+      "why": "Android Authority found the codenames, model numbers and chip profile in Samsung's own One UI 9.5 beta code, and an XE940XSA running Android 17 on a Snapdragon X Elite appeared on Geekbench in October. That is hard evidence of real devices. The branding (Googlebook or not), price and launch timing are unknown; the timing is Android Authority's guess. Update Nov 20: SamMobile found One UI 9.5 code showing Samsung will push its own Googlebook OS firmware updates to the Origin laptops, with a Samsung setup wizard, RAM Plus and McAfee scans but no Maintenance Mode. More evidence the laptops are real; still no name, price or date, so it stays Likely. Update Dec 18: a trade listing shows the 16-inch Origin with a 60.60Wh rated battery (likely marketed around 61.8Wh), and the 14-inch XE940XSA appeared in Korea's RRA database with 6GHz radio support, meaning Wi-Fi 6E or Wi-Fi 7 (SamMobile). More evidence the laptops are real; still no name, price or date, so it stays Likely. Update Dec 24: Android Police reports a first look at Samsung's rumored Android laptop, from an image SammyGuru found on Safety Korea, South Korea's product-safety portal. The report says there will reportedly be two models and that the design looks familiar, but Samsung has not announced a name, price or date, so it stays Likely. Update Dec 25: SamMobile reports the Safety Korea listing shows the 14-inch XE940XSA's front design, with a grey finish and a plain Samsung-branded lid like the Galaxy Book series, and repeats earlier reports of 16GB of RAM and 65W charging. Still no name, price or date; stays Likely. Update Dec 29: SamMobile found code in Bixby 5.0.20.14 for running on a laptop, which may include an AI key that opens Bixby even while the laptop is locked. Stays Likely.",
       "sources": [
         {
           "name": "Android Authority",
@@ -4746,13 +4758,17 @@
         {
           "name": "SamMobile (Dec 25, design)",
           "url": "https://www.sammobile.com/news/new-leak-samsungs-14-inch-origin-googlebook-laptop-reveals-design/"
+        },
+        {
+          "name": "SamMobile (Dec 29)",
+          "url": "https://www.sammobile.com/news/samsung-first-android-laptops-ai-key-bixby/"
         }
       ]
     },
     {
       "status": "Active",
       "first_reported": "2026-11-19",
-      "updated": "2026-12-21",
+      "updated": "2026-12-29",
       "id": "samsung-galaxy-studio-headphones",
       "title": "Samsung's Galaxy Studio over-ear headphones have an 870mAh battery, ANC and wired audio",
       "rating": "Likely",
@@ -4761,7 +4777,7 @@
       ],
       "expected": "Not announced (no date)",
       "claim": "Samsung's upcoming Galaxy Studio headphones have an 870mAh battery, USB-C charging and wired audio (plus 3.5mm support), ANC, wear detection, touch controls, 360 Audio with head tracking, Auracast and Samsung Find.",
-      "why": "SammyGuru found the headphones and their feature list in Samsung's One UI 9.5 firmware, reported by SamMobile, Android Authority and The Verge. Firmware references are strong evidence that the product exists, but whether it has a dedicated 3.5mm port is unclear, and price and launch date are unknown. Update Dec 18: Samsung's Galaxy Buds Active (the Galaxy T1 ear-hook earbuds) and Galaxy Studio headphones both appeared on the Bluetooth SIG certification platform, a sign they are moving closer to release; the listings add no specs, and price and date are still unknown (SamMobile). Stays Likely. Update Dec 21: GSMArena notes the Bluetooth SIG listings give model codes SM-U700 (Galaxy Studio) and SM-R545 (Galaxy Buds Active) but no specs; price and date are still unknown. Stays Likely.",
+      "why": "SammyGuru found the headphones and their feature list in Samsung's One UI 9.5 firmware, reported by SamMobile, Android Authority and The Verge. Firmware references are strong evidence that the product exists, but whether it has a dedicated 3.5mm port is unclear, and price and launch date are unknown. Update Dec 18: Samsung's Galaxy Buds Active (the Galaxy T1 ear-hook earbuds) and Galaxy Studio headphones both appeared on the Bluetooth SIG certification platform, a sign they are moving closer to release; the listings add no specs, and price and date are still unknown (SamMobile). Stays Likely. Update Dec 21: GSMArena notes the Bluetooth SIG listings give model codes SM-U700 (Galaxy Studio) and SM-R545 (Galaxy Buds Active) but no specs; price and date are still unknown. Stays Likely. Update Dec 29: Clear leaked images show both the Galaxy Studio over-ear headphones and the ear-hook Galaxy Buds Active (GSMArena). Samsung has not announced either; stays Likely.",
       "sources": [
         {
           "name": "SamMobile",
@@ -4778,6 +4794,10 @@
         {
           "name": "GSMArena (Dec 20, Bluetooth SIG)",
           "url": "https://www.gsmarena.com/samsung_galaxy_studio_galaxy_buds_active_bluetooth_sig_certified-news-75994.php"
+        },
+        {
+          "name": "GSMArena (Dec 29)",
+          "url": "https://www.gsmarena.com/samsungs_first_overear_headphones_and_earhook_earbuds_leak_in_images-news-76085.php"
         }
       ]
     },
@@ -4813,7 +4833,7 @@
     {
       "status": "Active",
       "first_reported": "2026-11-19",
-      "updated": "2026-12-26",
+      "updated": "2026-12-29",
       "id": "honor-magic-v7-wide-foldable",
       "title": "Honor Magic V7 is a wide foldable, with no regular-shaped Magic V model next year",
       "rating": "Likely",
@@ -4822,7 +4842,7 @@
       ],
       "expected": "March 2027 (Honor CEO, reported)",
       "claim": "Honor's next book-style foldable, the Magic V7, uses a wide form factor, and Honor won't release a conventional tall foldable alongside it.",
-      "why": "From a tipster on X, reported by GSMArena. An earlier leak described an Honor wide foldable with a Snapdragon 8 Elite Gen 6, a 7.6-inch inner screen, a 5.5-inch cover screen and over 7,000mAh from CNY 9,999, but it did not name the model. Honor has not announced anything. Update Nov 21: Digital Chat Station says Honor's wide foldable, which he links to the Magic V7 name only via earlier rumors, will most likely launch after Chinese New Year in early February, and that a non-folding wide phone is tentatively planned for the first half of 2027 (GSMArena). A second leaker supports a wide foldable existing, but the name is still unconfirmed. Stays Rumor. Update Nov 24 (re-rated Rumor -> Likely): at the Honor 700 launch, CEO Li Jian reportedly said Honor's first wide foldable will debut in March 2027 with a crease-free display, and urged buyers considering the iPhone Duo to wait (GSMArena). A company statement that a wide foldable is coming makes the core claim Likely. The Magic V7 name and the claim that no conventional foldable comes alongside are still unconfirmed, and March is later than the 'early February' leak. Update Dec 1: a Weibo tipster says Honor is testing a variable-aperture main camera on a Magic V7 prototype, with the Magic10 series to follow later in 2027 (GSMArena). That uses the Magic V7 name for the March foldable again but is not confirmation from Honor; the rating stays Likely. Update Dec 26: a Weibo tipster says the Magic V7's camera module matches the Magic8 Pro Air's, most likely its design rather than its cameras, that its battery is the largest in the industry (an earlier leak said over 7,000mAh), and that its crease is comparable to the Huawei Mate X8's or possibly gone entirely (GSMArena). Still no word from Honor on specs; stays Likely.",
+      "why": "From a tipster on X, reported by GSMArena. An earlier leak described an Honor wide foldable with a Snapdragon 8 Elite Gen 6, a 7.6-inch inner screen, a 5.5-inch cover screen and over 7,000mAh from CNY 9,999, but it did not name the model. Honor has not announced anything. Update Nov 21: Digital Chat Station says Honor's wide foldable, which he links to the Magic V7 name only via earlier rumors, will most likely launch after Chinese New Year in early February, and that a non-folding wide phone is tentatively planned for the first half of 2027 (GSMArena). A second leaker supports a wide foldable existing, but the name is still unconfirmed. Stays Rumor. Update Nov 24 (re-rated Rumor -> Likely): at the Honor 700 launch, CEO Li Jian reportedly said Honor's first wide foldable will debut in March 2027 with a crease-free display, and urged buyers considering the iPhone Duo to wait (GSMArena). A company statement that a wide foldable is coming makes the core claim Likely. The Magic V7 name and the claim that no conventional foldable comes alongside are still unconfirmed, and March is later than the 'early February' leak. Update Dec 1: a Weibo tipster says Honor is testing a variable-aperture main camera on a Magic V7 prototype, with the Magic10 series to follow later in 2027 (GSMArena). That uses the Magic V7 name for the March foldable again but is not confirmation from Honor; the rating stays Likely. Update Dec 26: a Weibo tipster says the Magic V7's camera module matches the Magic8 Pro Air's, most likely its design rather than its cameras, that its battery is the largest in the industry (an earlier leak said over 7,000mAh), and that its crease is comparable to the Huawei Mate X8's or possibly gone entirely (GSMArena). Still no word from Honor on specs; stays Likely. Update Dec 29: 9to5Google relays a Digital Chat Station leak describing a regulatory filing for Honor's upcoming wide foldable with a 7,000mAh split-cell battery (4,790mAh plus 2,150mAh). Stays Likely.",
       "sources": [
         {
           "name": "GSMArena (variable aperture, Dec 1)",
@@ -4843,6 +4863,10 @@
         {
           "name": "GSMArena (Dec 26)",
           "url": "https://www.gsmarena.com/honors_first_wide_foldable_may_borrow_a_familiar_camera_island_design-news-76064.php"
+        },
+        {
+          "name": "9to5Google (Dec 28)",
+          "url": "https://9to5google.com/2026/12/28/honors-upcoming-wide-foldable-reportedly-has-a-50-larger-battery-than-the-iphone-duo/"
         }
       ]
     },
@@ -5131,12 +5155,12 @@
       ]
     },
     {
-      "status": "Active",
+      "status": "Resolved",
       "first_reported": "2026-11-21",
-      "updated": "2026-11-21",
+      "updated": "2026-12-29",
       "id": "honor-x-series-13500mah",
       "title": "Honor launches a mid-range X-series phone with a ~13,500mAh battery before Chinese New Year",
-      "rating": "Rumor",
+      "rating": "Confirmed",
       "categories": [
         "android"
       ],
@@ -5147,8 +5171,17 @@
         {
           "name": "GSMArena",
           "url": "https://www.gsmarena.com/honor_reportedly_has_a_13500_mah_phone_coming_and_the_power3_isnt_far_behind-news-75577.php"
+        },
+        {
+          "name": "GSMArena (Dec 28)",
+          "url": "https://www.gsmarena.com/honor_x90_pro_max_with_7inch_display_and_13500mah_battery_launching_january_4-news-76081.php"
+        },
+        {
+          "name": "Gizmochina (Dec 29)",
+          "url": "https://www.gizmochina.com/2026/12/29/honor-x90-pro-max-13500mah-battery-90w-charging/"
         }
-      ]
+      ],
+      "outcome": "Mostly correct. Honor confirmed its X90 Pro Max for China on January 4, 2027, well before Chinese New Year, with a 13,500mAh battery and a 7-inch display. Honor also has a Power3, with reservations opening Jan 14."
     },
     {
       "status": "Active",
@@ -5412,9 +5445,9 @@
       "outcome": "Correct. The I2606 launched on Dec 8 in Malaysia as the iQOO 16s with the Snapdragon 8s Gen 4, up to 12GB of RAM and Android 17-based OriginOS 7, exactly as the Geekbench listing showed. The final name is 16s rather than 16R; it reaches India on Jan 7, 2027."
     },
     {
-      "status": "Active",
+      "status": "Resolved",
       "first_reported": "2026-11-23",
-      "updated": "2026-11-23",
+      "updated": "2026-12-29",
       "id": "moore-threads-lushan-64gb",
       "title": "Moore Threads Lushan has 64GB of VRAM, the most on a consumer graphics card",
       "rating": "Rumor",
@@ -5433,8 +5466,13 @@
         {
           "name": "Tom's Hardware",
           "url": "https://www.tomshardware.com/pc-components/gpus/moore-threads-next-lushan-gaming-gpu-could-pack-a-record-64gb-of-vram-doubles-the-rtx-5090s-32gb-lofty-claims-of-15x-gaming-and-50x-ray-tracing-over-mtt-s80"
+        },
+        {
+          "name": "VideoCardz (Dec 29)",
+          "url": "https://videocardz.com/newz/chinas-moore-threads-announces-mtt-s180-gaming-gpu-with-96gb-of-vram"
         }
-      ]
+      ],
+      "outcome": "Partly correct. Moore Threads unveiled the Lushan-based MTT S180 on Dec 29 with 96GB of memory, more than the 64GB inferred from its earlier claims. VideoCardz notes this is three times the RTX 5090's memory."
     },
     {
       "status": "Active",
@@ -6406,12 +6444,12 @@
       ]
     },
     {
-      "status": "Active",
+      "status": "Resolved",
       "first_reported": "2026-11-30",
-      "updated": "2026-12-22",
+      "updated": "2026-12-29",
       "id": "honor-x90-pro-max-13500mah",
       "title": "Honor X90 Pro Max brings a 13,500mAh battery in December",
-      "rating": "Likely",
+      "rating": "Confirmed",
       "categories": [
         "android"
       ],
@@ -6434,8 +6472,17 @@
         {
           "name": "Tech-ish (Dec 21)",
           "url": "https://tech-ish.com/2026/12/21/honor-x90-pro-max-reservations-battery-leak/"
+        },
+        {
+          "name": "GSMArena (Dec 28)",
+          "url": "https://www.gsmarena.com/honor_x90_pro_max_with_7inch_display_and_13500mah_battery_launching_january_4-news-76081.php"
+        },
+        {
+          "name": "Gizmochina (Dec 29)",
+          "url": "https://www.gizmochina.com/2026/12/29/honor-x90-pro-max-13500mah-battery-90w-charging/"
         }
-      ]
+      ],
+      "outcome": "Mostly correct. Honor confirmed the X90 Pro Max with a 13,500mAh battery, 90W wired charging and a wide 7-inch display. The timing was wrong: it launches in China on January 4, 2027, not in December."
     },
     {
       "status": "Active",
@@ -6981,21 +7028,25 @@
     {
       "status": "Active",
       "first_reported": "2026-12-05",
-      "updated": "2026-12-05",
+      "updated": "2026-12-29",
       "id": "galaxy-a18-5g-colors-us",
       "title": "Galaxy A18 5G comes in Silver, Black and Blue and heads to the US",
-      "rating": "Rumor",
+      "rating": "Likely",
       "categories": [
         "samsung",
         "android"
       ],
       "expected": "January 2027 (reported)",
       "claim": "Samsung's Galaxy A18 5G arrives next month in Silver, Black and Blue, keeps most of the A18 4G's hardware (6.7-inch AMOLED, 50MP camera, 5,000mAh) with a different chip, and is expected to be sold in the US, unlike the 4G model.",
-      "why": "The colors come from SamMobile, relayed by Android Authority; the rest is inferred from certifications and the 4G model. SamMobile is usually reliable on Samsung, but Samsung has not announced the phone, and the chip (earlier tipped as Qualcomm) is still unclear.",
+      "why": "The colors come from SamMobile, relayed by Android Authority; the rest is inferred from certifications and the 4G model. SamMobile is usually reliable on Samsung, but Samsung has not announced the phone, and the chip (earlier tipped as Qualcomm) is still unclear. Update Dec 29: The Galaxy A18 5G appeared in Canada's ISED database and at the Global Certification Forum. GSMArena reports Samsung's international SM-A186B and US SM-A186U models have FCC approval for satellite connectivity, adding support for the US model. Re-rated from Rumor to Likely.",
       "sources": [
         {
           "name": "Android Authority (citing SamMobile)",
           "url": "https://www.androidauthority.com/samsung-galaxy-a18-5g-colors-leak-3743063/"
+        },
+        {
+          "name": "GSMArena (Dec 29)",
+          "url": "https://www.gsmarena.com/samsung_galaxy_a18_5g_certifications_point_to_satellite_support_in_more_markets-news-76086.php"
         }
       ]
     },
@@ -8354,10 +8405,10 @@
       ],
       "status": "Active",
       "first_reported": "2026-12-17",
-      "updated": "2026-12-27",
+      "updated": "2026-12-29",
       "expected": "Jan 5, 2027 (China; confirmed by Huawei)",
       "claim": "Huawei's Nova 17 series launches in China in January 2027 with three models: the Nova 17, the Nova 17 SE with a 10,000mAh battery (up from 8,500mAh), and a new wide-screen model, possibly called the Nova 17 View.",
-      "why": "From Weibo tipster Fixed Focus Digital, relayed by GSMArena. The tipster has a decent record on Chinese phones and Huawei's Nova line updates often, but it is one source and Huawei has announced nothing; the 'View' name is a further rumor. Rumor. Update Dec 23: a Weibo tipster said the nova 17 series, earlier expected in December, will debut on Jan 5 (GSMArena). Update Dec 24: Huawei confirmed in an official Weibo post that the nova 17 series debuts in China on Jan 5 and revealed the wide-screen nova 17 View, which is open for pre-order in Black, Burgundy and White with 12GB/512GB. The January timing and the View model are now official, but Huawei has not yet confirmed the nova 17 or the nova 17 SE or its 10,000mAh battery, so this moves to Likely and stays open until the Jan 5 launch (GSMArena). Update Dec 27: a Weibo tipster now says the nova 17 SE will have a 12,000mAh battery, up from the 10,000mAh previously rumored, which would be the largest Huawei has used in a phone; the nova 17 and nova 17 View are both said to exceed 7,000mAh. The same tipster lists black, white and red for the SE and View, and black, white and two gradients for the nova 17 (GSMArena). Still unconfirmed by Huawei, so it stays Likely until the Jan 5 launch.",
+      "why": "From Weibo tipster Fixed Focus Digital, relayed by GSMArena. The tipster has a decent record on Chinese phones and Huawei's Nova line updates often, but it is one source and Huawei has announced nothing; the 'View' name is a further rumor. Rumor. Update Dec 23: a Weibo tipster said the nova 17 series, earlier expected in December, will debut on Jan 5 (GSMArena). Update Dec 24: Huawei confirmed in an official Weibo post that the nova 17 series debuts in China on Jan 5 and revealed the wide-screen nova 17 View, which is open for pre-order in Black, Burgundy and White with 12GB/512GB. The January timing and the View model are now official, but Huawei has not yet confirmed the nova 17 or the nova 17 SE or its 10,000mAh battery, so this moves to Likely and stays open until the Jan 5 launch (GSMArena). Update Dec 27: a Weibo tipster now says the nova 17 SE will have a 12,000mAh battery, up from the 10,000mAh previously rumored, which would be the largest Huawei has used in a phone; the nova 17 and nova 17 View are both said to exceed 7,000mAh. The same tipster lists black, white and red for the SE and View, and black, white and two gradients for the nova 17 (GSMArena). Still unconfirmed by Huawei, so it stays Likely until the Jan 5 launch. Update Dec 29: Fixed Focus Digital now says the nova 17 SE has a 12,100mAh battery and Kirin 8020; this is the fourth different battery figure reported for it. The same tipster lists a Kirin 9010S and 7,200mAh for the nova 17, and a Kirin 9015S and 7,000mAh for the nova 17 View (GSMArena). The Jan 5 launch is confirmed, but the SE specs remain uncertain; stays Likely until launch.",
       "sources": [
         {
           "name": "GSMArena (Dec 16)",
@@ -8374,6 +8425,10 @@
         {
           "name": "GSMArena (Dec 27, 12,000mAh SE tip)",
           "url": "https://www.gsmarena.com/huawei_nova_17_se_battery_tipped_to_reach_a_new_record_for_the_brand-news-76070.php"
+        },
+        {
+          "name": "GSMArena (Dec 29)",
+          "url": "https://www.gsmarena.com/huawei_nova_17_nova_17_view_and_nova_17_se_chipsets_and_battery_capacities_leak-news-76096.php"
         }
       ]
     },
@@ -8498,13 +8553,13 @@
     {
       "id": "oppo-reno17-india-january-2027",
       "title": "Oppo Reno17 and Reno17c launch in India in the second week of January 2027, skipping the Pro",
-      "rating": "Likely",
+      "rating": "Confirmed",
       "categories": [
         "android"
       ],
-      "status": "Active",
+      "status": "Resolved",
       "first_reported": "2026-12-18",
-      "updated": "2026-12-18",
+      "updated": "2026-12-29",
       "expected": "Second week of January 2027 (India)",
       "claim": "Oppo will launch the Reno17 and Reno17c in India in the second week of January 2027 while skipping the Reno17 Pro in the country.",
       "why": "Oppo has officially begun teasing the Reno17 series in India (Gadgets 360), while GSMArena and 91mobiles tip the exact second-week-of-January window and the Reno17/17c-only lineup. Official teasers confirm the India launch is imminent, though the date and Pro omission are unconfirmed; Likely.",
@@ -8516,8 +8571,13 @@
         {
           "name": "Gadgets 360 (Dec 18)",
           "url": "https://www.gadgets360.com/mobiles/news/oppo-reno-17-17c-india-launch-teaser-features-specifications-12482129"
+        },
+        {
+          "name": "GSMArena (Dec 29)",
+          "url": "https://www.gsmarena.com/oppo_reno17_series_launches_january_7_here_are_some_camera_samples-news-76091.php"
         }
-      ]
+      ],
+      "outcome": "Correct. Oppo announced that the Reno17 and Reno17c will launch in India on January 7, 2027; the Reno17 Pro was not named as part of the announced India lineup."
     },
     {
       "id": "oneplus-16r-rebadged-turbo-7-pro",
@@ -8988,21 +9048,25 @@
     {
       "id": "galaxy-xcover-8-bluetooth-sig",
       "title": "Galaxy XCover 8 keeps the rugged XCover 7 look and is headed to international and US markets",
-      "rating": "Likely",
+      "rating": "Rumor",
       "categories": [
         "samsung",
         "android"
       ],
       "status": "Active",
       "first_reported": "2026-12-23",
-      "updated": "2026-12-24",
+      "updated": "2026-12-29",
       "expected": "Not announced",
       "claim": "Samsung's rugged Galaxy XCover 8 will launch internationally and in the US (carrier-locked and unlocked) with a design close to the XCover 7, including thick bezels and a single rear camera.",
-      "why": "Bluetooth SIG listings show three XCover 8 model numbers, SM-G586B, SM-G586U and SM-G586U1, which match Samsung's international, US carrier and US unlocked variants (via SammyGuru). Leaked case images show a rugged body like the XCover 7. Certification listings are hard evidence that the phone exists and is headed to those markets, but Samsung has not announced it, and little else is known beyond a reported 5MP selfie camera and 15W charging. Likely.",
+      "why": "Bluetooth SIG listings show three XCover 8 model numbers, SM-G586B, SM-G586U and SM-G586U1, which match Samsung's international, US carrier and US unlocked variants (via SammyGuru). Leaked case images show a rugged body like the XCover 7. Certification listings are hard evidence that the phone exists and is headed to those markets, but Samsung has not announced it, and little else is known beyond a reported 5MP selfie camera and 15W charging. Likely. Update Dec 29: Leaked promotional images reported by GSMArena show a redesigned XCover8: a gray back with five vertical ridges replaces the XCover7's grooved black back, and the Samsung logo moves to the camera area. The phone's existence and markets remain well supported, but the claim that it keeps the XCover 7 look is in doubt. Re-rated from Likely to Rumor.",
       "sources": [
         {
           "name": "SamMobile (Dec 23)",
           "url": "https://www.sammobile.com/news/galaxy-xcover-8-availability-details-more-design-images-leak/"
+        },
+        {
+          "name": "GSMArena (Dec 28)",
+          "url": "https://www.gsmarena.com/samsung_galaxy_xcover8_renders_leak_showing_a_new_design-news-76083.php"
         }
       ]
     },
@@ -9104,14 +9168,18 @@
       ],
       "status": "Active",
       "first_reported": "2026-12-25",
-      "updated": "2026-12-25",
+      "updated": "2026-12-29",
       "expected": "CES 2027 or IFA 2027 (unclear)",
       "claim": "Samsung's next Windows laptops include 14-inch and 16-inch Galaxy Book 7 Pro models, with model numbers NP940XKA and NP960XKA.",
-      "why": "Both model numbers appeared in China's MIIT certification database, relayed by SammyGuru and SamMobile. The listings identify them as wireless LAN and Bluetooth devices with Wi-Fi bands up to 160MHz, both using the BE211D2W wireless module, but reveal nothing about processors, memory, displays or batteries. Certification databases are hard evidence that the hardware exists, so Likely; Samsung has not announced them, and SamMobile says it is unclear whether the Galaxy Book 7 series debuts at CES 2027 or IFA 2027.",
+      "why": "Both model numbers appeared in China's MIIT certification database, relayed by SammyGuru and SamMobile. The listings identify them as wireless LAN and Bluetooth devices with Wi-Fi bands up to 160MHz, both using the BE211D2W wireless module, but reveal nothing about processors, memory, displays or batteries. Certification databases are hard evidence that the hardware exists, so Likely; Samsung has not announced them, and SamMobile says it is unclear whether the Galaxy Book 7 series debuts at CES 2027 or IFA 2027. Update Dec 29: China's 3C certification lists 65W charging for both the 14-inch and 16-inch Galaxy Book 7 Pro and 140W for the Galaxy Book 7 Ultra (SamMobile). Stays Likely.",
       "sources": [
         {
           "name": "SamMobile (Dec 25)",
           "url": "https://www.sammobile.com/news/galaxy-book-7-pro-14-inch-16-inch-models-leak/"
+        },
+        {
+          "name": "SamMobile (Dec 29)",
+          "url": "https://www.sammobile.com/news/galaxy-book-7-pro-book-7-ultra-charging-speeds-leak/"
         }
       ]
     },
@@ -9159,21 +9227,188 @@
     {
       "id": "galaxy-z-fold-9-s-pen",
       "title": "Galaxy Z Fold 9 brings back S Pen support",
-      "rating": "Rumor",
+      "rating": "Likely",
       "categories": [
         "samsung",
         "android"
       ],
       "status": "Active",
       "first_reported": "2026-12-28",
-      "updated": "2026-12-28",
+      "updated": "2026-12-29",
       "expected": "Galaxy Z Fold 9 launch (expected mid-2027)",
       "claim": "The Galaxy Z Fold 9 and Fold 9 Ultra support the S Pen again, likely sold separately with no built-in slot.",
-      "why": "Code in Samsung Notes found by SammyGuru, relayed by SamMobile, lists an F98 device next to S Pen-capable Folds 3-6 in a stroke-prediction list. App code is real evidence but can reflect testing, so Rumor.",
+      "why": "Code in Samsung Notes found by SammyGuru, relayed by SamMobile, lists an F98 device next to S Pen-capable Folds 3-6 in a stroke-prediction list. App code is real evidence but can reflect testing, so Rumor. Update Dec 29: 9to5Google details a second list in the same Samsung Notes update that groups F98 with the Galaxy S25 Ultra, S26 Ultra and S27 Ultra for low-latency touch, and SammyGuru points to a recent Samsung patent on digitizer technology. This still stems from one source's findings, but the app contains two separate indicators consistent with S Pen support. Re-rated from Rumor to Likely.",
       "sources": [
         {
           "name": "SamMobile",
           "url": "https://www.sammobile.com/news/samsung-notes-hints-s-pen-support-galaxy-z-fold-9/"
+        },
+        {
+          "name": "9to5Google (Dec 28)",
+          "url": "https://9to5google.com/2026/12/28/galaxy-z-fold-9-seems-likely-to-revive-s-pen-support-samsung-app-hints/"
+        }
+      ]
+    },
+    {
+      "id": "iphone-18e-camera-control",
+      "title": "iPhone 18e gets a redesigned body and the Camera Control button",
+      "rating": "Likely",
+      "categories": [
+        "apple"
+      ],
+      "status": "Active",
+      "first_reported": "2026-12-29",
+      "updated": "2026-12-29",
+      "expected": "Spring 2027",
+      "claim": "Apple's iPhone 18e will have a redesigned enclosure and become the first entry-level iPhone with Camera Control.",
+      "why": "Digital Chat Station said on Weibo that the redesigned iPhone 18e appears to have a dedicated camera button (MacRumors). Earlier dummy models shared by Vadim Yuryev also showed a second button below the side button on both the iPhone 18 and 18e. Two kinds of leak agree, but Apple has said nothing.",
+      "sources": [
+        {
+          "name": "MacRumors (Dec 29)",
+          "url": "https://www.macrumors.com/2026/12/29/iphone-18e-camera-control-rumor/"
+        }
+      ]
+    },
+    {
+      "id": "iphone-20-pro-samsung-m17-oled",
+      "title": "iPhone 20 Pro models use Samsung Display M17 OLED panels",
+      "rating": "Rumor",
+      "categories": [
+        "apple",
+        "samsung"
+      ],
+      "status": "Active",
+      "first_reported": "2026-12-29",
+      "updated": "2026-12-29",
+      "expected": "Second half of 2027",
+      "claim": "Apple has given initial approval to Samsung Display's next-generation M17 OLED material set for the iPhone 20 Pro lineup.",
+      "why": "A single report from The Elec, relayed by SamMobile. M17 adds a new green-emitting layer aimed at wider color, brighter greens and better efficiency; final mass-production approval is expected around May or June 2027.",
+      "sources": [
+        {
+          "name": "SamMobile (Dec 29)",
+          "url": "https://www.sammobile.com/news/iphone-20-pro-could-use-samsung-displays-most-advanced-m17-oled-screen/"
+        }
+      ]
+    },
+    {
+      "id": "vivo-pad-fe",
+      "title": "vivo Pad FE is an entry-level international tablet with a Unisoc T7300",
+      "rating": "Likely",
+      "categories": [
+        "android"
+      ],
+      "status": "Active",
+      "first_reported": "2026-12-29",
+      "updated": "2026-12-29",
+      "expected": "Not announced",
+      "claim": "vivo is preparing the Pad FE (VP2601), an Android 17 tablet with a Unisoc T7300, 4GB of RAM and a 1200x1920 display, for markets including India, Malaysia, Taiwan, the UAE and Europe.",
+      "why": "The tablet appears in the Google Play Console and in certification databases in several countries (GSMArena). Those records are solid evidence that the device exists; vivo has not announced a launch date or price.",
+      "sources": [
+        {
+          "name": "GSMArena (Dec 29)",
+          "url": "https://www.gsmarena.com/vivo_pad_fe_shows_up_in_the_google_play_console_revealing_its_main_specs-news-76088.php"
+        }
+      ]
+    },
+    {
+      "id": "gemini-android-offline-on-device-chat",
+      "title": "Gemini gets an offline chat mode powered by a downloadable on-device model",
+      "rating": "Rumor",
+      "categories": [
+        "ai",
+        "android"
+      ],
+      "status": "Active",
+      "first_reported": "2026-12-29",
+      "updated": "2026-12-29",
+      "expected": "Not announced",
+      "claim": "Google will add an offline option to the Gemini model picker that generates responses directly on the phone.",
+      "why": "Android Authority's teardown of the Gemini app points to a downloadable offline model. App discoveries can change or never ship, and Google has not announced the feature.",
+      "sources": [
+        {
+          "name": "Android Authority (Dec 29)",
+          "url": "https://www.androidauthority.com/google-gemini-offline-chat-apk-teardown-3750608/"
+        }
+      ]
+    },
+    {
+      "id": "android-18-share-battery-bluetooth",
+      "title": "Android 18 shares the phone's exact battery level with paired Bluetooth devices",
+      "rating": "Rumor",
+      "categories": [
+        "android"
+      ],
+      "status": "Active",
+      "first_reported": "2026-12-29",
+      "updated": "2026-12-29",
+      "expected": "Android 18 (2027)",
+      "claim": "Android 18 will let phones share their exact battery level and charging information with paired Bluetooth devices such as cars and watches.",
+      "why": "Android Authority found the relevant code in Android 18 Beta 2. Beta code is a real sign of development but does not guarantee a stable release feature.",
+      "sources": [
+        {
+          "name": "Android Authority (Dec 29)",
+          "url": "https://www.androidauthority.com/android-18-share-phone-battery-level-bluetooth-apk-teardown-3750612/"
+        }
+      ]
+    },
+    {
+      "id": "chatgpt-built-in-spotify-player",
+      "title": "ChatGPT adds a built-in Spotify player for full-length tracks",
+      "rating": "Rumor",
+      "categories": [
+        "ai"
+      ],
+      "status": "Active",
+      "first_reported": "2026-12-28",
+      "updated": "2026-12-29",
+      "expected": "Not announced",
+      "claim": "OpenAI is working on a Spotify player inside ChatGPT that plays full tracks, with playback controls and Liked songs management.",
+      "why": "Reported by Android Authority on Dec 28. It is a single report, it is unclear whether a Premium subscription would be required, and OpenAI has not announced it.",
+      "sources": [
+        {
+          "name": "Android Authority (Dec 28)",
+          "url": "https://www.androidauthority.com/chatgpt-spotify-built-in-music-player-3750349/"
+        }
+      ]
+    },
+    {
+      "id": "galaxy-buds-active-no-wireless-charging",
+      "title": "Galaxy Buds Active case charges only over USB-C",
+      "rating": "Shaky",
+      "categories": [
+        "samsung",
+        "android"
+      ],
+      "status": "Active",
+      "first_reported": "2026-12-28",
+      "updated": "2026-12-29",
+      "expected": "Not announced",
+      "claim": "Samsung's upcoming Galaxy Buds Active will not support wireless charging for their case.",
+      "why": "Android Authority notes that the Buds Active case lacks the radio-equipment regulatory filings that the Buds 4 cases have, and infers USB-C-only charging. Absence from filings is indirect evidence, so Shaky.",
+      "sources": [
+        {
+          "name": "Android Authority (Dec 28)",
+          "url": "https://www.androidauthority.com/galaxy-buds-active-wireless-charging-3750295/"
+        }
+      ]
+    },
+    {
+      "id": "leapmotor-catl-battery-swap-2027",
+      "title": "Leapmotor is in talks with CATL about battery swapping for premium EVs",
+      "rating": "Rumor",
+      "categories": [
+        "evs"
+      ],
+      "status": "Active",
+      "first_reported": "2026-12-29",
+      "updated": "2026-12-29",
+      "expected": "2027",
+      "claim": "Leapmotor is evaluating using CATL's Choco battery-swap network for its premium models in 2027 to lower upfront prices.",
+      "why": "Jipian Lab reported the talks citing people close to Leapmotor, relayed by CnEVPost and CarNewsChina. Neither company has announced an agreement.",
+      "sources": [
+        {
+          "name": "CnEVPost (Dec 29)",
+          "url": "https://cnevpost.com/2026/12/29/leapmotor-talks-catl-battery-swap-premium-models/"
         }
       ]
     }

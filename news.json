@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T14:27:22Z",
+ "updated": "2026-12-30T20:14:07Z",
  "sources": [
   "9to5Google",
   "9to5Mac",
@@ -9,6 +9,7 @@
   "Electrek",
   "Engadget",
   "GSMArena",
+  "GameSpot",
   "InsideEVs",
   "MacRumors",
   "PC Gamer",
@@ -21,6 +22,878 @@
  ],
  "count": 600,
  "items": [
+  {
+   "id": "b5b52f35108f",
+   "title": "Toyota’s next Yaris could become an affordable EV",
+   "url": "https://electrek.co/2026/12/30/toyotas-next-yaris-affordable-ev/",
+   "source": "Electrek",
+   "published": "2026-12-30T20:13:05Z",
+   "categories": [
+    "evs"
+   ],
+   "rumor": true
+  },
+  {
+   "id": "402a2fa92670",
+   "title": "Samsung's 49-inch Odyssey OLED G9 drops $554 and delivers an expanded field of view",
+   "url": "https://www.xda-developers.com/save-554-on-samsungs-49-inch-odyssey-oled-g9/",
+   "source": "XDA Developers",
+   "published": "2026-12-30T20:07:22Z",
+   "categories": [
+    "android",
+    "samsung"
+   ],
+   "rumor": false
+  },
+  {
+   "id": "54af51adcaa7",
+   "title": "Cybersecurity firms are turning away new clients as surge in AI-powered cyberattacks pushes them to capacity",
+   "url": "https://www.techradar.com/pro/security/cybersecurity-firms-are-turning-away-new-clients-as-surge-in-ai-powered-cyberattacks-pushes-them-to-capacity",
+   "source": "TechRadar",
+   "published": "2026-12-30T20:05:00Z",
+   "categories": [
+    "ai"
+   ],
+   "rumor": false
+  },
+  {
+   "id": "8ea693c75c04",
+   "title": "I used Android Auto and my car's built-in navigation on the same trip, and the differences went beyond the map",
+   "url": "https://www.xda-developers.com/used-android-auto-cars-built-in-navigation-same-trip-differences-went-beyond-map/",
+   "source": "XDA Developers",
+   "published": "2026-12-30T20:00:22Z",
+   "categories": [
+    "android"
+   ],
+   "rumor": false
+  },
+  {
+   "id": "3920d037c69c",
+   "title": "I don't sign, but Gboard's sign-to-text is the Pixel feature I'm happiest to see spread",
+   "url": "https://www.androidpolice.com/gboard-sign-to-text/",
+   "source": "Android Police",
+   "published": "2026-12-30T20:00:18Z",
+   "categories": [
+    "android"
+   ],
+   "rumor": false
+  },
+  {
+   "id": "b993ad6f28f4",
+   "title": "Withings apologizes for update that broke GrapheneOS support, fix coming next week",
+   "url": "https://www.androidauthority.com/withings-grapheneos-3751112/",
+   "source": "Android Authority",
+   "published": "2026-12-30T19:54:42Z",
+   "categories": [
+    "android"
+   ],
+   "rumor": false
+  },
+  {
+   "id": "fd471a886313",
+   "title": "Withings will reverse change that blocks GrapheneOS users",
+   "url": "https://www.androidpolice.com/withings-reverses-grapheneos-block/",
+   "source": "Android Police",
+   "published": "2026-12-30T19:53:13Z",
+   "categories": [
+    "android"
+   ],
+   "rumor": false
+  },
+  {
+   "id": "339e89bc3543",
+   "title": "iOS 28: Three new iPhone features rumored for next year",
+   "url": "https://9to5mac.com/2026/12/30/ios-28-three-new-iphone-features-rumored-for-next-year/",
+   "source": "9to5Mac",
+   "published": "2026-12-30T19:45:59Z",
+   "categories": [
+    "apple"
+   ],
+   "rumor": true
+  },
+  {
+   "id": "8aad6ce18bb8",
+   "title": "I replaced my cluttered Home Assistant dashboard with Mushroom cards, and I'm not going back",
+   "url": "https://www.xda-developers.com/replaced-cluttered-home-assistant-dashboard-with-mushroom-cards/",
+   "source": "XDA Developers",
+   "published": "2026-12-30T19:31:23Z",
+   "categories": [],
+   "rumor": false
+  },
+  {
+   "id": "99ff2947546b",
+   "title": "Google Antigravity for Android hits 1 million downloads on Play Store",
+   "url": "https://9to5google.com/2026/12/30/google-antigravity-million-downloads/",
+   "source": "9to5Google",
+   "published": "2026-12-30T19:29:33Z",
+   "categories": [
+    "android"
+   ],
+   "rumor": false
+  },
+  {
+   "id": "b66a9c745a2e",
+   "title": "The Galaxy S28 Ultra may finally offer an upgraded telephoto camera",
+   "url": "https://www.gsmarena.com/the_galaxy_s28_ultra_may_finally_offer_an_upgraded_telephoto_camera-news-76115.php",
+   "source": "GSMArena",
+   "published": "2026-12-30T19:09:02Z",
+   "categories": [
+    "android",
+    "samsung"
+   ],
+   "rumor": true
+  },
+  {
+   "id": "f289b55ee8de",
+   "title": "Muse Glimmer 1.5 is saving me expensive tokens on my $20 Claude subscription, and it might just replace it",
+   "url": "https://www.xda-developers.com/muse-glimmer-15-is-saving-me-expensive-tokens-on-my-20-claude-subscription-and-it-might-just-replace-it/",
+   "source": "XDA Developers",
+   "published": "2026-12-30T19:00:22Z",
+   "categories": [
+    "ai"
+   ],
+   "rumor": true
+  },
+  {
+   "id": "c6fac078fb4f",
+   "title": "EcoFlow’s final 2026 flash sale cuts $1,183 off power stations and alternator charger, Worx 2-in-1 chainsaw + polesaw low, more",
+   "url": "https://electrek.co/2026/12/30/ecoflow-final-2026-flash-sale-power-stations-and-alternator-charger/",
+   "source": "Electrek",
+   "published": "2026-12-30T19:00:00Z",
+   "categories": [
+    "evs"
+   ],
+   "rumor": false
+  },
+  {
+   "id": "6dff8df7b10a",
+   "title": "AI is destroying the UK job market — recruitment firm reports a near 80% drop in jobs for graduates, and programming roles are among the most impacted",
+   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-is-destroying-the-job-market-in-the-uk-a-recruitment-firm-reports-a-near-80-drop-in-jobs-for-graduates-and-programming-roles-are-among-the-most-impacted",
+   "source": "Tom's Hardware",
+   "published": "2026-12-30T18:59:33Z",
+   "categories": [
+    "ai"
+   ],
+   "rumor": false
+  },
+  {
+   "id": "bc499828f597",
+   "title": "SpaceX reportedly used Anthropic's AI models to train Grok",
+   "url": "https://www.engadget.com/2360256/spacex-reportedly-used-anthropics-ai-models-to-train-grok/",
+   "source": "Engadget",
+   "published": "2026-12-30T18:56:55Z",
+   "categories": [
+    "ai"
+   ],
+   "rumor": true
+  },
+  {
+   "id": "d41d17dd8cfe",
+   "title": "China's Car Market Is Crashing. Now, It's Bringing An EV Incentive Back",
+   "url": "https://insideevs.com/news/820525/china-new-ev-incentive-2027/",
+   "source": "InsideEVs",
+   "published": "2026-12-30T18:53:44Z",
+   "categories": [
+    "evs"
+   ],
+   "rumor": false
+  },
+  {
+   "id": "8c112f576b5e",
+   "title": "Anker's New Year Sale Has Low Prices on 2026's Best Charging Accessories",
+   "url": "https://www.macrumors.com/2026/12/30/ankers-new-year-sale-2/",
+   "source": "MacRumors",
+   "published": "2026-12-30T18:49:12Z",
+   "categories": [
+    "apple"
+   ],
+   "rumor": false
+  },
+  {
+   "id": "5870df48b8a1",
+   "title": "This is the mini PC most people need and it only costs $260",
+   "url": "https://www.xda-developers.com/kamrui-ak1plus-mini-pc-is-71-off/",
+   "source": "XDA Developers",
+   "published": "2026-12-30T18:46:21Z",
+   "categories": [
+    "chips"
+   ],
+   "rumor": false
+  },
+  {
+   "id": "6ede61eaa818",
+   "title": "Gemini, ChatGPT, and Claude made my 2027 goals; one AI knows me best",
+   "url": "https://www.androidpolice.com/gemini-chatgpt-claude-new-year-resolutions-2027-goals/",
+   "source": "Android Police",
+   "published": "2026-12-30T18:45:17Z",
+   "categories": [
+    "ai",
+    "android"
+   ],
+   "rumor": false
+  },
+  {
+   "id": "54c51f57d1af",
+   "title": "I brought Windows XP's iconic taskbar back to Windows 11, and I'd forgotten how much I loved it",
+   "url": "https://www.xda-developers.com/brought-windows-xp-taskbar-to-windows-11-forgotten-how-much-i-loved-it/",
+   "source": "XDA Developers",
+   "published": "2026-12-30T18:30:23Z",
+   "categories": [
+    "chips"
+   ],
+   "rumor": false
+  },
+  {
+   "id": "9036eaa2a1f7",
+   "title": "Chrome’s colorful Settings redesign is ready for you to try, no Canary required",
+   "url": "https://www.androidauthority.com/chrome-android-colorful-settings-redesign-flag-3751088/",
+   "source": "Android Authority",
+   "published": "2026-12-30T18:29:05Z",
+   "categories": [
+    "android"
+   ],
+   "rumor": false
+  },
+  {
+   "id": "664f0585c928",
+   "title": "Apple Wallet’s Digital ID feature now more useful in these US states",
+   "url": "https://9to5mac.com/2026/12/30/apple-wallets-digital-id-feature-now-more-useful-in-these-us-states/",
+   "source": "9to5Mac",
+   "published": "2026-12-30T18:26:34Z",
+   "categories": [
+    "apple"
+   ],
+   "rumor": false
+  },
+  {
+   "id": "bc25b8d46514",
+   "title": "Trump signs ban on prediction market gambling involving war and death",
+   "url": "https://www.theverge.com/news/1063637/death-bets-prediction-market-law",
+   "source": "The Verge",
+   "published": "2026-12-30T18:25:25Z",
+   "categories": [],
+   "rumor": false
+  },
+  {
+   "id": "77254f36a8fc",
+   "title": "Early Moore Threads S180 RT performance falls short of its paper potential — new Chinese flagship card trades blows with the RTX 5060 in ray-traced 3DMark Speed Way test",
+   "url": "https://www.tomshardware.com/pc-components/gpus/early-moore-threads-s180-rt-performance-falls-short-of-its-paper-potential-new-chinese-flagship-card-trades-blows-with-the-rtx-5060-in-ray-traced-3dmark-speed-way-test",
+   "source": "Tom's Hardware",
+   "published": "2026-12-30T18:15:00Z",
+   "categories": [
+    "chips",
+    "gaming"
+   ],
+   "rumor": false
+  },
+  {
+   "id": "ee3f3358351e",
+   "title": "Galaxy Watch reading incorrect HRV for some because of a confirmed bug, fix coming",
+   "url": "https://9to5google.com/2026/12/30/galaxy-watch-reading-incorrect-hrv-for-some-because-of-a-confirmed-bug-fix-coming/",
+   "source": "9to5Google",
+   "published": "2026-12-30T18:12:12Z",
+   "categories": [
+    "android",
+    "samsung"
+   ],
+   "rumor": false
+  },
+  {
+   "id": "7b919b5ef29a",
+   "title": "This app tells you when friends are actually free for phone calls",
+   "url": "https://www.androidpolice.com/this-app-lets-you-know-when-friends-are-actually-free-for-phone-calls/",
+   "source": "Android Police",
+   "published": "2026-12-30T18:10:12Z",
+   "categories": [
+    "android"
+   ],
+   "rumor": false
+  },
+  {
+   "id": "f1635ee56edc",
+   "title": "Japan’s 2026 word of the year is a term for losing your job to AI",
+   "url": "https://www.techradar.com/pro/japans-2026-word-of-the-year-is-a-term-for-losing-your-job-to-ai",
+   "source": "TechRadar",
+   "published": "2026-12-30T18:05:00Z",
+   "categories": [
+    "ai"
+   ],
+   "rumor": false
+  },
+  {
+   "id": "fd9be06cfda0",
+   "title": "I encountered a few headless mini PC mistakes, and a simple crash cart fixed everything for me",
+   "url": "https://www.xda-developers.com/headless-mini-pc-mistakes-i-stopped-making-once-i-kept-a-crash-cart-handy/",
+   "source": "XDA Developers",
+   "published": "2026-12-30T18:00:22Z",
+   "categories": [
+    "chips"
+   ],
+   "rumor": false
+  },
+  {
+   "id": "f4c17c0c37a2",
+   "title": "I turned my Android phone into a pocket computer with this unusual launcher; now I can't go back",
+   "url": "https://www.androidpolice.com/i-turned-my-android-phone-into-a-pocket-computer-with-this-launcher/",
+   "source": "Android Police",
+   "published": "2026-12-30T18:00:18Z",
+   "categories": [
+    "android"
+   ],
+   "rumor": false
+  },
+  {
+   "id": "82d4c028ea15",
+   "title": "Ford’s Fiesta ST could make a comeback as an electric hot hatch",
+   "url": "https://electrek.co/2026/12/30/fords-fiesta-st-comeback-electric-hot-hatch/",
+   "source": "Electrek",
+   "published": "2026-12-30T17:59:56Z",
+   "categories": [
+    "evs"
+   ],
+   "rumor": true
+  },
+  {
+   "id": "2d35f118e30c",
+   "title": "Motorola Razr Flex’s odd Qi2 charging placement shows up in accessories leak",
+   "url": "https://9to5google.com/2026/12/30/motorola-razr-flex-cases-qi2-leak/",
+   "source": "9to5Google",
+   "published": "2026-12-30T17:48:00Z",
+   "categories": [
+    "android"
+   ],
+   "rumor": true
+  },
+  {
+   "id": "a04b7a909cc2",
+   "title": "Kindle Scribe vs. Onyx Boox Note: How do these writing tablets compare?",
+   "url": "https://www.engadget.com/2356098/kindle-scribe-vs-onyx-boox-note-writing-tablet-comparison/",
+   "source": "Engadget",
+   "published": "2026-12-30T17:45:00Z",
+   "categories": [],
+   "rumor": false
+  },
+  {
+   "id": "c537fbd432c8",
+   "title": "Chinese chip smuggler builds legitimate data center business while selling $400 million worth of banned Nvidia chips",
+   "url": "https://www.tomshardware.com/tech-industry/policy/chinese-chip-smuggler-builds-legitimate-data-center-business-while-selling-usd400-million-worth-of-banned-b200-chips-increasingly-common-scheme-gives-front-companies-financing-and-political-backing-to-buy-substantial-quantity-of-ai-chips",
+   "source": "Tom's Hardware",
+   "published": "2026-12-30T17:45:00Z",
+   "categories": [
+    "chips"
+   ],
+   "rumor": false
+  },
+  {
+   "id": "8c20d1ce7821",
+   "title": "I let Claude Duet and ChatGPT Dots manage my life for a month, and I have a clear winner for you",
+   "url": "https://www.xda-developers.com/let-claude-duet-chatgpt-dots-manage-my-life-for-month-have-a-clear-winner/",
+   "source": "XDA Developers",
+   "published": "2026-12-30T17:33:23Z",
+   "categories": [
+    "ai"
+   ],
+   "rumor": false
+  },
+  {
+   "id": "7a64ba6b4075",
+   "title": "Apple's titanium iPhone 20 Pro special edition could shrink a bit",
+   "url": "https://www.gsmarena.com/apples_titanium_iphone_20_pro_special_edition_could_shrink_a_bit-news-76121.php",
+   "source": "GSMArena",
+   "published": "2026-12-30T17:31:02Z",
+   "categories": [
+    "apple"
+   ],
+   "rumor": true
+  },
+  {
+   "id": "f844c28279c4",
+   "title": "I prioritized privacy in 2026 and stopped exposing these 4 things to cloud AI",
+   "url": "https://www.xda-developers.com/stopped-exposing-these-4-things-to-cloud-ai/",
+   "source": "XDA Developers",
+   "published": "2026-12-30T17:30:22Z",
+   "categories": [
+    "ai"
+   ],
+   "rumor": false
+  },
+  {
+   "id": "6d13c8c161b3",
+   "title": "Fanttik E1 Max Electric Screwdriver is 33% off, with 50 bits for delicate electronics repairs",
+   "url": "https://www.xda-developers.com/fanttik-e1-max-electric-screwdriver-is-33-off/",
+   "source": "XDA Developers",
+   "published": "2026-12-30T17:25:10Z",
+   "categories": [],
+   "rumor": false
+  },
+  {
+   "id": "14f4ded11d3c",
+   "title": "Snap has agreed to pay $350 million to settle suit involving underage social media addiction",
+   "url": "https://www.engadget.com/2360127/snap-has-agreed-to-pay-350-million-to-settle-suit-involving-underage-social-media-addiction/",
+   "source": "Engadget",
+   "published": "2026-12-30T17:24:54Z",
+   "categories": [],
+   "rumor": false
+  },
+  {
+   "id": "e6df19b9dd0b",
+   "title": "Galaxy Watch users report alarming drops in heart-rate stats after One UI 9 Watch update",
+   "url": "https://www.androidauthority.com/galaxy-watch-hrv-drop-3751069/",
+   "source": "Android Authority",
+   "published": "2026-12-30T17:17:03Z",
+   "categories": [
+    "android",
+    "samsung"
+   ],
+   "rumor": false
+  },
+  {
+   "id": "9757caae275e",
+   "title": "Australian engineer takes 451 MPH drone speed world record with 3D-printed, bullet-shaped quadcopter — acclaimed drone pilot teamed up with Bambu Lab to secure the printers and funding needed to realize his winning design",
+   "url": "https://www.tomshardware.com/tech-industry/drones/australian-engineer-takes-451-mph-drone-speed-world-record-with-3d-printed-bullet-shaped-quadcopter-acclaimed-drone-pilot-teamed-up-with-bambu-lab-to-secure-the-printers-and-funding-needed-to-realize-his-winning-design",
+   "source": "Tom's Hardware",
+   "published": "2026-12-30T17:09:48Z",
+   "categories": [],
+   "rumor": false
+  },
+  {
+   "id": "41f4a66d4985",
+   "title": "Snapchat will add a 90-minute time limit for teens as part of child safety settlement",
+   "url": "https://www.theverge.com/tech/1063552/snapchat-child-safety-lawsuit-settlement",
+   "source": "The Verge",
+   "published": "2026-12-30T17:04:09Z",
+   "categories": [],
+   "rumor": false
+  },
+  {
+   "id": "d371e1f015dd",
+   "title": "Apple Photos in iOS 27 has four hidden features that are easy to miss",
+   "url": "https://9to5mac.com/2026/12/30/apple-photos-in-ios-27-has-four-hidden-features-that-are-easy-to-miss/",
+   "source": "9to5Mac",
+   "published": "2026-12-30T16:51:19Z",
+   "categories": [
+    "apple"
+   ],
+   "rumor": false
+  },
+  {
+   "id": "16b4301e3fd0",
+   "title": "The Top Five EV Battery Trends That Defined 2026",
+   "url": "https://insideevs.com/news/820363/top-ev-battery-trends-2026/",
+   "source": "InsideEVs",
+   "published": "2026-12-30T16:47:34Z",
+   "categories": [
+    "evs"
+   ],
+   "rumor": false
+  },
+  {
+   "id": "d07bf9262430",
+   "title": "2026 Apple year in review",
+   "url": "https://9to5mac.com/2026/12/30/happy-hour-623/",
+   "source": "9to5Mac",
+   "published": "2026-12-30T16:46:44Z",
+   "categories": [
+    "apple"
+   ],
+   "rumor": false
+  },
+  {
+   "id": "e933cd599d9e",
+   "title": "Pixel Quick Settings bug keeps hiding the mobile data tile despite Google marking it as fixed",
+   "url": "https://www.androidauthority.com/google-pixel-mobile-data-quick-settings-tile-bug-3751066/",
+   "source": "Android Authority",
+   "published": "2026-12-30T16:42:44Z",
+   "categories": [
+    "android"
+   ],
+   "rumor": false
+  },
+  {
+   "id": "97526d95efd4",
+   "title": "Get $220 off this 32-inch Samsung 4.5-star 4K QD-OLED gaming monitor — 240 Hz Odyssey OLED G8 G80SH drops to $679 at Woot",
+   "url": "https://www.tomshardware.com/monitors/gaming-monitors/get-usd220-off-this-32-inch-samsung-4-5-star-4k-qd-oled-gaming-monitor-240-hz-odyssey-oled-g8-g80sh-drops-to-usd679-at-woot",
+   "source": "Tom's Hardware",
+   "published": "2026-12-30T16:39:16Z",
+   "categories": [
+    "android",
+    "gaming",
+    "samsung"
+   ],
+   "rumor": false
+  },
+  {
+   "id": "2a233abd3ca9",
+   "title": "Samsung Galaxy S28 Ultra gets a ‘major’ telephoto camera upgrade, report",
+   "url": "https://9to5google.com/2026/12/30/samsung-galaxy-s28-ultra-gets-a-major-telephoto-camera-upgrade-report/",
+   "source": "9to5Google",
+   "published": "2026-12-30T16:35:00Z",
+   "categories": [
+    "android",
+    "samsung"
+   ],
+   "rumor": false
+  },
+  {
+   "id": "cda9941737f4",
+   "title": "Mercedes’ New Electric SUV Blew Past Its Official Charging Speed Rating",
+   "url": "https://insideevs.com/news/820497/mercedes-amg-gt-suv-charging/",
+   "source": "InsideEVs",
+   "published": "2026-12-30T16:26:18Z",
+   "categories": [
+    "evs"
+   ],
+   "rumor": false
+  },
+  {
+   "id": "c4a28e420207",
+   "title": "The Honor 800 and Honor Magic V7 leak, and both are looking nice and wide",
+   "url": "https://9to5google.com/2026/12/30/the-honor-800-and-honor-magic-v7-leak-and-both-are-looking-nice-and-wide/",
+   "source": "9to5Google",
+   "published": "2026-12-30T16:23:57Z",
+   "categories": [
+    "android"
+   ],
+   "rumor": true
+  },
+  {
+   "id": "59783bbefcef",
+   "title": "My favorite game of 2026 looks like it comes from 1996",
+   "url": "https://www.pcgamer.com/games/my-favorite-game-of-2026-looks-like-it-comes-from-1996/",
+   "source": "PC Gamer",
+   "published": "2026-12-30T16:19:33Z",
+   "categories": [
+    "gaming"
+   ],
+   "rumor": false
+  },
+  {
+   "id": "832b6e824f4e",
+   "title": "The definition of a PC is changing, and I don't mind",
+   "url": "https://www.pcgamer.com/hardware/the-definition-of-a-pc-is-changing-and-i-dont-mind/",
+   "source": "PC Gamer",
+   "published": "2026-12-30T16:19:01Z",
+   "categories": [
+    "chips",
+    "gaming"
+   ],
+   "rumor": false
+  },
+  {
+   "id": "bba50796a6d7",
+   "title": "Tesla lost access to Claude after SpaceX used it to train Grok: report",
+   "url": "https://electrek.co/2026/12/30/tesla-claude-access-spacex-grok-training/",
+   "source": "Electrek",
+   "published": "2026-12-30T16:08:42Z",
+   "categories": [
+    "ai",
+    "evs"
+   ],
+   "rumor": false
+  },
+  {
+   "id": "6b6f7ffadb5c",
+   "title": "The Galaxy S27 could dig through your email to remind you of appointments",
+   "url": "https://www.androidpolice.com/galaxy-s27-personal-data-intelligence-email/",
+   "source": "Android Police",
+   "published": "2026-12-30T16:02:14Z",
+   "categories": [
+    "android",
+    "samsung"
+   ],
+   "rumor": true
+  },
+  {
+   "id": "da9d1f3e4c16",
+   "title": "Report: Samsung will unveil the Galaxy S27 series on February 17",
+   "url": "https://www.gsmarena.com/report_samsung_will_unveil_the_galaxy_s27_series_on_february_17_-news-76116.php",
+   "source": "GSMArena",
+   "published": "2026-12-30T16:01:01Z",
+   "categories": [
+    "android",
+    "samsung"
+   ],
+   "rumor": false
+  },
+  {
+   "id": "787df73947ca",
+   "title": "Free App Turns Your MacBook Into an Accordion",
+   "url": "https://www.macrumors.com/2026/12/30/app-turns-your-macbook-into-an-accordion/",
+   "source": "MacRumors",
+   "published": "2026-12-30T16:00:40Z",
+   "categories": [
+    "apple"
+   ],
+   "rumor": false
+  },
+  {
+   "id": "69fa8100572c",
+   "title": "4 essential Android Auto tweaks to make before 2027 starts",
+   "url": "https://www.androidpolice.com/essential-android-auto-tweaks-to-make-before-the-new-year/",
+   "source": "Android Police",
+   "published": "2026-12-30T16:00:18Z",
+   "categories": [
+    "android"
+   ],
+   "rumor": false
+  },
+  {
+   "id": "08b2d1ec4f2e",
+   "title": "Wavlink WL-UTD62M 15-port Thunderbolt 5 dock review: Delivering an internal M.2 SSD slot and support for up to four 4K monitors",
+   "url": "https://www.tomshardware.com/peripherals/docking-stations-hubs/wavlink-wl-utd62m-15-port-thunderbolt-5-dock-review",
+   "source": "Tom's Hardware",
+   "published": "2026-12-30T16:00:00Z",
+   "categories": [
+    "chips"
+   ],
+   "rumor": false
+  },
+  {
+   "id": "994ff8624014",
+   "title": "Here are 4 surprising things AI taught me about being human this year",
+   "url": "https://www.techradar.com/ai-platforms-assistants/ive-spent-2026-writing-about-ai-here-are-the-surprising-things-it-taught-me-about-being-human",
+   "source": "TechRadar",
+   "published": "2026-12-30T16:00:00Z",
+   "categories": [
+    "ai"
+   ],
+   "rumor": false
+  },
+  {
+   "id": "6fbc5d80e49c",
+   "title": "It's not a great sign that the most exciting MMO of 2026 was a restart of a 22 year old game",
+   "url": "https://www.pcgamer.com/games/mmo/its-not-a-great-sign-that-the-most-exciting-mmo-of-2026-was-a-restart-of-a-22-year-old-game/",
+   "source": "PC Gamer",
+   "published": "2026-12-30T16:00:00Z",
+   "categories": [
+    "gaming"
+   ],
+   "rumor": false
+  },
+  {
+   "id": "9b3d63b54af3",
+   "title": "Three of Garmin’s best budget watches are still $50 off this week",
+   "url": "https://9to5google.com/2026/12/30/three-of-garmins-best-budget-watches-are-still-50-off-this-week/",
+   "source": "9to5Google",
+   "published": "2026-12-30T15:57:29Z",
+   "categories": [
+    "android"
+   ],
+   "rumor": false
+  },
+  {
+   "id": "12846e545aa2",
+   "title": "China revives EV subsidies of nearly $2,000 and cuts off gas cars",
+   "url": "https://electrek.co/2026/12/30/china-ev-subsidies-2027-gas-cars-cut-off/",
+   "source": "Electrek",
+   "published": "2026-12-30T15:50:49Z",
+   "categories": [
+    "evs"
+   ],
+   "rumor": false
+  },
+  {
+   "id": "d6df482f8953",
+   "title": "Handheld enthusiast taps the NPU for frame generation on the ROG Xbox Ally X — Ally FrameGen reduces FPS losses and input lag compared to GPU-based frame generation on Ryzen AI Z2 Extreme",
+   "url": "https://www.tomshardware.com/video-games/handheld-gaming/handheld-enthusiast-taps-the-npu-for-frame-generation-on-the-rog-xbox-ally-x-ally-framegen-reduces-fps-losses-and-input-lag-compared-to-gpu-based-frame-generation-on-ryzen-ai-z2-extreme",
+   "source": "Tom's Hardware",
+   "published": "2026-12-30T15:45:11Z",
+   "categories": [
+    "ai",
+    "chips",
+    "gaming"
+   ],
+   "rumor": false
+  },
+  {
+   "id": "cd7191544874",
+   "title": "iOS 27 adds new Messages app setting I instantly started using",
+   "url": "https://9to5mac.com/2026/12/30/ios-27-adds-new-messages-app-setting-i-instantly-started-using/",
+   "source": "9to5Mac",
+   "published": "2026-12-30T15:45:10Z",
+   "categories": [
+    "apple"
+   ],
+   "rumor": false
+  },
+  {
+   "id": "e470b70e0826",
+   "title": "Why some of your sent emails keep going to spam",
+   "url": "https://www.engadget.com/2350226/why-sent-emails-go-to-spam/",
+   "source": "Engadget",
+   "published": "2026-12-30T15:45:00Z",
+   "categories": [],
+   "rumor": false
+  },
+  {
+   "id": "d45c6899d30d",
+   "title": "Hyundai’s next IONIQ electric SUV is almost ready for its debut",
+   "url": "https://electrek.co/2026/12/30/hyundais-next-ioniq-electric-suv-debut/",
+   "source": "Electrek",
+   "published": "2026-12-30T15:36:31Z",
+   "categories": [
+    "evs"
+   ],
+   "rumor": false
+  },
+  {
+   "id": "d790ec403df2",
+   "title": "How to get the AI pop-ups in your Google Docs to go away",
+   "url": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
+   "source": "TechCrunch",
+   "published": "2026-12-30T15:27:00Z",
+   "categories": [
+    "ai",
+    "android"
+   ],
+   "rumor": false
+  },
+  {
+   "id": "65194bdb3f10",
+   "title": "Samsung’s Galaxy S27 launch could be set for mid-February, leak suggests",
+   "url": "https://9to5google.com/2026/12/30/samsungs-galaxy-s27-launch-could-be-set-for-mid-february-leak-suggests/",
+   "source": "9to5Google",
+   "published": "2026-12-30T15:24:39Z",
+   "categories": [
+    "android",
+    "samsung"
+   ],
+   "rumor": true
+  },
+  {
+   "id": "2ed7d3ce9d2b",
+   "title": "iOS 27.4 hints at button change on future iPhone models",
+   "url": "https://9to5mac.com/2026/12/30/ios-27-4-hints-at-button-change-on-future-iphone-models/",
+   "source": "9to5Mac",
+   "published": "2026-12-30T15:20:41Z",
+   "categories": [
+    "apple"
+   ],
+   "rumor": false
+  },
+  {
+   "id": "9c00e3636ddf",
+   "title": "Tesla Cybercab won’t drive on highways or below 28°F, MKBHD says",
+   "url": "https://electrek.co/2026/12/30/tesla-cybercab-mkbhd-no-highways-28-degrees/",
+   "source": "Electrek",
+   "published": "2026-12-30T15:18:28Z",
+   "categories": [
+    "evs"
+   ],
+   "rumor": false
+  },
+  {
+   "id": "0c06150564dd",
+   "title": "AI researcher claims to have ‘completely solved’ the KV cache problem with 10x savings",
+   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-researcher-claims-to-have-completely-solved-the-kv-cache-problem-with-10x-savings-lastkvs-memory-cut-is-conditionally-valid-but-the-post-follows-a-trend-of-hype",
+   "source": "Tom's Hardware",
+   "published": "2026-12-30T15:08:53Z",
+   "categories": [
+    "ai"
+   ],
+   "rumor": false
+  },
+  {
+   "id": "8a2e0dd98f76",
+   "title": "Google is updating devices as far back as Android 12 to improve security",
+   "url": "https://9to5google.com/2026/12/30/android-quantum-era-security-updates/",
+   "source": "9to5Google",
+   "published": "2026-12-30T15:05:00Z",
+   "categories": [
+    "android"
+   ],
+   "rumor": false
+  },
+  {
+   "id": "4a2a24b3eddf",
+   "title": "The 21 top fintech, proptech, smart cities startups from Disrupt Startup Battlefield",
+   "url": "https://techcrunch.com/2026/12/30/the-21-top-fintech-proptech-smart-cities-startups-from-disrupt-startup-battlefield/",
+   "source": "TechCrunch",
+   "published": "2026-12-30T15:00:00Z",
+   "categories": [
+    "gaming"
+   ],
+   "rumor": false
+  },
+  {
+   "id": "73c2cf2c615f",
+   "title": "PC Gamer chief cozy officer Lauren Morton's top 10 games of 2026",
+   "url": "https://www.pcgamer.com/games/pc-gamer-chief-cozy-officer-lauren-mortons-top-10-games-of-2026/",
+   "source": "PC Gamer",
+   "published": "2026-12-30T15:00:00Z",
+   "categories": [
+    "chips",
+    "gaming"
+   ],
+   "rumor": false
+  },
+  {
+   "id": "1dd445fa8b7c",
+   "title": "New iPhone 20 Pro leak signals an unexpected size change",
+   "url": "https://9to5mac.com/2026/12/30/new-iphone-20-pro-leak-signals-an-unexpected-size-change/",
+   "source": "9to5Mac",
+   "published": "2026-12-30T14:58:50Z",
+   "categories": [
+    "apple"
+   ],
+   "rumor": true
+  },
+  {
+   "id": "874b1aa027b3",
+   "title": "Motorola ‘Razr 27’ is a series reboot launching next week, leak reveals [Gallery]",
+   "url": "https://9to5google.com/2026/12/30/motorola-razr-27-series-reboot-leak/",
+   "source": "9to5Google",
+   "published": "2026-12-30T14:45:00Z",
+   "categories": [
+    "android"
+   ],
+   "rumor": true
+  },
+  {
+   "id": "80d325a124c7",
+   "title": "New Apple Accounts in California now come with age checks",
+   "url": "https://www.gsmarena.com/new_apple_accounts_in_california_now_come_with_age_checks-news-76112.php",
+   "source": "GSMArena",
+   "published": "2026-12-30T14:44:02Z",
+   "categories": [
+    "apple"
+   ],
+   "rumor": false
+  },
+  {
+   "id": "b56a47237f2f",
+   "title": "Moft's Innovative Folio Case Comes to the New iPad Mini",
+   "url": "https://www.macrumors.com/2026/12/30/moft-folio-case-comes-to-new-ipad-mini/",
+   "source": "MacRumors",
+   "published": "2026-12-30T14:39:13Z",
+   "categories": [
+    "apple"
+   ],
+   "rumor": false
+  },
+  {
+   "id": "cbb346c48072",
+   "title": "I drove 500 miles with Google Maps offline; this one feature surprised me",
+   "url": "https://www.androidpolice.com/i-drove-500-miles-with-google-maps-offline-one-feature-surprised-me/",
+   "source": "Android Police",
+   "published": "2026-12-30T14:30:18Z",
+   "categories": [
+    "android"
+   ],
+   "rumor": false
+  },
+  {
+   "id": "cbb9f8e25f6f",
+   "title": "Google’s Gemini AI code breach is being investigated by the FBI",
+   "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+   "source": "The Verge",
+   "published": "2026-12-30T14:28:47Z",
+   "categories": [
+    "ai",
+    "android"
+   ],
+   "rumor": false
+  },
   {
    "id": "c7e3562cbf67",
    "title": "We got six Galaxy S27 AI tools to appear on our Galaxy S26 Ultra, and three already work",
@@ -44,7 +917,8 @@
     "android",
     "samsung"
    ],
-   "rumor": false
+   "rumor": false,
+   "summary": "Red Hat has taken its Ansible Galaxy hub offline while investigating a suspected security breach."
   },
   {
    "id": "d66edf854752",
@@ -101,7 +975,8 @@
    "categories": [
     "android"
    ],
-   "rumor": false
+   "rumor": false,
+   "summary": "Honor says its upcoming X90 Pro Max earned a Guinness World Record by surviving 300 drops onto granite during a relay in Beijing."
   },
   {
    "id": "239060c78276",
@@ -145,7 +1020,8 @@
    "categories": [
     "chips"
    ],
-   "rumor": false
+   "rumor": false,
+   "summary": "Innosilicon showed a commercial processor with memory stacked directly on its compute die, claiming bandwidth of up to 32 TB/s; its customer remains undisclosed."
   },
   {
    "id": "ad570b24f52c",
@@ -179,7 +1055,8 @@
     "android",
     "samsung"
    ],
-   "rumor": true
+   "rumor": true,
+   "summary": "Code in Samsung Email hints that Galaxy S27 phones could turn emailed reservations and dates into reminders and suggestions."
   },
   {
    "id": "157a1a105cf8",
@@ -264,7 +1141,8 @@
     "ai",
     "chips"
    ],
-   "rumor": false
+   "rumor": false,
+   "summary": "Broadcom and Frore Systems designed custom liquid cooling for upcoming Broadcom AI chip packages that draw more than 3,000W."
   },
   {
    "id": "deb03e0f8990",
@@ -326,7 +1204,8 @@
    "source": "GSMArena",
    "published": "2026-12-30T12:13:02Z",
    "categories": [],
-   "rumor": false
+   "rumor": false,
+   "summary": "HMD quietly introduced the G55 Pro through Egyptian retailers, offering a 7,000mAh battery for EGP 13,599."
   },
   {
    "id": "184490788b04",
@@ -394,7 +1273,8 @@
     "android",
     "samsung"
    ],
-   "rumor": true
+   "rumor": true,
+   "summary": "An unconfirmed tip puts Samsung's Galaxy S27 Unpacked event on February 17, 2027, with four flagship models."
   },
   {
    "id": "864223cf5fb9",
@@ -406,7 +1286,8 @@
     "android",
     "samsung"
    ],
-   "rumor": false
+   "rumor": false,
+   "summary": "An upcoming Expert RAW update would let Galaxy S27 phones capture 16:9 photos directly, at up to 200MP on the Pro and Ultra."
   },
   {
    "id": "f41666c27dd5",
@@ -418,7 +1299,8 @@
     "ai",
     "android"
    ],
-   "rumor": false
+   "rumor": false,
+   "summary": "Google confirmed that intruders copied code for Gemini 4 Hydrogen and Carbon from a separate test environment over Christmas; it reported no sign that models were altered or customer data accessed."
   },
   {
    "id": "308169f4c25b",
@@ -438,7 +1320,8 @@
    "categories": [
     "apple"
    ],
-   "rumor": true
+   "rumor": true,
+   "summary": "A Weibo leaker says a titanium special edition of the iPhone 20 Pro may be a little smaller, though the machine-translated comparison is unclear."
   },
   {
    "id": "ce3539c3733b",
@@ -449,7 +1332,8 @@
    "categories": [
     "android"
    ],
-   "rumor": true
+   "rumor": true,
+   "summary": "Leaked pictures depict the Motorola Razr 27 in silver, dark green and brown, each with a different surface texture."
   },
   {
    "id": "e9e3bfdc9119",
@@ -461,7 +1345,8 @@
     "android",
     "samsung"
    ],
-   "rumor": true
+   "rumor": true,
+   "summary": "Samsung may announce the Galaxy S27 lineup on February 17, 2027, according to a tipster; Samsung hasn't confirmed a date."
   },
   {
    "id": "d73ab93d2fe1",
@@ -470,7 +1355,8 @@
    "source": "GSMArena",
    "published": "2026-12-30T11:01:02Z",
    "categories": [],
-   "rumor": false
+   "rumor": false,
+   "summary": "iQOO has opened Chinese pre-reservations for the 16R, which leaks say will launch on January 13."
   },
   {
    "id": "b0383381971f",
@@ -482,7 +1368,8 @@
     "ai",
     "android"
    ],
-   "rumor": false
+   "rumor": false,
+   "summary": "Google will automatically remove Camera Coach from Pixel 10 and Pixel 11 phones on January 31, 2027, citing low usage."
   },
   {
    "id": "191af7de5118",
@@ -529,7 +1416,8 @@
     "android",
     "samsung"
    ],
-   "rumor": true
+   "rumor": true,
+   "summary": "The Galaxy S28 Ultra may pair its 200MP main camera with a second 200MP sensor dedicated to zoom, reports say; Samsung is only testing the idea."
   },
   {
    "id": "a68d812feb26",
@@ -562,7 +1450,8 @@
     "chips",
     "samsung"
    ],
-   "rumor": true
+   "rumor": true,
+   "summary": "Trade records point to a standard 14-inch Galaxy Book 7 and suggest the series could run on Intel's Nova Lake chips."
   },
   {
    "id": "8bddb3b1e6dd",
@@ -573,6 +1462,17 @@
    "categories": [
     "ai",
     "android"
+   ],
+   "rumor": false
+  },
+  {
+   "id": "8191570bbfb9",
+   "title": "PlayStation Plus Free Games For January 2027 Revealed",
+   "url": "https://www.gamespot.com/articles/playstation-plus-essential-free-games-for-january-2027/",
+   "source": "GameSpot",
+   "published": "2026-12-30T10:19:01Z",
+   "categories": [
+    "gaming"
    ],
    "rumor": false
   },
@@ -628,7 +1528,8 @@
    "categories": [
     "android"
    ],
-   "rumor": false
+   "rumor": false,
+   "summary": "The Honor Tablet X10 Note is now selling in China from 1,899 yuan, combining a 7.5-inch screen, dual-SIM 5G and a 9,000mAh battery."
   },
   {
    "id": "935d4590f4be",
@@ -653,7 +1554,8 @@
     "android",
     "samsung"
    ],
-   "rumor": true
+   "rumor": true,
+   "summary": "A TCL engineer reportedly said the company plans to make OLED TVs, but gave no timing."
   },
   {
    "id": "9ec27ef51ac8",
@@ -677,7 +1579,8 @@
    "categories": [
     "android"
    ],
-   "rumor": true
+   "rumor": true,
+   "summary": "A leaker says Honor is considering giving its Win3 gaming phone a wide, flat display alongside a cooling fan."
   },
   {
    "id": "12245f396031",
@@ -688,7 +1591,8 @@
    "categories": [
     "evs"
    ],
-   "rumor": false
+   "rumor": false,
+   "summary": "After receiving his Cybercab, Marques Brownlee said its speed is capped at 50 mph and that it won't operate in heavy rain."
   },
   {
    "id": "d9f865452ac5",
@@ -712,7 +1616,8 @@
     "apple",
     "samsung"
    ],
-   "rumor": true
+   "rumor": true,
+   "summary": "Early Galaxy S28 components may mean Samsung is moving faster on next year's flagship, which could test a 200MP zoom camera."
   },
   {
    "id": "c5e7019c7e93",
@@ -733,7 +1638,8 @@
     "ai",
     "android"
    ],
-   "rumor": true
+   "rumor": true,
+   "summary": "Hidden Xiaomi 18 Pro software settings suggest Google's Gemini Nano could summarize notifications on a non-Pixel phone."
   },
   {
    "id": "499507dd410c",
@@ -744,7 +1650,8 @@
    "categories": [
     "evs"
    ],
-   "rumor": false
+   "rumor": false,
+   "summary": "Porsche will reveal the electric-only 718 Boxster on February 23, 2027, with a GTS at the top of the range."
   },
   {
    "id": "12b5f777ed86",
@@ -756,7 +1663,8 @@
     "ai",
     "android"
    ],
-   "rumor": true
+   "rumor": true,
+   "summary": "Unfinished code in the Google app suggests Gemini Live may eventually operate on-screen Android apps during a voice conversation."
   },
   {
    "id": "1897009bfa31",
@@ -767,7 +1675,8 @@
    "categories": [
     "apple"
    ],
-   "rumor": true
+   "rumor": true,
+   "summary": "Apple is reportedly working on a better under-display iPhone camera for 2028 or 2029."
   },
   {
    "id": "fb270bab7df6",
@@ -802,7 +1711,8 @@
     "android",
     "samsung"
    ],
-   "rumor": true
+   "rumor": true,
+   "summary": "A US government database lists the Galaxy Tab Active 6 with the same 4,905mAh battery as its predecessor."
   },
   {
    "id": "14cdefeca5bb",
@@ -814,7 +1724,8 @@
     "android",
     "samsung"
    ],
-   "rumor": true
+   "rumor": true,
+   "summary": "Android 18 could let Galaxy phones share exact battery percentages with watches, cars and other Bluetooth accessories from other brands."
   },
   {
    "id": "047a3cc8461f",
@@ -825,7 +1736,8 @@
    "categories": [
     "android"
    ],
-   "rumor": false
+   "rumor": false,
+   "summary": "vivo has begun teasing the T6 Lite 5G for Flipkart in India, confirming a 6,500mAh battery and promising more details on December 31."
   },
   {
    "id": "d833cd243e6f",
@@ -837,7 +1749,8 @@
     "ai",
     "android"
    ],
-   "rumor": false
+   "rumor": false,
+   "summary": "According to Google, an attacker stole copies of code from two Gemini 4 models during an intrusion into a cloud testing environment."
   },
   {
    "id": "e6046fa5dd63",
@@ -882,7 +1795,8 @@
    "categories": [
     "android"
    ],
-   "rumor": false
+   "rumor": false,
+   "summary": "Google plans to bring protection against future quantum-computer attacks to connections on supported phones running Android 12 and later in January."
   },
   {
    "id": "890ab312f28b",
@@ -918,7 +1832,8 @@
    "categories": [
     "android"
    ],
-   "rumor": true
+   "rumor": true,
+   "summary": "A leaked render of what appears to be Honor's wide-screen phone shows a rear display, and the leaker claims it has three 200MP cameras."
   },
   {
    "id": "b088e975829f",
@@ -929,7 +1844,8 @@
    "categories": [
     "apple"
    ],
-   "rumor": true
+   "rumor": true,
+   "summary": "One X account claims the iPhone 18 will start reaching buyers on March 10, 2027, within the spring window Bloomberg has reported."
   },
   {
    "id": "1672f692eb97",
@@ -940,7 +1856,8 @@
    "categories": [
     "android"
    ],
-   "rumor": false
+   "rumor": false,
+   "summary": "Pixel 10 and Pixel 11 owners have been emailed that Google's Camera Coach photography assistant ends on January 31, 2027."
   },
   {
    "id": "9ef7a5e29102",
@@ -963,7 +1880,8 @@
     "android",
     "samsung"
    ],
-   "rumor": false
+   "rumor": false,
+   "summary": "US owners of Galaxy Buds4 Pro and Buds3 Pro can now use the earbuds as FDA-cleared hearing aids, after a hearing test."
   },
   {
    "id": "210e0312410c",
@@ -1028,7 +1946,8 @@
     "ai",
     "chips"
    ],
-   "rumor": false
+   "rumor": false,
+   "summary": "DeepSeek's open-weight V4.1-Flash-1214 led a simulated cyberattack benchmark, scoring 33.43 out of 100, while 13 other leading models declined to take part."
   },
   {
    "id": "bafa87419b98",
@@ -1041,7 +1960,8 @@
     "apple",
     "samsung"
    ],
-   "rumor": false
+   "rumor": false,
+   "summary": "The Elec reports that Apple's iPhone 20 Pro models will use Samsung's M17 OLED technology, which aims to produce purer green light."
   },
   {
    "id": "97225f1f351b",
@@ -1061,7 +1981,8 @@
    "categories": [
     "apple"
    ],
-   "rumor": false
+   "rumor": false,
+   "summary": "New Apple Accounts created in California from December 29 are subject to age checks, including adult confirmation before downloading apps rated 18 and up."
   },
   {
    "id": "fe00794231f4",
@@ -1134,7 +2055,8 @@
    "categories": [
     "apple"
    ],
-   "rumor": true
+   "rumor": true,
+   "summary": "Some iPhones are repeatedly downloading the same AirPods Pro 3 firmware, and the leftover copies can consume system storage."
   },
   {
    "id": "e759c88286d7",
@@ -1145,7 +2067,8 @@
    "categories": [
     "evs"
    ],
-   "rumor": false
+   "rumor": false,
+   "summary": "BYD has started a free rollout of city-driving assistance for roughly 3 million vehicles in China, including its cheapest models in later batches."
   },
   {
    "id": "979c511056c9",
@@ -1235,7 +2158,8 @@
     "android",
     "samsung"
    ],
-   "rumor": false
+   "rumor": false,
+   "summary": "Samsung will show six Odyssey gaming monitors at CES 2027, among them a 57-inch Neo G9 with a 360Hz dual mode."
   },
   {
    "id": "b0262e27c222",
@@ -1267,7 +2191,8 @@
     "android",
     "samsung"
    ],
-   "rumor": true
+   "rumor": true,
+   "summary": "Evan Blass posted renders of the Galaxy Fit4 in black, silver and green, retaining the general look of the Fit3."
   },
   {
    "id": "fd727fc2be6f",
@@ -1308,6 +2233,18 @@
    "url": "https://www.androidauthority.com/google-killing-camera-coach-pixel-phones-3750531/",
    "source": "Android Authority",
    "published": "2026-12-29T22:00:10Z",
+   "categories": [
+    "android"
+   ],
+   "rumor": false,
+   "summary": "Google told Android Authority it is dropping the Pixel Camera Coach feature because few people used it."
+  },
+  {
+   "id": "3c4408ab434f",
+   "title": "Google removing ‘Camera Coach’ from the Pixel 10 and 11 Camera",
+   "url": "https://9to5google.com/2026/12/29/pixel-10-11-camera-coach/",
+   "source": "9to5Google",
+   "published": "2026-12-29T22:00:00Z",
    "categories": [
     "android"
    ],
@@ -1386,7 +2323,8 @@
    "categories": [
     "evs"
    ],
-   "rumor": false
+   "rumor": false,
+   "summary": "BMW now estimates up to 456 miles of range for the 2027 iX5 60 xDrive, its second upward revision before US sales begin."
   },
   {
    "id": "182a1ecc2b6c",
@@ -1451,7 +2389,8 @@
     "android",
     "samsung"
    ],
-   "rumor": false
+   "rumor": false,
+   "summary": "Samsung's Tips app briefly gave away two upcoming One UI 9.5 features: suggested photo framing and copying text from multiple areas of an image."
   },
   {
    "id": "4e7b3a8930c2",
@@ -1462,7 +2401,8 @@
    "categories": [
     "apple"
    ],
-   "rumor": true
+   "rumor": true,
+   "summary": "Digital Chat Station also expects the iPhone 18e to have a redesigned body that could include Apple's Camera Control button."
   },
   {
    "id": "1b6e24ba2558",
@@ -1551,7 +2491,8 @@
     "chips",
     "gaming"
    ],
-   "rumor": false
+   "rumor": false,
+   "summary": "Moore Threads says its new 96GB S180 targets Nvidia's RTX 5080 in theoretical performance, with 920GB/s of memory bandwidth."
   },
   {
    "id": "d0d50512454e",
@@ -1604,7 +2545,8 @@
     "ai",
     "apple"
    ],
-   "rumor": false
+   "rumor": false,
+   "summary": "Anthropic removed an undisclosed fraud-detection experiment from its Claude desktop app after users objected to the device data it gathered."
   },
   {
    "id": "9a76d1fb5be4",
@@ -1649,7 +2591,8 @@
    "categories": [
     "android"
    ],
-   "rumor": false
+   "rumor": false,
+   "summary": "A seller on eBay Italy listed a 12GB/512GB Motorola Razr Flex 27 at €1,796, which is not an official Motorola price."
   },
   {
    "id": "189f65f06a9d",
@@ -1706,7 +2649,8 @@
     "ai",
     "gaming"
    ],
-   "rumor": false
+   "rumor": false,
+   "summary": "Sony revised PlayStation's privacy policy to cover using personal information to develop AI tools, and PC Gamer found no way for users to opt out."
   },
   {
    "id": "c182fabaafbc",
@@ -1760,7 +2704,8 @@
    "categories": [
     "ai"
    ],
-   "rumor": false
+   "rumor": false,
+   "summary": "Elon Musk, Mark Zuckerberg, Sam Altman, Sundar Pichai and Dario Amodei are set to testify at a House hearing on AI safety on February 9."
   },
   {
    "id": "8e4700a2ae88",
@@ -1852,7 +2797,8 @@
     "android",
     "samsung"
    ],
-   "rumor": false
+   "rumor": false,
+   "summary": "Trade listings suggest Sony may be involved in the Galaxy S27 Ultra's 50MP 5x telephoto camera."
   },
   {
    "id": "de9a5778989f",
@@ -1920,7 +2866,8 @@
    "categories": [
     "apple"
    ],
-   "rumor": false
+   "rumor": false,
+   "summary": "A supply-chain tip describes Apple developing smaller, more light-efficient components for future iPhones' under-display selfie cameras."
   },
   {
    "id": "2f9016ad1516",
@@ -2034,7 +2981,8 @@
    "categories": [
     "android"
    ],
-   "rumor": true
+   "rumor": true,
+   "summary": "Digital Chat Station claims the vivo X500 Ultra will have f/1.6 main and f/2.6 telephoto cameras, with the telephoto sensor still undecided."
   },
   {
    "id": "cb5d9d4e7577",
@@ -2045,7 +2993,8 @@
    "categories": [
     "android"
    ],
-   "rumor": false
+   "rumor": false,
+   "summary": "Fitbit Air trackers are already recording sleep breathing data, even though Google Health hasn't yet made that metric available for them."
   },
   {
    "id": "e463e6b5288f",
@@ -2124,7 +3073,8 @@
    "categories": [
     "apple"
    ],
-   "rumor": true
+   "rumor": true,
+   "summary": "Code uncovered by leaker pdfu shows Apple tested new iPhone Home Screen editing tools, such as moving multiple apps together."
   },
   {
    "id": "82d1f36800bd",
@@ -2144,7 +3094,8 @@
    "categories": [
     "chips"
    ],
-   "rumor": false
+   "rumor": false,
+   "summary": "LG previewed four 2027 Gram Pro configurations ahead of CES 2027 without giving prices or release dates."
   },
   {
    "id": "17fc87917883",
@@ -2219,7 +3170,8 @@
    "source": "The Verge",
    "published": "2026-12-29T16:04:50Z",
    "categories": [],
-   "rumor": false
+   "rumor": false,
+   "summary": "Wooting's next full-size keyboard, the 100HE, is planned for the third quarter of 2027 at an undisclosed price."
   },
   {
    "id": "de45eae04ca0",
@@ -2286,7 +3238,8 @@
    "categories": [
     "apple"
    ],
-   "rumor": false
+   "rumor": false,
+   "summary": "New reports cover Samsung display approval for the iPhone 20 Pro alongside fresh details on the iPhone Air 2 and iPhone 18e."
   },
   {
    "id": "cf3f2969c36b",
@@ -2341,7 +3294,8 @@
     "chips",
     "gaming"
    ],
-   "rumor": false
+   "rumor": false,
+   "summary": "LG says its 17-inch Gram Pro with RTX 5060 graphics weighs 1,570 grams, less than the 14-inch Razer Blade."
   },
   {
    "id": "09363b1670d5",
@@ -2374,7 +3328,8 @@
    "categories": [
     "evs"
    ],
-   "rumor": false
+   "rumor": false,
+   "summary": "Tesla's Cybercab purchase terms forbid resale or transfer without Tesla's written approval and allow Tesla to repurchase the vehicle."
   },
   {
    "id": "fde804898d22",
@@ -2407,7 +3362,8 @@
    "categories": [
     "evs"
    ],
-   "rumor": false
+   "rumor": false,
+   "summary": "Volkswagen named its roughly €20,000 entry-level electric car the ID. Up, ahead of a 2027 sales start in Europe."
   },
   {
    "id": "a765db905f4a",
@@ -2419,7 +3375,8 @@
     "ai",
     "android"
    ],
-   "rumor": true
+   "rumor": true,
+   "summary": "An app teardown suggests Gemini could locate files and pass up to ten of them to Quick Share for sending to nearby devices."
   },
   {
    "id": "38df8fcb1ad8",
@@ -2462,7 +3419,8 @@
    "categories": [
     "apple"
    ],
-   "rumor": true
+   "rumor": true,
+   "summary": "Samsung's next display materials could give the iPhone 20 more accurate colors and better efficiency, according to a Korean report."
   },
   {
    "id": "b64f76fa1aab",
@@ -6046,946 +7004,6 @@
    "categories": [],
    "rumor": false,
    "summary": "Dual SIM on one phone works best with an unlocked device, data SIM switching and Wi-Fi Calling, but has some trade-offs versus carrying two phones."
-  },
-  {
-   "id": "e768ed6234f7",
-   "title": "Trump warns new chip export bands could spur China to invade Taiwan, trigger World War III",
-   "url": "https://www.tomshardware.com/tech-industry/semiconductors/trump-warns-new-chip-export-restrictions-could-spur-china-to-invade-taiwan-trigger-world-war-iii-says-taiwan-is-china-demands-emergency-meeting-with-congress",
-   "source": "Tom's Hardware",
-   "published": "2026-12-27T23:20:28Z",
-   "categories": [
-    "chips"
-   ],
-   "rumor": true,
-   "summary": "Trump warned that new chip export bans could push China to invade Taiwan and called for an emergency meeting with lawmakers."
-  },
-  {
-   "id": "a2c9d58323ee",
-   "title": "Intel jumps on new Nvidia restrictions to secure big orders for its AI chips in China — two million \"Crescent Island\" D270 GPUs could be worth $20 billion",
-   "url": "https://www.techradar.com/pro/intel-jumps-on-new-nvidia-restrictions-to-secure-big-orders-for-its-ai-chips-in-china-two-million-crescent-island-d270-gpus-could-be-worth-usd20-billion",
-   "source": "TechRadar",
-   "published": "2026-12-27T23:05:00Z",
-   "categories": [
-    "ai",
-    "chips"
-   ],
-   "rumor": true,
-   "summary": "Intel is using new restrictions on Nvidia to pursue large orders for its AI chips in China, reportedly around two million units."
-  },
-  {
-   "id": "1d3b339c1697",
-   "title": "I've used Plex for years, but I can't believe I slept on its live TV feature for so long",
-   "url": "https://www.xda-developers.com/i-used-plex-for-years-but-slept-on-live-tv-feature/",
-   "source": "XDA Developers",
-   "published": "2026-12-27T23:00:20Z",
-   "categories": [],
-   "rumor": false,
-   "summary": "Plex's free, ad-supported live TV channels turn out to be a worthwhile, overlooked feature."
-  },
-  {
-   "id": "931a953e2bb2",
-   "title": "What is a SATA drive and how long do they typically last?",
-   "url": "https://www.engadget.com/2353073/sata-hard-drive-what-is-why-outdated/",
-   "source": "Engadget",
-   "published": "2026-12-27T23:00:00Z",
-   "categories": [],
-   "rumor": false,
-   "summary": "SATA SSDs typically last 5 to 10 years and SATA hard drives 3 to 5, depending on use."
-  },
-  {
-   "id": "431c54d73626",
-   "title": "4 cool ways to use your Android phone with your Googlebook laptop",
-   "url": "https://www.engadget.com/2354121/cool-ways-use-android-phone-with-googlebook-laptop/",
-   "source": "Engadget",
-   "published": "2026-12-27T23:00:00Z",
-   "categories": [
-    "android",
-    "chips"
-   ],
-   "rumor": false,
-   "summary": "Four ways an Android phone works together with a Googlebook laptop."
-  },
-  {
-   "id": "d569136d36f9",
-   "title": "Leaker 'Confident' iPhone Duo 2 Will Get iPhone 18 Pro-Style Camera",
-   "url": "https://www.macrumors.com/2026/12/27/iphone-duo-2-will-get-iphone-18-pro-style-camera/",
-   "source": "MacRumors",
-   "published": "2026-12-27T22:40:13Z",
-   "categories": [
-    "apple"
-   ],
-   "rumor": true,
-   "summary": "Leaker Fixed Focus Digital says he is increasingly confident the iPhone Duo 2 will get an iPhone 18 Pro-style rear camera module."
-  },
-  {
-   "id": "cf21acd99980",
-   "title": "These are the first things I do when setting up a new Mac",
-   "url": "https://9to5mac.com/2026/12/27/setting-up-a-new-mac/",
-   "source": "9to5Mac",
-   "published": "2026-12-27T22:31:57Z",
-   "categories": [
-    "apple"
-   ],
-   "rumor": false,
-   "summary": "One writer's first setup steps for a new Mac, including trackpad gestures, screenshot shortcuts and Dock tweaks."
-  },
-  {
-   "id": "c1bf77e973b5",
-   "title": "Windows 11 broke my favorite 25-year-old racing game, and an open-source tool did what dgVoodoo 2 couldn't",
-   "url": "https://www.xda-developers.com/windows-11-broke-old-racing-game-open-source-tool-did-dgvoodoo-2-couldnt/",
-   "source": "XDA Developers",
-   "published": "2026-12-27T22:30:20Z",
-   "categories": [
-    "chips",
-    "gaming"
-   ],
-   "rumor": false,
-   "summary": "The open-source DDrawCompat fixed a 25-year-old racing game on Windows 11 where dgVoodoo 2 failed."
-  },
-  {
-   "id": "a72a30ba1e26",
-   "title": "Why some TSA checkpoints make you take your laptop out of your bag",
-   "url": "https://www.engadget.com/2354120/tsa-checkpoint-laptop-out-of-bag-why/",
-   "source": "Engadget",
-   "published": "2026-12-27T22:30:00Z",
-   "categories": [
-    "chips"
-   ],
-   "rumor": false,
-   "summary": "Whether you must take your laptop out at a TSA checkpoint depends on the type of scanner in use."
-  },
-  {
-   "id": "9c96e181c491",
-   "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
-   "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
-   "source": "TechCrunch",
-   "published": "2026-12-27T22:15:00Z",
-   "categories": [
-    "chips"
-   ],
-   "rumor": false,
-   "summary": "A message on Trump's behalf reportedly warned congressional Republicans that a chip export bill could make a Chinese attack on Taiwan 'inevitable'."
-  },
-  {
-   "id": "0ccb56b4f891",
-   "title": "My uploads kept failing, and the culprit was a cheap switch on my desk",
-   "url": "https://www.xda-developers.com/my-uploads-kept-failing-and-culprit-was-a-cheap-switch-on-my-desk/",
-   "source": "XDA Developers",
-   "published": "2026-12-27T22:00:19Z",
-   "categories": [],
-   "rumor": false,
-   "summary": "A cheap desktop network switch turned out to be the cause of repeated upload failures."
-  },
-  {
-   "id": "a5e797b7b616",
-   "title": "Gmail to Lose Two Features in January",
-   "url": "https://www.macrumors.com/2026/12/27/gmail-to-lose-two-features/",
-   "source": "MacRumors",
-   "published": "2026-12-27T22:00:12Z",
-   "categories": [
-    "apple"
-   ],
-   "rumor": false,
-   "summary": "Google will discontinue two Gmail features for receiving and organizing mail from other providers in January 2027."
-  },
-  {
-   "id": "59c60df11ecd",
-   "title": "How I work between Claude, ChatGPT, and Gemini without losing context",
-   "url": "https://www.androidpolice.com/how-i-work-between-claude-chatgpt-and-gemini-without-losing-context/",
-   "source": "Android Police",
-   "published": "2026-12-27T22:00:10Z",
-   "categories": [
-    "ai",
-    "android"
-   ],
-   "rumor": false,
-   "summary": "Tips for moving work between Claude, ChatGPT and Gemini without losing context, built around a shared folder structure."
-  },
-  {
-   "id": "4f52c16372c0",
-   "title": "The pros and cons of buying an unlocked phone vs. one locked to a carrier",
-   "url": "https://www.engadget.com/2354119/pros-cons-unlocked-phones-vs-locked/",
-   "source": "Engadget",
-   "published": "2026-12-27T22:00:00Z",
-   "categories": [],
-   "rumor": false,
-   "summary": "The pros and cons of unlocked versus carrier-locked phones, covering upfront cost, carrier deals, bloatware and resale value."
-  },
-  {
-   "id": "19033b69882f",
-   "title": "New electric BMW M3 proves to be quicker than BMW M4 GT4 [video]",
-   "url": "https://electrek.co/2026/12/27/new-electric-bmw-m3-proves-to-be-quicker-than-bmw-m4-gt4-video/",
-   "source": "Electrek",
-   "published": "2026-12-27T21:53:35Z",
-   "categories": [
-    "evs"
-   ],
-   "rumor": false,
-   "summary": "BMW's upcoming all-electric M3 posted a quicker time than the M4 GT4 race car in a new test video."
-  },
-  {
-   "id": "4c27911eb76b",
-   "title": "I deliberately made my gaming PC slower to see which performance losses I could actually notice",
-   "url": "https://www.xda-developers.com/deliberately-made-pc-slower-to-see-which-performance-losses-could-notice/",
-   "source": "XDA Developers",
-   "published": "2026-12-27T21:30:20Z",
-   "categories": [
-    "chips",
-    "gaming"
-   ],
-   "rumor": true,
-   "summary": "A writer deliberately slowed his gaming PC to find which performance drops are noticeable without an FPS counter."
-  },
-  {
-   "id": "8eff9cf9e6a4",
-   "title": "How to format a USB drive on your MacBook",
-   "url": "https://www.engadget.com/2354118/how-to-format-usb-drive-macbook/",
-   "source": "Engadget",
-   "published": "2026-12-27T21:30:00Z",
-   "categories": [
-    "apple"
-   ],
-   "rumor": false,
-   "summary": "How to format a USB drive on a MacBook and choose the right file system."
-  },
-  {
-   "id": "7393982da226",
-   "title": "iPhone 20 Pro Models Rumored to Be Wider With Bigger Batteries",
-   "url": "https://www.macrumors.com/2026/12/27/iphone-20-pro-to-be-wider-with-bigger-battery/",
-   "source": "MacRumors",
-   "published": "2026-12-27T21:24:10Z",
-   "categories": [
-    "apple"
-   ],
-   "rumor": true,
-   "summary": "Leaker Fixed Focus Digital says the iPhone 20 Pro and Pro Max will be slightly wider with bigger batteries, with no figures given."
-  },
-  {
-   "id": "a0f64e6538c0",
-   "title": "Every new iPhone expected in 2027",
-   "url": "https://www.engadget.com/2354325/every-new-iphone-expected-in-2027/",
-   "source": "Engadget",
-   "published": "2026-12-27T21:15:00Z",
-   "categories": [
-    "apple"
-   ],
-   "rumor": false,
-   "summary": "A rundown of every iPhone expected in 2027, the iPhone's 20th anniversary year."
-  },
-  {
-   "id": "09aea14535b1",
-   "title": "Here are my five favorite accessory picks to make iPhone Duo easier to use",
-   "url": "https://9to5mac.com/2026/12/27/iphone-duo-top-five-accessories-magsafe-battery-wallets-folios-more/",
-   "source": "9to5Mac",
-   "published": "2026-12-27T21:11:54Z",
-   "categories": [
-    "apple"
-   ],
-   "rumor": false,
-   "summary": "Five accessories, including kickstands, that make the iPhone Duo easier to use."
-  },
-  {
-   "id": "adbc7c3667fb",
-   "title": "I changed one setting on my Samsung phone, and now it barely loses battery overnight",
-   "url": "https://www.xda-developers.com/changed-one-setting-on-samsung-phone-it-barely-loses-battery-overnight/",
-   "source": "XDA Developers",
-   "published": "2026-12-27T21:00:21Z",
-   "categories": [
-    "android",
-    "samsung"
-   ],
-   "rumor": false,
-   "summary": "One Samsung setting change cut a Galaxy phone's overnight battery drain to almost nothing."
-  },
-  {
-   "id": "a3960bfc7707",
-   "title": "Top 10 most popular reviews of 2026 Q1",
-   "url": "https://www.gsmarena.com/top_10_most_popular_reviews_of_2026_q1-news-75978.php",
-   "source": "GSMArena",
-   "published": "2026-12-27T21:00:02Z",
-   "categories": [],
-   "rumor": false,
-   "summary": "GSMArena's most-read reviews of Q1 2026, led by but not limited to the Galaxy S26 series."
-  },
-  {
-   "id": "2439ed1354b2",
-   "title": "What is an equalizer and how is it different from an amplifier for your audio settings?",
-   "url": "https://www.engadget.com/2354117/equalizer-vs-amplifier-for-audio-settings/",
-   "source": "Engadget",
-   "published": "2026-12-27T21:00:00Z",
-   "categories": [],
-   "rumor": false,
-   "summary": "An explainer on how an audio equalizer differs from an amplifier."
-  },
-  {
-   "id": "2986a11da50b",
-   "title": "Apple to Sell Limited-Edition AirTag Cases in 'Blind Boxes'",
-   "url": "https://www.macrumors.com/2026/12/27/apple-to-sell-airtag-cases-in-blind-boxes/",
-   "source": "MacRumors",
-   "published": "2026-12-27T20:45:25Z",
-   "categories": [
-    "apple"
-   ],
-   "rumor": false,
-   "summary": "Apple will sell limited-edition AirTag cases in Japan from Jan 2 in 'blind boxes', each holding one of six random designs."
-  },
-  {
-   "id": "263ffb3c6573",
-   "title": "I can't use CAD, so I gave Claude my caliper measurements and printed what it designed",
-   "url": "https://www.xda-developers.com/cant-use-cad-so-gave-claude-caliper-measurements-printed-what-it-designed/",
-   "source": "XDA Developers",
-   "published": "2026-12-27T20:30:20Z",
-   "categories": [
-    "ai"
-   ],
-   "rumor": false,
-   "summary": "A non-CAD user gave Claude caliper measurements and 3D-printed the plant accessory it designed."
-  },
-  {
-   "id": "0f24b4f1c339",
-   "title": "4 ways to help extend the life of your power banks",
-   "url": "https://www.engadget.com/2354115/ways-extend-power-bank-life/",
-   "source": "Engadget",
-   "published": "2026-12-27T20:30:00Z",
-   "categories": [],
-   "rumor": false,
-   "summary": "Four ways to extend power bank life: safe temperatures, good storage, mid-level charge and carrying it only when needed."
-  },
-  {
-   "id": "09e4a30c1d11",
-   "title": "Internet radio never went away, and my old stereo plays thousands of stations now",
-   "url": "https://www.xda-developers.com/internet-radio-never-went-away-and-my-old-stereo-plays-thousands-of-stations-now/",
-   "source": "XDA Developers",
-   "published": "2026-12-27T20:00:21Z",
-   "categories": [],
-   "rumor": false,
-   "summary": "Internet radio still thrives, and an old stereo can play thousands of stations worldwide."
-  },
-  {
-   "id": "5f9b54900c74",
-   "title": "K-9 Mail is the open source email app that finally replaces Gmail",
-   "url": "https://www.androidpolice.com/k-9-mail-open-source-app-replace-gmail/",
-   "source": "Android Police",
-   "published": "2026-12-27T20:00:10Z",
-   "categories": [
-    "android"
-   ],
-   "rumor": false,
-   "summary": "Mozilla's lightweight open-source K-9 Mail is pitched as a Gmail app replacement on Android."
-  },
-  {
-   "id": "6d0ac26f7a78",
-   "title": "How to access your Galaxy phone notifications by swiping anywhere",
-   "url": "https://www.engadget.com/2354114/how-change-home-screen-notification-gesture-galaxy-phone/",
-   "source": "Engadget",
-   "published": "2026-12-27T20:00:00Z",
-   "categories": [
-    "android",
-    "samsung"
-   ],
-   "rumor": false,
-   "summary": "How to enable swipe-down-anywhere and one-handed notification gestures on Samsung's S26 Ultra and Z Fold 8."
-  },
-  {
-   "id": "09a5ffb2c948",
-   "title": "5 clever Raspberry Pi ideas for a better bedroom setup",
-   "url": "https://www.engadget.com/2354112/clever-raspberry-pi-ideas-better-bedroom-setup/",
-   "source": "Engadget",
-   "published": "2026-12-27T19:45:00Z",
-   "categories": [],
-   "rumor": false,
-   "summary": "Five Raspberry Pi bedroom projects, including a white noise machine and a sunrise alarm clock."
-  },
-  {
-   "id": "8e170930ce66",
-   "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
-   "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
-   "source": "TechCrunch",
-   "published": "2026-12-27T19:32:22Z",
-   "categories": [
-    "ai",
-    "android"
-   ],
-   "rumor": false,
-   "summary": "Google says it is adding guardrails so Gemini can't be used to weaken cryptography."
-  },
-  {
-   "id": "cc21a4fc958a",
-   "title": "How long can you expect your EV charger to actually last?",
-   "url": "https://www.engadget.com/2354111/how-long-ev-charger-lasts-lifespan/",
-   "source": "Engadget",
-   "published": "2026-12-27T19:30:00Z",
-   "categories": [
-    "evs"
-   ],
-   "rumor": false,
-   "summary": "Home EV chargers should last a decade or more, though heat, exposure and cable wear shorten their life."
-  },
-  {
-   "id": "5687d002cd56",
-   "title": "3 tips to make your SSD perform better and extend its lifespan",
-   "url": "https://www.engadget.com/2354110/ssd-tips-perform-better-extend-lifespan/",
-   "source": "Engadget",
-   "published": "2026-12-27T19:15:00Z",
-   "categories": [
-    "chips"
-   ],
-   "rumor": false,
-   "summary": "Tips to speed up an SSD and extend its life: keep free space, reduce NAND wear and make sure TRIM is on."
-  },
-  {
-   "id": "8a878b84da0d",
-   "title": "6 of the biggest issues with buying digital-only PS5 and Xbox consoles",
-   "url": "https://www.engadget.com/2354321/biggest-issues-buying-digital-ps5-xbox-consoles/",
-   "source": "Engadget",
-   "published": "2026-12-27T19:15:00Z",
-   "categories": [
-    "gaming"
-   ],
-   "rumor": false,
-   "summary": "Six drawbacks of digital-only PS5 and Xbox consoles, starting with losing disc playback."
-  },
-  {
-   "id": "80f8cc8377ba",
-   "title": "The future CAN coexist with farming: Utah rancher leases 1,100 acres and cashes in",
-   "url": "https://electrek.co/2026/12/27/the-future-can-coexist-with-farming-utah-rancher-leases-1100-acres-and-cashes-in/",
-   "source": "Electrek",
-   "published": "2026-12-27T18:47:10Z",
-   "categories": [
-    "evs"
-   ],
-   "rumor": false,
-   "summary": "A fourth-generation Utah rancher leased 1,100 acres for solar generation and is profiting from it."
-  },
-  {
-   "id": "f69cb279ba9e",
-   "title": "Pairing Obsidian with Claude has done more to fix my notes than months of tinkering",
-   "url": "https://www.androidpolice.com/claude-obsidian-personal-knowledge-note-taking/",
-   "source": "Android Police",
-   "published": "2026-12-27T18:45:10Z",
-   "categories": [
-    "ai",
-    "android"
-   ],
-   "rumor": false,
-   "summary": "Giving Claude access to an Obsidian vault fixed one writer's notes and ended re-explaining his homelab."
-  },
-  {
-   "id": "e3f30c080104",
-   "title": "Google adding ‘cryptanalysis safeguards’ to Gemini Neon and Carbon",
-   "url": "https://9to5google.com/2026/12/27/gemini-neon-carbon-safeguards/",
-   "source": "9to5Google",
-   "published": "2026-12-27T18:35:44Z",
-   "categories": [
-    "ai",
-    "android"
-   ],
-   "rumor": false,
-   "summary": "Google announced two Gemini updates on post-quantum cryptography, adding cryptanalysis safeguards to Gemini Neon and Carbon."
-  },
-  {
-   "id": "5d7f1913e89f",
-   "title": "MSI's RTX 5070 gaming laptop gets massive $900 price cut at Best Buy",
-   "url": "https://www.tomshardware.com/pc-components/msis-rtx-5070-gaming-laptop-gets-massive-usd900-price-cut-at-best-buy-grab-the-thin-and-light-cyborg-a15-ai-for-just-usd1-199",
-   "source": "Tom's Hardware",
-   "published": "2026-12-27T18:25:00Z",
-   "categories": [
-    "chips",
-    "gaming"
-   ],
-   "rumor": false,
-   "summary": "Best Buy cut $900 off an MSI RTX 5070 gaming laptop, bringing it under $1,200 with a few compromises."
-  },
-  {
-   "id": "af6f0cb0f47c",
-   "title": "Why doesn't LG make phones anymore?",
-   "url": "https://www.engadget.com/2354102/why-doesnt-lg-make-phones-anymore/",
-   "source": "Engadget",
-   "published": "2026-12-27T18:15:00Z",
-   "categories": [],
-   "rumor": false,
-   "summary": "Why LG left the phone business after years of prioritizing experiments like the G5 and Wing over mainstream designs."
-  },
-  {
-   "id": "5da5a40dba6b",
-   "title": "The important ChatGPT security settings you should be using",
-   "url": "https://www.engadget.com/2354318/important-chatgpt-security-settings-should-be-using/",
-   "source": "Engadget",
-   "published": "2026-12-27T18:15:00Z",
-   "categories": [
-    "ai"
-   ],
-   "rumor": false,
-   "summary": "ChatGPT security settings worth changing, from turning off model training to deleting memories and revoking app access."
-  },
-  {
-   "id": "42c26ae9a6cf",
-   "title": "Doja Cat has spoken: 'Square Enix your website is so garbage'",
-   "url": "https://www.pcgamer.com/games/final-fantasy/doja-cat-has-spoken-square-enix-your-website-is-so-garbage/",
-   "source": "PC Gamer",
-   "published": "2026-12-27T18:03:36Z",
-   "categories": [
-    "gaming"
-   ],
-   "rumor": false,
-   "summary": "Doja Cat publicly criticized Square Enix's website while apparently dealing with an account problem."
-  },
-  {
-   "id": "a6203adaaaf3",
-   "title": "VRChat hits a new all-time concurrent player count peak on Steam for the holidays, nearly a decade after release",
-   "url": "https://www.pcgamer.com/games/vr/vrchat-hits-a-new-all-time-concurrent-player-count-peak-on-steam-for-the-holidays-nearly-a-decade-after-release/",
-   "source": "PC Gamer",
-   "published": "2026-12-27T18:01:35Z",
-   "categories": [
-    "gaming"
-   ],
-   "rumor": false,
-   "summary": "VRChat hit a new all-time concurrent player peak on Steam over the holidays, nearly a decade after release."
-  },
-  {
-   "id": "a8648f109545",
-   "title": "Your house may have 3 different Ethernet-ready cables hiding in the walls, and you're ignoring each of them",
-   "url": "https://www.xda-developers.com/your-house-has-different-ethernet-ready-cables-inside-walls/",
-   "source": "XDA Developers",
-   "published": "2026-12-27T18:00:20Z",
-   "categories": [],
-   "rumor": true,
-   "summary": "Homes may already have three types of in-wall cable that can carry Ethernet, so check before running new wire."
-  },
-  {
-   "id": "b596c8616eac",
-   "title": "This free open source Android Auto app turns my Android tablet into a phone-free desk display",
-   "url": "https://www.androidpolice.com/libauto-desk-android-auto-setup/",
-   "source": "Android Police",
-   "published": "2026-12-27T18:00:10Z",
-   "categories": [
-    "android"
-   ],
-   "rumor": false,
-   "summary": "A free open-source Android Auto app turns an Android tablet into a phone-free desk display."
-  },
-  {
-   "id": "f5a09474c1cf",
-   "title": "3 budget-friendly ways to speed up your old PC",
-   "url": "https://www.engadget.com/2353616/budget-friendly-ways-speed-up-old-pc/",
-   "source": "Engadget",
-   "published": "2026-12-27T18:00:00Z",
-   "categories": [
-    "chips"
-   ],
-   "rumor": false,
-   "summary": "Three cheap ways to speed up an old PC: fewer startup apps, a budget SSD and a lighter setup."
-  },
-  {
-   "id": "44ed2b2aba10",
-   "title": "I have a crush on Nivalis Nights and all the saucy, sarcastic, fascinating folks who live there",
-   "url": "https://www.pcgamer.com/games/life-sim/i-have-a-crush-on-nivalis-nights-and-all-the-saucy-sarcastic-fascinating-folks-who-live-there/",
-   "source": "PC Gamer",
-   "published": "2026-12-27T18:00:00Z",
-   "categories": [
-    "gaming"
-   ],
-   "rumor": false,
-   "summary": "A writer praises the cyberpunk life simulation Nivalis Nights for combining shopkeeping, farming and exploration with a mystery and memorable characters."
-  },
-  {
-   "id": "abfe310ad1c5",
-   "title": "Open-source web app turns PDFs and EPUBs into 3D books you can leaf through in a browser",
-   "url": "https://www.tomshardware.com/software/applications/open-source-web-app-turns-pdfs-and-epubs-into-3d-books-you-can-leaf-through-in-a-browser-bookworm-supports-annotations-bookmarks-and-encrypted-multi-device-sync",
-   "source": "Tom's Hardware",
-   "published": "2026-12-27T17:58:07Z",
-   "categories": [],
-   "rumor": false,
-   "summary": "Bookworm, an open-source web app, turns PDFs and EPUBs into 3D books you can page through in a browser."
-  },
-  {
-   "id": "7a19fe533d72",
-   "title": "Got a tech gift you don't want? The return deadlines are closer than you think",
-   "url": "https://www.engadget.com/2356816/tech-gift-you-dont-want-return-deadlines-closer-than-you-think/",
-   "source": "Engadget",
-   "published": "2026-12-27T17:45:00Z",
-   "categories": [],
-   "rumor": false,
-   "summary": "Holiday tech gift return deadlines are sooner than many people think."
-  },
-  {
-   "id": "454d322eee90",
-   "title": "'Roughly Here' website estimates your location using network latency and the speed of light in fiber-optic cables — latency between browser and public servers provides an approximate area, helps with VPN location testing",
-   "url": "https://www.tomshardware.com/software/maps/roughly-here-website-estimates-your-location-using-network-latency-and-the-speed-of-light-in-fiber-optic-cables-latency-between-browser-and-public-servers-provides-an-approximate-area-helps-with-vpn-location-testing",
-   "source": "Tom's Hardware",
-   "published": "2026-12-27T17:35:00Z",
-   "categories": [],
-   "rumor": false,
-   "summary": "The 'Roughly Here' website estimates your location from network latency to public servers and the speed of light in fiber."
-  },
-  {
-   "id": "6ef570e14207",
-   "title": "This phone makes Ultras obsolete. [video]",
-   "url": "https://www.androidpolice.com/video/this-phone-makes-ultras-obsolete-video/",
-   "source": "Android Police",
-   "published": "2026-12-27T17:32:10Z",
-   "categories": [
-    "android"
-   ],
-   "rumor": false
-  },
-  {
-   "id": "369f0c960680",
-   "title": "Evernote still charges a premium, but free notes apps have quietly caught up",
-   "url": "https://www.xda-developers.com/still-paying-for-evernote-paying-premium-for-notes-app-free-tools-passed/",
-   "source": "XDA Developers",
-   "published": "2026-12-27T17:30:20Z",
-   "categories": [],
-   "rumor": false,
-   "summary": "Free notes apps like Obsidian have caught up with Evernote, which would cost one writer $250 a year."
-  },
-  {
-   "id": "6be9b4818d3f",
-   "title": "How much would it cost to build a PC similar to the Steam Deck?",
-   "url": "https://www.engadget.com/2354085/build-pc-similar-steam-deck-how-much-it-would-cost/",
-   "source": "Engadget",
-   "published": "2026-12-27T17:30:00Z",
-   "categories": [
-    "chips",
-    "gaming"
-   ],
-   "rumor": false,
-   "summary": "A small PC with Steam Deck-like specs can be built for about $789 with lucky parts sourcing."
-  },
-  {
-   "id": "3d4314d8cc7e",
-   "title": "If you were interested in the Galaxy Watch 8, now's the time to pick one up at $230",
-   "url": "https://www.xda-developers.com/samsung-galaxy-watch8-40-mm-drops-to-22999/",
-   "source": "XDA Developers",
-   "published": "2026-12-27T17:16:36Z",
-   "categories": [
-    "android",
-    "samsung"
-   ],
-   "rumor": false,
-   "summary": "The Galaxy Watch 8 is down to $230, with sleep coaching and a bright AMOLED screen."
-  },
-  {
-   "id": "ea5a25283ed2",
-   "title": "YouTube's new messaging feature can doxx you if you don't change this one setting",
-   "url": "https://www.engadget.com/2353644/youtube-messaging-feature-doxxing-risk-change-channel-visibility-setting/",
-   "source": "Engadget",
-   "published": "2026-12-27T17:15:00Z",
-   "categories": [],
-   "rumor": false,
-   "summary": "YouTube's returning messaging feature can expose your identity unless you change one privacy setting."
-  },
-  {
-   "id": "89ae188782d9",
-   "title": "The electronics you can (and can't) clean with isopropyl alcohol",
-   "url": "https://www.engadget.com/2352443/which-electronics-to-clean-with-isopropyl-alcohol/",
-   "source": "Engadget",
-   "published": "2026-12-27T17:15:00Z",
-   "categories": [],
-   "rumor": false,
-   "summary": "Which electronics are safe to clean with isopropyl alcohol and which are not."
-  },
-  {
-   "id": "c2cf22a31f9a",
-   "title": "Luxury yachts face a surge in cyber attacks, including hacked CCTV used for blackmail",
-   "url": "https://www.tomshardware.com/tech-industry/cyber-security/luxury-yachts-face-a-surge-in-cyber-attacks-including-hacked-cctv-used-for-blackmail-navigation-and-onboard-system-hacks-can-prove-dangerous",
-   "source": "Tom's Hardware",
-   "published": "2026-12-27T17:10:13Z",
-   "categories": [],
-   "rumor": false,
-   "summary": "Luxury yachts face rising cyberattacks, including hacked CCTV used for blackmail and malware on board."
-  },
-  {
-   "id": "9d15ee3cacdd",
-   "title": "5 iOS 27 upgrades for older iPhones that make updating worth it",
-   "url": "https://www.engadget.com/2353403/ios-27-upgrades-for-older-iphones/",
-   "source": "Engadget",
-   "published": "2026-12-27T17:02:00Z",
-   "categories": [
-    "apple"
-   ],
-   "rumor": false,
-   "summary": "Five iOS 27 upgrades for older iPhones that don't depend on Apple Intelligence."
-  },
-  {
-   "id": "fd9dd1584bd3",
-   "title": "2026 Winners and losers: Samsung",
-   "url": "https://www.gsmarena.com/2026_winners_and_losers_samsung-news-75967.php",
-   "source": "GSMArena",
-   "published": "2026-12-27T17:01:02Z",
-   "categories": [
-    "android",
-    "samsung"
-   ],
-   "rumor": false,
-   "summary": "GSMArena's 2026 winners-and-losers look at Samsung, in a year squeezed by soaring memory prices."
-  },
-  {
-   "id": "9fb38ac7875d",
-   "title": "I shucked external hard drives for my home server, and paid far less per terabyte than for the same bare drives",
-   "url": "https://www.xda-developers.com/shucked-external-hard-drives-for-home-server-paid-less-per-terabyte/",
-   "source": "XDA Developers",
-   "published": "2026-12-27T17:00:22Z",
-   "categories": [],
-   "rumor": false,
-   "summary": "Shucking external hard drives cut one home server's storage cost per terabyte by about a third."
-  },
-  {
-   "id": "141bcc66c525",
-   "title": "PC Gamer crafting menace Andrea Shearon's top 10 games of 2026",
-   "url": "https://www.pcgamer.com/games/pc-gamer-crafting-menace-andrea-shearons-top-10-games-of-2026/",
-   "source": "PC Gamer",
-   "published": "2026-12-27T17:00:00Z",
-   "categories": [
-    "chips",
-    "gaming"
-   ],
-   "rumor": false,
-   "summary": "PC Gamer's Andrea Shearon shares a personal ranking of her ten favorite games of 2026."
-  },
-  {
-   "id": "01c978aa40c0",
-   "title": "Can iOS 27.3 accurately guess your age based on your health habits?",
-   "url": "https://www.engadget.com/2353380/can-ios-27-3-guess-age-based-on-health-habits/",
-   "source": "Engadget",
-   "published": "2026-12-27T16:45:00Z",
-   "categories": [
-    "apple"
-   ],
-   "rumor": false,
-   "summary": "iOS 27.3 uses iPhone Health and Apple Watch data to estimate how your habits affect your age."
-  },
-  {
-   "id": "7fa6bd354bf7",
-   "title": "Companies stop Windows from nagging their employees with one built-in tool, and Windows Pro lets you use it too",
-   "url": "https://www.xda-developers.com/stop-windows-interruptions-with-group-policies/",
-   "source": "XDA Developers",
-   "published": "2026-12-27T16:40:12Z",
-   "categories": [
-    "chips"
-   ],
-   "rumor": false,
-   "summary": "A built-in Windows Pro tool companies use can also disable annoying Windows features at home."
-  },
-  {
-   "id": "964543e554a9",
-   "title": "BYD is bringing 1,500 kW flash charging to China’s coldest highways",
-   "url": "https://electrek.co/2026/12/27/byd-is-bringing-1500-kw-flash-charging-to-chinas-coldest-highways/",
-   "source": "Electrek",
-   "published": "2026-12-27T16:36:40Z",
-   "categories": [
-    "evs"
-   ],
-   "rumor": false,
-   "summary": "BYD is opening its 3,000th highway flash-charging station, with 1,500kW charging on one of China's coldest highways."
-  },
-  {
-   "id": "e397ad6e2949",
-   "title": "I installed RepriseOS on my old iPod, and now it plays FLAC like a modern player",
-   "url": "https://www.xda-developers.com/i-installed-repriseos-on-my-old-ipod-and-now-it-plays-flac-like-a-modern-player/",
-   "source": "XDA Developers",
-   "published": "2026-12-27T16:30:22Z",
-   "categories": [],
-   "rumor": false,
-   "summary": "RepriseOS firmware adds FLAC playback, dark mode and folder sync to old iPods."
-  },
-  {
-   "id": "6f379ffa044f",
-   "title": "What is NAS used for and is it worth having in your home?",
-   "url": "https://www.engadget.com/2353363/what-nas-used-for-worth-having-home-explained/",
-   "source": "Engadget",
-   "published": "2026-12-27T16:30:00Z",
-   "categories": [],
-   "rumor": false,
-   "summary": "What a NAS does and when it's worth having at home."
-  },
-  {
-   "id": "6195f4f5dcba",
-   "title": "Popular torrent site EZTV hijacked with Windows malware",
-   "url": "https://www.tomshardware.com/tech-industry/cyber-security/popular-torrent-site-eztv-hijacked-with-windows-malware-498-of-500-tested-listings-affected-some-antivirus-tools-fail-to-flag-it",
-   "source": "Tom's Hardware",
-   "published": "2026-12-27T16:21:19Z",
-   "categories": [
-    "chips"
-   ],
-   "rumor": false,
-   "summary": "Popular torrent site EZTV was hijacked to serve Windows malware, possibly by hackers using AI pentesting tools."
-  },
-  {
-   "id": "9839b4a754d8",
-   "title": "Claude may seem a little meaner than ChatGPT, but it's for your own good",
-   "url": "https://www.engadget.com/2353362/claude-meaner-than-chatgpt-for-own-good/",
-   "source": "Engadget",
-   "published": "2026-12-27T16:15:00Z",
-   "categories": [
-    "ai"
-   ],
-   "rumor": true,
-   "summary": "Claude can seem blunter than ChatGPT, which the writer argues makes it more accurate."
-  },
-  {
-   "id": "cc0a3e19648e",
-   "title": "Japan’s word of the year is slang for someone who lost their job because of AI",
-   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/japans-word-of-the-year-is-slang-for-someone-who-lost-their-job-because-of-ai-gyurareru-recognized-by-countrys-largest-dictionary-we-hope-no-readers-get-gyurarerud-in-2027",
-   "source": "Tom's Hardware",
-   "published": "2026-12-27T16:05:00Z",
-   "categories": [
-    "ai"
-   ],
-   "rumor": false,
-   "summary": "Japan's word of the year is slang for someone who lost their job because of AI."
-  },
-  {
-   "id": "95ec20b06f82",
-   "title": "5 jobs my 2016 Raspberry Pi 3 still runs that I'd never move to a Pi 5",
-   "url": "https://www.xda-developers.com/uses-for-old-raspberry-pi-3/",
-   "source": "XDA Developers",
-   "published": "2026-12-27T16:00:19Z",
-   "categories": [],
-   "rumor": false,
-   "summary": "Five jobs a 2016 Raspberry Pi 3 still handles that don't need a Pi 5."
-  },
-  {
-   "id": "a107dd1b017a",
-   "title": "Google Pixel's Quick Settings lock is missing a Samsung feature",
-   "url": "https://www.androidpolice.com/samsungs-lock-screen-protection-beats-googles-new-pixel-version/",
-   "source": "Android Police",
-   "published": "2026-12-27T16:00:10Z",
-   "categories": [
-    "android",
-    "samsung"
-   ],
-   "rumor": false,
-   "summary": "Pixel's Quick Settings lock stops thieves cutting Wi-Fi and data, but lacks Samsung's power-menu protection."
-  },
-  {
-   "id": "3e616439dbb0",
-   "title": "Should you update your PC's BIOS? Here's when it's worth the risk",
-   "url": "https://www.engadget.com/2353357/bios-pc-update-should-you-do-it-worth-the-risk/",
-   "source": "Engadget",
-   "published": "2026-12-27T16:00:00Z",
-   "categories": [
-    "chips"
-   ],
-   "rumor": false,
-   "summary": "When a BIOS update is worth the risk: stability fixes, new CPU support and security patches."
-  },
-  {
-   "id": "4a7cab9a2cbc",
-   "title": "The 21 top consumer, edtech, and social impact startups from Disrupt Startup Battlefield",
-   "url": "https://techcrunch.com/2026/12/27/the-21-top-consumer-edtech-and-social-impact-startups-from-disrupt-startup-battlefield/",
-   "source": "TechCrunch",
-   "published": "2026-12-27T16:00:00Z",
-   "categories": [
-    "gaming"
-   ],
-   "rumor": false,
-   "summary": "TechCrunch lists the 21 consumer, edtech and social impact startups in its Disrupt Startup Battlefield 200."
-  },
-  {
-   "id": "125dc359d3c4",
-   "title": "Acer Nitro XZ340CKR 34-inch WUHD dual-mode gaming monitor review: Extra-fine pixel density with speedy performance",
-   "url": "https://www.tomshardware.com/monitors/gaming-monitors/acer-nitro-xz340ckr-34-inch-wuhd-dual-mode-gaming-monitor-review",
-   "source": "Tom's Hardware",
-   "published": "2026-12-27T16:00:00Z",
-   "categories": [
-    "android",
-    "gaming"
-   ],
-   "rumor": false,
-   "summary": "Review: Acer's Nitro XZ340CKR 34-inch dual-mode gaming monitor offers high pixel density and speed for a low price."
-  },
-  {
-   "id": "7b69517ca721",
-   "title": "Games are better when they don't worry whether you'll see everything",
-   "url": "https://www.pcgamer.com/games/games-are-better-when-they-dont-worry-whether-youll-see-everything/",
-   "source": "PC Gamer",
-   "published": "2026-12-27T16:00:00Z",
-   "categories": [
-    "gaming"
-   ],
-   "rumor": false,
-   "summary": "An essay argues that hidden areas and secrets make games more rewarding when players are not expected to see every part of them."
-  },
-  {
-   "id": "dcadfdae07ee",
-   "title": "It may not be the most powerful gaming handheld I used this year, but the Asus ROG Ally X20 is the prettiest and the best feeling",
-   "url": "https://www.pcgamer.com/hardware/handheld-gaming-pcs/it-may-not-be-the-most-powerful-gaming-handheld-i-used-this-year-but-the-asus-rog-ally-x20-is-the-prettiest-and-the-best-feeling/",
-   "source": "PC Gamer",
-   "published": "2026-12-27T16:00:00Z",
-   "categories": [
-    "gaming"
-   ],
-   "rumor": false,
-   "summary": "The Asus ROG Ally X20 isn't the most powerful handheld of the year but is called the prettiest, at a premium price."
-  },
-  {
-   "id": "24e69a718f08",
-   "title": "Why your phone's camera picks up the flicker of LED lights",
-   "url": "https://www.engadget.com/2353356/why-phone-camera-sees-led-flicker/",
-   "source": "Engadget",
-   "published": "2026-12-27T15:45:00Z",
-   "categories": [],
-   "rumor": false,
-   "summary": "Phones pick up LED flicker because of pulse-width modulation; DC-like dimming and slower shutter speeds help."
-  },
-  {
-   "id": "3c8eae879b9b",
-   "title": "PS5 homebrew unlocks DisplayPort output on the front USB-C port",
-   "url": "https://www.tomshardware.com/video-games/playstation/ps5-homebrew-unlocks-displayport-output-on-the-front-usb-c-port-native-payload-lets-users-add-custom-adapters-beyond-vr-headsets",
-   "source": "Tom's Hardware",
-   "published": "2026-12-27T15:40:00Z",
-   "categories": [
-    "gaming"
-   ],
-   "rumor": false,
-   "summary": "A PS5 homebrew enables DisplayPort output from the console's front USB-C port."
-  },
-  {
-   "id": "0de9d696b301",
-   "title": "Download Apple’s fun new Daruma wallpapers for iPhone, iPad, Mac, and Apple Watch",
-   "url": "https://9to5mac.com/2026/12/27/apple-daruma-wallpapers-2027/",
-   "source": "9to5Mac",
-   "published": "2026-12-27T15:30:32Z",
-   "categories": [
-    "apple"
-   ],
-   "rumor": false,
-   "summary": "Apple's free Daruma wallpapers are available for iPhone, iPhone Duo, iPad, Mac and Apple Watch."
-  },
-  {
-   "id": "e638a6453965",
-   "title": "I deleted every folder in my Obsidian vault, and finding things got way easier",
-   "url": "https://www.xda-developers.com/deleted-every-folder-in-my-obsidian-vault-and-finding-things-got-easier/",
-   "source": "XDA Developers",
-   "published": "2026-12-27T15:30:20Z",
-   "categories": [],
-   "rumor": false,
-   "summary": "Dropping all folders in an Obsidian vault made notes easier to find for one writer."
-  },
-  {
-   "id": "c848daa9a7e4",
-   "title": "How to block your Android from always scanning for Wi-Fi and Bluetooth",
-   "url": "https://www.engadget.com/2353353/how-to-block-wifi-and-bluetooth-scanning-on-android/",
-   "source": "Engadget",
-   "published": "2026-12-27T15:30:00Z",
-   "categories": [
-    "android"
-   ],
-   "rumor": false,
-   "summary": "How to stop Android's background Wi-Fi, Bluetooth and nearby device scanning to save battery and improve privacy."
-  },
-  {
-   "id": "881ac5514d5b",
-   "title": "Asus server motherboard ditches onboard PCIe slots entirely for copper cables",
-   "url": "https://www.tomshardware.com/pc-components/motherboards/asus-server-motherboard-ditches-onboard-pcie-slots-entirely-for-copper-cables-amd-epyc-venice-server-uses-mcio-and-mxio-to-route-192-pcie-6-0-lanes-instead",
-   "source": "Tom's Hardware",
-   "published": "2026-12-27T15:20:00Z",
-   "categories": [
-    "chips"
-   ],
-   "rumor": false,
-   "summary": "An Asus server motherboard drops onboard PCIe slots for copper cables, supporting 32 SSDs with 1TB/s of bandwidth."
   }
  ]
 }

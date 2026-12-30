@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "items": [
     {
       "id": "gtc-berlin-2026",
@@ -1235,12 +1235,12 @@
       ],
       "type": "Phone",
       "date": "2027-02-01",
-      "date_label": "Jan-Feb 2027 (estimate)",
+      "date_label": "February 2027 (estimated; Feb 17 leaked)",
       "precision": "window",
       "status": "Estimated",
       "price": "",
       "summary": "Samsung has not announced it, but its past Galaxy S launches point to a Jan-Feb 2027 Unpacked with sales about two weeks later.",
-      "details": "Past Unpacked dates: Jan 17, 2024; Jan 22, 2025; Feb 25, 2026. Four models are expected: S27, S27+, S27 Pro and S27 Ultra. On Oct 19 Korean tipster Lanzuk said Samsung plans an early January 2027 launch, earlier than the S25 and S26; see the rumor tracker. Update Dec 4: the leaks now conflict. A Greek leak relayed by GSMArena says Samsung announces the series in February with sales at the end of that month; tipster Abhishek Yadav says by the end of January, which SamMobile's owner disputed and Yadav admitted his source was unsure of (Android Authority). Samsung's own First Look TV event is Jan 4, before CES. Update Dec 8: the S27 (SM-S952B), S27+ (SM-S956U), S27 Pro (SM-S957U) and S27 Ultra (SM-S958B/U) have all passed the FCC, listing Wi-Fi 7, Bluetooth 6.0, 5G, NFC and satellite support; only the Pro and Ultra list UWB, and both get Qi2 and reverse wireless charging (GSMArena). GSMArena expects an early-February launch. Update Dec 27: leaker Evan Blass says the S27 series Unpacked will be in February and lists five S27 Ultra colors (9to5Google). Update Dec 29: Oman’s telecommunications regulator lists all four models by name (S27, S27+, S27 Pro and S27 Ultra), and the Pro and Ultra appeared in Thailand’s NBTC database (Gizmochina, Dec 28).",
+      "details": "Past Unpacked dates: Jan 17, 2024; Jan 22, 2025; Feb 25, 2026. Four models are expected: S27, S27+, S27 Pro and S27 Ultra. On Oct 19 Korean tipster Lanzuk said Samsung plans an early January 2027 launch, earlier than the S25 and S26; see the rumor tracker. Update Dec 4: the leaks now conflict. A Greek leak relayed by GSMArena says Samsung announces the series in February with sales at the end of that month; tipster Abhishek Yadav says by the end of January, which SamMobile's owner disputed and Yadav admitted his source was unsure of (Android Authority). Samsung's own First Look TV event is Jan 4, before CES. Update Dec 8: the S27 (SM-S952B), S27+ (SM-S956U), S27 Pro (SM-S957U) and S27 Ultra (SM-S958B/U) have all passed the FCC, listing Wi-Fi 7, Bluetooth 6.0, 5G, NFC and satellite support; only the Pro and Ultra list UWB, and both get Qi2 and reverse wireless charging (GSMArena). GSMArena expects an early-February launch. Update Dec 27: leaker Evan Blass says the S27 series Unpacked will be in February and lists five S27 Ultra colors (9to5Google). Update Dec 29: Oman’s telecommunications regulator lists all four models by name (S27, S27+, S27 Pro and S27 Ultra), and the Pro and Ultra appeared in Thailand’s NBTC database (Gizmochina, Dec 28). Update Dec 30: A tipster claims the next Unpacked will be on Feb 17, 2027, with four models (S27, S27+, S27 Pro and S27 Ultra), per SamMobile and Android Authority. This conflicts with the earlier guess of around Feb 24. Samsung has announced no date, so this remains an estimate.",
       "sources": [
         {
           "name": "PhoneArena",
@@ -1277,6 +1277,14 @@
         {
           "name": "Gizmochina (Dec 28)",
           "url": "https://www.gizmochina.com/2026/12/28/galaxy-s27-s27-s27-pro-and-s27-ultra-surface-in-new-regulatory-filings/"
+        },
+        {
+          "name": "SamMobile (Dec 30)",
+          "url": "https://www.sammobile.com/news/galaxy-s27-unpacked-announcement-date-leaks/"
+        },
+        {
+          "name": "Android Authority (Dec 30)",
+          "url": "https://www.androidauthority.com/samsung-galaxy-s27-series-leaked-launch-date-3750964/"
         }
       ]
     },
@@ -1340,7 +1348,7 @@
       "status": "Estimated",
       "price": "",
       "summary": "Reports say Apple is splitting the iPhone lineup, with the standard iPhone 18 and 18e arriving in spring 2027; Apple has not confirmed.",
-      "details": "The iPhone 18 Pro, Pro Max and the foldable were the fall 2026 models. Update Dec 15: Economic Daily News reports trial production starts soon and mass production of the iPhone 18, 18e and Air 2 begins by the end of March, with Foxconn building the 18 and Air 2 and Pegatron the 18e (GSMArena). That points to a launch around or after March.",
+      "details": "The iPhone 18 Pro, Pro Max and the foldable were the fall 2026 models. Update Dec 15: Economic Daily News reports trial production starts soon and mass production of the iPhone 18, 18e and Air 2 begins by the end of March, with Foxconn building the 18 and Air 2 and Pegatron the 18e (GSMArena). That points to a launch around or after March. Update Dec 30: X account @earlyappleleaks claims the iPhone 18 starts delivering on March 10, 2027. That falls within Mark Gurman's reported February-March window, but it is a single uncorroborated claim and conflicts with earlier production reporting, so this stays Estimated.",
       "sources": [
         {
           "name": "MacRumors",
@@ -1357,6 +1365,10 @@
         {
           "name": "GSMArena (Dec 15, EDN production)",
           "url": "https://www.gsmarena.com/apple_rumored_to_start_mass_production_of_iphone_18_18e_and_air_2_by_the_end_of_march-news-75918.php"
+        },
+        {
+          "name": "GSMArena (Dec 29)",
+          "url": "https://www.gsmarena.com/the_iphone_18_18e_and_air_2_are_rumored_to_launch_in_early_march-news-76104.php"
         }
       ]
     },
@@ -2059,7 +2071,7 @@
       "status": "Released",
       "price": "$29,990 plus a required $299/month Autonomy Subscription",
       "summary": "Tesla delivered its first Cybercab to a private buyer, Austin's Matt Holm, on Dec 23; the $29,990 two-seater drove itself to his home and needs a $299-a-month Autonomy Subscription.",
-      "details": "Tesla engineering VP Lars Moravy said current Cybercab production goes to Tesla's own robotaxi fleet, with customer deliveries starting small later. Musk said most Cybercabs will still be Tesla-owned and sold as transport-as-a-service. NHTSA opened an investigation in September into whether the Cybercab meets federal safety standards, which could affect the plan. On the same call CFO Vaibhav Taneja said Cybercab robotaxi service expands from Austin to Dallas next month and to more cities by year-end. Treat Tesla timelines with caution. Update Nov 13: Tesla's Robotaxi account on X said select customers are being invited to buy the Cybercab for personal use. The order page shown in screenshots lists $29,990 before taxes, a $1,000 non-refundable deposit and estimated delivery in December 2026 in Austin. A $299-per-month Autonomy Subscription is required for the car to operate (one month included), and it works only in Tesla's supported Robotaxi service areas, currently cities in Texas and Florida. It is unclear when or whether sales open to the general public, and NHTSA has not yet ruled on whether a car without pedals meets federal safety standards. Update Dec 4: at the Dec 3 shareholder meeting Musk said Tesla will sell only 'a few' Cybercabs this month, partly over a bet with YouTuber MKBHD, because the software that lets an owner recover a stuck car (it has no wheel or pedals) is not finished and should land 'in a week or two'. He expects sales to scale sometime in 2027. Update Dec 11: Tesla launched driverless Cybercab rides in Miami through the Robotaxi app, its second state after Texas; Florida DMV data shows 215 Cybercabs registered there (InsideEVs). This is fleet service, not the customer sales tracked here; no customer deliveries reported yet. Update Dec 21: A teardown of Tesla's iPhone app (v4.64.0) found options for what a privately owned Cybercab does after drop-off: find parking, stay parked, go home (optionally via a charger) or 'Circle nearby'. That may be the owner-recovery software Musk mentioned, but it is not confirmed and no customer deliveries have been reported (InsideEVs). Update Dec 22: The Wall Street Journal identified Austin buyer Matt Holm, who runs the local Tesla owners' club, as being in line to be the first private Cybercab owner, and said Tesla has pushed back his delivery at least twice; the contract limits the car to personal, non-commercial use (Electrek, Dec 21). Holm said on Dec 21 that he received wiring instructions to pay and expected delivery within 24 to 48 hours (Not a Tesla App), and later that day that the wire had been sent. No customer handover has been documented yet. Update Dec 23: Austin buyer Matt Holm said Tesla called him on Dec 22 to schedule the first private Cybercab handover for Wednesday, Dec 23, with the car set to drive itself autonomously to a private meeting point while Tesla brings handover paperwork (Teslarati, EV). Tesla has not officially announced or confirmed completion of the delivery yet. Update Dec 23 (delivery): Tesla delivered its first Cybercab to a private customer on Wednesday, Dec 23, when the car drove itself from Giga Texas to the Austin home of buyer Matt Holm, founder of the Tesla Owners Club of Austin. Musk called it the 'first Cybercab delivery to an external customer' and said 'It delivered itself, naturally'; Tesla's AI chief Ashok Elluswamy shared Holm's 'Arrived!' video. The Cybercab stopped on the street, and Holm then moved it into his driveway with an onscreen joystick at walking speed (Electrek). Neither Musk nor Elluswamy said whether a chase car or remote operator was involved. The Verge lists the price as $29,995, while TechCrunch and Electrek give $29,990, plus the required $299-a-month subscription; owners are limited to Tesla's robotaxi service areas (Austin, Dallas and Miami) and personal use. MKBHD, the other identified buyer, posted that his Cybercab is due for delivery next week, before the Dec 31 deadline of his bet with Musk (The Verge, TechCrunch, Electrek).",
+      "details": "Tesla engineering VP Lars Moravy said current Cybercab production goes to Tesla's own robotaxi fleet, with customer deliveries starting small later. Musk said most Cybercabs will still be Tesla-owned and sold as transport-as-a-service. NHTSA opened an investigation in September into whether the Cybercab meets federal safety standards, which could affect the plan. On the same call CFO Vaibhav Taneja said Cybercab robotaxi service expands from Austin to Dallas next month and to more cities by year-end. Treat Tesla timelines with caution. Update Nov 13: Tesla's Robotaxi account on X said select customers are being invited to buy the Cybercab for personal use. The order page shown in screenshots lists $29,990 before taxes, a $1,000 non-refundable deposit and estimated delivery in December 2026 in Austin. A $299-per-month Autonomy Subscription is required for the car to operate (one month included), and it works only in Tesla's supported Robotaxi service areas, currently cities in Texas and Florida. It is unclear when or whether sales open to the general public, and NHTSA has not yet ruled on whether a car without pedals meets federal safety standards. Update Dec 4: at the Dec 3 shareholder meeting Musk said Tesla will sell only 'a few' Cybercabs this month, partly over a bet with YouTuber MKBHD, because the software that lets an owner recover a stuck car (it has no wheel or pedals) is not finished and should land 'in a week or two'. He expects sales to scale sometime in 2027. Update Dec 11: Tesla launched driverless Cybercab rides in Miami through the Robotaxi app, its second state after Texas; Florida DMV data shows 215 Cybercabs registered there (InsideEVs). This is fleet service, not the customer sales tracked here; no customer deliveries reported yet. Update Dec 21: A teardown of Tesla's iPhone app (v4.64.0) found options for what a privately owned Cybercab does after drop-off: find parking, stay parked, go home (optionally via a charger) or 'Circle nearby'. That may be the owner-recovery software Musk mentioned, but it is not confirmed and no customer deliveries have been reported (InsideEVs). Update Dec 22: The Wall Street Journal identified Austin buyer Matt Holm, who runs the local Tesla owners' club, as being in line to be the first private Cybercab owner, and said Tesla has pushed back his delivery at least twice; the contract limits the car to personal, non-commercial use (Electrek, Dec 21). Holm said on Dec 21 that he received wiring instructions to pay and expected delivery within 24 to 48 hours (Not a Tesla App), and later that day that the wire had been sent. No customer handover has been documented yet. Update Dec 23: Austin buyer Matt Holm said Tesla called him on Dec 22 to schedule the first private Cybercab handover for Wednesday, Dec 23, with the car set to drive itself autonomously to a private meeting point while Tesla brings handover paperwork (Teslarati, EV). Tesla has not officially announced or confirmed completion of the delivery yet. Update Dec 23 (delivery): Tesla delivered its first Cybercab to a private customer on Wednesday, Dec 23, when the car drove itself from Giga Texas to the Austin home of buyer Matt Holm, founder of the Tesla Owners Club of Austin. Musk called it the 'first Cybercab delivery to an external customer' and said 'It delivered itself, naturally'; Tesla's AI chief Ashok Elluswamy shared Holm's 'Arrived!' video. The Cybercab stopped on the street, and Holm then moved it into his driveway with an onscreen joystick at walking speed (Electrek). Neither Musk nor Elluswamy said whether a chase car or remote operator was involved. The Verge lists the price as $29,995, while TechCrunch and Electrek give $29,990, plus the required $299-a-month subscription; owners are limited to Tesla's robotaxi service areas (Austin, Dallas and Miami) and personal use. MKBHD, the other identified buyer, posted that his Cybercab is due for delivery next week, before the Dec 31 deadline of his bet with Musk (The Verge, TechCrunch, Electrek). Update Dec 30: Marques Brownlee (MKBHD) shared a video of his own Cybercab on Dec 29; InsideEVs describes him as the third private owner. Brownlee said the car is limited to 50 mph and that a Tesla representative told him it avoids highways and does not operate in heavy rain. Electrek also reported that Tesla's order agreement requires Tesla's written consent before an owner can sell or transfer a Cybercab, and gives Tesla the right to buy the car back.",
       "sources": [
         {
           "name": "Electrek (Nov 13, orders open)",
@@ -2124,6 +2136,18 @@
         {
           "name": "Electrek (Dec 23, first delivery)",
           "url": "https://electrek.co/2026/12/23/tesla-first-cybercab-delivery-mkbhd-bet-stunt/"
+        },
+        {
+          "name": "Not a Tesla App (Dec 29)",
+          "url": "https://www.notateslaapp.com/news/5273/musk-says-mkbhd-has-his-tesla-cybercab-time-to-shave"
+        },
+        {
+          "name": "InsideEVs (Dec 30)",
+          "url": "https://insideevs.com/news/820414/tesla-cybercab-top-speed-limited-weather/"
+        },
+        {
+          "name": "Electrek (Dec 29)",
+          "url": "https://electrek.co/2026/12/29/tesla-cybercab-order-agreement-resale-ban-buyback/"
         }
       ]
     },
@@ -5433,7 +5457,7 @@
       "status": "Expected",
       "price": "From 169,900 AED (SU7 Standard) to 375,900 AED (SU7 Ultra)",
       "summary": "Xiaomi's cars go on sale outside China for the first time, in the UAE through distributor Gargash Prime Automotive.",
-      "details": "13 variants of the SU7 sedan, YU7 SUV and Skynomad extended-range SUV are listed. First deliveries of the SU7 Standard and Ultra, YU7 Standard and Skynomad N70 Pro are scheduled for December 2026, with the remaining variants in February 2027 (CarNewsChina via Electrek). Lei Jun said at the APEC CEO Summit on Nov 17 that Xiaomi will enter Western car markets next year. Update Dec 1: Gargash Prime's site still lists the YU7 Standard as 'December 2026, built to order'; no deliveries have been reported yet. Update Dec 10: still no reports of first UAE deliveries. Update Dec 12: still no reports of first UAE deliveries found. Update Dec 13: still no reports of first UAE deliveries found. Update Dec 14: still no reports of first UAE deliveries found. Update Dec 15: still no reports of first UAE deliveries. GQ Middle East (Dec 15) says four versions are due in December, but now lists the remaining nine for April 2027 rather than February. Update Dec 16: still no reports of first UAE deliveries. Update Dec 17: still no reports of first UAE deliveries; Gargash Prime's listing still shows the YU7 Standard as December 2026. Update Dec 18: still no reports of first UAE deliveries; separately, TechRadar reports Xiaomi is posting UK job listings ahead of a planned late-2027 right-hand-drive launch for the SU7, YU7 and SkyNomad. Update Dec 21: still no reports of first UAE deliveries found. Update Dec 22: still no reports of first UAE deliveries found. Update Dec 26: Gargash Prime's site now labels the SU7 Standard, SU7 Ultra and YU7 Standard 'Available now · December 2026', while the other trims are listed as 'Pre-Order · April 2027', including the YU7 GT at AED 289,900. There are still no confirmed customer handovers. Update Dec 27: Gargash Prime's SU7, YU7 and SkyNomad pages still show no change: the SU7 Standard, SU7 Ultra, YU7 Standard, SkyNomad N70 Pro and SkyNomad N90 Max are labeled 'Available now · December 2026', and the other trims 'Pre-Order · April 2027'. There are still no confirmed customer handovers. Update Dec 28: we have not yet seen a public confirmation of first UAE handovers; the December window for the first variants still stands per the original reports. Update Dec 29: Gargash Prime's SU7, YU7 and SkyNomad listings are unchanged, with the SU7 Standard and Ultra, YU7 Standard, SkyNomad N70 Pro and N90 Max marked 'Available now · December 2026'. No report of first customer handovers found.",
+      "details": "13 variants of the SU7 sedan, YU7 SUV and Skynomad extended-range SUV are listed. First deliveries of the SU7 Standard and Ultra, YU7 Standard and Skynomad N70 Pro are scheduled for December 2026, with the remaining variants in February 2027 (CarNewsChina via Electrek). Lei Jun said at the APEC CEO Summit on Nov 17 that Xiaomi will enter Western car markets next year. Update Dec 1: Gargash Prime's site still lists the YU7 Standard as 'December 2026, built to order'; no deliveries have been reported yet. Update Dec 10: still no reports of first UAE deliveries. Update Dec 12: still no reports of first UAE deliveries found. Update Dec 13: still no reports of first UAE deliveries found. Update Dec 14: still no reports of first UAE deliveries found. Update Dec 15: still no reports of first UAE deliveries. GQ Middle East (Dec 15) says four versions are due in December, but now lists the remaining nine for April 2027 rather than February. Update Dec 16: still no reports of first UAE deliveries. Update Dec 17: still no reports of first UAE deliveries; Gargash Prime's listing still shows the YU7 Standard as December 2026. Update Dec 18: still no reports of first UAE deliveries; separately, TechRadar reports Xiaomi is posting UK job listings ahead of a planned late-2027 right-hand-drive launch for the SU7, YU7 and SkyNomad. Update Dec 21: still no reports of first UAE deliveries found. Update Dec 22: still no reports of first UAE deliveries found. Update Dec 26: Gargash Prime's site now labels the SU7 Standard, SU7 Ultra and YU7 Standard 'Available now · December 2026', while the other trims are listed as 'Pre-Order · April 2027', including the YU7 GT at AED 289,900. There are still no confirmed customer handovers. Update Dec 27: Gargash Prime's SU7, YU7 and SkyNomad pages still show no change: the SU7 Standard, SU7 Ultra, YU7 Standard, SkyNomad N70 Pro and SkyNomad N90 Max are labeled 'Available now · December 2026', and the other trims 'Pre-Order · April 2027'. There are still no confirmed customer handovers. Update Dec 28: we have not yet seen a public confirmation of first UAE handovers; the December window for the first variants still stands per the original reports. Update Dec 29: Gargash Prime's SU7, YU7 and SkyNomad listings are unchanged, with the SU7 Standard and Ultra, YU7 Standard, SkyNomad N70 Pro and N90 Max marked 'Available now · December 2026'. No report of first customer handovers found. Update Dec 30: Gargash Prime's SU7, YU7 and SkyNomad pages still show early variants as 'Available now · December 2026' and other trims as 'Pre-Order · April 2027'. No public report confirming the first customer handovers was found.",
       "sources": [
         {
           "name": "Electrek",
@@ -7978,12 +8002,12 @@
       ],
       "type": "Phone",
       "date": "2026-12-30",
-      "date_label": "Dec 30, 2026 (China first sale, 10:08; pre-sales opened Dec 25)",
+      "date_label": "Dec 30, 2026 (China first sale; pre-sales opened Dec 25)",
       "precision": "day",
-      "status": "Confirmed",
+      "status": "Released",
       "price": "From 1,899 yuan (6GB/128GB); 2,099 yuan (6GB/256GB); 2,399 yuan (8GB/256GB); 2,799 yuan (8GB/512GB). National subsidy brings it to 1,614.15 yuan and up in some regions",
-      "summary": "Honor opened pre-sales for the Tablet X10 Note, its 7.5-inch phone-tablet with SIM support, in China on Dec 25 from 1,899 yuan, with the first sale set for Dec 30.",
-      "details": "Honor opened pre-orders on its China store and JD.com in mid-December; the listings confirm a 7.5-inch LCD and a 50MP rear camera in three colors. Tipster Digital Chat Station adds the Snapdragon 4 Gen 2, a 16:9 screen, an 8,800mAh battery and stylus support (unconfirmed). Sales are expected toward the end of the month; no price yet (GSMArena). See our rumor tracker for the earlier leak. Update Dec 19: Honor confirmed on Weibo that the Tablet X10 Note has a 9,000mAh battery (not the leaked 8,800mAh) and a 7.5-inch eye-care display, plus anti-fraud protection and remote assistance so family members can help each other. Honor says it is drop-resistant and waterproof, and lists Obsidian Black, Moon Shadow White and Lucky Red colors with a 50MP rear camera; reservations are open on Honor's store, JD.com and Tmall (GSMArena). Update Dec 21: New official teasers confirm a SIM slot, 5G, an earpiece for calls, a 400% volume mode, and IP68/IP69/IP69K dust and water resistance with SGS five-star drop certification, alongside the 9,000mAh battery. Gizmochina now says sales are expected to start Dec 25, while earlier reservation listings pointed to Dec 30; Honor has not given a price, and the chip (Snapdragon SM4450P or 4 Gen 4 in leaks) is unconfirmed (Gizmochina). Update Dec 25: pre-sales opened on JD.com. IT Home reports a Dec 30 first sale, pricing from 1,899 yuan: 1,899 yuan (6GB/128GB), 2,099 yuan (6GB/256GB), 2,399 yuan (8GB/256GB) and 2,799 yuan (8GB/512GB), or as low as 1,614.15 yuan after the national subsidy in some regions. CNMO says sales officially start Dec 30 at 10:08 and lists subsidized prices of 1,614.15, 1,784.15, 2,039.15 and 2,379.15 yuan for the four versions. IT Home lists the Snapdragon 4 Gen 4, a 7.5-inch 16:9 1080p 120Hz LTPS LCD, a 9,000mAh battery with 45W charging, 5G dual SIM, NFC and a 50MP rear camera, in a 177 x 101 x 7.9 mm, 278 g body. It is not on sale yet, so it stays unreleased. Update Dec 26: GSMArena reports pre-orders have opened in China ahead of the Dec 30 first sale, from CNY 1,899 (6GB/128GB) to CNY 2,799 (8GB/512GB), or CNY 1,614.15 with the government subsidy in some regions. The listing adds 750-nit peak brightness, a 5MP selfie camera and a side-mounted fingerprint scanner, and lists IP66/IP68/IP69/IP69K dust and water resistance. It is still not on sale, so it stays Confirmed.",
+      "summary": "Honor's Tablet X10 Note, a 7.5-inch dual-SIM 5G phone-tablet with a 9,000mAh battery, went on sale in China on Dec 30 from 1,899 yuan.",
+      "details": "Honor opened pre-orders on its China store and JD.com in mid-December; the listings confirm a 7.5-inch LCD and a 50MP rear camera in three colors. Tipster Digital Chat Station adds the Snapdragon 4 Gen 2, a 16:9 screen, an 8,800mAh battery and stylus support (unconfirmed). Sales are expected toward the end of the month; no price yet (GSMArena). See our rumor tracker for the earlier leak. Update Dec 19: Honor confirmed on Weibo that the Tablet X10 Note has a 9,000mAh battery (not the leaked 8,800mAh) and a 7.5-inch eye-care display, plus anti-fraud protection and remote assistance so family members can help each other. Honor says it is drop-resistant and waterproof, and lists Obsidian Black, Moon Shadow White and Lucky Red colors with a 50MP rear camera; reservations are open on Honor's store, JD.com and Tmall (GSMArena). Update Dec 21: New official teasers confirm a SIM slot, 5G, an earpiece for calls, a 400% volume mode, and IP68/IP69/IP69K dust and water resistance with SGS five-star drop certification, alongside the 9,000mAh battery. Gizmochina now says sales are expected to start Dec 25, while earlier reservation listings pointed to Dec 30; Honor has not given a price, and the chip (Snapdragon SM4450P or 4 Gen 4 in leaks) is unconfirmed (Gizmochina). Update Dec 25: pre-sales opened on JD.com. IT Home reports a Dec 30 first sale, pricing from 1,899 yuan: 1,899 yuan (6GB/128GB), 2,099 yuan (6GB/256GB), 2,399 yuan (8GB/256GB) and 2,799 yuan (8GB/512GB), or as low as 1,614.15 yuan after the national subsidy in some regions. CNMO says sales officially start Dec 30 at 10:08 and lists subsidized prices of 1,614.15, 1,784.15, 2,039.15 and 2,379.15 yuan for the four versions. IT Home lists the Snapdragon 4 Gen 4, a 7.5-inch 16:9 1080p 120Hz LTPS LCD, a 9,000mAh battery with 45W charging, 5G dual SIM, NFC and a 50MP rear camera, in a 177 x 101 x 7.9 mm, 278 g body. It is not on sale yet, so it stays unreleased. Update Dec 26: GSMArena reports pre-orders have opened in China ahead of the Dec 30 first sale, from CNY 1,899 (6GB/128GB) to CNY 2,799 (8GB/512GB), or CNY 1,614.15 with the government subsidy in some regions. The listing adds 750-nit peak brightness, a 5MP selfie camera and a side-mounted fingerprint scanner, and lists IP66/IP68/IP69/IP69K dust and water resistance. It is still not on sale, so it stays Confirmed. Update Dec 30: Honor began selling the Tablet X10 Note in China on Dec 30, from 1,899 yuan (1,614.15 yuan with the government subsidy). GSMArena lists a Snapdragon 4 Gen 4, up to 8GB RAM and 512GB storage, dual-SIM 5G, Android 17-based MagicOS 11 and microSD support up to 2TB; Notebookcheck confirms the 9,000mAh battery with 45W charging. GSMArena describes the 120Hz screen as HD+, whereas earlier IT Home reporting said 1080p.",
       "sources": [
         {
           "name": "GSMArena (Dec 14, pre-orders)",
@@ -8008,6 +8032,14 @@
         {
           "name": "GSMArena (Dec 26, pre-orders and specs)",
           "url": "https://www.gsmarena.com/the_honor_tablet_x10_note_is_going_on_sale_before_the_year_ends-news-76063.php"
+        },
+        {
+          "name": "GSMArena (Dec 30)",
+          "url": "https://www.gsmarena.com/honor_tablet_x10_note_is_official_with_a_75_inch_display_and_a_9000_mah_battery-news-76109.php"
+        },
+        {
+          "name": "Notebookcheck (Dec 30)",
+          "url": "https://www.notebookcheck.net/New-affordable-7-5-inch-Snapdragon-5G-tablet-with-9-000-mAh-battery-and-up-to-512-GB-storage-goes-on-sale.1491692.0.html"
         }
       ]
     },
@@ -8091,7 +8123,7 @@
       "status": "Confirmed",
       "price": "",
       "summary": "Motorola has confirmed it will unveil a new foldable, expected to be its first wide-screen 'Razr Flex 27', on Jan 6 at CES 2027.",
-      "details": "A Motorola social post teases 'a whole new way to flex' for Jan 6, 2027, at CES. Motorola has not confirmed the name or specs. Leaks point to a 6.92-inch inner and 4.97-inch cover screen, a 5,000mAh battery, dual 50MP cameras and three colors; new Reddit photos show it smaller than the iPhone Duo (GSMArena). See our rumor tracker for the chip. Update Dec 18: US pricing leaked at $1,799.99 (12/256GB) and $1,999.99 (12/512GB)—$100 under Samsung's Galaxy Z Fold 8 Wide—alongside a report that it uses an unannounced Snapdragon 8 Gen 5 Advanced (SM8845 Pro) chip (Android Authority). Update Dec 20: Deallabs also lists base European pricing at €1,800 in France and Spain (€200 below the Galaxy Z Fold 8), while Weibo product shots show a metal frame, fabric or leather-textured backs in Botanical Garden, Coriander and White, and reported IP68 resistance (Android Police). Update Dec 21: Hands-on and unboxing videos show the foldable in teal and golden finishes, thought to be Botanical Garden and Coriander; the packaging in the clips carries 'Razr X' branding, which is reportedly its name in China, and one clip says 'Global Launch & Sale Jan 7' (GSMArena, Android Authority). Motorola has only confirmed the Jan 6 CES unveiling, so the Jan 7 on-sale date is unconfirmed.",
+      "details": "A Motorola social post teases 'a whole new way to flex' for Jan 6, 2027, at CES. Motorola has not confirmed the name or specs. Leaks point to a 6.92-inch inner and 4.97-inch cover screen, a 5,000mAh battery, dual 50MP cameras and three colors; new Reddit photos show it smaller than the iPhone Duo (GSMArena). See our rumor tracker for the chip. Update Dec 18: US pricing leaked at $1,799.99 (12/256GB) and $1,999.99 (12/512GB)—$100 under Samsung's Galaxy Z Fold 8 Wide—alongside a report that it uses an unannounced Snapdragon 8 Gen 5 Advanced (SM8845 Pro) chip (Android Authority). Update Dec 20: Deallabs also lists base European pricing at €1,800 in France and Spain (€200 below the Galaxy Z Fold 8), while Weibo product shots show a metal frame, fabric or leather-textured backs in Botanical Garden, Coriander and White, and reported IP68 resistance (Android Police). Update Dec 21: Hands-on and unboxing videos show the foldable in teal and golden finishes, thought to be Botanical Garden and Coriander; the packaging in the clips carries 'Razr X' branding, which is reportedly its name in China, and one clip says 'Global Launch & Sale Jan 7' (GSMArena, Android Authority). Motorola has only confirmed the Jan 6 CES unveiling, so the Jan 7 on-sale date is unconfirmed. Update Dec 30: An eBay Italy listing offered a 12GB/512GB Razr Flex 27 for €1,796. That is the seller's asking price, not Motorola's official price.",
       "sources": [
         {
           "name": "GSMArena (Dec 15)",
@@ -8116,6 +8148,10 @@
         {
           "name": "Android Authority (Dec 21, hands-on video)",
           "url": "https://www.androidauthority.com/motorola-razr-flex-27-hands-on-video-leak-3748510/"
+        },
+        {
+          "name": "GSMArena (Dec 29)",
+          "url": "https://www.gsmarena.com/the_motorola_razr_flex_27_gets_prematurely_listed_on_ebay-news-76102.php"
         }
       ]
     },
@@ -9152,11 +9188,15 @@
       "status": "Confirmed",
       "price": "Around INR 35,000 (leaked, unconfirmed)",
       "summary": "Xiaomi confirmed the Redmi Note 17 Aura Edition for Jan 5 in India, with a vegan leather back, curved display and 108MP main camera.",
-      "details": "Xiaomi confirmed the launch date and revealed the design: two colors, a vegan leather back, a curved display and a centrally placed squircle camera module with a dual rear camera and 108MP primary sensor, a look closer to the Note 15 series. Specs are otherwise unannounced; a recent leak suggested a price of around INR 35,000 (GSMArena).",
+      "details": "Xiaomi confirmed the launch date and revealed the design: two colors, a vegan leather back, a curved display and a centrally placed squircle camera module with a dual rear camera and 108MP primary sensor, a look closer to the Note 15 series. Specs are otherwise unannounced; a recent leak suggested a price of around INR 35,000 (GSMArena). Update Dec 30: 91mobiles reports conflicting price leaks from Abhishek Yadav: either Rs 40,000 and Rs 42,000, or Rs 35,000 and Rs 40,000, for the 6GB/128GB and 8GB/128GB versions. The same leak lists a 6.77-inch 120Hz curved AMOLED, Snapdragon 6 Gen 3 and a 5,800mAh battery with 45W charging. Xiaomi has not announced pricing; launch remains Jan 5.",
       "sources": [
         {
           "name": "GSMArena (Dec 22)",
           "url": "https://www.gsmarena.com/redmi_note_17_aura_edition_launch_confirmed_design_revealed-news-76018.php"
+        },
+        {
+          "name": "91mobiles (Dec 29)",
+          "url": "https://www.91mobiles.com/hub/redmi-note-17-aura-edition-india-price-specs-leak/"
         }
       ]
     },
@@ -9764,7 +9804,7 @@
       "status": "Confirmed",
       "price": "",
       "summary": "Honor will launch the X90 Pro Max in China on Jan 4 with a 13,500mAh battery and a wide 7-inch display.",
-      "details": "Honor confirmed the date, battery and display on Weibo. The battery is rated 13,500mAh typical (13,300mAh minimum) and supports 90W wired charging with an original Honor charger. Pre-order options include 8GB or 12GB of RAM and up to 512GB of storage, in three colors.",
+      "details": "Honor confirmed the date, battery and display on Weibo. The battery is rated 13,500mAh typical (13,300mAh minimum) and supports 90W wired charging with an original Honor charger. Pre-order options include 8GB or 12GB of RAM and up to 512GB of storage, in three colors. Update Dec 30: Honor says the phone set a Guinness World Record in a Dec 28 Beijing drop relay, surviving 300 drops onto granite by different longtime X-series users. It also has SGS Gold Label five-star drop-resistance certification, and buyers get one free screen repair within two years; the benefit must be claimed in the My Honor app within 30 days of first setup. The China launch remains Jan 4.",
       "sources": [
         {
           "name": "GSMArena (Dec 28)",
@@ -9773,6 +9813,10 @@
         {
           "name": "Gizmochina (Dec 29)",
           "url": "https://www.gizmochina.com/2026/12/29/honor-x90-pro-max-13500mah-battery-90w-charging/"
+        },
+        {
+          "name": "GSMArena (Dec 30)",
+          "url": "https://www.gsmarena.com/honor_x90_pro_max_got_a_guinness_world_record-news-76113.php"
         }
       ]
     },
@@ -10046,6 +10090,294 @@
         {
           "name": "Engadget (Dec 28)",
           "url": "https://www.engadget.com/2357835/samsung-is-bringing-an-oled-display-to-ces-with-an-astounding-1100hz-refresh-rate/"
+        }
+      ]
+    },
+    {
+      "price": "",
+      "id": "iqoo-16r-china",
+      "name": "iQOO 16R (China)",
+      "brand": "iQOO",
+      "categories": [
+        "android"
+      ],
+      "type": "Phone",
+      "date": "2027-01-13",
+      "date_label": "Jan 13, 2027 (China; leaked date)",
+      "precision": "day",
+      "status": "Estimated",
+      "summary": "iQOO has teased the 16R and opened China pre-reservations; a leak points to a Jan 13 launch.",
+      "details": "iQOO opened official pre-reservations in China by Dec 30 without confirming a launch date or specifications. Earlier leaks say the phone arrives Jan 13 with a Dimensity 9500M, a 9,100mAh battery, 100W charging and a 200MP main camera.",
+      "sources": [
+        {
+          "name": "GSMArena (Dec 30)",
+          "url": "https://www.gsmarena.com/iqoo_16r_prereservations_go_live_in_china-news-76111.php"
+        },
+        {
+          "name": "GSMArena (Dec 26)",
+          "url": "https://www.gsmarena.com/iqoo_16r_shows_up_in_a_carrier_listing_with_a_huge_battery-news-76067.php"
+        }
+      ]
+    },
+    {
+      "price": "",
+      "id": "samsung-galaxy-buds-pro-hearing-aid-us",
+      "name": "Galaxy Buds4 Pro and Buds3 Pro hearing aid feature (US)",
+      "brand": "Samsung",
+      "categories": [
+        "samsung",
+        "android"
+      ],
+      "type": "Wearable",
+      "date": "2026-12-29",
+      "date_label": "Dec 29, 2026 (US rollout begins)",
+      "precision": "day",
+      "status": "Released",
+      "summary": "Samsung began rolling out its FDA-cleared hearing aid feature to Galaxy Buds4 Pro and Buds3 Pro users in the US.",
+      "details": "The rollout includes a hearing test and loud-noise protection. It is intended for adults with perceived mild to moderate hearing loss and requires a Galaxy phone on Android 17 or later plus the separate Hearing Care app from the Galaxy Store.",
+      "sources": [
+        {
+          "name": "GSMArena (Dec 29)",
+          "url": "https://www.gsmarena.com/galaxy_buds4_pro_and_buds3_pro_can_now_work_as_hearing_aids_in_the_us-news-76107.php"
+        },
+        {
+          "name": "Android Authority (Dec 29)",
+          "url": "https://www.androidauthority.com/galaxy-buds-hearing-aid-3750746/"
+        }
+      ]
+    },
+    {
+      "price": "EGP 13,599 (8GB/256GB)",
+      "id": "hmd-g55-pro-egypt",
+      "name": "HMD G55 Pro (Egypt)",
+      "brand": "HMD",
+      "categories": [
+        "android"
+      ],
+      "type": "Phone",
+      "date": "2026-12-30",
+      "date_label": "Reported Dec 30, 2026 (Egypt retailers)",
+      "precision": "day",
+      "status": "Released",
+      "summary": "Egyptian retailers have started advertising the HMD G55 Pro, with a 7,000mAh battery, for EGP 13,599.",
+      "details": "Retail listings describe a 6.8-inch 120Hz display, a 48MP main camera, NFC, 8GB RAM and 256GB storage; the chipset has not been disclosed. HMD's own site shows only SAR information for the model. The 7,000mAh battery is reportedly the largest in an HMD phone.",
+      "sources": [
+        {
+          "name": "GSMArena (Dec 30)",
+          "url": "https://www.gsmarena.com/hmd_g55_pro_with_large_7000mah_battery_launches_in_egypt-news-76110.php"
+        }
+      ]
+    },
+    {
+      "price": "From around €20,000",
+      "id": "volkswagen-id-up",
+      "name": "Volkswagen ID. Up",
+      "brand": "Volkswagen",
+      "categories": [
+        "evs"
+      ],
+      "type": "EV",
+      "date": "2027-01-01",
+      "date_label": "2027 (Europe; exact date not announced)",
+      "precision": "window",
+      "status": "Confirmed",
+      "summary": "Volkswagen confirmed the ID. Up, a small entry-level EV with Rivian-co-developed software, will go on sale in 2027 from around €20,000.",
+      "details": "Confirmed on Dec 29, 2026, the production version of the ID. EVERY1 concept is about 3,880 mm long and seats four. It uses the MEB Entry platform and will sit below the ID. Polo. Electrek reports it is aimed at Europe and is not expected in the US.",
+      "sources": [
+        {
+          "name": "Electrek (Dec 29)",
+          "url": "https://electrek.co/2026/12/29/volkswagen-brings-back-familiar-name-for-new-affordable-ev-with-rivian-tech/"
+        }
+      ]
+    },
+    {
+      "price": "",
+      "id": "porsche-718-boxster-electric",
+      "name": "Porsche electric 718 Boxster reveal",
+      "brand": "Porsche",
+      "categories": [
+        "evs"
+      ],
+      "type": "EV",
+      "date": "2027-02-23",
+      "date_label": "Feb 23, 2027 (world premiere)",
+      "precision": "day",
+      "status": "Confirmed",
+      "summary": "Porsche will unveil its electric-only 718 Boxster on Feb 23, 2027; the top version will carry the GTS name.",
+      "details": "Porsche teased a 718 Boxster GTS and says the top model will reach 60 mph in under three seconds and exceed 155 mph. Power, battery capacity, range and pricing have not been announced.",
+      "sources": [
+        {
+          "name": "InsideEVs (Dec 29)",
+          "url": "https://insideevs.com/news/820403/porsche-718-debut-date-gts-confirmed/"
+        }
+      ]
+    },
+    {
+      "price": "$79.99",
+      "id": "xbox-lunar-new-year-controller-2027",
+      "name": "Xbox Wireless Controller Lunar New Year Special Edition",
+      "brand": "Microsoft",
+      "categories": [
+        "gaming"
+      ],
+      "type": "Accessory",
+      "date": "2027-01-26",
+      "date_label": "Jan 26, 2027",
+      "precision": "day",
+      "status": "Confirmed",
+      "summary": "Microsoft's red and gold Lunar New Year Xbox controller goes on sale Jan 26, 2027 for $79.99.",
+      "details": "Announced Dec 29, 2026, this is the fourth and final controller in Xbox's Breaker Series, with a metallic gold D-pad. Microsoft says Microsoft Store pre-orders begin the week after the announcement.",
+      "sources": [
+        {
+          "name": "Xbox Wire (Dec 29)",
+          "url": "https://news.xbox.com/en-us/2026/12/29/xbox-lunar-new-year-special-edition-controller/"
+        }
+      ]
+    },
+    {
+      "price": "",
+      "id": "wooting-100he",
+      "name": "Wooting 100HE keyboard",
+      "brand": "Wooting",
+      "categories": [
+        "gaming",
+        "chips"
+      ],
+      "type": "Accessory",
+      "date": "2027-07-01",
+      "date_label": "Q3 2027",
+      "precision": "window",
+      "status": "Confirmed",
+      "summary": "Wooting plans to launch the 100HE, a full-size successor to the Wooting Two HE, in Q3 2027.",
+      "details": "Teased by Dec 29, 2026, the keyboard is still in design validation ahead of an early access testing program. Wooting has not announced a price.",
+      "sources": [
+        {
+          "name": "The Verge (Dec 29)",
+          "url": "https://www.theverge.com/tech/1063259/wooting-100he-gaming-keyboard"
+        }
+      ]
+    },
+    {
+      "price": "",
+      "id": "lg-gram-pro-2027-ces",
+      "name": "LG Gram Pro 2027 laptops (CES 2027)",
+      "brand": "LG",
+      "categories": [
+        "chips",
+        "ai"
+      ],
+      "type": "Laptop",
+      "date": "2027-01-06",
+      "date_label": "CES 2027 (Jan 6-9, 2027; showcase; revealed Dec 29)",
+      "precision": "day",
+      "status": "Confirmed",
+      "summary": "LG revealed its 2027 Gram Pro laptops ahead of CES, led by a 3.46-pound 17-inch model with an RTX 5060.",
+      "details": "The lineup includes two 17-inch models plus 16-inch and 14-inch versions. The flagship combines an RTX 5060 with a 17-inch touchscreen in LG's Aerominum alloy. LG has not announced pricing or availability.",
+      "sources": [
+        {
+          "name": "Engadget (Dec 29)",
+          "url": "https://www.engadget.com/2358915/lg-just-unveiled-several/"
+        },
+        {
+          "name": "Tom's Hardware (Dec 29)",
+          "url": "https://www.tomshardware.com/laptops/gaming-laptops/lg-teases-the-worlds-lightest-3-46-pound-17-inch-rtx-5060-laptop-it-weighs-less-than-a-14-inch-razer-blade"
+        }
+      ]
+    },
+    {
+      "price": "",
+      "id": "samsung-odyssey-monitors-ces-2027",
+      "name": "Samsung Odyssey gaming monitors (CES 2027)",
+      "brand": "Samsung",
+      "categories": [
+        "samsung",
+        "gaming"
+      ],
+      "type": "Gadget",
+      "date": "2027-01-06",
+      "date_label": "CES 2027 (Jan 6-9, 2027; showcase)",
+      "precision": "day",
+      "status": "Confirmed",
+      "summary": "Samsung confirmed six Odyssey monitors for CES 2027, including a new 57-inch Neo G9 and two 45-inch OLEDs developed with Razer.",
+      "details": "The 57-inch Odyssey Neo G9 (G95NJ) runs at 7,680 x 2,160 and 240Hz, with a Dual Mode reaching 360Hz at 3,840 x 1,080.",
+      "sources": [
+        {
+          "name": "SamMobile (Dec 29)",
+          "url": "https://www.sammobile.com/news/samsung-57-inch-odyssey-neo-g9-gaming-monitor-360hz-mode/"
+        }
+      ]
+    },
+    {
+      "price": "",
+      "id": "samsung-soundbars-ces-2027",
+      "name": "Samsung 2027 soundbars led by HW-Q1000J",
+      "brand": "Samsung",
+      "categories": [
+        "samsung"
+      ],
+      "type": "Audio",
+      "date": "2027-01-06",
+      "date_label": "CES 2027 (Jan 6-9, 2027; announced Dec 29)",
+      "precision": "day",
+      "status": "Confirmed",
+      "summary": "Samsung unveiled its 2027 soundbars ahead of CES, led by the 13.2.4-channel HW-Q1000J with dual subwoofers.",
+      "details": "Announced Dec 29, 2026. The HW-Q1000J adds downward-directed audio channels, and Samsung's modular system connects compatible Wi-Fi speakers and subwoofers, including for people using other brands' TVs.",
+      "sources": [
+        {
+          "name": "Samsung via Morningstar (Dec 29)",
+          "url": "https://www.morningstar.com/news/pr-newswire/20261229ln26112/samsung-unveils-new-soundbar-lineup-ahead-of-ces-2027-led-by-flagship-hw-q1000j"
+        }
+      ]
+    },
+    {
+      "price": "",
+      "id": "android-post-quantum-tls-january-2027",
+      "name": "Android post-quantum encryption rollout (Android 12+)",
+      "brand": "Google",
+      "categories": [
+        "android"
+      ],
+      "type": "Software",
+      "date": "2027-01-01",
+      "date_label": "January 2027 (rollout)",
+      "precision": "window",
+      "status": "Confirmed",
+      "summary": "Google will roll out hybrid post-quantum encryption for app connections on supported Android 12 and newer devices through January 2027.",
+      "details": "Google says X25519MLKEM768 will become the preferred TLS 1.3 key exchange on supported devices running Android 12 or later.",
+      "sources": [
+        {
+          "name": "Android Developers Blog (Dec 29)",
+          "url": "https://developer.android.com/blog/posts/securing-androids-network-connections-for-the-quantum-era"
+        },
+        {
+          "name": "Android Authority (Dec 29)",
+          "url": "https://www.androidauthority.com/android-quantum-resistant-encryption-update-3750818/"
+        }
+      ]
+    },
+    {
+      "price": "Open weights",
+      "id": "sand-ai-magi-2",
+      "name": "Sand.ai MAGI-2 open weights",
+      "brand": "Sand.ai",
+      "categories": [
+        "ai"
+      ],
+      "type": "AI model",
+      "date": "2026-12-29",
+      "date_label": "Reported Dec 29, 2026",
+      "precision": "day",
+      "status": "Released",
+      "summary": "Sand.ai released the base weights and inference code for MAGI-2, a 482B-parameter model that generates video and audio together.",
+      "details": "MAGI-2 activates about 27B parameters per token. It accepts text, a first frame, or reference media and outputs 540p or 720p clips. Its official repository lists a reference setup of eight GPUs with about 240GB of memory each.",
+      "sources": [
+        {
+          "name": "Sand.ai MAGI-2 GitHub",
+          "url": "https://github.com/SandAI-org/MAGI-2/blob/main/README.md"
+        },
+        {
+          "name": "AI SI Daily (Dec 29)",
+          "url": "https://aisidaily.com/daily/ai-daily-2026-12-29/"
         }
       ]
     }

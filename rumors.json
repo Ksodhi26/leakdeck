@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "scale": {
     "Confirmed": "Announced by the company or shown in an official source.",
     "Likely": "Multiple credible outlets or hard evidence (certifications, databases, supply chain), but no official word.",
@@ -469,10 +469,10 @@
         "apple"
       ],
       "status": "Active",
-      "updated": "2026-12-16",
+      "updated": "2026-12-30",
       "expected": "About March 2027",
       "claim": "Apple is splitting its iPhone releases: Pro and foldable models in fall, the standard iPhone 18 and 18e in spring.",
-      "why": "Reported repeatedly by Mark Gurman and echoed by several outlets. The fall 2026 lineup (iPhone 18 Pro and the foldable iPhone Duo) matched the split. Apple has not confirmed the spring models or date. Update Nov 18: Korea's ETNews says Samsung Display and LG Display will start mass-producing OLED panels for the iPhone 18 and iPhone Air 2 in late December and early January, lining up with a March 2027 launch (MacRumors). Supply-chain timing that fits the spring window; Apple still has not confirmed anything, so it stays Likely. Update Nov 22: Gurman ties the iPhone 18e and iPhone 18 to the iOS 27.4 cycle (February-March), probably at separate events, with the iPhone Air 2 a bit later in the first half (GSMArena). Consistent with the supply-chain timing; stays Likely. Update Nov 27: Fixed Focus Digital claims mass production of the iPhone 18 and 18e has slipped to around New Year's Day (MacRumors); see the separate rumor. A January start could still support a February-March launch, so this stays Likely. Update Dec 7: in Power On, Gurman lists the iPhone 18 and 18e among the 'budget-minded' products in Apple's first wave of 2027 launches, with a new entry-level iPad, MacBook Air and MacBook Neo (9to5Mac). Another strong report for a first-half 2027 launch; stays Likely. Update Dec 13: Gurman's latest Power On says the iPhone 18 and 18e come first in Apple's early-2027 wave, followed by a base iPad and the MacBook Air and Neo, all by March (GSMArena). Stays Likely. Update Dec 16: Economic Daily News reports iPhone 18, 18e and Air 2 trial production starts soon with mass production by the end of March (Foxconn for the 18 and Air 2, Pegatron for the 18e), consistent with a spring launch (GSMArena). Stays Likely.",
+      "why": "Reported repeatedly by Mark Gurman and echoed by several outlets. The fall 2026 lineup (iPhone 18 Pro and the foldable iPhone Duo) matched the split. Apple has not confirmed the spring models or date. Update Nov 18: Korea's ETNews says Samsung Display and LG Display will start mass-producing OLED panels for the iPhone 18 and iPhone Air 2 in late December and early January, lining up with a March 2027 launch (MacRumors). Supply-chain timing that fits the spring window; Apple still has not confirmed anything, so it stays Likely. Update Nov 22: Gurman ties the iPhone 18e and iPhone 18 to the iOS 27.4 cycle (February-March), probably at separate events, with the iPhone Air 2 a bit later in the first half (GSMArena). Consistent with the supply-chain timing; stays Likely. Update Nov 27: Fixed Focus Digital claims mass production of the iPhone 18 and 18e has slipped to around New Year's Day (MacRumors); see the separate rumor. A January start could still support a February-March launch, so this stays Likely. Update Dec 7: in Power On, Gurman lists the iPhone 18 and 18e among the 'budget-minded' products in Apple's first wave of 2027 launches, with a new entry-level iPad, MacBook Air and MacBook Neo (9to5Mac). Another strong report for a first-half 2027 launch; stays Likely. Update Dec 13: Gurman's latest Power On says the iPhone 18 and 18e come first in Apple's early-2027 wave, followed by a base iPad and the MacBook Air and Neo, all by March (GSMArena). Stays Likely. Update Dec 16: Economic Daily News reports iPhone 18, 18e and Air 2 trial production starts soon with mass production by the end of March (Foxconn for the 18 and Air 2, Pegatron for the 18e), consistent with a spring launch (GSMArena). Stays Likely. Update Dec 30: Mark Gurman reiterated a February-March 2027 window for the iPhone 18, 18e and Air 2. A separate X account claims deliveries begin March 10 (GSMArena). Stays Likely.",
       "sources": [
         {
           "name": "GSMArena (Gurman, Dec 13)",
@@ -509,6 +509,10 @@
         {
           "name": "GSMArena (Dec 15, EDN production)",
           "url": "https://www.gsmarena.com/apple_rumored_to_start_mass_production_of_iphone_18_18e_and_air_2_by_the_end_of_march-news-75918.php"
+        },
+        {
+          "name": "GSMArena (Dec 29)",
+          "url": "https://www.gsmarena.com/the_iphone_18_18e_and_air_2_are_rumored_to_launch_in_early_march-news-76104.php"
         }
       ],
       "first_reported": "2026-04-08"
@@ -575,10 +579,10 @@
         "android"
       ],
       "status": "Active",
-      "updated": "2026-12-27",
+      "updated": "2026-12-30",
       "expected": "Jan-Feb 2027",
       "claim": "Samsung will hold its Galaxy S27 Unpacked in late February 2027, possibly on Feb 24.",
-      "why": "This is an estimate extrapolated from past schedules (Jan 17, 2024; Jan 22, 2025; Feb 25, 2026) and early One UI 9.5 firmware testing, not a leak from Samsung. Samsung usually sends invitations about two weeks before the show. Re-rated Shaky on Oct 19: Korean tipster Lanzuk, who has a solid Samsung record, now says Samsung is aiming for early January 2027, which contradicts the late-February guess. Update Dec 4: a Greek price leak (via GSMArena) now says a February announcement with sales at month's end, which fits this window, but it gives no exact date and other leaks say January. Stays Shaky. Update Dec 27: leaker Evan Blass says the Galaxy S27 Unpacked will be in February, without giving a date (9to5Google). That supports a February event over early January, but not the Feb 24 date specifically, so this stays Shaky.",
+      "why": "This is an estimate extrapolated from past schedules (Jan 17, 2024; Jan 22, 2025; Feb 25, 2026) and early One UI 9.5 firmware testing, not a leak from Samsung. Samsung usually sends invitations about two weeks before the show. Re-rated Shaky on Oct 19: Korean tipster Lanzuk, who has a solid Samsung record, now says Samsung is aiming for early January 2027, which contradicts the late-February guess. Update Dec 4: a Greek price leak (via GSMArena) now says a February announcement with sales at month's end, which fits this window, but it gives no exact date and other leaks say January. Stays Shaky. Update Dec 27: leaker Evan Blass says the Galaxy S27 Unpacked will be in February, without giving a date (9to5Google). That supports a February event over early January, but not the Feb 24 date specifically, so this stays Shaky. Update Dec 30: A different tipster now puts the Unpacked event on Feb 17, 2027 (SamMobile). The reports agree on February but give different dates, so this stays Shaky.",
       "sources": [
         {
           "name": "WhenCount",
@@ -603,6 +607,10 @@
         {
           "name": "9to5Google (Dec 27, Blass: February)",
           "url": "https://9to5google.com/2026/12/26/samsung-galaxy-s27-ultra-colors-leak/"
+        },
+        {
+          "name": "SamMobile (Dec 30)",
+          "url": "https://www.sammobile.com/news/galaxy-s27-unpacked-announcement-date-leaks/"
         }
       ],
       "first_reported": null
@@ -1539,10 +1547,10 @@
       ],
       "status": "Active",
       "first_reported": "2026-10-19",
-      "updated": "2026-11-10",
+      "updated": "2026-12-30",
       "expected": "Mar-Apr 2027 (China, reported)",
       "claim": "The vivo X500 Ultra launches in China around March-April 2027 with the Snapdragon 8 Elite Extreme Gen 6, a flat 6.85-inch BOE LTPO screen, an ultrasonic fingerprint sensor, a 7,000-8,000mAh battery, a 50MP Sony LYT910 35mm main camera and a 200MP 1/1.2-inch telephoto.",
-      "why": "All from Weibo tipster Digital Chat Station via GSMArena. On Oct 21 he said the latest engineering sample tests a 200MP 1/1.2-inch telephoto sensor, larger than the X300 Ultra's 1/1.4-inch. GSMArena's two write-ups disagree on the battery (about 7,000mAh on Oct 19, about 8,000mAh on Oct 21), and engineering samples often change. The chip choice is the expected default for a 2027 Ultra; vivo has not announced the phone. On Oct 23 he added that the engineering sample's 35mm main camera uses a 50MP Sony LYT910 sensor (down from 200MP on the X300 Ultra, though with larger pixels). Separately, a global model (V2660) and a Brazil 'Jovi' model appeared in an IMEI database, which supports a launch outside China but says nothing about specs. Update Nov 5: leaker Yogesh Brar (via Android Authority) says the X500 Ultra pairs a 200MP main camera with a 50MP ultrawide and a 200MP periscope, which contradicts Digital Chat Station's Oct 23 claim of a 50MP LYT910 main sensor. Two tipsters now disagree on the main camera, so we lower this to Shaky. Brar also warns the memory shortage could limit a global launch. Update Nov 8: after reports that Oppo paused the Find X10 Ultra and Xiaomi cancelled the 18 Ultra, Digital Chat Station (via GSMArena) says the X500 Ultra is still aimed at March or April 2027 in China and will use the Snapdragon 8 Elite Extreme Gen 6, matching the timing vivo's VP gave in September. That supports the phone still being on track, but it does not settle the conflicting camera-spec leaks, so the rating stays Shaky. Update Nov 10: Digital Chat Station now says the X500 Ultra uses two Sony LYTIA L910 sensors, for the main and ultrawide cameras, with an 'HPU' sensor in the periscope offering LOFIC and DeepPix, and repeats the Snapdragon 8 Elite Extreme Gen 6 and March-April timing. It adds detail to his own earlier claim rather than settling the disagreement with other tipsters, so it stays Shaky.",
+      "why": "All from Weibo tipster Digital Chat Station via GSMArena. On Oct 21 he said the latest engineering sample tests a 200MP 1/1.2-inch telephoto sensor, larger than the X300 Ultra's 1/1.4-inch. GSMArena's two write-ups disagree on the battery (about 7,000mAh on Oct 19, about 8,000mAh on Oct 21), and engineering samples often change. The chip choice is the expected default for a 2027 Ultra; vivo has not announced the phone. On Oct 23 he added that the engineering sample's 35mm main camera uses a 50MP Sony LYT910 sensor (down from 200MP on the X300 Ultra, though with larger pixels). Separately, a global model (V2660) and a Brazil 'Jovi' model appeared in an IMEI database, which supports a launch outside China but says nothing about specs. Update Nov 5: leaker Yogesh Brar (via Android Authority) says the X500 Ultra pairs a 200MP main camera with a 50MP ultrawide and a 200MP periscope, which contradicts Digital Chat Station's Oct 23 claim of a 50MP LYT910 main sensor. Two tipsters now disagree on the main camera, so we lower this to Shaky. Brar also warns the memory shortage could limit a global launch. Update Nov 8: after reports that Oppo paused the Find X10 Ultra and Xiaomi cancelled the 18 Ultra, Digital Chat Station (via GSMArena) says the X500 Ultra is still aimed at March or April 2027 in China and will use the Snapdragon 8 Elite Extreme Gen 6, matching the timing vivo's VP gave in September. That supports the phone still being on track, but it does not settle the conflicting camera-spec leaks, so the rating stays Shaky. Update Nov 10: Digital Chat Station now says the X500 Ultra uses two Sony LYTIA L910 sensors, for the main and ultrawide cameras, with an 'HPU' sensor in the periscope offering LOFIC and DeepPix, and repeats the Snapdragon 8 Elite Extreme Gen 6 and March-April timing. It adds detail to his own earlier claim rather than settling the disagreement with other tipsters, so it stays Shaky. Update Dec 30: Digital Chat Station says the main camera has an f/1.6 aperture and the 200MP periscope an f/2.6 aperture. He says vivo is still testing both Samsung and Sony telephoto sensors and describes the periscope sensor as 1/1.1-inch. The conflicting specs keep this Shaky.",
       "sources": [
         {
           "name": "GSMArena (two LYT-910 sensors)",
@@ -1571,6 +1579,10 @@
         {
           "name": "GSMArena (global IMEI listing)",
           "url": "https://www.gsmarena.com/vivo_x500_ultra_may_launch_globally-news-75179.php"
+        },
+        {
+          "name": "GSMArena (Dec 29)",
+          "url": "https://www.gsmarena.com/leak_reveals_vivo_x500_ultras_main_and_zoom_camera_apertures-news-76093.php"
         }
       ]
     },
@@ -2336,10 +2348,10 @@
       ],
       "status": "Active",
       "first_reported": "2026-08-01",
-      "updated": "2026-12-26",
+      "updated": "2026-12-30",
       "expected": "Late 2026 or early 2027 (unconfirmed)",
       "claim": "Samsung will launch a Galaxy Fit 4 (SM-R391) fitness band with a near-identical design to the Fit 3, in black, white and light blue, at a similar low price.",
-      "why": "Android Authority obtained 360-degree videos of the band in three colors and earlier found Samsung documents naming SM-R391 as 'FIT4'; a Samsung app teardown also showed renders. The hardware is well evidenced, but specs beyond Bluetooth LE and a Goodix optical sensor, the price (the Fit 3 was about $60) and the launch date are unknown; reports range from late 2026 to early 2027. Update Oct 30: a SammyGuru teardown of the Galaxy Fit 4 Manager app, reported by Android Authority, lists nearly the same health features as the Fit 3 (sleep coaching, SpO2, snoring detection, auto workout tracking), the same tile-based UI with up to 12 tiles, and 258 x 428 watch-face assets that suggest a slightly taller screen. Update Oct 31: GSMArena, citing the same SammyGuru teardown, reads the watch-face colors as black, silver and light green cases and found no sign of GPS. Still no launch date or price from Samsung. Update Nov 5: SamMobile found a Wallet section in the leaked Galaxy Fit 4 Manager plugin, pointing to NFC payments through Samsung Wallet (a first for the Fit line), plus Modes and Routines support, photo watch faces and what looks like a speaker for calls. Samsung still has not announced it. Update Nov 23: Samsung lists the Galaxy Fit 4 above the Fit 3 in one of its own device promotion documents (SammyGuru via SamMobile), the first official mention. That confirms the band exists, so this moves to Confirmed; the leaked features, price and date are still unofficial. Update Nov 24: Dealabs reports a European price of EUR 79.90, EUR 10 more than the Fit 3 (via SamMobile). The price is a leak; the band's existence stays Confirmed. Update Dec 10: a French retailer listing shows Aqua Green, Black and Silver and suggests a launch is close (SammyGuru via SamMobile); an earlier leak gives a 230mAh battery. Still no date from Samsung; stays Confirmed for existence. Update Dec 23: Azerbaijani retailers Seven Space and Baku Electronics list the Galaxy Fit 4 with images and specs, and Seven Space is taking orders: a 1.7-inch AMOLED (428 x 258), 32MB of RAM, a 237mAh battery, 5ATM water resistance, 43.5 x 28.4 x 9.9mm and 17.4g, at AZN 159.99 (about $94). That is in line with the earlier EUR 79.90 Europe leak once regional pricing is considered. Samsung still has not announced a date; stays Confirmed for existence (SamMobile, Android Authority, Android Police). Update Dec 25: a leaked 82-page user manual adds a Mindfulness section with mood check-ins and guided breathing, SOS location sharing that sends updates every 15 minutes for up to 24 hours, Samsung Cloud backup and restore, and 5ATM/IPX8/IP6X ratings (SamMobile). Separate leaked images show the Aqua Green and Silver colors from more angles. Samsung still has not announced it; stays Confirmed for existence.",
+      "why": "Android Authority obtained 360-degree videos of the band in three colors and earlier found Samsung documents naming SM-R391 as 'FIT4'; a Samsung app teardown also showed renders. The hardware is well evidenced, but specs beyond Bluetooth LE and a Goodix optical sensor, the price (the Fit 3 was about $60) and the launch date are unknown; reports range from late 2026 to early 2027. Update Oct 30: a SammyGuru teardown of the Galaxy Fit 4 Manager app, reported by Android Authority, lists nearly the same health features as the Fit 3 (sleep coaching, SpO2, snoring detection, auto workout tracking), the same tile-based UI with up to 12 tiles, and 258 x 428 watch-face assets that suggest a slightly taller screen. Update Oct 31: GSMArena, citing the same SammyGuru teardown, reads the watch-face colors as black, silver and light green cases and found no sign of GPS. Still no launch date or price from Samsung. Update Nov 5: SamMobile found a Wallet section in the leaked Galaxy Fit 4 Manager plugin, pointing to NFC payments through Samsung Wallet (a first for the Fit line), plus Modes and Routines support, photo watch faces and what looks like a speaker for calls. Samsung still has not announced it. Update Nov 23: Samsung lists the Galaxy Fit 4 above the Fit 3 in one of its own device promotion documents (SammyGuru via SamMobile), the first official mention. That confirms the band exists, so this moves to Confirmed; the leaked features, price and date are still unofficial. Update Nov 24: Dealabs reports a European price of EUR 79.90, EUR 10 more than the Fit 3 (via SamMobile). The price is a leak; the band's existence stays Confirmed. Update Dec 10: a French retailer listing shows Aqua Green, Black and Silver and suggests a launch is close (SammyGuru via SamMobile); an earlier leak gives a 230mAh battery. Still no date from Samsung; stays Confirmed for existence. Update Dec 23: Azerbaijani retailers Seven Space and Baku Electronics list the Galaxy Fit 4 with images and specs, and Seven Space is taking orders: a 1.7-inch AMOLED (428 x 258), 32MB of RAM, a 237mAh battery, 5ATM water resistance, 43.5 x 28.4 x 9.9mm and 17.4g, at AZN 159.99 (about $94). That is in line with the earlier EUR 79.90 Europe leak once regional pricing is considered. Samsung still has not announced a date; stays Confirmed for existence (SamMobile, Android Authority, Android Police). Update Dec 25: a leaked 82-page user manual adds a Mindfulness section with mood check-ins and guided breathing, SOS location sharing that sends updates every 15 minutes for up to 24 hours, Samsung Cloud backup and restore, and 5ATM/IPX8/IP6X ratings (SamMobile). Separate leaked images show the Aqua Green and Silver colors from more angles. Samsung still has not announced it; stays Confirmed for existence. Update Dec 30: Evan Blass shared official-looking images in black, silver with a white strap, and green (GSMArena).",
       "sources": [
         {
           "name": "SamMobile (EUR 79.90 price leak)",
@@ -2396,6 +2408,10 @@
         {
           "name": "SamMobile (Dec 25, colors)",
           "url": "https://www.sammobile.com/news/new-galaxy-fit-4-leak-better-look-aqua-green-silver-colors/"
+        },
+        {
+          "name": "GSMArena (Dec 29)",
+          "url": "https://www.gsmarena.com/samsung_galaxy_fit4_officiallooking_renders_leak_in_all_three_colors-news-76099.php"
         }
       ]
     },
@@ -3737,7 +3753,7 @@
     {
       "status": "Active",
       "first_reported": "2026-11-10",
-      "updated": "2026-12-29",
+      "updated": "2026-12-30",
       "id": "galaxy-s27-camera-sensors",
       "title": "Galaxy S27 cameras: Ultra drops to a single 5x telephoto, S27 Pro gets a 10MP 3x zoom",
       "rating": "Likely",
@@ -3747,7 +3763,7 @@
       ],
       "expected": "Galaxy S27 launch (early 2027)",
       "claim": "The Galaxy S27 and S27+ keep a 50MP main, 12MP ultrawide and 10MP 3x camera; the S27 Pro and Ultra share a 200MP ISOCELL HP6 main, a 50MP ultrawide and a 16MP selfie camera, but the Pro gets only a 10MP 3x telephoto and the Ultra a single 50MP 5x telephoto.",
-      "why": "From SammyGuru, relayed by Android Authority and GSMArena, with specific sensor part numbers. It fits Ice Universe's August claim that the Ultra has only three rear cameras, and on Nov 10 he said the fourth camera shown on dummy units shared by Sonny Dickson 'does not exist'. The Pro's 10MP 3x camera contradicts earlier leaks of 50MP 5x or 3.5x options. One sourced leak, Samsung has said nothing, so it is a Rumor. Update Nov 16: Ice Universe posted what he calls the '100% confirmed' final camera layout for the S27 Pro and Ultra: a wide rectangular island with two large stacked lenses and one smaller lens, which fits three rear cameras. SamMobile's summary lists the Pro's 3x zoom as 12MP rather than 10MP, so the Pro telephoto spec is still unsettled. It stays a Rumor. Update Nov 28: A tipster on X says the S27 Ultra's main camera is much better for night photos and video, with no samples (GSMArena). It doesn't change the hardware claim here, which stays a Rumor. Update Nov 29: Ice Universe posted a video of what he says is the S27 Ultra's design, showing a large camera island with two vertically stacked lenses and a third under the flash, i.e. no 3x telephoto (PhoneArena). It fits the three-camera claim but is still leaker material; stays a Rumor. Update Nov 30: Ice Universe says One UI 9.5's Camera app has a 4640x3480 (about 16MP) front-camera mode for the S27 Pro and Ultra, falling back to 12MP, and that on a real unit the 5x telephoto and flash are recessed with no raised rings (SamMobile, Sammy Fans). Still leaker and code material; stays a Rumor. Update Dec 3: GalaxyClub, which has a good Samsung record, says the S27 Pro's 3x camera uses Samsung's 12MP S5K3LD sensor run as a 10MP camera, the same setup Samsung markets as 10MP on the S26 Ultra and S27/S27+, which reconciles the 10MP and 12MP reports (SamMobile, Android Authority). Separately, Ice Universe says One UI 9.5 Beta 2 code shows the S27 Ultra offering 3x as an in-sensor crop from the 200MP main camera, which fits the Ultra having no dedicated 3x lens (GSMArena). With a second credible outlet matching the layout, this moves from Rumor to Likely; Samsung has said nothing. Update Dec 29: Android Authority reports a leaker's claim that the S27 Ultra's 3x shots, cropped without a dedicated 3x camera, are heavily overprocessed. It does not change the reported camera layout; stays Likely.",
+      "why": "From SammyGuru, relayed by Android Authority and GSMArena, with specific sensor part numbers. It fits Ice Universe's August claim that the Ultra has only three rear cameras, and on Nov 10 he said the fourth camera shown on dummy units shared by Sonny Dickson 'does not exist'. The Pro's 10MP 3x camera contradicts earlier leaks of 50MP 5x or 3.5x options. One sourced leak, Samsung has said nothing, so it is a Rumor. Update Nov 16: Ice Universe posted what he calls the '100% confirmed' final camera layout for the S27 Pro and Ultra: a wide rectangular island with two large stacked lenses and one smaller lens, which fits three rear cameras. SamMobile's summary lists the Pro's 3x zoom as 12MP rather than 10MP, so the Pro telephoto spec is still unsettled. It stays a Rumor. Update Nov 28: A tipster on X says the S27 Ultra's main camera is much better for night photos and video, with no samples (GSMArena). It doesn't change the hardware claim here, which stays a Rumor. Update Nov 29: Ice Universe posted a video of what he says is the S27 Ultra's design, showing a large camera island with two vertically stacked lenses and a third under the flash, i.e. no 3x telephoto (PhoneArena). It fits the three-camera claim but is still leaker material; stays a Rumor. Update Nov 30: Ice Universe says One UI 9.5's Camera app has a 4640x3480 (about 16MP) front-camera mode for the S27 Pro and Ultra, falling back to 12MP, and that on a real unit the 5x telephoto and flash are recessed with no raised rings (SamMobile, Sammy Fans). Still leaker and code material; stays a Rumor. Update Dec 3: GalaxyClub, which has a good Samsung record, says the S27 Pro's 3x camera uses Samsung's 12MP S5K3LD sensor run as a 10MP camera, the same setup Samsung markets as 10MP on the S26 Ultra and S27/S27+, which reconciles the 10MP and 12MP reports (SamMobile, Android Authority). Separately, Ice Universe says One UI 9.5 Beta 2 code shows the S27 Ultra offering 3x as an in-sensor crop from the 200MP main camera, which fits the Ultra having no dedicated 3x lens (GSMArena). With a second credible outlet matching the layout, this moves from Rumor to Likely; Samsung has said nothing. Update Dec 29: Android Authority reports a leaker's claim that the S27 Ultra's 3x shots, cropped without a dedicated 3x camera, are heavily overprocessed. It does not change the reported camera layout; stays Likely. Update Dec 30: New trade records list a 50MP 5x telephoto lens for the S27 Ultra, and a separate board listing mentions Sony, suggesting Sony may supply this camera. Stays Likely.",
       "sources": [
         {
           "name": "SamMobile (Nov 30)",
@@ -3796,6 +3812,10 @@
         {
           "name": "Android Authority (Dec 29)",
           "url": "https://www.androidauthority.com/samsung-galaxy-s27-ultra-bad-3x-photos-3750496/"
+        },
+        {
+          "name": "GSMArena (Dec 29)",
+          "url": "https://www.gsmarena.com/galaxy_s27_ultra_trade_records_point_to_sony_for_its_5x_zoom_camera-news-76101.php"
         }
       ]
     },
@@ -3950,7 +3970,7 @@
     {
       "status": "Active",
       "first_reported": "2026-11-11",
-      "updated": "2026-12-29",
+      "updated": "2026-12-30",
       "id": "honor-widescreen-8000mah",
       "title": "Honor is testing a 6.39-inch wide-screen phone with a 200MP camera and 8,000mAh battery",
       "rating": "Rumor",
@@ -3959,7 +3979,7 @@
       ],
       "expected": "Unknown (engineering sample)",
       "claim": "A wide-screen phone with a 6.39-inch display, a Snapdragon chip, a 200MP main camera, a periscope telephoto and at least 8,000mAh of battery is in development, apparently from Honor.",
-      "why": "Digital Chat Station posted the specs on Weibo but did not name the brand; GSMArena reads Honor from the emoji he used. The specs may be solid, but the brand is a guess and the device is an early engineering sample, so this is Shaky. It joins similar wide-screen reports about Oppo, vivo, Xiaomi, OnePlus and Huawei's OSTA. Update Dec 27: GSMArena reports that Honor's 800 series will include a flat, wide-screen phone, though the source gives no name or specs; commenters speculate about a 2K 165/185Hz screen, a Snapdragon 8 Elite Gen 5 and a first-half 2027 debut. Separately, the Honor 800 and a new Honor 800 Pro Max appeared in the GSMA IMEI database under international-style NX9 model numbers (Gizmochina). The link between the November engineering sample and the 800 series is still not confirmed, so this stays Shaky. Update Dec 29: Android Authority reports that Honor is working on a wide-screen slab phone, potentially in the Honor 800 series, with a 6.39-inch OLED, an 8,000mAh battery, a Snapdragon 8 Elite series chip and possibly a rear display. This links the earlier wide-screen specs to Honor more directly, though Honor has not confirmed anything. Re-rated from Shaky to Rumor.",
+      "why": "Digital Chat Station posted the specs on Weibo but did not name the brand; GSMArena reads Honor from the emoji he used. The specs may be solid, but the brand is a guess and the device is an early engineering sample, so this is Shaky. It joins similar wide-screen reports about Oppo, vivo, Xiaomi, OnePlus and Huawei's OSTA. Update Dec 27: GSMArena reports that Honor's 800 series will include a flat, wide-screen phone, though the source gives no name or specs; commenters speculate about a 2K 165/185Hz screen, a Snapdragon 8 Elite Gen 5 and a first-half 2027 debut. Separately, the Honor 800 and a new Honor 800 Pro Max appeared in the GSMA IMEI database under international-style NX9 model numbers (Gizmochina). The link between the November engineering sample and the 800 series is still not confirmed, so this stays Shaky. Update Dec 29: Android Authority reports that Honor is working on a wide-screen slab phone, potentially in the Honor 800 series, with a 6.39-inch OLED, an 8,000mAh battery, a Snapdragon 8 Elite series chip and possibly a rear display. This links the earlier wide-screen specs to Honor more directly, though Honor has not confirmed anything. Re-rated from Shaky to Rumor. Update Dec 30: Leaker @RODENT950 posted a render that GSMArena associates with Honor's upcoming wide slab phone in the Honor 800 series, claiming three 200MP rear cameras, a rear display and a battery of about 8,000mAh. The camera count differs from earlier reports; stays Rumor.",
       "sources": [
         {
           "name": "GSMArena",
@@ -3976,6 +3996,10 @@
         {
           "name": "Android Authority (Dec 29)",
           "url": "https://www.androidauthority.com/honor-800-wide-screen-phone-rear-display-3750445/"
+        },
+        {
+          "name": "GSMArena (Dec 29)",
+          "url": "https://www.gsmarena.com/image_of_honors_upcoming_wide_phone_surfaces_camera_details_leak-news-76097.php"
         }
       ]
     },
@@ -4186,18 +4210,18 @@
       ]
     },
     {
-      "status": "Active",
+      "status": "Resolved",
       "first_reported": "2026-11-13",
-      "updated": "2026-11-14",
+      "updated": "2026-12-30",
       "id": "vw-id-up-affordable-ev-name",
       "title": "Volkswagen's €20,000 entry-level EV will be called the ID. UP",
-      "rating": "Rumor",
+      "rating": "Confirmed",
       "categories": [
         "evs"
       ],
-      "expected": "2027 (VW has confirmed the car, not the name)",
+      "expected": "2027",
       "claim": "The production version of Volkswagen's ID. EVERY1 concept, due in 2027 from about €20,000, will be sold as the ID. UP.",
-      "why": "Volkswagen filed an 'ID. UP' trademark with the EU and German trademark offices on Oct 22, 2026 (reported by Electrek), and earlier reports said VW wanted to revive the Up! name. VW has confirmed the car, its 2027 timing and roughly €20,000 price, but not the name; carmakers often register names they never use.",
+      "why": "Volkswagen filed an 'ID. UP' trademark with the EU and German trademark offices on Oct 22, 2026 (reported by Electrek), and earlier reports said VW wanted to revive the Up! name. VW has confirmed the car, its 2027 timing and roughly €20,000 price, but not the name; carmakers often register names they never use. Update Dec 30: Volkswagen confirmed the ID. Up name on Dec 29. Resolved as Confirmed.",
       "sources": [
         {
           "name": "Electrek",
@@ -4206,8 +4230,13 @@
         {
           "name": "Electrek (2027, €20K)",
           "url": "https://electrek.co/2026/10/22/vw-launch-most-affordable-ev-2027-starting-e20k/"
+        },
+        {
+          "name": "Electrek (Dec 29)",
+          "url": "https://electrek.co/2026/12/29/volkswagen-brings-back-familiar-name-for-new-affordable-ev-with-rivian-tech/"
         }
-      ]
+      ],
+      "outcome": "Correct. Volkswagen confirmed on Dec 29, 2026 that its entry-level EV, previously known as the ID. EVERY1, will be called the ID. Up. It goes on sale in 2027 from around €20,000 and uses software developed with Rivian."
     },
     {
       "status": "Active",
@@ -4307,7 +4336,7 @@
     {
       "status": "Active",
       "first_reported": "2026-11-14",
-      "updated": "2026-11-15",
+      "updated": "2026-12-30",
       "id": "expert-raw-redesign-galaxy-s27",
       "title": "Expert RAW gets a redesign, burst DNG mode and wider virtual aperture for the Galaxy S27",
       "rating": "Likely",
@@ -4317,7 +4346,7 @@
       ],
       "expected": "Galaxy S27 launch / One UI 9.5 (early 2027)",
       "claim": "Samsung's Expert RAW camera app will be redesigned for the Galaxy S27 and One UI 9.5, with two customizable buttons beside the shutter, a settings lock, a bigger RGB histogram, a separate tint control, a burst mode saving up to 30 DNG shots, virtual aperture from f/1.4 to f/22 (vs up to f/16 on the S26 Ultra), and signs of video recording.",
-      "why": "SamMobile says it got access to an early version of the app and shows the new interface. That is hard evidence of work in progress, so it is Likely; Samsung may still change features, and video capture does not work in the build tested.",
+      "why": "SamMobile says it got access to an early version of the app and shows the new interface. That is hard evidence of work in progress, so it is Likely; Samsung may still change features, and video capture does not work in the build tested. Update Dec 30: Code and screenshots from Expert RAW 6.0.04.7 show 16:9 photos at 24MP, 50MP and 200MP. The 200MP option would be limited to the S27 Pro and S27 Ultra. Stays Likely.",
       "sources": [
         {
           "name": "SamMobile (exclusive)",
@@ -4326,6 +4355,10 @@
         {
           "name": "SamMobile (One UI 9.5 roundup)",
           "url": "https://www.sammobile.com/news/samsung-one-ui-9-5-new-features-changes-leak-roundup/"
+        },
+        {
+          "name": "SamMobile (Dec 30)",
+          "url": "https://www.sammobile.com/news/expert-raw-16-9-aspect-ratio-photos-up-to-200mp-galaxy-s27-series/"
         }
       ]
     },
@@ -4926,7 +4959,7 @@
     {
       "status": "Active",
       "first_reported": "2026-11-19",
-      "updated": "2026-12-08",
+      "updated": "2026-12-30",
       "id": "iphone-20-pro-titanium-frame",
       "title": "iPhone 20 Pro brings back a titanium frame",
       "rating": "Rumor",
@@ -4935,7 +4968,7 @@
       ],
       "expected": "Fall 2027 (20th-anniversary iPhones)",
       "claim": "Apple has started early engineering work on a titanium frame for the curved 2027 iPhone 20 Pro, similar to the iPhone Air's but more rounded, ending two generations of aluminum Pro frames.",
-      "why": "From Weibo tipster Fixed Focus Digital, relayed by GSMArena; the same tipster is behind our iPhone 20 Pro curved-glass rumor. 'Early-stage engineering work' does not mean Apple has decided, and Apple has said nothing. One leaker, so it is a Rumor. Update Nov 27: the same tipster now says parts of the mid-frame will be 3D-printed from titanium powder, the process Apple already uses for Apple Watch Ultra 4 and titanium Series 12 cases (MacRumors). It is plausible given Apple's existing use, but it is still one Weibo leaker; stays Rumor. Update Dec 4: the same Weibo tipster says orders of titanium powder for 2027 delivery have risen significantly, with Apple's anniversary phones named as one expected use, and guesses the top three phone makers are all testing it (GSMArena). Supporting chatter from the same single source; stays Rumor. Update Dec 7: Fixed Focus Digital adds that preliminary data shows the 3D-printed titanium raising frame rigidity by over 30% and impact resistance of core parts by 80% (MacRumors). Still one Weibo source; stays Rumor.",
+      "why": "From Weibo tipster Fixed Focus Digital, relayed by GSMArena; the same tipster is behind our iPhone 20 Pro curved-glass rumor. 'Early-stage engineering work' does not mean Apple has decided, and Apple has said nothing. One leaker, so it is a Rumor. Update Nov 27: the same tipster now says parts of the mid-frame will be 3D-printed from titanium powder, the process Apple already uses for Apple Watch Ultra 4 and titanium Series 12 cases (MacRumors). It is plausible given Apple's existing use, but it is still one Weibo leaker; stays Rumor. Update Dec 4: the same Weibo tipster says orders of titanium powder for 2027 delivery have risen significantly, with Apple's anniversary phones named as one expected use, and guesses the top three phone makers are all testing it (GSMArena). Supporting chatter from the same single source; stays Rumor. Update Dec 7: Fixed Focus Digital adds that preliminary data shows the 3D-printed titanium raising frame rigidity by over 30% and impact resistance of core parts by 80% (MacRumors). Still one Weibo source; stays Rumor. Update Dec 30: Fixed Focus Digital now describes a titanium 'special edition' of the iPhone 20 Pro as possibly slightly smaller. Machine translation makes the exact comparison unclear. It is the same leaker, so this stays Rumor.",
       "sources": [
         {
           "name": "MacRumors (Nov 27, 3D-printed frame)",
@@ -4952,6 +4985,10 @@
         {
           "name": "MacRumors (Dec 7)",
           "url": "https://www.macrumors.com/2026/12/07/iphone-20-pro-durability-improvements/"
+        },
+        {
+          "name": "MacRumors (Dec 30)",
+          "url": "https://www.macrumors.com/2026/12/30/titanium-iphone-20-pro-could-be-slightly-smaller/"
         }
       ]
     },
@@ -5758,7 +5795,7 @@
     {
       "status": "Active",
       "first_reported": "2026-11-24",
-      "updated": "2026-12-28",
+      "updated": "2026-12-30",
       "id": "motorola-razr-2027-january",
       "title": "Motorola Razr 2027 brings a 4-inch cover screen and launches in January",
       "rating": "Rumor",
@@ -5767,7 +5804,7 @@
       ],
       "expected": "January 2027 (reportedly at Lenovo Tech World, CES)",
       "claim": "The base Razr 2027 (codename Raptor; likely Razr 80 outside North America) gets a 4-inch 120Hz cover screen, a 6.9-inch 144Hz main screen, a Dimensity 7550X, 8GB/256GB, a 5,000mAh battery with 45W wired and 15W wireless charging, IPX8/IPX9, Android 17 with three OS updates, 14.6mm folded and 195g, and launches in January, months earlier than usual.",
-      "why": "From Android Headlines' images and spec sheet, relayed by 9to5Google and GSMArena. An earlier Geekbench run of a Razr with a MediaTek chip fits, but Motorola has not commented and a January launch would break its spring pattern. One leak with images: Rumor. Update Dec 28: the Razr 2027 (XT2765, XT2765-3, XT2765-4) appeared in the Wireless Power Consortium database with 15W wireless charging and an image nearly identical to the Razr 2026; magnetic charging may need a case.",
+      "why": "From Android Headlines' images and spec sheet, relayed by 9to5Google and GSMArena. An earlier Geekbench run of a Razr with a MediaTek chip fits, but Motorola has not commented and a January launch would break its spring pattern. One leak with images: Rumor. Update Dec 28: the Razr 2027 (XT2765, XT2765-3, XT2765-4) appeared in the Wireless Power Consortium database with 15W wireless charging and an image nearly identical to the Razr 2026; magnetic charging may need a case. Update Dec 30: WinFuture leaked images showing the Motorola Razr 27 in silver, dark green and brown, each with a different texture, in a design similar to the Razr 2026 (Android Authority). Stays Rumor.",
       "sources": [
         {
           "name": "GSMArena",
@@ -5784,6 +5821,10 @@
         {
           "name": "Android Authority (Dec 28)",
           "url": "https://www.androidauthority.com/motorola-razr-2027-wireless-charging-listing-3750022/"
+        },
+        {
+          "name": "Android Authority (Dec 30)",
+          "url": "https://www.androidauthority.com/motorola-razr-27-colors-leak-2027-3750923/"
         }
       ]
     },
@@ -7100,18 +7141,18 @@
       ]
     },
     {
-      "status": "Active",
+      "status": "Resolved",
       "first_reported": "2026-12-06",
-      "updated": "2026-12-26",
+      "updated": "2026-12-30",
       "id": "honor-x10-note-7-5-inch",
       "title": "Honor X10 Note: a 7.5-inch 16:9 phone with an 8,800mAh battery, launching in December",
       "rating": "Confirmed",
       "categories": [
         "android"
       ],
-      "expected": "Dec 30, 2026 (China first sale, 10:08; pre-sales opened Dec 25)",
+      "expected": "Dec 30, 2026 (China first sale)",
       "claim": "Honor will launch the X10 Note in China this month: a wide 7.5-inch 1080p LTPS LCD phone (16:9, centered punch-hole) with an entry-level 5G Snapdragon chip, SIM support, a 50MP rear camera and an 8,800mAh battery.",
-      "why": "Photos of the device on a store display appeared on Weibo on Dec 5, and Honor's general manager for tablets and IoT reshared them and replied that 'it is a phone itself', which confirms the product is real. The specs and December timing come from tipster Digital Chat Station (Gizmochina, IT Home). Honor has not announced it or a price, so Likely rather than Confirmed. Update Dec 14: Honor opened pre-orders in China (its store and JD.com) for the device, officially named Honor Tablet X10 Note, confirming the 7.5-inch LCD and 50MP rear camera, with sales expected at the end of December (GSMArena). The product, size and timing are now official, so Confirmed; the chip and 8,800mAh battery still come from Digital Chat Station. Note Honor sells it under its tablet brand. Update Dec 19: Honor confirmed on Weibo a 9,000mAh battery, above the 8,800mAh from Digital Chat Station's leak, plus anti-fraud protection, remote assistance, and drop and water resistance, in Obsidian Black, Moon Shadow White and Lucky Red (GSMArena). The chip is still unconfirmed. Update Dec 21: Honor's latest official teasers add a SIM slot, 5G, an earpiece, a 400% volume mode and IP68/IP69/IP69K ratings; Gizmochina says sales are now expected Dec 25, while earlier listings said Dec 30. Still not on sale, so it stays Active and Confirmed; the chip remains unconfirmed. Update Dec 25: Honor opened pre-sales, with the first sale set for Dec 30 (10:08, per CNMO) from 1,899 yuan, or 1,614.15 yuan after the national subsidy in some regions; versions run up to 2,799 yuan (8GB/512GB). IT Home lists the Snapdragon 4 Gen 4, matching one of the earlier chip leaks, a 7.5-inch 16:9 1080p 120Hz LCD and the 9,000mAh battery. The device is not on sale until Dec 30, so this stays Active and Confirmed. Update Dec 26: GSMArena reports pre-orders have opened in China ahead of the Dec 30 first sale, from CNY 1,899 to CNY 2,799, or CNY 1,614.15 with the subsidy in some regions. The listing adds 750-nit peak brightness, a 5MP selfie camera, a side-mounted fingerprint scanner and IP66/IP68/IP69/IP69K ratings. Still not on sale, so it stays Active and Confirmed.",
+      "why": "Photos of the device on a store display appeared on Weibo on Dec 5, and Honor's general manager for tablets and IoT reshared them and replied that 'it is a phone itself', which confirms the product is real. The specs and December timing come from tipster Digital Chat Station (Gizmochina, IT Home). Honor has not announced it or a price, so Likely rather than Confirmed. Update Dec 14: Honor opened pre-orders in China (its store and JD.com) for the device, officially named Honor Tablet X10 Note, confirming the 7.5-inch LCD and 50MP rear camera, with sales expected at the end of December (GSMArena). The product, size and timing are now official, so Confirmed; the chip and 8,800mAh battery still come from Digital Chat Station. Note Honor sells it under its tablet brand. Update Dec 19: Honor confirmed on Weibo a 9,000mAh battery, above the 8,800mAh from Digital Chat Station's leak, plus anti-fraud protection, remote assistance, and drop and water resistance, in Obsidian Black, Moon Shadow White and Lucky Red (GSMArena). The chip is still unconfirmed. Update Dec 21: Honor's latest official teasers add a SIM slot, 5G, an earpiece, a 400% volume mode and IP68/IP69/IP69K ratings; Gizmochina says sales are now expected Dec 25, while earlier listings said Dec 30. Still not on sale, so it stays Active and Confirmed; the chip remains unconfirmed. Update Dec 25: Honor opened pre-sales, with the first sale set for Dec 30 (10:08, per CNMO) from 1,899 yuan, or 1,614.15 yuan after the national subsidy in some regions; versions run up to 2,799 yuan (8GB/512GB). IT Home lists the Snapdragon 4 Gen 4, matching one of the earlier chip leaks, a 7.5-inch 16:9 1080p 120Hz LCD and the 9,000mAh battery. The device is not on sale until Dec 30, so this stays Active and Confirmed. Update Dec 26: GSMArena reports pre-orders have opened in China ahead of the Dec 30 first sale, from CNY 1,899 to CNY 2,799, or CNY 1,614.15 with the subsidy in some regions. The listing adds 750-nit peak brightness, a 5MP selfie camera, a side-mounted fingerprint scanner and IP66/IP68/IP69/IP69K ratings. Still not on sale, so it stays Active and Confirmed. Update Dec 30: The Tablet X10 Note is now on sale in China. Resolved.",
       "sources": [
         {
           "name": "GSMArena (Dec 14, pre-orders)",
@@ -7144,8 +7185,17 @@
         {
           "name": "GSMArena (Dec 26, pre-orders and specs)",
           "url": "https://www.gsmarena.com/the_honor_tablet_x10_note_is_going_on_sale_before_the_year_ends-news-76063.php"
+        },
+        {
+          "name": "GSMArena (Dec 30)",
+          "url": "https://www.gsmarena.com/honor_tablet_x10_note_is_official_with_a_75_inch_display_and_a_9000_mah_battery-news-76109.php"
+        },
+        {
+          "name": "Notebookcheck (Dec 30)",
+          "url": "https://www.notebookcheck.net/New-affordable-7-5-inch-Snapdragon-5G-tablet-with-9-000-mAh-battery-and-up-to-512-GB-storage-goes-on-sale.1491692.0.html"
         }
-      ]
+      ],
+      "outcome": "Mostly correct. Honor started selling the 7.5-inch 16:9 Tablet X10 Note in China on Dec 30 with a Snapdragon 4 Gen 4, dual-SIM 5G and a 50MP rear camera. Its battery is 9,000mAh, larger than the 8,800mAh originally rumored."
     },
     {
       "status": "Active",
@@ -8139,14 +8189,18 @@
       ],
       "status": "Active",
       "first_reported": "2026-12-15",
-      "updated": "2026-12-15",
+      "updated": "2026-12-30",
       "expected": "Early 2027 (reported)",
       "claim": "Samsung's rugged Galaxy Tab Active 6 (SM-X310) keeps a user-replaceable battery, adds Wi-Fi 7 and likely 25W charging, and launches in the US in early 2027.",
-      "why": "An FCC filing for the SM-X310 says it ships with the battery uninstalled for the user to insert, shows a 128GB configuration and Wi-Fi 7, and its electrical rating matches a TUV listing that hinted at 25W charging; a Safety Korea listing shows the design (Android Authority, SamMobile). Certifications make the hardware Likely; the 25W speed is inferred and the early-2027 timing is a report, not Samsung's word.",
+      "why": "An FCC filing for the SM-X310 says it ships with the battery uninstalled for the user to insert, shows a 128GB configuration and Wi-Fi 7, and its electrical rating matches a TUV listing that hinted at 25W charging; a Safety Korea listing shows the design (Android Authority, SamMobile). Certifications make the hardware Likely; the 25W speed is inferred and the early-2027 timing is a report, not Samsung's word. Update Dec 30: A US Department of Energy listing shows a 4,905mAh battery, the same capacity as the previous model, and a BIS listing suggests an India launch too. Stays Likely.",
       "sources": [
         {
           "name": "Android Authority (Dec 15)",
           "url": "https://www.androidauthority.com/galaxy-tab-active-6-fcc-certification-3746547/"
+        },
+        {
+          "name": "SamMobile (Dec 29)",
+          "url": "https://www.sammobile.com/news/new-galaxy-tab-active-6-leak-reveals-battery-capacity/"
         }
       ]
     },
@@ -9141,21 +9195,25 @@
     {
       "id": "iqoo-16r-china-dimensity-9500m",
       "title": "iQOO 16R launches in China on Jan 13 with Dimensity 9500M and a 9,100mAh battery",
-      "rating": "Rumor",
+      "rating": "Likely",
       "categories": [
         "android",
         "chips"
       ],
       "status": "Active",
       "first_reported": "2026-12-26",
-      "updated": "2026-12-26",
+      "updated": "2026-12-30",
       "expected": "Jan 13, 2027 (China, listing)",
       "claim": "An iQOO 16R listed by China Telecom launches in China on Jan 13, 2027, with MediaTek's Dimensity 9500M, a 9,100mAh battery with 100W charging, a 6.59-inch display, 12GB or 16GB of RAM and a 200MP main camera.",
-      "why": "A tipster on X shared a China Telecom listing with official images, relayed by GSMArena. The listing also shows 256GB or 512GB storage, 50MP and 8MP rear cameras, a 32MP selfie camera and Android 17. This appears to be a different phone from the iQOO 16s, which launched with the Snapdragon 8s Gen 4 and a 7,650mAh battery, and earlier leaks pointed to a Snapdragon chip for a 16R. A carrier listing is strong evidence, but iQOO has not announced it and the naming is muddled, so it is a Rumor.",
+      "why": "A tipster on X shared a China Telecom listing with official images, relayed by GSMArena. The listing also shows 256GB or 512GB storage, 50MP and 8MP rear cameras, a 32MP selfie camera and Android 17. This appears to be a different phone from the iQOO 16s, which launched with the Snapdragon 8s Gen 4 and a 7,650mAh battery, and earlier leaks pointed to a Snapdragon chip for a 16R. A carrier listing is strong evidence, but iQOO has not announced it and the naming is muddled, so it is a Rumor. Update Dec 30: iQOO officially teased the China launch and opened pre-reservations in its Chinese online store. It has not revealed the date, design or specifications, so Jan 13 remains based on the earlier listing. Re-rated from Rumor to Likely.",
       "sources": [
         {
           "name": "GSMArena (Dec 26)",
           "url": "https://www.gsmarena.com/iqoo_16r_shows_up_in_a_carrier_listing_with_a_huge_battery-news-76067.php"
+        },
+        {
+          "name": "GSMArena (Dec 30)",
+          "url": "https://www.gsmarena.com/iqoo_16r_prereservations_go_live_in_china-news-76111.php"
         }
       ]
     },
@@ -9279,14 +9337,22 @@
       ],
       "status": "Active",
       "first_reported": "2026-12-29",
-      "updated": "2026-12-29",
+      "updated": "2026-12-30",
       "expected": "Second half of 2027",
       "claim": "Apple has given initial approval to Samsung Display's next-generation M17 OLED material set for the iPhone 20 Pro lineup.",
-      "why": "A single report from The Elec, relayed by SamMobile. M17 adds a new green-emitting layer aimed at wider color, brighter greens and better efficiency; final mass-production approval is expected around May or June 2027.",
+      "why": "A single report from The Elec, relayed by SamMobile. M17 adds a new green-emitting layer aimed at wider color, brighter greens and better efficiency; final mass-production approval is expected around May or June 2027. Update Dec 30: More outlets covered The Elec's report. M17 reportedly uses a new green-emitting material to improve color purity and efficiency; Apple is expected to give final approval in May or June. These are follow-ups to the same original report, so this stays Rumor.",
       "sources": [
         {
           "name": "SamMobile (Dec 29)",
           "url": "https://www.sammobile.com/news/iphone-20-pro-could-use-samsung-displays-most-advanced-m17-oled-screen/"
+        },
+        {
+          "name": "GSMArena (Dec 29)",
+          "url": "https://www.gsmarena.com/the_elec_the_iphone_20_pro_models_will_use_next_gen_samsung_displays-news-76103.php"
+        },
+        {
+          "name": "9to5Mac (Dec 29)",
+          "url": "https://9to5mac.com/2026/12/29/new-details-arrive-for-iphone-20-pro-iphone-air-2-and-more/"
         }
       ]
     },
@@ -9409,6 +9475,321 @@
         {
           "name": "CnEVPost (Dec 29)",
           "url": "https://cnevpost.com/2026/12/29/leapmotor-talks-catl-battery-swap-premium-models/"
+        }
+      ]
+    },
+    {
+      "id": "galaxy-s27-unpacked-feb-17",
+      "title": "Galaxy S27 Unpacked takes place on Feb 17, 2027",
+      "rating": "Rumor",
+      "categories": [
+        "samsung",
+        "android"
+      ],
+      "status": "Active",
+      "first_reported": "2026-12-30",
+      "updated": "2026-12-30",
+      "expected": "Feb 17, 2027",
+      "claim": "Samsung will unveil four Galaxy S27 models (S27, S27+, S27 Pro and S27 Ultra) at Galaxy Unpacked on February 17, 2027.",
+      "why": "SamMobile attributes the date to a tipster; Android Authority reports the same date. A February launch agrees with Evan Blass and the four-model lineup is well supported by certifications, but the exact day rests on one tipster. Rumor.",
+      "sources": [
+        {
+          "name": "SamMobile (Dec 30)",
+          "url": "https://www.sammobile.com/news/galaxy-s27-unpacked-announcement-date-leaks/"
+        },
+        {
+          "name": "Android Authority (Dec 30)",
+          "url": "https://www.androidauthority.com/samsung-galaxy-s27-series-leaked-launch-date-3750964/"
+        }
+      ]
+    },
+    {
+      "id": "iphone-18-deliveries-march-10",
+      "title": "iPhone 18 deliveries begin March 10, 2027",
+      "rating": "Shaky",
+      "categories": [
+        "apple"
+      ],
+      "status": "Active",
+      "first_reported": "2026-12-30",
+      "updated": "2026-12-30",
+      "expected": "March 10, 2027",
+      "claim": "Apple will start delivering the iPhone 18 on March 10, 2027.",
+      "why": "A single post from X account @earlyappleleaks, relayed by GSMArena. It fits Bloomberg's broader February-March window, but March 10 is a Wednesday and earlier Economic Daily News reporting pointed to mass production beginning by the end of March. Shaky.",
+      "sources": [
+        {
+          "name": "GSMArena (Dec 29)",
+          "url": "https://www.gsmarena.com/the_iphone_18_18e_and_air_2_are_rumored_to_launch_in_early_march-news-76104.php"
+        }
+      ]
+    },
+    {
+      "id": "iphone-improved-under-display-camera-2028",
+      "title": "Apple develops a brighter under-display camera for 2028 or 2029 iPhones",
+      "rating": "Rumor",
+      "categories": [
+        "apple"
+      ],
+      "status": "Active",
+      "first_reported": "2026-12-30",
+      "updated": "2026-12-30",
+      "expected": "2028 or 2029",
+      "claim": "Apple is developing an improved under-display front camera that lets in more light while keeping the screen above it as bright as the rest of the display.",
+      "why": "Korean tipster yeux1122 cited Apple supply-chain sources on Naver, as relayed by GSMArena. A single source describing technology more than a year away. Rumor.",
+      "sources": [
+        {
+          "name": "GSMArena (Dec 29)",
+          "url": "https://www.gsmarena.com/apple_reportedly_working_on_an_improved_underdisplay_camera_for_future_iphones-news-76108.php"
+        },
+        {
+          "name": "MacRumors (Dec 29)",
+          "url": "https://www.macrumors.com/2026/12/29/apple-working-on-better-under-display-camera/"
+        }
+      ]
+    },
+    {
+      "id": "galaxy-s28-ultra-200mp-telephoto",
+      "title": "Galaxy S28 Ultra gets a 200MP telephoto camera",
+      "rating": "Rumor",
+      "categories": [
+        "samsung",
+        "android"
+      ],
+      "status": "Active",
+      "first_reported": "2026-12-30",
+      "updated": "2026-12-30",
+      "expected": "Galaxy S28 launch",
+      "claim": "Samsung is testing a 200MP telephoto sensor for the Galaxy S28 Ultra, which would give it two 200MP cameras.",
+      "why": "GalaxyClub says Samsung is testing the sensor, as reported by SamMobile. The stage of testing is unknown and the phone is more than a year away. Rumor.",
+      "sources": [
+        {
+          "name": "SamMobile (Dec 30)",
+          "url": "https://www.sammobile.com/news/galaxy-s28-ultra-two-200mp-cameras-launch-early/"
+        },
+        {
+          "name": "Android Authority (Dec 30)",
+          "url": "https://www.androidauthority.com/samsung-galaxy-s28-ultra-200mp-telephoto-camera-leak-3750912/"
+        }
+      ]
+    },
+    {
+      "id": "galaxy-book-7-nova-lake",
+      "title": "Galaxy Book 7 and Book 7 Pro use Intel Nova Lake processors",
+      "rating": "Likely",
+      "categories": [
+        "samsung",
+        "chips"
+      ],
+      "status": "Active",
+      "first_reported": "2026-12-30",
+      "updated": "2026-12-30",
+      "expected": "Not announced",
+      "claim": "Samsung's Galaxy Book 7 lineup includes a standard 14-inch model, and the Book 7 and Book 7 Pro will use Intel's next-generation Nova Lake chips.",
+      "why": "Trade records reported by SammyGuru and relayed by SamMobile list BOOK7-14 and BOOK7-PRO-16 mainboards with 'NVL' in their names. The processor interpretation comes from those abbreviations, and Samsung has not commented. Likely.",
+      "sources": [
+        {
+          "name": "SamMobile (Dec 30)",
+          "url": "https://www.sammobile.com/news/galaxy-book-7-series-could-feature-intels-next-gen-nova-lake-chips/"
+        }
+      ]
+    },
+    {
+      "id": "honor-win3-wide-flat-screen",
+      "title": "Honor Win3 is being evaluated with a wide flat screen and a cooling fan",
+      "rating": "Shaky",
+      "categories": [
+        "android",
+        "gaming"
+      ],
+      "status": "Active",
+      "first_reported": "2026-12-30",
+      "updated": "2026-12-30",
+      "expected": "Not announced",
+      "claim": "Honor is considering a wide, flat display combined with a cooling fan for its Win3 gaming phone.",
+      "why": "A single short Weibo post from tipster Smart Pikachu, relayed by GSMArena, says only that the combination is under evaluation. Shaky.",
+      "sources": [
+        {
+          "name": "GSMArena (Dec 30)",
+          "url": "https://www.gsmarena.com/honor_win3_could_pair_a_wide_flat_screen_with_a_cooling_fan-news-76106.php"
+        }
+      ]
+    },
+    {
+      "id": "tcl-oled-tvs",
+      "title": "TCL plans to launch OLED TVs",
+      "rating": "Likely",
+      "categories": [
+        "samsung"
+      ],
+      "status": "Active",
+      "first_reported": "2026-12-30",
+      "updated": "2026-12-30",
+      "expected": "Not announced",
+      "claim": "TCL is planning to enter the OLED TV market, competing with Samsung and LG.",
+      "why": "Japanese outlet AV Watch says a TCL engineer confirmed at a technology briefing that the company is planning OLED TVs, as relayed by SamMobile. TCL has published no formal announcement, timeline or specifications. Likely.",
+      "sources": [
+        {
+          "name": "SamMobile (Dec 30)",
+          "url": "https://www.sammobile.com/news/samsung-oled-tvs-could-face-tougher-competition-tcl-plans-market-entry/"
+        }
+      ]
+    },
+    {
+      "id": "redmi-note-17-aura-india-price",
+      "title": "Redmi Note 17 Aura Edition starts at Rs 35,000 to Rs 40,000 in India",
+      "rating": "Shaky",
+      "categories": [
+        "android"
+      ],
+      "status": "Active",
+      "first_reported": "2026-12-29",
+      "updated": "2026-12-30",
+      "expected": "Jan 5, 2027 (India)",
+      "claim": "The Redmi Note 17 Aura Edition will cost Rs 35,000 or Rs 40,000 for 6GB/128GB and Rs 40,000 or Rs 42,000 for 8GB/128GB in India.",
+      "why": "Abhishek Yadav gave 91mobiles two conflicting sets of prices, one from a second unnamed source. He also lists a Snapdragon 6 Gen 3, a 6.77-inch 120Hz curved AMOLED and a 5,800mAh battery. Conflicting prices make this Shaky until the Jan 5 launch.",
+      "sources": [
+        {
+          "name": "91mobiles (Dec 29)",
+          "url": "https://www.91mobiles.com/hub/redmi-note-17-aura-edition-india-price-specs-leak/"
+        }
+      ]
+    },
+    {
+      "id": "gemini-live-realtime-app-control",
+      "title": "Gemini Live controls open Android apps in real time",
+      "rating": "Rumor",
+      "categories": [
+        "ai",
+        "android"
+      ],
+      "status": "Active",
+      "first_reported": "2026-12-30",
+      "updated": "2026-12-30",
+      "expected": "Not announced",
+      "claim": "Gemini Live will be able to operate supported Android apps directly on screen while the user talks.",
+      "why": "Android Authority found a hidden 'Start Real Time Computer Use' control in version 17.88 of the Google app. It does not work yet, and Google has announced no release date. Rumor.",
+      "sources": [
+        {
+          "name": "Android Authority (Dec 29)",
+          "url": "https://www.androidauthority.com/gemini-live-real-time-android-app-voice-control-3750849/"
+        },
+        {
+          "name": "Digital Trends (Dec 30)",
+          "url": "https://www.digitaltrends.com/phones/google-gemini-live-may-soon-control-android-apps-in-real-time/"
+        }
+      ]
+    },
+    {
+      "id": "gemini-quick-share-files",
+      "title": "Gemini sends files to nearby devices through Quick Share",
+      "rating": "Rumor",
+      "categories": [
+        "ai",
+        "android"
+      ],
+      "status": "Active",
+      "first_reported": "2026-12-29",
+      "updated": "2026-12-30",
+      "expected": "Not announced",
+      "claim": "Users will be able to ask Gemini to find a file and then send up to 10 files to nearby devices using Quick Share.",
+      "why": "Android Authority found unfinished code in the Google app. Google has not announced the feature, and it may never ship. Rumor.",
+      "sources": [
+        {
+          "name": "Android Authority (Dec 29)",
+          "url": "https://www.androidauthority.com/google-gemini-quick-share-files-apk-teardown-3750654/"
+        }
+      ]
+    },
+    {
+      "id": "xiaomi-18-pro-google-notification-summaries",
+      "title": "Xiaomi 18 Pro gets Google's Gemini Nano notification summaries",
+      "rating": "Rumor",
+      "categories": [
+        "ai",
+        "android"
+      ],
+      "status": "Active",
+      "first_reported": "2026-12-30",
+      "updated": "2026-12-30",
+      "expected": "Not announced",
+      "claim": "The Xiaomi 18 Pro could become the first non-Pixel phone to offer Google's AI notification summaries, powered by Gemini Nano.",
+      "why": "Android Authority found a hidden notification summary settings page in HyperOS 4 code for the Xiaomi 18 Pro. Hidden code does not guarantee a release. Rumor.",
+      "sources": [
+        {
+          "name": "Android Authority (Dec 30)",
+          "url": "https://www.androidauthority.com/google-ai-notification-summaries-xiaomi-18-pro-apk-teardown-3750680/"
+        }
+      ]
+    },
+    {
+      "id": "iphone-home-screen-editing-changes",
+      "title": "iPhone Home Screen gets bulk app moving and a reflow toggle",
+      "rating": "Rumor",
+      "categories": [
+        "apple"
+      ],
+      "status": "Active",
+      "first_reported": "2026-12-29",
+      "updated": "2026-12-30",
+      "expected": "Not announced",
+      "claim": "Apple has tested iPhone Home Screen editing tools, including selecting and moving several apps at once and a toggle that stops other apps from shifting to fill gaps.",
+      "why": "Leaker pdfu found ten unreleased Home Screen changes in iOS 27 code, reported by 9to5Mac. The features were tested in early betas and never released, and Apple may abandon them. Rumor.",
+      "sources": [
+        {
+          "name": "9to5Mac (Dec 29)",
+          "url": "https://9to5mac.com/2026/12/29/new-home-screen-changes-in-the-works-for-iphone-per-leak/"
+        }
+      ]
+    },
+    {
+      "id": "one-ui-9-5-framing-multiselect-text",
+      "title": "One UI 9.5 adds one-tap framing suggestions and multi-part text copying",
+      "rating": "Likely",
+      "categories": [
+        "samsung",
+        "android",
+        "ai"
+      ],
+      "status": "Active",
+      "first_reported": "2026-12-29",
+      "updated": "2026-12-30",
+      "expected": "One UI 9.5",
+      "claim": "One UI 9.5 will add Suggest framing for photos and let users copy text from several separate parts of a photo.",
+      "why": "Tutorials for both features appeared in Samsung's own Tips app, reported by GSMArena and Android Police. Samsung has not formally announced them, but its own software is strong evidence. Likely.",
+      "sources": [
+        {
+          "name": "Android Police (Dec 29)",
+          "url": "https://www.androidpolice.com/samsung-one-ui-9-5-features-leak/"
+        },
+        {
+          "name": "GSMArena (Dec 29)",
+          "url": "https://www.gsmarena.com/one_ui_95_to_get_suggest_framing_and_multiselect_for_text_in_photos-news-76092.php"
+        }
+      ]
+    },
+    {
+      "id": "galaxy-s27-samsung-email-bookings",
+      "title": "Galaxy S27 surfaces bookings and events from Samsung Email",
+      "rating": "Likely",
+      "categories": [
+        "samsung",
+        "android",
+        "ai"
+      ],
+      "status": "Active",
+      "first_reported": "2026-12-30",
+      "updated": "2026-12-30",
+      "expected": "Galaxy S27 launch",
+      "claim": "With the user's permission, Samsung Email will share dates, places and reservation numbers so Galaxy AI can suggest actions and reminders about bookings and events.",
+      "why": "Android Authority reported the feature, and SammyGuru found a consent screen in Samsung Email 6.2.17.2 with code referencing the Galaxy S27 series. Samsung has not announced it. Likely.",
+      "sources": [
+        {
+          "name": "Android Authority (Dec 30)",
+          "url": "https://www.androidauthority.com/samsung-email-galaxy-s27-now-brief-nudge-leak-3750954/"
+        },
+        {
+          "name": "SammyGuru (Dec 30)",
+          "url": "https://sammyguru.com/galaxy-s27-samsung-email-bookings-appointments/"
         }
       ]
     }

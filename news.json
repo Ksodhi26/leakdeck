@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T14:26:03Z",
+ "updated": "2026-12-31T20:31:41Z",
  "sources": [
   "9to5Google",
   "9to5Mac",
@@ -22,6 +22,669 @@
  ],
  "count": 600,
  "items": [
+  {
+   "id": "d46d649f31ad",
+   "title": "I calibrated my PETG in OrcaSlicer, and the difference only showed when I printed faster",
+   "url": "https://www.xda-developers.com/calibrated-petg-in-orcaslicer-difference-only-showed-when-sped-up/",
+   "source": "XDA Developers",
+   "published": "2026-12-31T20:30:22Z",
+   "categories": [],
+   "rumor": false
+  },
+  {
+   "id": "72c3bb0d437f",
+   "title": "Apple pushes back as OpenAI seeks more time to turn over documents",
+   "url": "https://9to5mac.com/2026/12/31/apple-pushes-back-as-openai-seeks-more-time-to-turn-over-documents/",
+   "source": "9to5Mac",
+   "published": "2026-12-31T20:27:31Z",
+   "categories": [
+    "ai",
+    "apple"
+   ],
+   "rumor": false
+  },
+  {
+   "id": "5b7884665858",
+   "title": "Gemini Live may soon control your Android apps mid-conversation",
+   "url": "https://www.androidpolice.com/gemini-live-android-app-control/",
+   "source": "Android Police",
+   "published": "2026-12-31T20:09:50Z",
+   "categories": [
+    "ai",
+    "android"
+   ],
+   "rumor": true
+  },
+  {
+   "id": "c29de30ff8db",
+   "title": "Security Bite Podcast: 2026 recap, the biggest stories in Apple security and privacy",
+   "url": "https://9to5mac.com/2026/12/31/security-bite-podcast-2026-recap-the-biggest-stories-in-apple-security-and-privacy/",
+   "source": "9to5Mac",
+   "published": "2026-12-31T20:03:56Z",
+   "categories": [
+    "apple"
+   ],
+   "rumor": false
+  },
+  {
+   "id": "c5ef1aef023f",
+   "title": "DuckStation makes PS1 games look like remasters, and it runs on almost anything",
+   "url": "https://www.xda-developers.com/duckstation-remasters-ps1-games-and-it-runs-on-almost-every-platform/",
+   "source": "XDA Developers",
+   "published": "2026-12-31T20:00:22Z",
+   "categories": [
+    "gaming"
+   ],
+   "rumor": false
+  },
+  {
+   "id": "4dbe65685a8d",
+   "title": "Do Not Disturb isn't enough when I need to disappear; Ghost Mode does the job",
+   "url": "https://www.androidpolice.com/ghost-mode-call-blocking/",
+   "source": "Android Police",
+   "published": "2026-12-31T20:00:17Z",
+   "categories": [
+    "android"
+   ],
+   "rumor": false
+  },
+  {
+   "id": "d3a9620f6ec9",
+   "title": "NSA, CISA, and NIST confirm AI discovered weaknesses in public-key cryptography — US government urges immediate mitigation as Chrome and Firefox prepare to drop P-256 certificates by March 2027",
+   "url": "https://www.tomshardware.com/tech-industry/cyber-security/nsa-cisa-and-nist-confirm-ai-discovered-weaknesses-in-public-key-cryptography-us-government-urges-immediate-mitigation-as-chrome-and-firefox-prepare-to-drop-p-256-certificates-by-march-2027",
+   "source": "Tom's Hardware",
+   "published": "2026-12-31T19:52:04Z",
+   "categories": [
+    "ai"
+   ],
+   "rumor": false
+  },
+  {
+   "id": "a9f70c4f6eef",
+   "title": "I typed my ISP router's model number into a public security database, and it listed ten known flaws I didn't know were present",
+   "url": "https://www.xda-developers.com/isp-router-model-number-known-security-flaws/",
+   "source": "XDA Developers",
+   "published": "2026-12-31T19:30:23Z",
+   "categories": [],
+   "rumor": false
+  },
+  {
+   "id": "a1e8725328a2",
+   "title": "AI is coming up with math that even experts find strange",
+   "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+   "source": "TechCrunch",
+   "published": "2026-12-31T19:27:58Z",
+   "categories": [
+    "ai"
+   ],
+   "rumor": false
+  },
+  {
+   "id": "fa8c4f6cae63",
+   "title": "Anthropic is under fire again as it’s accused of sending plaintext Claude conversation titles to a third party",
+   "url": "https://www.xda-developers.com/anthropic-is-under-fire-again-as-its-accused-of-sending-plaintext-conversation-titles-to-athird-party/",
+   "source": "XDA Developers",
+   "published": "2026-12-31T19:27:37Z",
+   "categories": [
+    "ai"
+   ],
+   "rumor": false
+  },
+  {
+   "id": "0a70bc0c5bc6",
+   "title": "Car Keys in Apple Wallet rolling out for two major new vehicle brands",
+   "url": "https://9to5mac.com/2026/12/31/car-keys-in-apple-wallet-rolling-out-for-two-major-new-vehicle-brands/",
+   "source": "9to5Mac",
+   "published": "2026-12-31T19:26:08Z",
+   "categories": [
+    "apple"
+   ],
+   "rumor": false
+  },
+  {
+   "id": "0cb1bc3a7bb9",
+   "title": "What made California storms bad enough to postpone the Rose Parade",
+   "url": "https://www.theverge.com/news/1063877/california-storms-el-nino-rose-parade-new-year",
+   "source": "The Verge",
+   "published": "2026-12-31T19:24:54Z",
+   "categories": [],
+   "rumor": false
+  },
+  {
+   "id": "94014a43df3a",
+   "title": "EV Charging Is Set To Improve In A Big Way In 2027. Here’s How",
+   "url": "https://insideevs.com/news/820589/ev-charging-improves-in-2027/",
+   "source": "InsideEVs",
+   "published": "2026-12-31T19:24:47Z",
+   "categories": [
+    "evs"
+   ],
+   "rumor": false
+  },
+  {
+   "id": "2e9a34c258ca",
+   "title": "Nice work if you can get it — Samsung semiconductor employees receive a 100% bonus on their base salary for the second half-year in a row",
+   "url": "https://www.techradar.com/pro/nice-work-if-you-can-get-it-samsung-semiconductor-employees-receive-a-100-bonus-on-their-base-salary-for-the-second-half-year-in-a-row",
+   "source": "TechRadar",
+   "published": "2026-12-31T19:20:00Z",
+   "categories": [
+    "android",
+    "chips",
+    "samsung"
+   ],
+   "rumor": false
+  },
+  {
+   "id": "4b454f90012e",
+   "title": "HP OMEN Transcend 14 with an Intel Core Ultra 9, 32GB RAM, and a RTX 5070 is $1,000 off",
+   "url": "https://www.xda-developers.com/hp-omen-transcend-14-is-now-189999/",
+   "source": "XDA Developers",
+   "published": "2026-12-31T19:18:22Z",
+   "categories": [
+    "chips",
+    "gaming"
+   ],
+   "rumor": false
+  },
+  {
+   "id": "8827a8c8d7e2",
+   "title": "Honor confirms its wide foldable will debut at MWC 2027",
+   "url": "https://9to5google.com/2026/12/31/honor-confirms-its-wide-foldable-will-debut-at-mwc-2027/",
+   "source": "9to5Google",
+   "published": "2026-12-31T19:09:24Z",
+   "categories": [
+    "android"
+   ],
+   "rumor": false
+  },
+  {
+   "id": "c77e9a062024",
+   "title": "Meta’s AI chief apologizes for calling humans ‘so stupid’ and saying AI giants will hollow out the economy — apology comes after backlash from leaked audio",
+   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/metas-ai-chief-called-humans-so-stupid-and-said-ai-giants-will-hollow-out-the-economy-he-now-apologizes-after-backlash-from-leaked-audio",
+   "source": "Tom's Hardware",
+   "published": "2026-12-31T19:07:12Z",
+   "categories": [
+    "ai"
+   ],
+   "rumor": true
+  },
+  {
+   "id": "935db1f4ef7e",
+   "title": "I ran a 422-billion-parameter model on my mini PC by streaming it off the SSD, and learned a few things along the way",
+   "url": "https://www.xda-developers.com/422-billion-parameter-model-on-my-mini-pc/",
+   "source": "XDA Developers",
+   "published": "2026-12-31T19:00:22Z",
+   "categories": [
+    "chips"
+   ],
+   "rumor": false
+  },
+  {
+   "id": "ea693e446f60",
+   "title": "What's on Your Apple Wish List for 2027?",
+   "url": "https://www.macrumors.com/guide/2027-apple-wishlist/",
+   "source": "MacRumors",
+   "published": "2026-12-31T18:57:10Z",
+   "categories": [
+    "apple"
+   ],
+   "rumor": false
+  },
+  {
+   "id": "e84c14cdce51",
+   "title": "I swapped Pixel Launcher for this minimalist alternative; now my phone is less addictive",
+   "url": "https://www.androidpolice.com/i-swapped-pixel-launcher-for-this-minimalist-alternative-and-my-phone-is-less-addictive/",
+   "source": "Android Police",
+   "published": "2026-12-31T18:45:17Z",
+   "categories": [
+    "android"
+   ],
+   "rumor": false
+  },
+  {
+   "id": "c57f99f01f8a",
+   "title": "HBO Max, Paramount+ subscribers can now access select shows from both streamers",
+   "url": "https://9to5mac.com/2026/12/31/hbo-max-paramount-subscribers-can-now-access-select-shows-from-both-streamers/",
+   "source": "9to5Mac",
+   "published": "2026-12-31T18:42:12Z",
+   "categories": [
+    "apple"
+   ],
+   "rumor": false
+  },
+  {
+   "id": "82a2add4a3e1",
+   "title": "I stopped tracking my life. [Video]",
+   "url": "https://www.androidpolice.com/video/i-stopped-tracking-my-life-video/",
+   "source": "Android Police",
+   "published": "2026-12-31T18:34:17Z",
+   "categories": [
+    "android"
+   ],
+   "rumor": false
+  },
+  {
+   "id": "0ad4a24ff08d",
+   "title": "2026 Winners and losers: Motorola",
+   "url": "https://www.gsmarena.com/2026_winners_and_losers_motorola-news-75930.php",
+   "source": "GSMArena",
+   "published": "2026-12-31T18:33:02Z",
+   "categories": [
+    "android"
+   ],
+   "rumor": false
+  },
+  {
+   "id": "158b53ee7e8c",
+   "title": "Samsung's Galaxy Z TriFold 2 could finally be practical to use one-handed",
+   "url": "https://www.androidpolice.com/samsung-galaxy-z-trifold-2-design/",
+   "source": "Android Police",
+   "published": "2026-12-31T18:32:45Z",
+   "categories": [
+    "android",
+    "samsung"
+   ],
+   "rumor": true
+  },
+  {
+   "id": "063d60a970fe",
+   "title": "Disney pulls its Star Wars app for iPhone and iPad after 11 years",
+   "url": "https://9to5mac.com/2026/12/31/disney-pulls-star-wars-app-iphone-ipad/",
+   "source": "9to5Mac",
+   "published": "2026-12-31T18:31:52Z",
+   "categories": [
+    "apple"
+   ],
+   "rumor": false
+  },
+  {
+   "id": "35754155937f",
+   "title": "Windows keeps a record of every time your Wi-Fi disconnects, and one command lets you see it",
+   "url": "https://www.xda-developers.com/windows-keeps-record-of-every-time-wi-fi-disconnects-and-one-command-lets-you-see-it/",
+   "source": "XDA Developers",
+   "published": "2026-12-31T18:30:22Z",
+   "categories": [
+    "chips"
+   ],
+   "rumor": false
+  },
+  {
+   "id": "787488f77b6e",
+   "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
+   "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
+   "source": "TechCrunch",
+   "published": "2026-12-31T18:30:00Z",
+   "categories": [
+    "ai"
+   ],
+   "rumor": false
+  },
+  {
+   "id": "7830c6490705",
+   "title": "GMKtec's NucBox M2 Pro S drops $150 and features a Intel i7 and 1TB SSD",
+   "url": "https://www.xda-developers.com/a-1-tb-ssd-and-i7-processor-for-49997-gmktecs-nucbox-m2-pro-s-is-150-off/",
+   "source": "XDA Developers",
+   "published": "2026-12-31T18:29:37Z",
+   "categories": [
+    "apple",
+    "chips"
+   ],
+   "rumor": false
+  },
+  {
+   "id": "87453d3dae6f",
+   "title": "Now's your chance to grab HTC's Vive Eagle AI glasses as they drop to $196",
+   "url": "https://www.androidpolice.com/htcs-vive-eagle-ai-glasses-as-they-drop-to-196/",
+   "source": "Android Police",
+   "published": "2026-12-31T18:22:15Z",
+   "categories": [
+    "ai",
+    "android"
+   ],
+   "rumor": false
+  },
+  {
+   "id": "4050bef793ae",
+   "title": "Oracle’s $43 billion Michigan data center has 12-year tax break halted — Judge orders freeze just two days before it would have taken effect",
+   "url": "https://www.tomshardware.com/tech-industry/data-centers/oracles-usd43-billion-michigan-data-center-has-12-year-tax-break-halted-judge-orders-freeze-just-two-days-before-it-would-have-taken-effect",
+   "source": "Tom's Hardware",
+   "published": "2026-12-31T18:10:58Z",
+   "categories": [],
+   "rumor": false
+  },
+  {
+   "id": "44c23163b433",
+   "title": "I flashed ESPHome onto my cheap Tuya smart plugs over Wi-Fi, no soldering or screwdriver needed",
+   "url": "https://www.xda-developers.com/flashed-esphome-cheap-tuya-smart-plugs-over-wi-fi-no-soldering-or-screwdriver/",
+   "source": "XDA Developers",
+   "published": "2026-12-31T18:00:22Z",
+   "categories": [],
+   "rumor": false
+  },
+  {
+   "id": "8f1d51ddcc50",
+   "title": "This free app cleared 15GB of cache from my Android phone without manual steps",
+   "url": "https://www.androidpolice.com/app-cache-clear-clearfix-storage-space/",
+   "source": "Android Police",
+   "published": "2026-12-31T18:00:17Z",
+   "categories": [
+    "android"
+   ],
+   "rumor": false
+  },
+  {
+   "id": "97c5acecf981",
+   "title": "How to Schedule New Year's Messages for Midnight on Your iPhone",
+   "url": "https://www.macrumors.com/2026/12/31/how-to-schedule-new-years-messages-for-midnight-on-your-iphone/",
+   "source": "MacRumors",
+   "published": "2026-12-31T18:00:12Z",
+   "categories": [
+    "apple"
+   ],
+   "rumor": false
+  },
+  {
+   "id": "c46aacd112d7",
+   "title": "5 free diagnostic apps any PC owner can use",
+   "url": "https://www.engadget.com/2356541/free-diagnostic-apps-pc-owners-can-use/",
+   "source": "Engadget",
+   "published": "2026-12-31T17:45:00Z",
+   "categories": [
+    "chips"
+   ],
+   "rumor": false
+  },
+  {
+   "id": "def1b9fd0f46",
+   "title": "I found a tool that promises to \"de-Claude\" websites, so I gave it one built by Claude Code",
+   "url": "https://www.xda-developers.com/found-a-tool-that-promises-to-de-claude-websites-so-gave-it-one-built-by-claude-code/",
+   "source": "XDA Developers",
+   "published": "2026-12-31T17:39:02Z",
+   "categories": [
+    "ai"
+   ],
+   "rumor": false
+  },
+  {
+   "id": "ffb344b787be",
+   "title": "Claude users sue Anthropic over hidden ‘Umber Finch’ scanning software that functioned as spyware — proposed classes cover Free, Pro, Max, and Ultra accounts checked between December 15 and 27",
+   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/claude-users-sue-anthropic-over-hidden-umber-finch-scanning-software-that-functioned-as-spyware-proposed-classes-cover-free-pro-max-and-ultra-accounts-checked-between-december-15-and-27",
+   "source": "Tom's Hardware",
+   "published": "2026-12-31T17:32:23Z",
+   "categories": [
+    "ai"
+   ],
+   "rumor": false
+  },
+  {
+   "id": "e034d80046e4",
+   "title": "Why You Should Update Your iPhone Software Before the New Year",
+   "url": "https://www.macrumors.com/2026/12/31/why-should-update-iphone-before-new-year/",
+   "source": "MacRumors",
+   "published": "2026-12-31T17:16:37Z",
+   "categories": [
+    "apple"
+   ],
+   "rumor": false
+  },
+  {
+   "id": "dd440ffd2682",
+   "title": "iOS 27.4 features and later: Here’s what Apple has announced is coming",
+   "url": "https://9to5mac.com/2026/12/31/ios-27-4-features-and-later-heres-what-apple-has-announced-is-coming/",
+   "source": "9to5Mac",
+   "published": "2026-12-31T17:10:35Z",
+   "categories": [
+    "apple"
+   ],
+   "rumor": false
+  },
+  {
+   "id": "2fbf9bad8064",
+   "title": "High-NA EUV unlocks curved chip interconnects that improve chip frequencies",
+   "url": "https://www.tomshardware.com/tech-industry/semiconductors/high-na-euv-unlocks-curved-chip-interconnects-that-improve-chip-frequencies-early-imec-design-study-demonstrates-2-5-percent-frequency-gain-on-1nm-class-process",
+   "source": "Tom's Hardware",
+   "published": "2026-12-31T17:00:00Z",
+   "categories": [
+    "chips"
+   ],
+   "rumor": false
+  },
+  {
+   "id": "a343bc12334b",
+   "title": "2026 was meant to be the year of Linux, but I reckon 2027 will be the year Windows gets its mojo back",
+   "url": "https://www.pcgamer.com/software/operating-systems/2026-was-meant-to-be-the-year-of-linux-but-i-reckon-2027-will-be-the-year-windows-gets-its-mojo-back/",
+   "source": "PC Gamer",
+   "published": "2026-12-31T17:00:00Z",
+   "categories": [
+    "chips",
+    "gaming"
+   ],
+   "rumor": false
+  },
+  {
+   "id": "ff8be4af3096",
+   "title": "What macOS Would Look Like if Apple Had Bought Be Instead of NeXT",
+   "url": "https://www.macrumors.com/2026/12/31/what-macos-would-look-like-if-apple-bought-be/",
+   "source": "MacRumors",
+   "published": "2026-12-31T16:51:37Z",
+   "categories": [
+    "apple"
+   ],
+   "rumor": false
+  },
+  {
+   "id": "6140690fdfea",
+   "title": "Windows NT 4.0 runs natively on PlayStation 2 with open-source ps2nt firmware",
+   "url": "https://www.tomshardware.com/video-games/retro-gaming/windows-nt-4-0-runs-natively-on-playstation-2-with-open-source-ps2nt-firmware-shareware-titles-like-doom-work-after-rebuilding-their-source-code-for-mips-emotionengine-cpu",
+   "source": "Tom's Hardware",
+   "published": "2026-12-31T16:47:27Z",
+   "categories": [
+    "chips",
+    "gaming"
+   ],
+   "rumor": false
+  },
+  {
+   "id": "f680b17f1f2b",
+   "title": "Missed Out at Christmas? (RED) AirPods Max 2 $100 Discount is Back",
+   "url": "https://www.macrumors.com/2026/12/31/airpods-max-2-100-back/",
+   "source": "MacRumors",
+   "published": "2026-12-31T16:34:58Z",
+   "categories": [
+    "apple"
+   ],
+   "rumor": false
+  },
+  {
+   "id": "1552aef54c43",
+   "title": "Apple Declares the Last 15-Inch MacBook Pro Obsolete",
+   "url": "https://www.macrumors.com/2026/12/31/apple-declares-last-15-inch-macbook-pro-obsolete/",
+   "source": "MacRumors",
+   "published": "2026-12-31T16:29:59Z",
+   "categories": [
+    "apple"
+   ],
+   "rumor": false
+  },
+  {
+   "id": "cb2b0aed7486",
+   "title": "Whistleblower claims Supermicro CEO knew about bribes in AI GPU smuggling scheme",
+   "url": "https://www.tomshardware.com/tech-industry/policy/whistleblower-claims-supermicro-ceo-knew-about-bribes-in-ai-gpu-smuggling-scheme-nvidia-inspector-allegedly-paid-off-while-middlemen-offered-colleagues-up-to-usd100-000-to-look-the-other-way-as-illicit-sales-continued-for-years",
+   "source": "Tom's Hardware",
+   "published": "2026-12-31T16:12:36Z",
+   "categories": [
+    "ai",
+    "chips"
+   ],
+   "rumor": false
+  },
+  {
+   "id": "2140681fa1f8",
+   "title": "Apple Card is moving to Chase soon, here’s what we know",
+   "url": "https://9to5mac.com/2026/12/31/apple-card-is-moving-to-chase-heres-everything-we-know/",
+   "source": "9to5Mac",
+   "published": "2026-12-31T16:08:00Z",
+   "categories": [
+    "apple"
+   ],
+   "rumor": false
+  },
+  {
+   "id": "1fb356d0c2b7",
+   "title": "iCloud+ has new perk in iOS 27 if you pay for more storage",
+   "url": "https://9to5mac.com/2026/12/31/icloud-has-new-perk-in-ios-27-if-you-pay-for-more-storage/",
+   "source": "9to5Mac",
+   "published": "2026-12-31T16:07:38Z",
+   "categories": [
+    "apple"
+   ],
+   "rumor": false
+  },
+  {
+   "id": "7534e8cc1c4e",
+   "title": "WhatsApp to Make Lost Photos and Links Easier to Find",
+   "url": "https://www.macrumors.com/2026/12/31/whatsapp-make-lost-photos-and-links-easier-to-find/",
+   "source": "MacRumors",
+   "published": "2026-12-31T16:06:29Z",
+   "categories": [
+    "apple"
+   ],
+   "rumor": false
+  },
+  {
+   "id": "0290c50dbd55",
+   "title": "Microsoft wants to take security software out of the Windows Kernel, but will that just raise a whole new world of problems?",
+   "url": "https://www.techradar.com/pro/microsoft-wants-to-take-security-software-out-of-the-windows-kernel-but-will-that-just-raise-a-whole-new-world-of-problems",
+   "source": "TechRadar",
+   "published": "2026-12-31T16:05:00Z",
+   "categories": [
+    "chips"
+   ],
+   "rumor": false
+  },
+  {
+   "id": "ec2398aaafed",
+   "title": "Galaxy Buds Active, Galaxy Studio, and Galaxy Watch Ultra2 Golf Edition leak from all angles",
+   "url": "https://www.gsmarena.com/galaxy_buds_active_galaxy_studio_and_galaxy_watch_ultra2_golf_edition_leak_from_all_angles-news-76134.php",
+   "source": "GSMArena",
+   "published": "2026-12-31T16:01:02Z",
+   "categories": [
+    "android",
+    "samsung"
+   ],
+   "rumor": true
+  },
+  {
+   "id": "2cbc7003577b",
+   "title": "I stopped asking ChatGPT the same questions every week; I automated them instead",
+   "url": "https://www.androidpolice.com/i-stopped-asking-chatgpt-same-questions-automated-them-instead/",
+   "source": "Android Police",
+   "published": "2026-12-31T16:00:17Z",
+   "categories": [
+    "ai",
+    "android"
+   ],
+   "rumor": false
+  },
+  {
+   "id": "ca13707d62a3",
+   "title": "Lexar NQ780 2TB SSD review: Fast enough, but steep pricing",
+   "url": "https://www.tomshardware.com/pc-components/ssds/lexar-nq780-2tb-ssd-review",
+   "source": "Tom's Hardware",
+   "published": "2026-12-31T16:00:00Z",
+   "categories": [
+    "chips"
+   ],
+   "rumor": false
+  },
+  {
+   "id": "e418caa208db",
+   "title": "Samsung may keep Galaxy S27 prices flat, even with memory costs rising",
+   "url": "https://www.androidpolice.com/samsung-galaxy-s27-price/",
+   "source": "Android Police",
+   "published": "2026-12-31T15:56:21Z",
+   "categories": [
+    "android",
+    "chips",
+    "samsung"
+   ],
+   "rumor": true
+  },
+  {
+   "id": "abec3f6682d5",
+   "title": "Tesla Is Now Building Over A Million Cars Per Year In China",
+   "url": "https://insideevs.com/news/820541/tesla-china-one-million-cars/",
+   "source": "InsideEVs",
+   "published": "2026-12-31T15:46:38Z",
+   "categories": [
+    "evs"
+   ],
+   "rumor": false
+  },
+  {
+   "id": "94bac7b6761c",
+   "title": "This Hollywood actress helped pave the way for Wi-Fi and Bluetooth",
+   "url": "https://www.engadget.com/2356528/hedy-lamarr-hollywood-actress-invented-wifi-bluetooth/",
+   "source": "Engadget",
+   "published": "2026-12-31T15:45:00Z",
+   "categories": [],
+   "rumor": false
+  },
+  {
+   "id": "23ded265a434",
+   "title": "iPhone 20 Pro’s new leaks cover all-glass design, MagSafe change",
+   "url": "https://9to5mac.com/2026/12/31/iphone-20-pros-new-leaks-cover-all-glass-design-magsafe-change/",
+   "source": "9to5Mac",
+   "published": "2026-12-31T15:25:28Z",
+   "categories": [
+    "apple"
+   ],
+   "rumor": true
+  },
+  {
+   "id": "1e1f725356d4",
+   "title": "Second Payouts Begin From Apple's $95 Million Siri Privacy Settlement",
+   "url": "https://www.macrumors.com/2026/12/31/second-payouts-begin-apple-siri-privacy-settlement/",
+   "source": "MacRumors",
+   "published": "2026-12-31T15:04:13Z",
+   "categories": [
+    "apple"
+   ],
+   "rumor": false
+  },
+  {
+   "id": "ae1c2493196e",
+   "title": "I tested these Xreal glasses with my Pixel and MacBook, and I'll never travel without them again",
+   "url": "https://www.androidpolice.com/i-tested-xreal-1pro-plus-smart-glasses-with-pixel-macbook/",
+   "source": "Android Police",
+   "published": "2026-12-31T15:00:18Z",
+   "categories": [
+    "android",
+    "apple"
+   ],
+   "rumor": false
+  },
+  {
+   "id": "a38ea3bd27f4",
+   "title": "PC Gamer indie fanatic Jody Macgregor's top 10 games of 2026",
+   "url": "https://www.pcgamer.com/games/pc-gamer-indie-fanatic-jody-macgregors-top-10-games-of-2026/",
+   "source": "PC Gamer",
+   "published": "2026-12-31T14:55:00Z",
+   "categories": [
+    "chips",
+    "gaming"
+   ],
+   "rumor": false
+  },
+  {
+   "id": "d731662a1a68",
+   "title": "Get 44% off an Anycubic Kobra 4 3D printer with a four-color filament unit, now $279",
+   "url": "https://www.tomshardware.com/3d-printing/get-44-percent-off-an-anycubic-kobra-4-3d-printer-with-a-four-color-filament-unit-now-usd279-snap-up-this-entry-level-printer-deal-in-a-limited-time-new-year-sale",
+   "source": "Tom's Hardware",
+   "published": "2026-12-31T14:43:40Z",
+   "categories": [],
+   "rumor": false
+  },
   {
    "id": "67630cc3e8d1",
    "title": "iPhone users begin receiving new payout from $95 million Siri settlement",
@@ -6505,729 +7168,6 @@
    "categories": [],
    "rumor": false,
    "summary": "Four open-source community projects illustrate how volunteer developers can improve on or outlast the original creators' work."
-  },
-  {
-   "id": "41cc281757a9",
-   "title": "How to Return an Apple Christmas Gift Without a Receipt",
-   "url": "https://www.macrumors.com/2026/12/28/how-to-return-apple-gift-without-receipt/",
-   "source": "MacRumors",
-   "published": "2026-12-28T21:00:12Z",
-   "categories": [
-    "apple"
-   ],
-   "rumor": false,
-   "summary": "Eligible Apple gifts without a receipt can be checked for return using the device's serial number, while purchases from other retailers must go back to that store."
-  },
-  {
-   "id": "8c4636dc8cfc",
-   "title": "Don't throw away your old Fitbit: Here's what still works after the Google Health switch",
-   "url": "https://www.engadget.com/2354155/dont-throw-away-your-old-fitbit/",
-   "source": "Engadget",
-   "published": "2026-12-28T21:00:00Z",
-   "categories": [
-    "android"
-   ],
-   "rumor": false,
-   "summary": "Older Fitbit devices still record steps, sleep and heart rate in Google Health, though some newer health features are unavailable on them."
-  },
-  {
-   "id": "f6c0f1ee01fc",
-   "title": "One UI 9.5 could let you trace your photos’ history from the moment they’re taken",
-   "url": "https://www.androidauthority.com/samsung-one-ui-9-5-content-credentials-photo-voice-history-3750323/",
-   "source": "Android Authority",
-   "published": "2026-12-28T20:54:59Z",
-   "categories": [
-    "android",
-    "samsung"
-   ],
-   "rumor": true,
-   "summary": "One UI 9.5 may attach signed Content Credentials to all camera photos and voice recordings, letting users trace their origin and later edits."
-  },
-  {
-   "id": "89c3b295c9f2",
-   "title": "My MX Master 4 is even better now with this TextSniper shortcut",
-   "url": "https://9to5mac.com/2026/12/28/my-mx-master-4-is-even-better-now-with-this-textsniper-shortcut/",
-   "source": "9to5Mac",
-   "published": "2026-12-28T20:50:38Z",
-   "categories": [
-    "apple"
-   ],
-   "rumor": false,
-   "summary": "Mapping a Logitech MX Master 4 button to TextSniper gives one Mac user a quick way to copy text from anywhere on screen."
-  },
-  {
-   "id": "a611fae6a97a",
-   "title": "Galaxy Studio leak shows Samsung's plain, portable answer to AirPods Max",
-   "url": "https://www.androidpolice.com/samsung-galaxy-studio-rumors-airpods-max-2-rival/",
-   "source": "Android Police",
-   "published": "2026-12-28T20:42:19Z",
-   "categories": [
-    "android",
-    "apple",
-    "samsung"
-   ],
-   "rumor": true,
-   "summary": "Leaks show Samsung's understated Galaxy Studio over-ear headphones, positioned against Apple's AirPods Max, alongside new earbuds aimed at workouts."
-  },
-  {
-   "id": "c7432ebaf234",
-   "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
-   "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
-   "source": "TechCrunch",
-   "published": "2026-12-28T20:33:01Z",
-   "categories": [
-    "ai"
-   ],
-   "rumor": false,
-   "summary": "An investor and two executives advise AI startup founders on competing as OpenAI and Anthropic expand into their product areas."
-  },
-  {
-   "id": "892f73b0636a",
-   "title": "US Navy highlights benefits of shipboard 3D printing for mission readiness — onboard workshops can make critical parts in hours, avoiding weeks-long waits for traditional logistics supply chains",
-   "url": "https://www.tomshardware.com/3d-printing/us-navy-highlights-benefits-of-shipboard-3d-printing-for-mission-readiness-onboard-workshops-can-make-critical-parts-in-hours-avoiding-weeks-long-waits-for-traditional-logistics-supply-chains",
-   "source": "Tom's Hardware",
-   "published": "2026-12-28T20:30:49Z",
-   "categories": [],
-   "rumor": false,
-   "summary": "The US Navy says onboard 3D printers have helped ships produce a variety of important replacement parts within hours."
-  },
-  {
-   "id": "d7aa90dc2d97",
-   "title": "A $5 ESP32 found my Wi-Fi dead zone faster than any app on my phone",
-   "url": "https://www.xda-developers.com/5-esp32-found-wi-fi-dead-zone-faster-than-any-app-on-phone/",
-   "source": "XDA Developers",
-   "published": "2026-12-28T20:30:22Z",
-   "categories": [],
-   "rumor": false,
-   "summary": "A writer built a Wi-Fi signal tester from a $5 ESP32 board to locate weak coverage on a specific wireless band."
-  },
-  {
-   "id": "d83f02398a33",
-   "title": "Chevy’s bigger electric SUV could be running out of time",
-   "url": "https://electrek.co/2026/12/28/chevys-bigger-electric-suv-could-be-running-out-of-time/",
-   "source": "Electrek",
-   "published": "2026-12-28T20:22:21Z",
-   "categories": [
-    "evs"
-   ],
-   "rumor": true,
-   "summary": "The future of the Chevrolet Blazer EV, including its 615-horsepower version, looks uncertain as General Motors' electric strategy evolves."
-  },
-  {
-   "id": "dce997e1572b",
-   "title": "Redmi starts teasing the A8 Pro 5G, here's when it will launch",
-   "url": "https://www.gsmarena.com/redmi_starts_teasing_the_a8_pro_5g_heres_when_it_will_launch-news-76082.php",
-   "source": "GSMArena",
-   "published": "2026-12-28T20:21:02Z",
-   "categories": [
-    "android"
-   ],
-   "rumor": false,
-   "summary": "Redmi will launch the A8 Pro 5G in India on January 11 and is switching the budget phone to a Snapdragon processor."
-  },
-  {
-   "id": "aa81b7d7d9bc",
-   "title": "Ireland just broke its wind power record – but there’s a catch",
-   "url": "https://electrek.co/2026/12/28/ireland-just-broke-its-wind-power-record-but-theres-a-catch/",
-   "source": "Electrek",
-   "published": "2026-12-28T20:20:12Z",
-   "categories": [
-    "evs"
-   ],
-   "rumor": false,
-   "summary": "Irish wind farms set a generation record of 3,906 MW on December 18, but the country's grid still cannot absorb all the wind power available."
-  },
-  {
-   "id": "bcdfed64b847",
-   "title": "AYANEO’s spiritual Xperia Play successor opens Kickstarter pledges next month",
-   "url": "https://www.androidauthority.com/ayaneo-pocket-play-orders-3750311/",
-   "source": "Android Authority",
-   "published": "2026-12-28T20:19:28Z",
-   "categories": [
-    "android"
-   ],
-   "rumor": false,
-   "summary": "AYANEO says its Pocket Play gaming phone, coming to Kickstarter in January, will use a MediaTek MT8893 chip and slide-out controls."
-  },
-  {
-   "id": "90992046b94e",
-   "title": "Samsung’s latest 200MP camera sensor is 40% larger than the one in the Galaxy S26 Ultra",
-   "url": "https://9to5google.com/2026/12/28/samsungs-latest-200mp-camera-sensor-is-40-larger-than-the-one-in-the-galaxy-s26-ultra/",
-   "source": "9to5Google",
-   "published": "2026-12-28T20:11:42Z",
-   "categories": [
-    "android",
-    "samsung"
-   ],
-   "rumor": false,
-   "summary": "Samsung's ISOCELL HPU is a 200MP sensor with a 40 percent larger size than the Galaxy S26 Ultra's and supports video at 360 frames per second."
-  },
-  {
-   "id": "60c2fa4aceac",
-   "title": "The Jellyfin music app I’ve always wanted turns my Pixel's look into Windows Phone",
-   "url": "https://www.xda-developers.com/the-jellyfin-music-app-ive-always-wanted-turns-my-pixel-look-into-windows-phone/",
-   "source": "XDA Developers",
-   "published": "2026-12-28T20:00:22Z",
-   "categories": [
-    "android",
-    "chips"
-   ],
-   "rumor": false,
-   "summary": "Jellybox gives self-hosted Jellyfin music libraries an Android player styled after Windows Phone."
-  },
-  {
-   "id": "13ed3187de75",
-   "title": "AI-powered traffic lights cause gridlock in Montréal suburb during holiday shopping rush — city officials claim traffic volume overwhelmed system undergoing pilot program",
-   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-powered-traffic-lights-cause-gridlock-in-montreal-suburb-during-holiday-shopping-rush-city-officials-claim-traffic-volume-overwhelmed-system-undergoing-pilot-program",
-   "source": "Tom's Hardware",
-   "published": "2026-12-28T20:00:00Z",
-   "categories": [
-    "ai"
-   ],
-   "rumor": false,
-   "summary": "AI-controlled traffic lights in Saint-Jérôme, Quebec, were blamed for severe congestion during the holiday shopping rush, though officials pointed to traffic volume."
-  },
-  {
-   "id": "14b2d5809146",
-   "title": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
-   "source": "The Verge",
-   "published": "2026-12-28T19:59:20Z",
-   "categories": [
-    "ai",
-    "chips"
-   ],
-   "rumor": true,
-   "summary": "Nvidia plans to rent some chips directly to customers to prevent them from being diverted, which could put it in competition with cloud providers it has invested in."
-  },
-  {
-   "id": "31d79d880cf3",
-   "title": "Amazon Echo Dot (newest model) is $50 off, with a built-in smart home hub",
-   "url": "https://www.xda-developers.com/amazon-echo-dot-newest-model-is-50-off-with-a-built-in-smart-home-hub/",
-   "source": "XDA Developers",
-   "published": "2026-12-28T19:52:22Z",
-   "categories": [],
-   "rumor": false,
-   "summary": "Amazon cut $50 from the latest Echo Dot, the first in that line with a built-in smart home hub supporting Zigbee, Matter and Thread."
-  },
-  {
-   "id": "fe954d30c3ef",
-   "title": "Galaxy Z Fold 9 could be getting S Pen support",
-   "url": "https://www.androidpolice.com/galaxy-z-fold-9-getting-s-pen/",
-   "source": "Android Police",
-   "published": "2026-12-28T19:50:07Z",
-   "categories": [
-    "android",
-    "samsung"
-   ],
-   "rumor": true,
-   "summary": "Clues in one of Samsung's own apps suggest the Galaxy Z Fold 9 could bring back support for the S Pen."
-  },
-  {
-   "id": "e8592df635a0",
-   "title": "Scientists turned fish cells into lasers",
-   "url": "https://arstechnica.com/science/2026/12/scientists-turned-fish-cells-into-lasers/",
-   "source": "Ars Technica",
-   "published": "2026-12-28T19:35:02Z",
-   "categories": [],
-   "rumor": false,
-   "summary": "Scientists have made laser light using fish cells, extending earlier research on natural biological structures that can act as lasers."
-  },
-  {
-   "id": "d9bcb00e29e7",
-   "title": "The UK’s largest offshore wind turbines just came online",
-   "url": "https://electrek.co/2026/12/28/uk-largest-offshore-wind-turbines-just-came-online/",
-   "source": "Electrek",
-   "published": "2026-12-28T19:33:41Z",
-   "categories": [
-    "evs"
-   ],
-   "rumor": false,
-   "summary": "The UK's largest offshore wind turbines have started supplying power off eastern Scotland; all 72 could eventually serve about half of Scotland's homes."
-  },
-  {
-   "id": "00940e9a7b0e",
-   "title": "This DNS server explains why it blocks certain websites, and I wish Pi-hole did this",
-   "url": "https://www.xda-developers.com/this-dns-server-explains-why-it-blocks-certain-websites-and-i-wish-pi-hole-did-this/",
-   "source": "XDA Developers",
-   "published": "2026-12-28T19:30:23Z",
-   "categories": [],
-   "rumor": false,
-   "summary": "A writer praises a home DNS server that explains why it blocks a website, making troubleshooting easier than with Pi-hole."
-  },
-  {
-   "id": "8491150b8846",
-   "title": "There's a good reason why USBs have decimal point formats",
-   "url": "https://www.engadget.com/2354156/why-usb-have-decimal-point-formats/",
-   "source": "Engadget",
-   "published": "2026-12-28T19:30:00Z",
-   "categories": [],
-   "rumor": false,
-   "summary": "An explainer traces the history of USB versions and shows how their numbering relates to connection speeds."
-  },
-  {
-   "id": "3abb05c24391",
-   "title": "Apple wins document order against OpenAI, but must narrow its searches",
-   "url": "https://9to5mac.com/2026/12/28/apple-wins-document-order-against-openai-but-must-narrow-its-searches/",
-   "source": "9to5Mac",
-   "published": "2026-12-28T19:29:00Z",
-   "categories": [
-    "ai",
-    "apple"
-   ],
-   "rumor": false,
-   "summary": "A judge partly granted Apple's request for documents from OpenAI and former Apple executive Tang Tan in its trade secret lawsuit, while requiring Apple to narrow its searches."
-  },
-  {
-   "id": "bfd549f7370b",
-   "title": "Leapmotor Was A Tiny Chinese Startup. Now It Has A Partnership With Stellantis And A Million Annual Sales",
-   "url": "https://insideevs.com/news/820235/sales-leapmotor-one-million-china/",
-   "source": "InsideEVs",
-   "published": "2026-12-28T19:22:55Z",
-   "categories": [
-    "evs"
-   ],
-   "rumor": false,
-   "summary": "Leapmotor sold one million vehicles this year, a 46 percent increase, as the former Chinese startup continues its partnership with Stellantis."
-  },
-  {
-   "id": "5652b3b0aa99",
-   "title": "Anker's compact 65W charger just dropped to $16",
-   "url": "https://www.androidpolice.com/anker-nano-charger-neo-16-deal/",
-   "source": "Android Police",
-   "published": "2026-12-28T19:21:54Z",
-   "categories": [
-    "android"
-   ],
-   "rumor": false,
-   "summary": "Anker's compact 65W Nano Charger Neo, which has a single USB-C port and can charge some laptops, is discounted to $16."
-  },
-  {
-   "id": "1d4ee69ad0dd",
-   "title": "MagSafe Monday: The HiWe wallet is my new everyday carry thanks to room for cash, 9 cards, and Find My",
-   "url": "https://9to5mac.com/2026/12/28/the-hiwe-wallet-is-my-everyday-carry-thanks-to-room-for-cash-9-cards-and-find-my/",
-   "source": "9to5Mac",
-   "published": "2026-12-28T19:13:00Z",
-   "categories": [
-    "apple"
-   ],
-   "rumor": false,
-   "summary": "The HiWe MagSafe wallet carries up to nine cards and cash and includes built-in Apple Find My tracking."
-  },
-  {
-   "id": "5ded25cbc26e",
-   "title": "Claude’s desktop app had a hidden tool capable of collecting extensive details about your PC",
-   "url": "https://www.androidauthority.com/claude-desktop-hidden-device-scanner-removed-3750308/",
-   "source": "Android Authority",
-   "published": "2026-12-28T19:11:05Z",
-   "categories": [
-    "ai",
-    "android",
-    "chips"
-   ],
-   "rumor": false,
-   "summary": "Anthropic says an undisclosed Claude Desktop tool that gathered detailed computer information was a test to detect account farms and resellers, and has removed it."
-  },
-  {
-   "id": "0f71c03a3190",
-   "title": "How Hinge is courting an AI-wary Gen Z",
-   "url": "https://techcrunch.com/2026/12/28/how-hinge-is-courting-an-ai-wary-gen-z/",
-   "source": "TechCrunch",
-   "published": "2026-12-28T19:08:14Z",
-   "categories": [
-    "ai"
-   ],
-   "rumor": false,
-   "summary": "Hinge's CEO attributes the dating app's growth to restrained use of AI, stronger safety measures in India and keeping its free version central."
-  },
-  {
-   "id": "2aab5c6a6722",
-   "title": "The simple way to stop videos from automatically playing in any browser",
-   "url": "https://www.engadget.com/2354192/simple-way-stop-autoplay-video-any-browser/",
-   "source": "Engadget",
-   "published": "2026-12-28T19:00:00Z",
-   "categories": [],
-   "rumor": false,
-   "summary": "Browsers handle video autoplay differently, with some muting videos instead of stopping them and others offering no setting at all."
-  },
-  {
-   "id": "c6edbfaf543c",
-   "title": "Anker S4 4K triple-laser solar 4-cam kit + display hits $1,140 low ($510 off), SOLIX 1,024Wh Gen2 power station $530, more",
-   "url": "https://electrek.co/2026/12/28/anker-s4-4k-triple-laser-solar-4-cam-kit/",
-   "source": "Electrek",
-   "published": "2026-12-28T19:00:00Z",
-   "categories": [
-    "evs"
-   ],
-   "rumor": false,
-   "summary": "Electrek's deals roundup includes an Anker eufyCam S4 four-camera solar security kit for $1,140 and a SOLIX portable power station for $530."
-  },
-  {
-   "id": "1aaf5e1787f0",
-   "title": "Using my Mac to research family history",
-   "url": "https://9to5mac.com/2026/12/28/ai-for-family-research-mac/",
-   "source": "9to5Mac",
-   "published": "2026-12-28T18:55:51Z",
-   "categories": [
-    "apple"
-   ],
-   "rumor": false,
-   "summary": "A guide offers two prompts for using Codex and MacFamilyTree on a Mac to research family history during the holidays."
-  },
-  {
-   "id": "9af251403922",
-   "title": "ChatGPT now lets you prototype iPhone apps right on your iPhone",
-   "url": "https://9to5mac.com/2026/12/28/codex-cloud-iphone-ipad-app-previews/",
-   "source": "9to5Mac",
-   "published": "2026-12-28T18:52:22Z",
-   "categories": [
-    "ai",
-    "apple"
-   ],
-   "rumor": false,
-   "summary": "Codex Cloud lets users create and preview iPhone and iPad apps from ChatGPT on an iPhone without setting up Xcode, although some steps still require a Mac."
-  },
-  {
-   "id": "54718a3e327b",
-   "title": "The Hyundai IONIQ 9 keeps its $60K starting price, but its fanciest trim costs less",
-   "url": "https://electrek.co/2026/12/28/hyundai-ioniq-9-60k-starting-price-fanciest-trim-costs-less/",
-   "source": "Electrek",
-   "published": "2026-12-28T18:42:05Z",
-   "categories": [
-    "evs"
-   ],
-   "rumor": false,
-   "summary": "Hyundai keeps the 2027 IONIQ 9's starting price near $60,000 while lowering the cost of its top trim, and adds the IONIQ 6 N to its lineup."
-  },
-  {
-   "id": "6dd9b5dbc23d",
-   "title": "Donald Trump says he won’t sign or veto new AI chip restrictions on China, but it’s set to become law anyway",
-   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/donald-trump-says-he-wont-sign-or-veto-new-ai-chip-restrictions-on-china-but-its-set-to-become-law-anyway-bundled-ai-legislation-will-pass-in-2027-with-veto-proof-majority",
-   "source": "Tom's Hardware",
-   "published": "2026-12-28T18:38:36Z",
-   "categories": [
-    "ai",
-    "chips"
-   ],
-   "rumor": false,
-   "summary": "Donald Trump says he will neither sign nor veto a bill adding restrictions on AI chip and chipmaking-tool exports to China; it is set to take effect January 1."
-  },
-  {
-   "id": "390080017847",
-   "title": "Galaxy Z Fold 9 seems likely to revive S Pen support, Samsung app hints",
-   "url": "https://9to5google.com/2026/12/28/galaxy-z-fold-9-seems-likely-to-revive-s-pen-support-samsung-app-hints/",
-   "source": "9to5Google",
-   "published": "2026-12-28T18:30:00Z",
-   "categories": [
-    "android",
-    "samsung"
-   ],
-   "rumor": false,
-   "summary": "A Samsung app update hints that stylus support could return with the Galaxy Z Fold 9, years after the Galaxy Z Fold 3 introduced it to the series."
-  },
-  {
-   "id": "ce15fd98032a",
-   "title": "WhatsApp is bringing post-quantum protection to iPhone users",
-   "url": "https://9to5mac.com/2026/12/28/whatsapp-is-bringing-post-quantum-protection-to-iphone-users/",
-   "source": "9to5Mac",
-   "published": "2026-12-28T18:29:12Z",
-   "categories": [
-    "apple"
-   ],
-   "rumor": false,
-   "summary": "WhatsApp is bringing encryption designed to resist future quantum computers to iPhone chats, starting with individual conversations and reaching some groups."
-  },
-  {
-   "id": "2e7df665cd6d",
-   "title": "The iOS 27 Home Screen Upgrades You Didn't Get",
-   "url": "https://www.macrumors.com/2026/12/28/ios-27-unreleased-home-screen-changes/",
-   "source": "MacRumors",
-   "published": "2026-12-28T18:26:01Z",
-   "categories": [
-    "apple"
-   ],
-   "rumor": false,
-   "summary": "Leaker pdfu found traces in iOS 27 of several Home Screen changes that Apple tested during development but never released."
-  },
-  {
-   "id": "6ab64779099d",
-   "title": "Samsung’s leaked Galaxy Studio headphones look a lot like Sony’s bestseller",
-   "url": "https://9to5google.com/2026/12/28/samsung-galaxy-studio-headphones-leaked-images/",
-   "source": "9to5Google",
-   "published": "2026-12-28T18:24:02Z",
-   "categories": [
-    "android",
-    "samsung"
-   ],
-   "rumor": true,
-   "summary": "Leaked images of Samsung's first flagship Galaxy over-ear headphones show a design resembling one of Sony's best-selling models."
-  },
-  {
-   "id": "5901619015c3",
-   "title": "5 disadvantages of using an OLED monitor (other than burn-in)",
-   "url": "https://www.engadget.com/2343353/disadvantages-of-using-oled-monitor/",
-   "source": "Engadget",
-   "published": "2026-12-28T18:15:00Z",
-   "categories": [],
-   "rumor": false,
-   "summary": "Besides burn-in, OLED monitors have other drawbacks that buyers should consider before upgrading from an LCD."
-  },
-  {
-   "id": "e2f4b0fcfac9",
-   "title": "Motorola pokes fun at ‘big’ iPhone Duo while teasing its tiny Razr Flex foldable",
-   "url": "https://9to5google.com/2026/12/28/motorola-razr-flex-iphone-duo-size-teaser/",
-   "source": "9to5Google",
-   "published": "2026-12-28T18:05:00Z",
-   "categories": [
-    "android",
-    "apple"
-   ],
-   "rumor": false,
-   "summary": "Motorola is promoting the small size of its Razr Flex foldable with teasing comparisons to the iPhone Duo ahead of next week's unveiling."
-  },
-  {
-   "id": "40fff9eea8d6",
-   "title": "‘Pausing AI doesn’t stop employees using it': New report finds workers are increasingly trying to hide how much they use AI at work",
-   "url": "https://www.techradar.com/pro/pausing-ai-doesnt-stop-employees-using-it-new-report-finds-workers-are-increasingly-trying-to-hide-how-much-they-use-ai-at-work",
-   "source": "TechRadar",
-   "published": "2026-12-28T18:05:00Z",
-   "categories": [
-    "ai"
-   ],
-   "rumor": false,
-   "summary": "A report finds that workers increasingly conceal their use of AI when employers restrict it, and half of companies consider unauthorized AI use a problem."
-  },
-  {
-   "id": "4604130b6111",
-   "title": "Just unwrap a new iPhone? These are my favorite MagSafe accessories",
-   "url": "https://9to5mac.com/2026/12/28/just-get-a-new-iphone-here-are-my-favorite-magsafe-accessories/",
-   "source": "9to5Mac",
-   "published": "2026-12-28T18:02:00Z",
-   "categories": [
-    "apple"
-   ],
-   "rumor": false,
-   "summary": "A 9to5Mac writer recommends favorite MagSafe accessories for new iPhone owners, including the Twelve South HiRise 3 Deluxe."
-  },
-  {
-   "id": "e9b97a81979e",
-   "title": "Samsung Galaxy XCover8 renders leak showing a new design",
-   "url": "https://www.gsmarena.com/samsung_galaxy_xcover8_renders_leak_showing_a_new_design-news-76083.php",
-   "source": "GSMArena",
-   "published": "2026-12-28T18:01:03Z",
-   "categories": [
-    "android",
-    "samsung"
-   ],
-   "rumor": true,
-   "summary": "Leaked renders show a redesigned rugged Galaxy XCover8 that retains thick bezels and a notch and sits below the barcode-scanning XCover8 Pro Scan."
-  },
-  {
-   "id": "631d1cb6cf9d",
-   "title": "Brave with NextDNS blocked 12 of 13 live phishing links I opened",
-   "url": "https://www.androidpolice.com/brave-nextdns-phishing-links-test/",
-   "source": "Android Police",
-   "published": "2026-12-28T18:00:18Z",
-   "categories": [
-    "android"
-   ],
-   "rumor": false,
-   "summary": "In a writer's test, Brave combined with NextDNS blocked 12 of 13 active phishing links, while a fake Roblox page remained accessible."
-  },
-  {
-   "id": "c9ea186031fd",
-   "title": "China calls for ‘international cooperation’ in new all-encompassing 81-article law",
-   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/china-calls-for-international-cooperation-in-new-all-encompassing-ai-bill-draft-guardrails-have-been-in-development-since-2017",
-   "source": "Tom's Hardware",
-   "published": "2026-12-28T18:00:00Z",
-   "categories": [],
-   "rumor": false,
-   "summary": "China has put an 81-article draft AI law before the Standing Committee of the National People's Congress to consolidate its approach to regulating the technology."
-  },
-  {
-   "id": "12fdcc52312a",
-   "title": "SamMobile Daily Recap, December 28, 2026: Galaxy Buds Active with ear hooks, Galaxy S27 launch timeframe, and more",
-   "url": "https://www.sammobile.com/news/sammobile-daily-recap-december-28-2026/",
-   "source": "SamMobile",
-   "published": "2026-12-28T17:59:05Z",
-   "categories": [
-    "android",
-    "samsung"
-   ],
-   "rumor": false,
-   "summary": "SamMobile's December 28 roundup covers leaked Galaxy Buds Active and Galaxy Studio audio products and the expected Galaxy S27 launch timing."
-  },
-  {
-   "id": "96d4e04951d1",
-   "title": "BYD Exec Says The U.S. EV Market Needs More Competition, Not Protection",
-   "url": "https://insideevs.com/news/820219/byd-us-needs-more-ev-competition/",
-   "source": "InsideEVs",
-   "published": "2026-12-28T17:55:20Z",
-   "categories": [
-    "evs"
-   ],
-   "rumor": false,
-   "summary": "BYD executive Stella Li urged the US to allow more electric-vehicle competition and invite the company to invest and manufacture locally."
-  },
-  {
-   "id": "1fa60fdbc277",
-   "title": "The clever trick Costco and other retailers use to sell TVs",
-   "url": "https://www.engadget.com/2354293/costco-tv-models-different-than-anywhere-else/",
-   "source": "Engadget",
-   "published": "2026-12-28T17:45:00Z",
-   "categories": [],
-   "rumor": false,
-   "summary": "Similar-looking TVs at Costco and other big retailers can differ in a small detail that affects price matching, so check the specifications before buying."
-  },
-  {
-   "id": "0e2456bd7b26",
-   "title": "Samsung takes notes from Google Pixel with AI photo history in One UI 9.5",
-   "url": "https://9to5google.com/2026/12/28/samsung-galaxy-ai-photos-content-credentials-one-ui-9-5/",
-   "source": "9to5Google",
-   "published": "2026-12-28T17:45:00Z",
-   "categories": [
-    "ai",
-    "android",
-    "samsung"
-   ],
-   "rumor": false,
-   "summary": "Software leaks point to a Pixel-like feature in One UI 9.5 that would show where a photo came from and whether it was edited."
-  },
-  {
-   "id": "191e6026dbfe",
-   "title": "Volkswagen’s next affordable EV has just been spotted for the first time [Images]",
-   "url": "https://electrek.co/2026/12/28/volkswagens-next-affordable-ev-spotted-images/",
-   "source": "Electrek",
-   "published": "2026-12-28T17:36:16Z",
-   "categories": [
-    "evs"
-   ],
-   "rumor": true,
-   "summary": "The first images show Volkswagen's ID. Up, its smallest electric car developed with Rivian, due in 2027 from around €20,000."
-  },
-  {
-   "id": "0c85f5150b4f",
-   "title": "U.S.-sanctioned Irish Kinahan cartel allegedly bribed senior Nvidia employee for AI chips for Middle Eastern supply chain",
-   "url": "https://www.tomshardware.com/tech-industry/big-tech/u-s-sanctioned-irish-kinahan-cartel-allegedly-bribed-senior-nvidia-employee-for-ai-chips-for-middle-eastern-supply-chain-report-cites-usd100-000-cash-payment-perks-and-fixer-photo",
-   "source": "Tom's Hardware",
-   "published": "2026-12-28T17:35:00Z",
-   "categories": [
-    "ai",
-    "chips"
-   ],
-   "rumor": true,
-   "summary": "Nvidia is investigating allegations that the sanctioned Kinahan crime group bribed a senior employee to obtain AI chips through its Middle Eastern supply chain."
-  },
-  {
-   "id": "f7792d8f654c",
-   "title": "Got a new Mac? Here are five apps I can’t live without",
-   "url": "https://9to5mac.com/2026/12/28/here-are-five-mac-apps-i-cant-live-without/",
-   "source": "9to5Mac",
-   "published": "2026-12-28T17:30:10Z",
-   "categories": [
-    "apple"
-   ],
-   "rumor": false,
-   "summary": "A Mac user shares five apps they install first whenever setting up a new computer."
-  },
-  {
-   "id": "681bdb698c0d",
-   "title": "In a year of great 80+ hour games, Creature Kitchen is bite-sized but plenty fulfilling",
-   "url": "https://www.pcgamer.com/games/sim/in-a-year-of-great-80-hour-games-creature-kitchen-is-bite-sized-but-plenty-fulfilling/",
-   "source": "PC Gamer",
-   "published": "2026-12-28T17:29:20Z",
-   "categories": [
-    "gaming"
-   ],
-   "rumor": false,
-   "summary": "A PC Gamer editor picks the short game Creature Kitchen as a personal favorite in a year filled with very long games."
-  },
-  {
-   "id": "964ba7dc9404",
-   "title": "Android finally previews files without switching apps",
-   "url": "https://www.androidpolice.com/android-file-picker-preview/",
-   "source": "Android Police",
-   "published": "2026-12-28T17:28:02Z",
-   "categories": [
-    "android"
-   ],
-   "rumor": false,
-   "summary": "Android Canary 2612 adds previews inside the file picker, letting users check a file without opening another app."
-  },
-  {
-   "id": "9f64723cf040",
-   "title": "Galaxy Buds Active leak with a more traditional over-ear design",
-   "url": "https://9to5google.com/2026/12/28/galaxy-buds-active-leaks-over-ear-design/",
-   "source": "9to5Google",
-   "published": "2026-12-28T17:25:53Z",
-   "categories": [
-    "android",
-    "samsung"
-   ],
-   "rumor": true,
-   "summary": "Leaked Galaxy Buds Active earbuds use a conventional workout-earbud design with hooks to keep them in place."
-  },
-  {
-   "id": "257827425078",
-   "title": "Ayaneo is resurrecting the Xperia Play with dual touchpads, triggers, and a sliding mechanism",
-   "url": "https://9to5google.com/2026/12/28/ayaneo-is-resurrecting-the-xperia-play-with-dual-touchpads-triggers-and-a-sliding-mechanism/",
-   "source": "9to5Google",
-   "published": "2026-12-28T17:25:42Z",
-   "categories": [
-    "android"
-   ],
-   "rumor": false,
-   "summary": "AYANEO's Xperia Play-inspired Pocket Play heads to Kickstarter in January with sliding controls, two touchpads and shoulder triggers."
-  },
-  {
-   "id": "6bbbf4edf17b",
-   "title": "Samsung is bringing an OLED display to CES with an astounding 1,100Hz refresh rate",
-   "url": "https://www.engadget.com/2357835/samsung-is-bringing-an-oled-display-to-ces-with-an-astounding-1100hz-refresh-rate/",
-   "source": "Engadget",
-   "published": "2026-12-28T17:24:27Z",
-   "categories": [
-    "android",
-    "samsung"
-   ],
-   "rumor": false,
-   "summary": "Samsung will show a 27-inch QD-OLED display with a 1,100Hz refresh rate at CES 2027."
-  },
-  {
-   "id": "ffca1c17f501",
-   "title": "The Apple Watch Series 12 is back to its best price ahead of the new year",
-   "url": "https://www.theverge.com/gadgets/1062901/apple-watch-series-12-crunchyroll-deal-sale",
-   "source": "The Verge",
-   "published": "2026-12-28T17:16:06Z",
-   "categories": [
-    "apple"
-   ],
-   "rumor": false,
-   "summary": "Apple Watch Series 12 is back down to $299, its best price, alongside discounts on accessories and other products."
-  },
-  {
-   "id": "e094679a811e",
-   "title": "How to copy text from photos on your iPhone or Android",
-   "url": "https://www.engadget.com/2354292/copy-text-from-photos-on-iphone-and-android/",
-   "source": "Engadget",
-   "published": "2026-12-28T17:15:00Z",
-   "categories": [
-    "android",
-    "apple"
-   ],
-   "rumor": false,
-   "summary": "iPhones can extract text from photos with Live Text, while Android users can do the same with Google Lens or Circle to Search."
-  },
-  {
-   "id": "f4e6240feef5",
-   "title": "US removes ban from China’s premiere memory chip maker to allow more DRAM to flow to federal contractors",
-   "url": "https://www.tomshardware.com/pc-components/dram/us-removes-ban-from-chinas-premiere-memory-chip-maker-to-allow-more-dram-to-flow-to-federal-contractors-cxmt-removed-from-list-of-barred-chinese-military-companies",
-   "source": "Tom's Hardware",
-   "published": "2026-12-28T17:15:00Z",
-   "categories": [
-    "chips"
-   ],
-   "rumor": false,
-   "summary": "Removing CXMT from a Defense Department list eases restrictions on Pentagon contractors using its memory, but uncertainty remains for the Chinese chipmaker."
   }
  ]
 }

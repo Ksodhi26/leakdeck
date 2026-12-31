@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30",
+  "updated": "2026-12-31",
   "items": [
     {
       "id": "gtc-berlin-2026",
@@ -6756,8 +6756,12 @@
       "status": "Confirmed",
       "price": "",
       "summary": "Samsung's pre-CES First Look show is set for Jan 4 at the Wynn and Encore in Las Vegas, with a keynote by DX CEO TM Roh and new AI TVs and appliances expected.",
-      "details": "Streamed on Samsung Newsroom, Samsung.com, Samsung TV Plus and YouTube. The heads of Samsung's TV and appliance businesses also present. The invitation stresses an 'i', hinting at more AI in TVs (a 'TVi' brand has been reported), and the company talks about connecting phones, wearables, appliances and displays. Samsung has not said which products it will show. CES itself runs Jan 6-9.",
+      "details": "Streamed on Samsung Newsroom, Samsung.com, Samsung TV Plus and YouTube. The heads of Samsung's TV and appliance businesses also present. The invitation stresses an 'i', hinting at more AI in TVs (a 'TVi' brand has been reported), and the company talks about connecting phones, wearables, appliances and displays. Samsung has not said which products it will show. CES itself runs Jan 6-9. Update Dec 31: Samsung has confirmed it will show a range of AI-powered TVs at this event but has not detailed the models (Engadget).",
       "sources": [
+        {
+          "name": "Engadget (Dec 30)",
+          "url": "https://www.engadget.com/2360609/the-tvs-from-ces-2027-that-have-been-announced/"
+        },
         {
           "name": "SamMobile",
           "url": "https://www.sammobile.com/news/samsung-announces-the-first-look-event-ces-2027-new-tv-appliances/"
@@ -8392,8 +8396,12 @@
       "status": "Confirmed",
       "price": "",
       "summary": "LG will show a 116-inch Micro RGB TV at CES 2027 that adds cyan to its RGB backlight for up to 130% BT.2020 color.",
-      "details": "LG calls its RGBC 'Ultra Density RGB Color Tech with Quad Color Enhancer' a world first. The TV uses the Alpha 11 AI Processor 27, and LG says next-gen Micro RGB evo models also get the new architecture, eliminating color cross-talk. Pricing and release dates were not given (Engadget).",
+      "details": "LG calls its RGBC 'Ultra Density RGB Color Tech with Quad Color Enhancer' a world first. The TV uses the Alpha 11 AI Processor 27, and LG says next-gen Micro RGB evo models also get the new architecture, eliminating color cross-talk. Pricing and release dates were not given (Engadget). Update Dec 31: Engadget reports up to 180Hz variable refresh rate; the four-color system also extends to the lower-tier Micro RGB evo AI lineup, and LG will give more details at its Jan 5 press conference.",
       "sources": [
+        {
+          "name": "Engadget (Dec 30)",
+          "url": "https://www.engadget.com/2360609/the-tvs-from-ces-2027-that-have-been-announced/"
+        },
         {
           "name": "Engadget (Dec 15)",
           "url": "https://www.engadget.com/2347440/lg-debuts-its-next-micro-rgb-tv-tech-coming-to-ces-2027/"
@@ -9416,9 +9424,17 @@
       "precision": "day",
       "status": "Confirmed",
       "price": "",
-      "summary": "Huawei confirmed its nova 17 series will debut in China on Jan 5 and showed the wide-screen nova 17 View, which is already up for pre-order.",
-      "details": "Huawei confirmed the Jan 5 China debut in an official Weibo post and revealed the design of the wide-screen nova 17 View, which has a horizontal pill-shaped rear camera module with three sensors and a flash, comes in Black, Burgundy and White, and is listed with 12GB of RAM and 512GB of storage; pre-orders are open in China. Huawei has only confirmed the View so far. Leaks say the lineup also includes the nova 17 and a nova 17 SE with a 10,000mAh battery, up from 8,500mAh on the nova 16 SE (GSMArena). Update Dec 27: a Weibo tipster now says the nova 17 SE will have a 12,000mAh battery rather than 10,000mAh, and lists colors for all three models (GSMArena).",
+      "summary": "Huawei's nova 17, nova 17 View and nova 17 SE launch in China on Jan 5; the SE officially has a 12,100mAh battery.",
+      "details": "Huawei confirmed the Jan 5 China debut in an official Weibo post and revealed the design of the wide-screen nova 17 View, which has a horizontal pill-shaped rear camera module with three sensors and a flash, comes in Black, Burgundy and White, and is listed with 12GB of RAM and 512GB of storage; pre-orders are open in China. Huawei has only confirmed the View so far. Leaks say the lineup also includes the nova 17 and a nova 17 SE with a 10,000mAh battery, up from 8,500mAh on the nova 16 SE (GSMArena). Update Dec 27: a Weibo tipster now says the nova 17 SE will have a 12,000mAh battery rather than 10,000mAh, and lists colors for all three models (GSMArena). Update Dec 31: Huawei had already shown the standard nova 17 on Dec 29 and opened its pre-orders. On Dec 31 Huawei confirmed on Weibo that the nova 17 SE (Super Edition) has a 12,100mAh battery and revealed its rectangular rear camera island. The official listing shows Phantom Night Black, Velvet Red and Zero Degree White, with 256GB or 512GB storage. The reported Kirin 8020 chip remains a leak (GSMArena).",
       "sources": [
+        {
+          "name": "GSMArena (Dec 31, official SE battery)",
+          "url": "https://www.gsmarena.com/huawei_nova_17_se_to_pack_a_12100_mah_battery_design_revealed-news-76127.php"
+        },
+        {
+          "name": "GSMArena (Dec 29, official nova 17)",
+          "url": "https://www.gsmarena.com/huawei_nova_17_design_officially_revealed_as_preorders_go_live-news-76090.php"
+        },
         {
           "name": "GSMArena (Dec 24, official date and View)",
           "url": "https://www.gsmarena.com/huawei_nova_17_view_design_revealed_ahead_of_january_5_debut-news-76046.php"
@@ -10378,6 +10394,210 @@
         {
           "name": "AI SI Daily (Dec 29)",
           "url": "https://aisidaily.com/daily/ai-daily-2026-12-29/"
+        }
+      ]
+    },
+    {
+      "price": "CNY 2,599 (6GB/256GB)",
+      "id": "honor-play-90-pro-china",
+      "name": "Honor Play 90 Pro (China)",
+      "brand": "Honor",
+      "categories": [
+        "android"
+      ],
+      "type": "Phone",
+      "date": "2026-12-31",
+      "date_label": "Reported Dec 31, 2026 (China)",
+      "precision": "day",
+      "status": "Released",
+      "summary": "Honor has quietly put the Play 90 Pro on sale in China, with an 8,300mAh battery and prices from CNY 2,599.",
+      "details": "The Play 80 Pro successor uses a Snapdragon 4 Gen 4 chip and Android 16-based MagicOS 10. It has a 120Hz LCD of about 6.8 inches, a 50MP rear camera, a 5MP front camera, 45W wired charging, 5G and NFC. The 6GB/256GB version costs CNY 2,599 and the 8GB/256GB version CNY 2,899; colors are Midnight Black, Sunrise Orange and Snow White.",
+      "sources": [
+        {
+          "name": "GSMArena (Dec 31)",
+          "url": "https://www.gsmarena.com/honor_play_90_pro_makes_a_silent_debut_with_an_8300_mah_battery-news-76129.php"
+        }
+      ]
+    },
+    {
+      "price": "EGP 11,500 (64GB, retailer)",
+      "id": "oppo-a7c",
+      "name": "Oppo A7c",
+      "brand": "Oppo",
+      "categories": [
+        "android"
+      ],
+      "type": "Phone",
+      "date": "2026-12-31",
+      "date_label": "Reported Dec 31, 2026 (Egypt retailers)",
+      "precision": "day",
+      "status": "Released",
+      "summary": "Oppo launched the entry-level 4G A7c, which an Egyptian retailer lists in stock from EGP 11,500.",
+      "details": "The A7c combines a Unisoc T7250 chip, 4GB of RAM and 64GB or 128GB of expandable storage with a 6.75-inch 1570 x 720 LCD that runs at up to 120Hz. Its 7,000mAh battery charges at 15W. Other features include a 13MP rear camera, a 5MP selfie camera, IP64 protection and a headphone jack. Egyptian retailer El Shennawy lists the 64GB model at EGP 11,500 and the 128GB model at EGP 13,590; these are retailer prices.",
+      "sources": [
+        {
+          "name": "Gizmochina (Dec 31)",
+          "url": "https://www.gizmochina.com/2026/12/31/oppo-a7c-launch-specs/"
+        }
+      ]
+    },
+    {
+      "price": "",
+      "id": "vivo-t6-lite-5g-india",
+      "name": "vivo T6 Lite 5G (India)",
+      "brand": "vivo",
+      "categories": [
+        "android"
+      ],
+      "type": "Phone",
+      "date": "2027-01-05",
+      "date_label": "Jan 5, 2027 (India)",
+      "precision": "day",
+      "status": "Confirmed",
+      "summary": "vivo confirmed the T6 Lite 5G will launch in India on Jan 5 as the successor to the T5 Lite.",
+      "details": "vivo has confirmed a 6,500mAh battery, 44W wired charging, a 50MP main camera, IP65 protection and a 120Hz display reaching up to 1,200 nits. The Flipkart listing shows Twilight Shadow and Wave Blue. A separate leak suggests a 6.74-inch HD+ LCD, a Dimensity 6300 chip and up to 6GB/128GB; vivo has not confirmed those details or the price.",
+      "sources": [
+        {
+          "name": "GSMArena (Dec 31)",
+          "url": "https://www.gsmarena.com/vivo_t6_lites_launch_date_and_key_specs_revealed-news-76128.php"
+        },
+        {
+          "name": "GSMArena (Dec 30, battery)",
+          "url": "https://www.gsmarena.com/vivo_t6_lite_5g_teaser_reveals_a_familiar_battery_size-news-76105.php"
+        }
+      ]
+    },
+    {
+      "price": "Included with PlayStation Plus",
+      "id": "playstation-plus-january-2027",
+      "name": "PlayStation Plus monthly games (January 2027)",
+      "brand": "Sony",
+      "categories": [
+        "gaming"
+      ],
+      "type": "Game",
+      "date": "2027-01-05",
+      "date_label": "Jan 5 - Feb 1, 2027",
+      "precision": "day",
+      "status": "Confirmed",
+      "summary": "PlayStation Plus subscribers can claim four monthly games from Jan 5 through Feb 1, 2027.",
+      "details": "Sony's January lineup is Ghost of Yotei Legends, Party Animals, Kena: Bridge of Spirits and Tails of Iron 2: Whiskers of Winter. The PlayStation Plus version of Ghost of Yotei Legends is standalone and does not include the base game. Tails of Iron 2 is available on PS4 and PS5.",
+      "sources": [
+        {
+          "name": "IGN (January 2027 lineup)",
+          "url": "https://www.ign.com/articles/first-playstation-plus-games-for-2027-confirmed"
+        }
+      ]
+    },
+    {
+      "price": "",
+      "id": "hyundai-ioniq-p-india",
+      "name": "Hyundai IONIQ P (India)",
+      "brand": "Hyundai",
+      "categories": [
+        "evs"
+      ],
+      "type": "Car",
+      "date": "2027-01-16",
+      "date_label": "Jan 16, 2027 (India debut)",
+      "precision": "day",
+      "status": "Confirmed",
+      "summary": "Hyundai's small IONIQ P electric SUV is set to debut in India on Jan 16, 2027, as the brand's first locally built EV.",
+      "details": "The under-4-meter SUV was designed for India on Hyundai's dedicated E-GMP platform. Spy photos show a boxy body and pixel-style lights. It is expected to use Pleos Connect infotainment, which remains unconfirmed. Hyundai says sales begin in early 2027, after the Bayon; India is the only confirmed market.",
+      "sources": [
+        {
+          "name": "Electrek (Dec 30)",
+          "url": "https://electrek.co/2026/12/30/hyundais-next-ioniq-electric-suv-debut/"
+        }
+      ]
+    },
+    {
+      "price": "",
+      "id": "hisense-multi-primary-rgb-mini-led-ces-2027",
+      "name": "Hisense Multi-Primary RGB Mini LED TV (CES 2027)",
+      "brand": "Hisense",
+      "categories": [
+        "chips"
+      ],
+      "type": "TV",
+      "date": "2027-01-06",
+      "date_label": "CES 2027 (Jan 6-9, 2027; showcase)",
+      "precision": "window",
+      "status": "Confirmed",
+      "summary": "Hisense will present a Multi-Primary RGB Mini LED TV at CES 2027 that adds cyan LEDs to its backlight.",
+      "details": "Hisense says cyan is added across the backlight and panel to give finer color reproduction. The company is holding a CES press conference on Jan 5. Engadget's report gives no price, screen sizes or availability.",
+      "sources": [
+        {
+          "name": "Engadget (Dec 30)",
+          "url": "https://www.engadget.com/2360609/the-tvs-from-ces-2027-that-have-been-announced/"
+        }
+      ]
+    },
+    {
+      "price": "",
+      "id": "tcl-115-inch-sqd-mini-led-ces-2027",
+      "name": "TCL 115-inch SQD-Mini LED TV (CES 2027)",
+      "brand": "TCL",
+      "categories": [
+        "chips"
+      ],
+      "type": "TV",
+      "date": "2027-01-06",
+      "date_label": "CES 2027 (Jan 6-9, 2027; showcase)",
+      "precision": "window",
+      "status": "Confirmed",
+      "summary": "TCL has announced plans to show a new 115-inch SQD-Mini LED television at CES 2027.",
+      "details": "The set follows TCL's 2026 SQD-Mini LED range. TCL has disclosed few details about what changes in the 2027 model, and Engadget's report lists no price or release date.",
+      "sources": [
+        {
+          "name": "Engadget (Dec 30)",
+          "url": "https://www.engadget.com/2360609/the-tvs-from-ces-2027-that-have-been-announced/"
+        }
+      ]
+    },
+    {
+      "price": "",
+      "id": "samsung-display-5200-nit-qd-oled-ces-2027",
+      "name": "Samsung Display 5,200-nit QD-OLED panel (CES 2027)",
+      "brand": "Samsung Display",
+      "categories": [
+        "samsung",
+        "android",
+        "chips"
+      ],
+      "type": "TV",
+      "date": "2027-01-06",
+      "date_label": "CES 2027 (Jan 6-9, 2027; showcase)",
+      "precision": "window",
+      "status": "Confirmed",
+      "summary": "Samsung Display will show a QD-OLED panel at CES 2027 rated for 5,200 nits peak brightness, in sizes up to 83 inches.",
+      "details": "The previous peak was 4,500 nits. Panel sizes are 55, 65, 77 and 83 inches. This is a display-panel showcase and does not establish which panels Samsung's finished TVs will use.",
+      "sources": [
+        {
+          "name": "Engadget (Dec 30)",
+          "url": "https://www.engadget.com/2360609/the-tvs-from-ces-2027-that-have-been-announced/"
+        }
+      ]
+    },
+    {
+      "price": "",
+      "id": "honor-wide-foldable-mwc-2027",
+      "name": "Honor first wide foldable at MWC 2027",
+      "brand": "Honor",
+      "categories": [
+        "android"
+      ],
+      "type": "Phone",
+      "date": "2027-03-01",
+      "date_label": "MWC 2027 (Mar 1-4, 2027)",
+      "precision": "window",
+      "status": "Confirmed",
+      "summary": "Honor CEO Li Jian says the company's first wide foldable will debut at MWC 2027 with ARRI cinematic color.",
+      "details": "Li Jian made the announcement in a year-end post, also teasing a separate new imaging product. Honor did not give the foldable's name; reports identify it as the Magic V7. Leaked specifications, including a 7.6-inch inner screen and a 5.5-inch cover screen, are unconfirmed.",
+      "sources": [
+        {
+          "name": "GSMArena (Dec 31)",
+          "url": "https://www.gsmarena.com/honors_first_wide_foldable_will_debut_at_mwc_2027_with_arri_imaging-news-76132.php"
         }
       ]
     }

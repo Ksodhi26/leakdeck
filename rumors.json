@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30",
+  "updated": "2026-12-31",
   "scale": {
     "Confirmed": "Announced by the company or shown in an official source.",
     "Likely": "Multiple credible outlets or hard evidence (certifications, databases, supply chain), but no official word.",
@@ -4866,17 +4866,21 @@
     {
       "status": "Active",
       "first_reported": "2026-11-19",
-      "updated": "2026-12-29",
+      "updated": "2026-12-31",
       "id": "honor-magic-v7-wide-foldable",
       "title": "Honor Magic V7 is a wide foldable, with no regular-shaped Magic V model next year",
       "rating": "Likely",
       "categories": [
         "android"
       ],
-      "expected": "March 2027 (Honor CEO, reported)",
+      "expected": "MWC 2027, Mar 1-4, 2027 (official)",
       "claim": "Honor's next book-style foldable, the Magic V7, uses a wide form factor, and Honor won't release a conventional tall foldable alongside it.",
-      "why": "From a tipster on X, reported by GSMArena. An earlier leak described an Honor wide foldable with a Snapdragon 8 Elite Gen 6, a 7.6-inch inner screen, a 5.5-inch cover screen and over 7,000mAh from CNY 9,999, but it did not name the model. Honor has not announced anything. Update Nov 21: Digital Chat Station says Honor's wide foldable, which he links to the Magic V7 name only via earlier rumors, will most likely launch after Chinese New Year in early February, and that a non-folding wide phone is tentatively planned for the first half of 2027 (GSMArena). A second leaker supports a wide foldable existing, but the name is still unconfirmed. Stays Rumor. Update Nov 24 (re-rated Rumor -> Likely): at the Honor 700 launch, CEO Li Jian reportedly said Honor's first wide foldable will debut in March 2027 with a crease-free display, and urged buyers considering the iPhone Duo to wait (GSMArena). A company statement that a wide foldable is coming makes the core claim Likely. The Magic V7 name and the claim that no conventional foldable comes alongside are still unconfirmed, and March is later than the 'early February' leak. Update Dec 1: a Weibo tipster says Honor is testing a variable-aperture main camera on a Magic V7 prototype, with the Magic10 series to follow later in 2027 (GSMArena). That uses the Magic V7 name for the March foldable again but is not confirmation from Honor; the rating stays Likely. Update Dec 26: a Weibo tipster says the Magic V7's camera module matches the Magic8 Pro Air's, most likely its design rather than its cameras, that its battery is the largest in the industry (an earlier leak said over 7,000mAh), and that its crease is comparable to the Huawei Mate X8's or possibly gone entirely (GSMArena). Still no word from Honor on specs; stays Likely. Update Dec 29: 9to5Google relays a Digital Chat Station leak describing a regulatory filing for Honor's upcoming wide foldable with a 7,000mAh split-cell battery (4,790mAh plus 2,150mAh). Stays Likely.",
+      "why": "From a tipster on X, reported by GSMArena. An earlier leak described an Honor wide foldable with a Snapdragon 8 Elite Gen 6, a 7.6-inch inner screen, a 5.5-inch cover screen and over 7,000mAh from CNY 9,999, but it did not name the model. Honor has not announced anything. Update Nov 21: Digital Chat Station says Honor's wide foldable, which he links to the Magic V7 name only via earlier rumors, will most likely launch after Chinese New Year in early February, and that a non-folding wide phone is tentatively planned for the first half of 2027 (GSMArena). A second leaker supports a wide foldable existing, but the name is still unconfirmed. Stays Rumor. Update Nov 24 (re-rated Rumor -> Likely): at the Honor 700 launch, CEO Li Jian reportedly said Honor's first wide foldable will debut in March 2027 with a crease-free display, and urged buyers considering the iPhone Duo to wait (GSMArena). A company statement that a wide foldable is coming makes the core claim Likely. The Magic V7 name and the claim that no conventional foldable comes alongside are still unconfirmed, and March is later than the 'early February' leak. Update Dec 1: a Weibo tipster says Honor is testing a variable-aperture main camera on a Magic V7 prototype, with the Magic10 series to follow later in 2027 (GSMArena). That uses the Magic V7 name for the March foldable again but is not confirmation from Honor; the rating stays Likely. Update Dec 26: a Weibo tipster says the Magic V7's camera module matches the Magic8 Pro Air's, most likely its design rather than its cameras, that its battery is the largest in the industry (an earlier leak said over 7,000mAh), and that its crease is comparable to the Huawei Mate X8's or possibly gone entirely (GSMArena). Still no word from Honor on specs; stays Likely. Update Dec 29: 9to5Google relays a Digital Chat Station leak describing a regulatory filing for Honor's upcoming wide foldable with a 7,000mAh split-cell battery (4,790mAh plus 2,150mAh). Stays Likely. Update Dec 31: Honor CEO Li Jian officially said the company's first foldable with ARRI cinematic color, its wide foldable, will appear at MWC 2027 (Mar 1-4). Honor still has not named the device, so the Magic V7 name remains unconfirmed; stays Likely.",
       "sources": [
+        {
+          "name": "GSMArena (Dec 31)",
+          "url": "https://www.gsmarena.com/honors_first_wide_foldable_will_debut_at_mwc_2027_with_arri_imaging-news-76132.php"
+        },
         {
           "name": "GSMArena (variable aperture, Dec 1)",
           "url": "https://www.gsmarena.com/honor_is_bringing_back_the_variable_aperture_to_upcoming_magic_v7_before_the_magic10_series-news-75694.php"
@@ -5283,18 +5287,22 @@
     {
       "status": "Active",
       "first_reported": "2026-11-22",
-      "updated": "2026-12-07",
+      "updated": "2026-12-31",
       "id": "galaxy-s27-higher-prices",
       "title": "Galaxy S27 prices come in above Samsung's earlier internal targets",
-      "rating": "Rumor",
+      "rating": "Likely",
       "categories": [
         "samsung",
         "android"
       ],
       "expected": "Galaxy S27 launch (early 2027)",
       "claim": "Samsung is weighing Galaxy S27 launch prices higher than it originally planned because mobile memory costs keep climbing.",
-      "why": "Reported by Korea's CEO Score Daily and relayed by Gizmochina. The cost pressure is real: Samsung's own filings show its average mobile memory purchase price for January-September up 263% on last year's average, and executives said on the earnings call that cost pressure will last into 2027. But no prices or amounts are reported, and Samsung has not commented. Rumor. Update Dec 7: Korean blogger yeux1122, citing domestic carriers, says Samsung's Korean plan now keeps the S27 and S27+ near S26 prices while the S27 Pro and Ultra cost more, with the Ultra's increase held to a single-digit percentage (Android Authority). That is another single-source claim and only covers Korea, so this stays a Rumor.",
+      "why": "Reported by Korea's CEO Score Daily and relayed by Gizmochina. The cost pressure is real: Samsung's own filings show its average mobile memory purchase price for January-September up 263% on last year's average, and executives said on the earnings call that cost pressure will last into 2027. But no prices or amounts are reported, and Samsung has not commented. Rumor. Update Dec 7: Korean blogger yeux1122, citing domestic carriers, says Samsung's Korean plan now keeps the S27 and S27+ near S26 prices while the S27 Pro and Ultra cost more, with the Ultra's increase held to a single-digit percentage (Android Authority). That is another single-source claim and only covers Korea, so this stays a Rumor. Update Dec 31 (re-rated Rumor -> Likely): SamMobile relays Seoul Economic TV, which reports Samsung is considering roughly 10% higher Korean prices because of manufacturing and memory costs. Approximate figures are $1,000 for the S27, $1,200 for the S27+, $1,300 for the S27 Pro and $1,400 for the S27 Ultra. Another Korean report pointing to higher prices adds to the earlier reporting, although Samsung has announced nothing and these are still approximate Korean figures.",
       "sources": [
+        {
+          "name": "SamMobile (Dec 31)",
+          "url": "https://www.sammobile.com/news/samsung-galaxy-s27-price-leak-hike-10-percent-usd-1000/"
+        },
         {
           "name": "Gizmochina",
           "url": "https://www.gizmochina.com/2026/11/21/galaxy-s27-series-could-be-priced-higher-than-previously-expected/"
@@ -5795,7 +5803,7 @@
     {
       "status": "Active",
       "first_reported": "2026-11-24",
-      "updated": "2026-12-30",
+      "updated": "2026-12-31",
       "id": "motorola-razr-2027-january",
       "title": "Motorola Razr 2027 brings a 4-inch cover screen and launches in January",
       "rating": "Rumor",
@@ -5804,8 +5812,16 @@
       ],
       "expected": "January 2027 (reportedly at Lenovo Tech World, CES)",
       "claim": "The base Razr 2027 (codename Raptor; likely Razr 80 outside North America) gets a 4-inch 120Hz cover screen, a 6.9-inch 144Hz main screen, a Dimensity 7550X, 8GB/256GB, a 5,000mAh battery with 45W wired and 15W wireless charging, IPX8/IPX9, Android 17 with three OS updates, 14.6mm folded and 195g, and launches in January, months earlier than usual.",
-      "why": "From Android Headlines' images and spec sheet, relayed by 9to5Google and GSMArena. An earlier Geekbench run of a Razr with a MediaTek chip fits, but Motorola has not commented and a January launch would break its spring pattern. One leak with images: Rumor. Update Dec 28: the Razr 2027 (XT2765, XT2765-3, XT2765-4) appeared in the Wireless Power Consortium database with 15W wireless charging and an image nearly identical to the Razr 2026; magnetic charging may need a case. Update Dec 30: WinFuture leaked images showing the Motorola Razr 27 in silver, dark green and brown, each with a different texture, in a design similar to the Razr 2026 (Android Authority). Stays Rumor.",
+      "why": "From Android Headlines' images and spec sheet, relayed by 9to5Google and GSMArena. An earlier Geekbench run of a Razr with a MediaTek chip fits, but Motorola has not commented and a January launch would break its spring pattern. One leak with images: Rumor. Update Dec 28: the Razr 2027 (XT2765, XT2765-3, XT2765-4) appeared in the Wireless Power Consortium database with 15W wireless charging and an image nearly identical to the Razr 2026; magnetic charging may need a case. Update Dec 30: WinFuture leaked images showing the Motorola Razr 27 in silver, dark green and brown, each with a different texture, in a design similar to the Razr 2026 (Android Authority). Stays Rumor. Update Dec 31: WinFuture's leak, relayed by 9to5Google, puts the Motorola Razr 27 launch on Jan 6, alongside the Razr Flex debut that Motorola has confirmed for that day; GSMArena also expects a same-day announcement after more marketing images leaked. The timing is now tracked separately as Likely. This broader set of specifications stays Rumor because chip reports conflict: WinFuture says Snapdragon 8 Gen 5, while earlier leaks said Dimensity 7550X.",
       "sources": [
+        {
+          "name": "GSMArena (Dec 31)",
+          "url": "https://www.gsmarena.com/blurry_low_quality_images_of_the_motorola_razr_27_leak-news-76126.php"
+        },
+        {
+          "name": "9to5Google (Dec 30)",
+          "url": "https://9to5google.com/2026/12/30/motorola-razr-27-series-reboot-leak/"
+        },
         {
           "name": "GSMArena",
           "url": "https://www.gsmarena.com/motorolas_next_base_razr_has_its_specs_and_launch_window_leaked-news-75624.php"
@@ -8452,18 +8468,26 @@
     },
     {
       "id": "huawei-nova-17-series-january",
-      "title": "Huawei Nova 17 series launches in January with a 10,000mAh Nova 17 SE and a wide 'Nova 17 View'",
-      "rating": "Likely",
+      "title": "Huawei Nova 17 series launches in January with three models, including Nova 17 SE and Nova 17 View",
+      "rating": "Confirmed",
       "categories": [
         "android"
       ],
-      "status": "Active",
+      "status": "Resolved",
       "first_reported": "2026-12-17",
-      "updated": "2026-12-29",
+      "updated": "2026-12-31",
       "expected": "Jan 5, 2027 (China; confirmed by Huawei)",
       "claim": "Huawei's Nova 17 series launches in China in January 2027 with three models: the Nova 17, the Nova 17 SE with a 10,000mAh battery (up from 8,500mAh), and a new wide-screen model, possibly called the Nova 17 View.",
-      "why": "From Weibo tipster Fixed Focus Digital, relayed by GSMArena. The tipster has a decent record on Chinese phones and Huawei's Nova line updates often, but it is one source and Huawei has announced nothing; the 'View' name is a further rumor. Rumor. Update Dec 23: a Weibo tipster said the nova 17 series, earlier expected in December, will debut on Jan 5 (GSMArena). Update Dec 24: Huawei confirmed in an official Weibo post that the nova 17 series debuts in China on Jan 5 and revealed the wide-screen nova 17 View, which is open for pre-order in Black, Burgundy and White with 12GB/512GB. The January timing and the View model are now official, but Huawei has not yet confirmed the nova 17 or the nova 17 SE or its 10,000mAh battery, so this moves to Likely and stays open until the Jan 5 launch (GSMArena). Update Dec 27: a Weibo tipster now says the nova 17 SE will have a 12,000mAh battery, up from the 10,000mAh previously rumored, which would be the largest Huawei has used in a phone; the nova 17 and nova 17 View are both said to exceed 7,000mAh. The same tipster lists black, white and red for the SE and View, and black, white and two gradients for the nova 17 (GSMArena). Still unconfirmed by Huawei, so it stays Likely until the Jan 5 launch. Update Dec 29: Fixed Focus Digital now says the nova 17 SE has a 12,100mAh battery and Kirin 8020; this is the fourth different battery figure reported for it. The same tipster lists a Kirin 9010S and 7,200mAh for the nova 17, and a Kirin 9015S and 7,000mAh for the nova 17 View (GSMArena). The Jan 5 launch is confirmed, but the SE specs remain uncertain; stays Likely until launch.",
+      "why": "From Weibo tipster Fixed Focus Digital, relayed by GSMArena. The tipster has a decent record on Chinese phones and Huawei's Nova line updates often, but it is one source and Huawei has announced nothing; the 'View' name is a further rumor. Rumor. Update Dec 23: a Weibo tipster said the nova 17 series, earlier expected in December, will debut on Jan 5 (GSMArena). Update Dec 24: Huawei confirmed in an official Weibo post that the nova 17 series debuts in China on Jan 5 and revealed the wide-screen nova 17 View, which is open for pre-order in Black, Burgundy and White with 12GB/512GB. The January timing and the View model are now official, but Huawei has not yet confirmed the nova 17 or the nova 17 SE or its 10,000mAh battery, so this moves to Likely and stays open until the Jan 5 launch (GSMArena). Update Dec 27: a Weibo tipster now says the nova 17 SE will have a 12,000mAh battery, up from the 10,000mAh previously rumored, which would be the largest Huawei has used in a phone; the nova 17 and nova 17 View are both said to exceed 7,000mAh. The same tipster lists black, white and red for the SE and View, and black, white and two gradients for the nova 17 (GSMArena). Still unconfirmed by Huawei, so it stays Likely until the Jan 5 launch. Update Dec 29: Fixed Focus Digital now says the nova 17 SE has a 12,100mAh battery and Kirin 8020; this is the fourth different battery figure reported for it. The same tipster lists a Kirin 9010S and 7,200mAh for the nova 17, and a Kirin 9015S and 7,000mAh for the nova 17 View (GSMArena). The Jan 5 launch is confirmed, but the SE specs remain uncertain; stays Likely until launch. Update Dec 31 (re-rated Likely -> Confirmed): Huawei officially revealed the standard nova 17 on Dec 29 and the wide nova 17 View earlier, and on Dec 31 confirmed the nova 17 SE on Weibo. The SE battery is 12,100mAh, not the 10,000mAh originally reported (GSMArena).",
       "sources": [
+        {
+          "name": "GSMArena (Dec 31, official SE battery)",
+          "url": "https://www.gsmarena.com/huawei_nova_17_se_to_pack_a_12100_mah_battery_design_revealed-news-76127.php"
+        },
+        {
+          "name": "GSMArena (Dec 29, official nova 17)",
+          "url": "https://www.gsmarena.com/huawei_nova_17_design_officially_revealed_as_preorders_go_live-news-76090.php"
+        },
         {
           "name": "GSMArena (Dec 16)",
           "url": "https://www.gsmarena.com/huaweis_nova_17_se_tipped_to_pack_a_massive_10000mah_battery-news-75939.php"
@@ -8484,7 +8508,8 @@
           "name": "GSMArena (Dec 29)",
           "url": "https://www.gsmarena.com/huawei_nova_17_nova_17_view_and_nova_17_se_chipsets_and_battery_capacities_leak-news-76096.php"
         }
-      ]
+      ],
+      "outcome": "Correct on the lineup and timing: Huawei has officially shown all three models ahead of the confirmed Jan 5, 2027 China launch. The nova 17 SE battery differs from the original claim: Huawei confirmed 12,100mAh rather than 10,000mAh."
     },
     {
       "id": "pixel-11a-tensor-g6-retail-leak",
@@ -9790,6 +9815,38 @@
         {
           "name": "SammyGuru (Dec 30)",
           "url": "https://sammyguru.com/galaxy-s27-samsung-email-bookings-appointments/"
+        }
+      ]
+    },
+    {
+      "id": "motorola-razr-27-january-6",
+      "title": "Motorola announces the Razr 27 flip phone on Jan 6, 2027",
+      "rating": "Likely",
+      "categories": [
+        "android"
+      ],
+      "status": "Active",
+      "first_reported": "2026-12-30",
+      "updated": "2026-12-31",
+      "expected": "Jan 6, 2027 (leak)",
+      "claim": "Motorola will unveil its Razr 27 flip phone on Jan 6, 2027, together with the Razr Flex foldable at CES.",
+      "why": "WinFuture reported the Jan 6 date, relayed by 9to5Google. GSMArena's Dec 31 report on leaked marketing images likewise points to that day, and earlier November reporting already placed the next Razr in January. Motorola has officially scheduled the Razr Flex unveiling for Jan 6, and a certification has confirmed the Razr 27 name. The timing is corroborated by several reports, but Motorola has not announced a date for the Razr 27 itself. Likely.",
+      "sources": [
+        {
+          "name": "GSMArena (Dec 31)",
+          "url": "https://www.gsmarena.com/blurry_low_quality_images_of_the_motorola_razr_27_leak-news-76126.php"
+        },
+        {
+          "name": "9to5Google (Dec 30)",
+          "url": "https://9to5google.com/2026/12/30/motorola-razr-27-series-reboot-leak/"
+        },
+        {
+          "name": "Android Authority",
+          "url": "https://www.androidauthority.com/motorola-razr-2027-possible-launch-date-3738927/"
+        },
+        {
+          "name": "9to5Google (Nov 24)",
+          "url": "https://9to5google.com/2026/11/24/motorola-razr-2027-upgrades-launch/"
         }
       ]
     }

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31",
+  "updated": "2027-01-01",
   "items": [
     {
       "id": "gtc-berlin-2026",
@@ -1240,8 +1240,12 @@
       "status": "Estimated",
       "price": "",
       "summary": "Samsung has not announced it, but its past Galaxy S launches point to a Jan-Feb 2027 Unpacked with sales about two weeks later.",
-      "details": "Past Unpacked dates: Jan 17, 2024; Jan 22, 2025; Feb 25, 2026. Four models are expected: S27, S27+, S27 Pro and S27 Ultra. On Oct 19 Korean tipster Lanzuk said Samsung plans an early January 2027 launch, earlier than the S25 and S26; see the rumor tracker. Update Dec 4: the leaks now conflict. A Greek leak relayed by GSMArena says Samsung announces the series in February with sales at the end of that month; tipster Abhishek Yadav says by the end of January, which SamMobile's owner disputed and Yadav admitted his source was unsure of (Android Authority). Samsung's own First Look TV event is Jan 4, before CES. Update Dec 8: the S27 (SM-S952B), S27+ (SM-S956U), S27 Pro (SM-S957U) and S27 Ultra (SM-S958B/U) have all passed the FCC, listing Wi-Fi 7, Bluetooth 6.0, 5G, NFC and satellite support; only the Pro and Ultra list UWB, and both get Qi2 and reverse wireless charging (GSMArena). GSMArena expects an early-February launch. Update Dec 27: leaker Evan Blass says the S27 series Unpacked will be in February and lists five S27 Ultra colors (9to5Google). Update Dec 29: Oman’s telecommunications regulator lists all four models by name (S27, S27+, S27 Pro and S27 Ultra), and the Pro and Ultra appeared in Thailand’s NBTC database (Gizmochina, Dec 28). Update Dec 30: A tipster claims the next Unpacked will be on Feb 17, 2027, with four models (S27, S27+, S27 Pro and S27 Ultra), per SamMobile and Android Authority. This conflicts with the earlier guess of around Feb 24. Samsung has announced no date, so this remains an estimate.",
+      "details": "Past Unpacked dates: Jan 17, 2024; Jan 22, 2025; Feb 25, 2026. Four models are expected: S27, S27+, S27 Pro and S27 Ultra. On Oct 19 Korean tipster Lanzuk said Samsung plans an early January 2027 launch, earlier than the S25 and S26; see the rumor tracker. Update Dec 4: the leaks now conflict. A Greek leak relayed by GSMArena says Samsung announces the series in February with sales at the end of that month; tipster Abhishek Yadav says by the end of January, which SamMobile's owner disputed and Yadav admitted his source was unsure of (Android Authority). Samsung's own First Look TV event is Jan 4, before CES. Update Dec 8: the S27 (SM-S952B), S27+ (SM-S956U), S27 Pro (SM-S957U) and S27 Ultra (SM-S958B/U) have all passed the FCC, listing Wi-Fi 7, Bluetooth 6.0, 5G, NFC and satellite support; only the Pro and Ultra list UWB, and both get Qi2 and reverse wireless charging (GSMArena). GSMArena expects an early-February launch. Update Dec 27: leaker Evan Blass says the S27 series Unpacked will be in February and lists five S27 Ultra colors (9to5Google). Update Dec 29: Oman’s telecommunications regulator lists all four models by name (S27, S27+, S27 Pro and S27 Ultra), and the Pro and Ultra appeared in Thailand’s NBTC database (Gizmochina, Dec 28). Update Dec 30: A tipster claims the next Unpacked will be on Feb 17, 2027, with four models (S27, S27+, S27 Pro and S27 Ultra), per SamMobile and Android Authority. This conflicts with the earlier guess of around Feb 24. Samsung has announced no date, so this remains an estimate. Update Jan 1: Leaked dummy units of the S27 Ultra and S27 Pro show flat sides and backs, sharper corners and a full-width camera plateau; the Ultra dummy retains an S Pen slot (GSMArena).",
       "sources": [
+        {
+          "name": "GSMArena (Jan 1)",
+          "url": "https://www.gsmarena.com/galaxy_s27_ultra_and_galaxy_s27_pro_dummy_units_show_off_samsungs_new_design-news-76135.php"
+        },
         {
           "name": "PhoneArena",
           "url": "https://www.phonearena.com/galaxy-s27-release-date-price-features-news"
@@ -5236,12 +5240,12 @@
       ],
       "type": "Wearable",
       "date": "2026-12-31",
-      "date_label": "Pre-sales Nov 19 to Dec 31, 2026; launch expected Dec 31",
+      "date_label": "Pre-sales Nov 19 to Dec 31, 2026; regular launch not yet confirmed",
       "precision": "window",
       "status": "Expected",
       "price": "EUR 279 / GBP 229 early-bird; EUR 379 / GBP 329 list",
       "summary": "Honor opened European pre-sales for the Watch 6 Pro on Nov 19 at EUR 279, with a 5,500-nit tandem OLED and up to 18 days of battery.",
-      "details": "Per Honor's press release (via 9to5Google): a 1.5-inch LTPO tandem AMOLED rated at 5,500 nits, a ceramic bezel, dual-band GPS, 120+ sport modes, 5ATM and IP68/IP69/IP69K ratings, Strava integration and wrist-twist gestures, with 10 days of typical battery life or 18 in endurance mode. Early-bird pre-sales run from Nov 19 until Dec 31, when the watch is expected to launch; list prices are EUR 379 / GBP 329.",
+      "details": "Per Honor's press release (via 9to5Google): a 1.5-inch LTPO tandem AMOLED rated at 5,500 nits, a ceramic bezel, dual-band GPS, 120+ sport modes, 5ATM and IP68/IP69/IP69K ratings, Strava integration and wrist-twist gestures, with 10 days of typical battery life or 18 in endurance mode. Early-bird pre-sales run from Nov 19 until Dec 31, when the watch is expected to launch; list prices are EUR 379 / GBP 329. Update Jan 1: The pre-sale period ended on Dec 31, 2026. We found no report confirming the start of regular retail sales or customer deliveries in Europe, so this remains Expected.",
       "sources": [
         {
           "name": "9to5Google",
@@ -5452,12 +5456,12 @@
       ],
       "type": "Car",
       "date": "2026-12-01",
-      "date_label": "December 2026 (first deliveries; rest Feb 2027)",
+      "date_label": "December 2026 (first deliveries unconfirmed; rest listed for April 2027)",
       "precision": "window",
       "status": "Expected",
       "price": "From 169,900 AED (SU7 Standard) to 375,900 AED (SU7 Ultra)",
       "summary": "Xiaomi's cars go on sale outside China for the first time, in the UAE through distributor Gargash Prime Automotive.",
-      "details": "13 variants of the SU7 sedan, YU7 SUV and Skynomad extended-range SUV are listed. First deliveries of the SU7 Standard and Ultra, YU7 Standard and Skynomad N70 Pro are scheduled for December 2026, with the remaining variants in February 2027 (CarNewsChina via Electrek). Lei Jun said at the APEC CEO Summit on Nov 17 that Xiaomi will enter Western car markets next year. Update Dec 1: Gargash Prime's site still lists the YU7 Standard as 'December 2026, built to order'; no deliveries have been reported yet. Update Dec 10: still no reports of first UAE deliveries. Update Dec 12: still no reports of first UAE deliveries found. Update Dec 13: still no reports of first UAE deliveries found. Update Dec 14: still no reports of first UAE deliveries found. Update Dec 15: still no reports of first UAE deliveries. GQ Middle East (Dec 15) says four versions are due in December, but now lists the remaining nine for April 2027 rather than February. Update Dec 16: still no reports of first UAE deliveries. Update Dec 17: still no reports of first UAE deliveries; Gargash Prime's listing still shows the YU7 Standard as December 2026. Update Dec 18: still no reports of first UAE deliveries; separately, TechRadar reports Xiaomi is posting UK job listings ahead of a planned late-2027 right-hand-drive launch for the SU7, YU7 and SkyNomad. Update Dec 21: still no reports of first UAE deliveries found. Update Dec 22: still no reports of first UAE deliveries found. Update Dec 26: Gargash Prime's site now labels the SU7 Standard, SU7 Ultra and YU7 Standard 'Available now · December 2026', while the other trims are listed as 'Pre-Order · April 2027', including the YU7 GT at AED 289,900. There are still no confirmed customer handovers. Update Dec 27: Gargash Prime's SU7, YU7 and SkyNomad pages still show no change: the SU7 Standard, SU7 Ultra, YU7 Standard, SkyNomad N70 Pro and SkyNomad N90 Max are labeled 'Available now · December 2026', and the other trims 'Pre-Order · April 2027'. There are still no confirmed customer handovers. Update Dec 28: we have not yet seen a public confirmation of first UAE handovers; the December window for the first variants still stands per the original reports. Update Dec 29: Gargash Prime's SU7, YU7 and SkyNomad listings are unchanged, with the SU7 Standard and Ultra, YU7 Standard, SkyNomad N70 Pro and N90 Max marked 'Available now · December 2026'. No report of first customer handovers found. Update Dec 30: Gargash Prime's SU7, YU7 and SkyNomad pages still show early variants as 'Available now · December 2026' and other trims as 'Pre-Order · April 2027'. No public report confirming the first customer handovers was found.",
+      "details": "13 variants of the SU7 sedan, YU7 SUV and Skynomad extended-range SUV are listed. First deliveries of the SU7 Standard and Ultra, YU7 Standard and Skynomad N70 Pro are scheduled for December 2026, with the remaining variants in February 2027 (CarNewsChina via Electrek). Lei Jun said at the APEC CEO Summit on Nov 17 that Xiaomi will enter Western car markets next year. Update Dec 1: Gargash Prime's site still lists the YU7 Standard as 'December 2026, built to order'; no deliveries have been reported yet. Update Dec 10: still no reports of first UAE deliveries. Update Dec 12: still no reports of first UAE deliveries found. Update Dec 13: still no reports of first UAE deliveries found. Update Dec 14: still no reports of first UAE deliveries found. Update Dec 15: still no reports of first UAE deliveries. GQ Middle East (Dec 15) says four versions are due in December, but now lists the remaining nine for April 2027 rather than February. Update Dec 16: still no reports of first UAE deliveries. Update Dec 17: still no reports of first UAE deliveries; Gargash Prime's listing still shows the YU7 Standard as December 2026. Update Dec 18: still no reports of first UAE deliveries; separately, TechRadar reports Xiaomi is posting UK job listings ahead of a planned late-2027 right-hand-drive launch for the SU7, YU7 and SkyNomad. Update Dec 21: still no reports of first UAE deliveries found. Update Dec 22: still no reports of first UAE deliveries found. Update Dec 26: Gargash Prime's site now labels the SU7 Standard, SU7 Ultra and YU7 Standard 'Available now · December 2026', while the other trims are listed as 'Pre-Order · April 2027', including the YU7 GT at AED 289,900. There are still no confirmed customer handovers. Update Dec 27: Gargash Prime's SU7, YU7 and SkyNomad pages still show no change: the SU7 Standard, SU7 Ultra, YU7 Standard, SkyNomad N70 Pro and SkyNomad N90 Max are labeled 'Available now · December 2026', and the other trims 'Pre-Order · April 2027'. There are still no confirmed customer handovers. Update Dec 28: we have not yet seen a public confirmation of first UAE handovers; the December window for the first variants still stands per the original reports. Update Dec 29: Gargash Prime's SU7, YU7 and SkyNomad listings are unchanged, with the SU7 Standard and Ultra, YU7 Standard, SkyNomad N70 Pro and N90 Max marked 'Available now · December 2026'. No report of first customer handovers found. Update Dec 30: Gargash Prime's SU7, YU7 and SkyNomad pages still show early variants as 'Available now · December 2026' and other trims as 'Pre-Order · April 2027'. No public report confirming the first customer handovers was found. Update Jan 1: December ended without a public report confirming the first customer handovers. Gargash Prime still lists the early variants as 'Available now · December 2026' and the remaining trims as 'Pre-Order · April 2027'.",
       "sources": [
         {
           "name": "Electrek",
@@ -9872,8 +9876,12 @@
       "status": "Confirmed",
       "price": "",
       "summary": "Redmi will debut the budget A8 Pro 5G in India on Jan 11, switching to a Snapdragon chip.",
-      "details": "Redmi teasers use the tagline \"Marathon Battery. Lightning Speed\" and show a Snapdragon badge, without naming the chip. The preceding A7 Pro 5G used a Unisoc T8300.",
+      "details": "Redmi teasers use the tagline \"Marathon Battery. Lightning Speed\" and show a Snapdragon badge, without naming the chip. The preceding A7 Pro 5G used a Unisoc T8300. Update Jan 1: Xiaomi confirmed a Snapdragon 4 Gen 5 chip and a 7,900mAh battery. Further teasers are planned for Jan 4, Jan 6 and Jan 8, with pricing due at the Jan 11 launch.",
       "sources": [
+        {
+          "name": "GSMArena (Jan 1)",
+          "url": "https://www.gsmarena.com/redmi_a8_pro_5g_gets_its_chipset_and_battery_confirmed_ahead_of_launch-news-76138.php"
+        },
         {
           "name": "GSMArena (Dec 28)",
           "url": "https://www.gsmarena.com/redmi_starts_teasing_the_a8_pro_5g_heres_when_it_will_launch-news-76082.php"
@@ -10598,6 +10606,193 @@
         {
           "name": "GSMArena (Dec 31)",
           "url": "https://www.gsmarena.com/honors_first_wide_foldable_will_debut_at_mwc_2027_with_arri_imaging-news-76132.php"
+        }
+      ]
+    },
+    {
+      "price": "",
+      "precision": "day",
+      "id": "grok-5-beta",
+      "name": "Grok 5 beta",
+      "brand": "SpaceX",
+      "categories": [
+        "ai"
+      ],
+      "type": "AI model",
+      "date": "2026-12-31",
+      "date_label": "Dec 31, 2026 (beta)",
+      "status": "Released",
+      "summary": "SpaceX opened the Grok 5 beta on Dec 31 to Ultra subscribers and invited testers.",
+      "details": "The model is aimed at difficult engineering, mathematics and science problems. SpaceX says the first reply in Grok Bot arrives about 60% faster. People without an Ultra subscription can request access through Grok's beta page.",
+      "sources": [
+        {
+          "name": "9to5Mac (Dec 31)",
+          "url": "https://9to5mac.com/2026/12/31/grok-5-beta-access/"
+        }
+      ]
+    },
+    {
+      "price": "",
+      "precision": "day",
+      "id": "river-1-base",
+      "name": "River-1-Base",
+      "brand": "River",
+      "categories": [
+        "ai"
+      ],
+      "type": "AI model",
+      "date": "2026-12-31",
+      "date_label": "Dec 31, 2026",
+      "status": "Released",
+      "summary": "River released River-1-Base, a 2.66-trillion-parameter open-weight foundation model.",
+      "details": "River says the model activates 52.8 billion parameters per token and natively supports a one-million-token context. It was pretrained on 15.42 trillion tokens using NVIDIA GB300 GPUs.",
+      "sources": [
+        {
+          "name": "River (Dec 31)",
+          "url": "https://river.ai/river-1-base"
+        }
+      ]
+    },
+    {
+      "price": "",
+      "precision": "day",
+      "id": "skyblivion",
+      "name": "Skyblivion",
+      "brand": "Skyblivion",
+      "categories": [
+        "gaming"
+      ],
+      "type": "Game",
+      "date": "2027-03-20",
+      "date_label": "Mar 20, 2027",
+      "status": "Confirmed",
+      "summary": "The fan-made recreation of The Elder Scrolls IV: Oblivion, rebuilt for Skyrim, is set for Mar 20, 2027.",
+      "details": "The team announced the date after more than 13 years of development. All nine regions of Cyrodiil were recreated by hand, and the project keeps the original quests while restoring Oblivion systems such as spell crafting, character classes and birthsigns.",
+      "sources": [
+        {
+          "name": "Notebookcheck (Jan 1)",
+          "url": "https://www.notebookcheck.net/Skyblivion-Fan-made-Oblivion-remake-gets-March-2027-release-date-after-13-years-of-development.1493541.0.html"
+        },
+        {
+          "name": "Wccftech (Jan 1)",
+          "url": "https://wccftech.com/skyblivion-hand-placed-oblivion-remake-march-20-2027/"
+        }
+      ]
+    },
+    {
+      "price": "649 yuan promotional; 799 yuan listed",
+      "precision": "day",
+      "id": "nubia-watch-gt-pro-china",
+      "name": "Nubia Watch GT Pro (China)",
+      "brand": "Nubia",
+      "categories": [
+        "android"
+      ],
+      "type": "Wearable",
+      "date": "2026-12-31",
+      "date_label": "Dec 31, 2026 (China)",
+      "status": "Released",
+      "summary": "Nubia's Watch GT Pro went on sale in China on Dec 31 with a 1.43-inch AMOLED display.",
+      "details": "The round smartwatch has a metal bezel, Bluetooth calling and an IP68 rating. Its 450mAh battery is rated for up to 30 days in maximum mode or 12 days in classic mode.",
+      "sources": [
+        {
+          "name": "Gizmochina (Dec 31)",
+          "url": "https://www.gizmochina.com/2026/12/31/nubia-watch-gt-pro-launches-in-china-with-amoled-display-up-to-30-day-battery-life/"
+        }
+      ]
+    },
+    {
+      "price": "£319 (regular £339); €379 (regular €399)",
+      "precision": "day",
+      "id": "oppo-pad-6-f-lite-europe",
+      "name": "Oppo Pad 6 F Lite Edition (UK, France, Germany)",
+      "brand": "Oppo",
+      "categories": [
+        "android"
+      ],
+      "type": "Tablet",
+      "date": "2026-12-31",
+      "date_label": "Available by Dec 31, 2026 (reported)",
+      "status": "Released",
+      "summary": "Oppo's Wi-Fi-only Pad 6 F Lite Edition is now sold in its UK, French and German online stores.",
+      "details": "The 12.6-inch tablet has a 2,400 x 1,600 LCD running at up to 90Hz, a MediaTek Helio G200-Ultra processor, 4GB of RAM and 128GB of storage. Its 11,000mAh battery supports 45W charging, and the tablet supports a stylus.",
+      "sources": [
+        {
+          "name": "Gizmochina (Dec 31)",
+          "url": "https://www.gizmochina.com/2026/12/31/oppo-pad-6-f-lite-edition-expands-across-europe-with-12-6-inch-display-11000mah-battery/"
+        }
+      ]
+    },
+    {
+      "price": "",
+      "precision": "window",
+      "id": "apple-wallet-car-keys-chevrolet-gmc",
+      "name": "Apple Wallet car keys for Chevrolet and GMC",
+      "brand": "Apple",
+      "categories": [
+        "apple",
+        "evs"
+      ],
+      "type": "Service",
+      "date": "2026-12-01",
+      "date_label": "December 2026 (rollout)",
+      "status": "Released",
+      "summary": "Apple Wallet car keys began rolling out in December to eligible Chevrolet and GMC vehicles, along with more Cadillac models.",
+      "details": "Cadillac launched first in the fall with the Vistiq, Optiq and Lyriq. The expanded rollout includes the 2027 Cadillac Escalade, and Chevrolet and GMC have published support pages for their digital keys.",
+      "sources": [
+        {
+          "name": "9to5Mac (Dec 31)",
+          "url": "https://9to5mac.com/2026/12/31/car-keys-in-apple-wallet-rolling-out-for-two-major-new-vehicle-brands/"
+        }
+      ]
+    },
+    {
+      "price": "",
+      "precision": "day",
+      "id": "galaxy-fit4",
+      "name": "Samsung Galaxy Fit 4",
+      "brand": "Samsung",
+      "categories": [
+        "samsung",
+        "android"
+      ],
+      "type": "Wearable",
+      "date": "2027-01-21",
+      "date_label": "Jan 21, 2027 (leaked date)",
+      "status": "Estimated",
+      "summary": "Leaks point to a Jan 21, 2027 debut for Samsung's Galaxy Fit 4; Samsung has not confirmed the date.",
+      "details": "Reported upgrades over the Fit 3 include a 1.7-inch AMOLED display and a 237mAh battery. Other leaked specifications include 32MB of RAM, Bluetooth 5.4 and a weight of 17.4g without the strap. Update Jan 1: Gizmochina and Notebookcheck report a tipped launch date of Jan 21, 2027. Samsung has not confirmed it.",
+      "sources": [
+        {
+          "name": "Gizmochina (Dec 31)",
+          "url": "https://www.gizmochina.com/2026/12/31/galaxy-fit4-tipped-for-january-21-launch-with-larger-display-bigger-battery/"
+        },
+        {
+          "name": "Notebookcheck (Dec 31)",
+          "url": "https://www.notebookcheck.net/Samsung-Galaxy-Fit4-gets-bigger-battery-screen-and-2x-RAM-at-almost-the-same-price.1491892.0.html"
+        }
+      ],
+      "expected": "Jan 21, 2027 (leaked)"
+    },
+    {
+      "price": "",
+      "precision": "day",
+      "id": "tata-safari-ev-india",
+      "name": "Tata Safari EV (India)",
+      "brand": "Tata",
+      "categories": [
+        "evs"
+      ],
+      "type": "Car",
+      "date": "2027-01-13",
+      "date_label": "Jan 13, 2027 (India; reported)",
+      "status": "Estimated",
+      "summary": "Tata's electric Safari SUV is reportedly due in India on Jan 13, 2027.",
+      "details": "Business Today says the SUV could use 65kWh and 75kWh batteries from the Harrier EV, with a claimed range above 600km and up to 390hp. Six- and seven-seat versions and a three-screen dashboard are also reported. Expected prices are Rs 22 lakh to Rs 24.50 lakh (ex-showroom); Tata has not confirmed these details in the report.",
+      "sources": [
+        {
+          "name": "Business Today (Dec 30)",
+          "url": "https://www.businesstoday.in/latest/photo/600km-range-390hp-power-triple-screens-tatas-seven-seater-safari-ev-could-arrive-in-january-576430-2026-12-30"
         }
       ]
     }

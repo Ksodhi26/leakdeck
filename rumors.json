@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31",
+  "updated": "2027-01-01",
   "scale": {
     "Confirmed": "Announced by the company or shown in an official source.",
     "Likely": "Multiple credible outlets or hard evidence (certifications, databases, supply chain), but no official word.",
@@ -2925,11 +2925,15 @@
       ],
       "status": "Active",
       "first_reported": "2026-10-31",
-      "updated": "2026-10-31",
+      "updated": "2027-01-01",
       "expected": "Mid-2027 (if it ships)",
       "claim": "Samsung's next book-style foldable returns to an under-display camera on the inner screen, with major internal changes but little change in thickness, positioned against the iPhone Duo.",
-      "why": "One tipster on X, relayed by GSMArena. The same source earlier claimed 3.9mm unfolded and 7.9mm folded, which clashes with 'minimal thickness changes' given the current wide Fold8 is 4.5mm and 9.7mm, and it is unclear which Fold9 model is meant. Samsung used under-display cameras from the Fold3 to Fold6, so it is technically plausible, but the sourcing is thin and internally inconsistent.",
+      "why": "One tipster on X, relayed by GSMArena. The same source earlier claimed 3.9mm unfolded and 7.9mm folded, which clashes with 'minimal thickness changes' given the current wide Fold8 is 4.5mm and 9.7mm, and it is unclear which Fold9 model is meant. Samsung used under-display cameras from the Fold3 to Fold6, so it is technically plausible, but the sourcing is thin and internally inconsistent. Update Jan 1: Korean tipster Lanzuk, citing an industry source, says Samsung plans to keep a conventional punch-hole selfie camera on the Fold 9 because of cost, patent issues or the need for further development (SamMobile). This contradicting report is itself unofficial; the original claim remains Shaky.",
       "sources": [
+        {
+          "name": "SamMobile (Dec 31)",
+          "url": "https://www.sammobile.com/news/galaxy-z-fold-9-may-not-feature-under-display-camera/"
+        },
         {
           "name": "GSMArena",
           "url": "https://www.gsmarena.com/samsung_galaxy_z_fold9_to_bring_back_a_longlost_feature_the_iphone_duo_has-news-75295.php"
@@ -4389,7 +4393,7 @@
     {
       "status": "Active",
       "first_reported": "2026-11-16",
-      "updated": "2026-12-26",
+      "updated": "2027-01-01",
       "id": "iphone-20-pro-curved-glass",
       "title": "The 'iPhone 20 Pro' uses iPhone Air-style glass that curves on all four sides",
       "rating": "Rumor",
@@ -4398,8 +4402,12 @@
       ],
       "expected": "Fall 2027 (20th-anniversary iPhones)",
       "claim": "Apple's 2027 anniversary Pro iPhones use the same glass material as the iPhone Air, shaped with more curvature so the front and back curve on all four edges around a thin polished metal frame.",
-      "why": "From Weibo leaker Fixed Focus Digital, relayed by MacRumors, who earlier said Apple modified iPhone Air production equipment to make more rounded glass. The broad direction matches Bloomberg's Mark Gurman, who has reported glass curving into the sides on the anniversary Pro models. The material detail and the 'iPhone 20 Pro' name rest on one leaker, and Apple's naming is unknown, so it is a Rumor. Update Nov 17: Ice Universe posted videos of an 'approved' quad-curved cover glass sample and screen protectors with very thin borders and a Dynamic Island cutout (MacRumors, GSMArena). MacRumors notes such parts are often early manufacturing tests built from rumors rather than Apple's final specs, and they say nothing about the glass material, so this stays a Rumor. Update Dec 25: Ice Universe posted images of alleged Foxconn front glass panels curved on all four sides, this time with a single pill-shaped cutout for the front camera and Face ID, unlike the two separate cutouts in the November video (GSMArena). Still one tipster and possibly early test parts; stays Rumor.",
+      "why": "From Weibo leaker Fixed Focus Digital, relayed by MacRumors, who earlier said Apple modified iPhone Air production equipment to make more rounded glass. The broad direction matches Bloomberg's Mark Gurman, who has reported glass curving into the sides on the anniversary Pro models. The material detail and the 'iPhone 20 Pro' name rest on one leaker, and Apple's naming is unknown, so it is a Rumor. Update Nov 17: Ice Universe posted videos of an 'approved' quad-curved cover glass sample and screen protectors with very thin borders and a Dynamic Island cutout (MacRumors, GSMArena). MacRumors notes such parts are often early manufacturing tests built from rumors rather than Apple's final specs, and they say nothing about the glass material, so this stays a Rumor. Update Dec 25: Ice Universe posted images of alleged Foxconn front glass panels curved on all four sides, this time with a single pill-shaped cutout for the front camera and Face ID, unlike the two separate cutouts in the November video (GSMArena). Still one tipster and possibly early test parts; stays Rumor. Update Jan 1: Ice Universe shared a video of alleged iPhone 20 Pro cover glass whose curved edges bend light, which could make the bezels less noticeable (9to5Mac). This is the same leaker; stays Rumor.",
       "sources": [
+        {
+          "name": "9to5Mac (Dec 31)",
+          "url": "https://9to5mac.com/2026/12/31/iphone-20-pros-new-leaks-cover-all-glass-design-magsafe-change/"
+        },
         {
           "name": "MacRumors (screen protectors)",
           "url": "https://www.macrumors.com/2026/11/17/iphone-20-pro-screen-protectors-rumored-design/"
@@ -8574,11 +8582,15 @@
       ],
       "status": "Active",
       "first_reported": "2026-12-18",
-      "updated": "2026-12-25",
+      "updated": "2027-01-01",
       "expected": "Spring 2027",
       "claim": "The standard iPhone 18 drops the raised pill-shaped camera island in favor of two separate lenses protruding directly from a flat glass back panel.",
-      "why": "Shown on alleged dummy units posted by Vadim Yuryev and covered by MacRumors and 9to5Mac, alongside matching iPhone 18e and dual-camera iPhone Air 2 dummies. Dummy units often reflect leaked CADs but can miss final industrial design details; Apple has not commented. Rumor. Update Dec 22: Leaker Fixed Focus Digital says Apple plans a thin, flat sheet of glass for the back of the standard iPhone 18 to cut costs, letting it share a manufacturing process (and possibly the same rear panel) with the iPhone 18e, and says dummies outside China match. 9to5Mac notes the cost rationale fits the design and calls the leak likely accurate, though an earlier November dummy kept the pill-shaped bump. Re-rated Likely. Update Dec 24: Sonny Dickson posted a higher-quality side-by-side of iPhone 18, iPhone 18e and iPhone Air 2 dummies. The iPhone 18 and 18e show separate lenses protruding from the back rather than a shared pill-shaped island, while the Air 2 keeps a wide plateau. Dummy units can still differ from final hardware, so this stays Likely (9to5Mac, MacRumors).",
+      "why": "Shown on alleged dummy units posted by Vadim Yuryev and covered by MacRumors and 9to5Mac, alongside matching iPhone 18e and dual-camera iPhone Air 2 dummies. Dummy units often reflect leaked CADs but can miss final industrial design details; Apple has not commented. Rumor. Update Dec 22: Leaker Fixed Focus Digital says Apple plans a thin, flat sheet of glass for the back of the standard iPhone 18 to cut costs, letting it share a manufacturing process (and possibly the same rear panel) with the iPhone 18e, and says dummies outside China match. 9to5Mac notes the cost rationale fits the design and calls the leak likely accurate, though an earlier November dummy kept the pill-shaped bump. Re-rated Likely. Update Dec 24: Sonny Dickson posted a higher-quality side-by-side of iPhone 18, iPhone 18e and iPhone Air 2 dummies. The iPhone 18 and 18e show separate lenses protruding from the back rather than a shared pill-shaped island, while the Air 2 keeps a wide plateau. Dummy units can still differ from final hardware, so this stays Likely (9to5Mac, MacRumors). Update Jan 1: Jon Prosser shared renders also showing separate rear camera lenses rather than a pill-shaped module; each lens protrudes individually from the rear glass (Notebookcheck). The front is said to keep the Dynamic Island. Stays Likely.",
       "sources": [
+        {
+          "name": "Notebookcheck (Dec 31)",
+          "url": "https://www.notebookcheck.net/Apple-iPhone-18-appears-in-new-renders-with-redesigned-rear-panel-and-unchanged-Dynamic-Island.1493353.0.html"
+        },
         {
           "name": "MacRumors (Dec 17)",
           "url": "https://www.macrumors.com/2026/12/17/iphone-18-dummy-no-camera-bump/"
@@ -9317,11 +9329,15 @@
       ],
       "status": "Active",
       "first_reported": "2026-12-28",
-      "updated": "2026-12-29",
+      "updated": "2027-01-01",
       "expected": "Galaxy Z Fold 9 launch (expected mid-2027)",
       "claim": "The Galaxy Z Fold 9 and Fold 9 Ultra support the S Pen again, likely sold separately with no built-in slot.",
-      "why": "Code in Samsung Notes found by SammyGuru, relayed by SamMobile, lists an F98 device next to S Pen-capable Folds 3-6 in a stroke-prediction list. App code is real evidence but can reflect testing, so Rumor. Update Dec 29: 9to5Google details a second list in the same Samsung Notes update that groups F98 with the Galaxy S25 Ultra, S26 Ultra and S27 Ultra for low-latency touch, and SammyGuru points to a recent Samsung patent on digitizer technology. This still stems from one source's findings, but the app contains two separate indicators consistent with S Pen support. Re-rated from Rumor to Likely.",
+      "why": "Code in Samsung Notes found by SammyGuru, relayed by SamMobile, lists an F98 device next to S Pen-capable Folds 3-6 in a stroke-prediction list. App code is real evidence but can reflect testing, so Rumor. Update Dec 29: 9to5Google details a second list in the same Samsung Notes update that groups F98 with the Galaxy S25 Ultra, S26 Ultra and S27 Ultra for low-latency touch, and SammyGuru points to a recent Samsung patent on digitizer technology. This still stems from one source's findings, but the app contains two separate indicators consistent with S Pen support. Re-rated from Rumor to Likely. Update Jan 1: GSMArena reports a second leak saying Samsung is considering stylus support for the Galaxy Z Fold9, Fold9 Ultra and Galaxy Z TriFold2, possibly excluding the Flip9. The stylus would use active electrostatic technology and may be stored in an external case. Stays Likely.",
       "sources": [
+        {
+          "name": "GSMArena (Dec 31)",
+          "url": "https://www.gsmarena.com/galaxy_z_fold9_s_pen_return_gets_backed_by_a_second_report-news-76131.php"
+        },
         {
           "name": "SamMobile",
           "url": "https://www.sammobile.com/news/samsung-notes-hints-s-pen-support-galaxy-z-fold-9/"
@@ -9404,18 +9420,22 @@
     {
       "id": "gemini-android-offline-on-device-chat",
       "title": "Gemini gets an offline chat mode powered by a downloadable on-device model",
-      "rating": "Rumor",
+      "rating": "Likely",
       "categories": [
         "ai",
         "android"
       ],
       "status": "Active",
       "first_reported": "2026-12-29",
-      "updated": "2026-12-29",
+      "updated": "2027-01-01",
       "expected": "Not announced",
       "claim": "Google will add an offline option to the Gemini model picker that generates responses directly on the phone.",
-      "why": "Android Authority's teardown of the Gemini app points to a downloadable offline model. App discoveries can change or never ship, and Google has not announced the feature.",
+      "why": "Android Authority's teardown of the Gemini app points to a downloadable offline model. App discoveries can change or never ship, and Google has not announced the feature. Update Jan 1 (re-rated Rumor -> Likely): Notebookcheck reports that Android Authority found a 'Chat offline' option in Google app 17.88.13 that would download Gemma 4 (about 2.6GB), and NerdsChalk found the same text independently. The code is direct evidence that Google is developing the feature, though it could still change or never ship.",
       "sources": [
+        {
+          "name": "Notebookcheck (Dec 31)",
+          "url": "https://www.notebookcheck.net/Google-Gemini-offline-chat-found-in-code-What-you-can-use-now.1492757.0.html"
+        },
         {
           "name": "Android Authority (Dec 29)",
           "url": "https://www.androidauthority.com/google-gemini-offline-chat-apk-teardown-3750608/"
@@ -9472,11 +9492,15 @@
       ],
       "status": "Active",
       "first_reported": "2026-12-28",
-      "updated": "2026-12-29",
+      "updated": "2027-01-01",
       "expected": "Not announced",
       "claim": "Samsung's upcoming Galaxy Buds Active will not support wireless charging for their case.",
-      "why": "Android Authority notes that the Buds Active case lacks the radio-equipment regulatory filings that the Buds 4 cases have, and infers USB-C-only charging. Absence from filings is indirect evidence, so Shaky.",
+      "why": "Android Authority notes that the Buds Active case lacks the radio-equipment regulatory filings that the Buds 4 cases have, and infers USB-C-only charging. Absence from filings is indirect evidence, so Shaky. Update Jan 1: GSMArena reports that new 360-degree renders show the Buds Active in Beige and Black, and again says the case reportedly lacks wireless charging. No independent hardware evidence is given; stays Shaky.",
       "sources": [
+        {
+          "name": "GSMArena (Dec 31)",
+          "url": "https://www.gsmarena.com/galaxy_buds_active_galaxy_studio_and_galaxy_watch_ultra2_golf_edition_leak_from_all_angles-news-76134.php"
+        },
         {
           "name": "Android Authority (Dec 28)",
           "url": "https://www.androidauthority.com/galaxy-buds-active-wireless-charging-3750295/"
@@ -9847,6 +9871,199 @@
         {
           "name": "9to5Google (Nov 24)",
           "url": "https://9to5google.com/2026/11/24/motorola-razr-2027-upgrades-launch/"
+        }
+      ]
+    },
+    {
+      "status": "Active",
+      "first_reported": "2027-01-01",
+      "updated": "2027-01-01",
+      "expected": "February 2027 (estimated)",
+      "id": "galaxy-s27-ultra-pro-boxy-design",
+      "title": "Galaxy S27 Ultra and S27 Pro adopt flat, boxy designs with a full-width camera plateau",
+      "rating": "Likely",
+      "categories": [
+        "samsung",
+        "android"
+      ],
+      "claim": "The Galaxy S27 Ultra and S27 Pro will have flat sides, flat front and back panels, sharper corners and a camera plateau spanning the width of the back.",
+      "why": "GSMArena reported new live images of dummy units, a white S27 Ultra and a black S27 Pro, consistent with earlier dummy and render leaks. Dummy units are non-working mockups and finishes can change, but the repeated physical leaks make the overall design Likely.",
+      "sources": [
+        {
+          "name": "GSMArena (Jan 1)",
+          "url": "https://www.gsmarena.com/galaxy_s27_ultra_and_galaxy_s27_pro_dummy_units_show_off_samsungs_new_design-news-76135.php"
+        }
+      ]
+    },
+    {
+      "status": "Active",
+      "first_reported": "2027-01-01",
+      "updated": "2027-01-01",
+      "expected": "Jan 5, 2027 (China)",
+      "id": "huawei-nova-17-view-specs",
+      "title": "Huawei nova 17 and nova 17 View get 200MP main cameras and batteries of at least 7,000mAh",
+      "rating": "Rumor",
+      "categories": [
+        "android"
+      ],
+      "claim": "The standard Huawei nova 17 will use a Kirin 9010S and a 7,200mAh battery with 100W charging; the nova 17 View will use a Kirin 9015S and a 7,000mAh battery, and both will have 200MP main cameras.",
+      "why": "Digital Chat Station posted the specifications on Weibo, as relayed by GSMArena. The View is also said to add wireless charging and a metal frame. This specification list comes from a single leaker, and pricing has not leaked.",
+      "sources": [
+        {
+          "name": "GSMArena (Jan 1)",
+          "url": "https://www.gsmarena.com/huawei_nova_17_and_nova_17_view_full_specs_leak-news-76136.php"
+        }
+      ]
+    },
+    {
+      "status": "Active",
+      "first_reported": "2027-01-01",
+      "updated": "2027-01-01",
+      "expected": "Not announced",
+      "id": "motorola-one-xt2771-1",
+      "title": "Motorola revives the Motorola One name with a battery of about 7,500mAh",
+      "rating": "Likely",
+      "categories": [
+        "android"
+      ],
+      "claim": "Motorola is preparing a new Motorola One (XT2771-1) with a battery rated at 7,370mAh, roughly 7,500mAh typical, plus dual-SIM, eSIM and wireless charging.",
+      "why": "TENAA and CMIIT certification records spotted by 91Mobiles, via GSMArena, give the battery and connectivity details, following an earlier wireless-charging listing. A Geekbench listing reportedly points to a Snapdragon 8 Gen 5 with 12GB of RAM. The certifications are hard evidence, although the link between every listing and the final product name is not official.",
+      "sources": [
+        {
+          "name": "GSMArena (Jan 1)",
+          "url": "https://www.gsmarena.com/motorola_one_spotted_on_tenaa_and_cmiit_battery_capacity_leaked-news-76137.php"
+        }
+      ]
+    },
+    {
+      "status": "Active",
+      "first_reported": "2026-12-31",
+      "updated": "2027-01-01",
+      "expected": "2027 (not announced)",
+      "id": "iphone-20-pro-integrated-magsafe",
+      "title": "A possible iPhone 20 Pro special edition integrates MagSafe magnets and the charging coil",
+      "rating": "Rumor",
+      "categories": [
+        "apple"
+      ],
+      "claim": "A potential special edition of the iPhone 20 Pro will use a single wireless-charging module combining the magnetic ring and charging coil, with some versions also adding an NFC antenna.",
+      "why": "Weibo leaker Fixed Focus Digital posted an image of the alleged component, reported by 9to5Mac and MacRumors. The benefit is unclear, and both reports trace back to the same leak.",
+      "sources": [
+        {
+          "name": "9to5Mac (Dec 31)",
+          "url": "https://9to5mac.com/2026/12/31/iphone-20-pros-new-leaks-cover-all-glass-design-magsafe-change/"
+        },
+        {
+          "name": "MacRumors (Dec 31)",
+          "url": "https://www.macrumors.com/2026/12/31/iphone-20-pro-rumored-magsafe-redesign-leaked/"
+        }
+      ]
+    },
+    {
+      "status": "Active",
+      "first_reported": "2027-01-01",
+      "updated": "2027-01-01",
+      "expected": "Not announced",
+      "id": "xiaomi-19-ultra-cancelled",
+      "title": "Xiaomi skips the Xiaomi 19 Ultra and focuses on the 19 Pro and 19 Pro Max",
+      "rating": "Rumor",
+      "categories": [
+        "android"
+      ],
+      "claim": "Xiaomi has no plans to release a Xiaomi 19 Ultra because it would be too expensive, leaving the Xiaomi 19 Pro and 19 Pro Max as the top models.",
+      "why": "Single leaker Kartikey Singh, reported by Notebookcheck. That leaker previously reported the cancellation of the Xiaomi 18 Ultra, which makes the claim plausible, but Xiaomi has not commented.",
+      "sources": [
+        {
+          "name": "Notebookcheck (Dec 31)",
+          "url": "https://www.notebookcheck.net/The-Xiaomi-19-Ultra-may-have-been-cancelled-as-well.1492696.0.html"
+        }
+      ]
+    },
+    {
+      "status": "Active",
+      "first_reported": "2026-12-31",
+      "updated": "2027-01-01",
+      "expected": "Possibly around CES 2027 (not announced)",
+      "id": "asus-tuf-gaming-f14-2027",
+      "title": "Asus TUF Gaming F14 (2027) combines Intel Nova Lake, an RTX 5060 and a 3K OLED screen",
+      "rating": "Rumor",
+      "categories": [
+        "chips",
+        "gaming"
+      ],
+      "claim": "Asus will release a 14-inch TUF Gaming F14 (2027) with an Intel Core Ultra Series 4 Nova Lake processor, a GeForce RTX 5060 laptop GPU, up to 32GB of RAM and a 3K 120Hz OLED display.",
+      "why": "VideoCardz published a leaked marketing slide, reported by Notebookcheck and Gizmochina. The slide does not specify the exact processor, and Asus has not announced the laptop.",
+      "sources": [
+        {
+          "name": "Notebookcheck (Dec 31)",
+          "url": "https://www.notebookcheck.net/Asus-gaming-laptop-leaks-with-Intel-Nova-Lake-14-inch-OLED-and-up-to-32-GB-RAM-before-CES-2027.1493167.0.html"
+        },
+        {
+          "name": "Gizmochina (Jan 1)",
+          "url": "https://www.gizmochina.com/2027/01/01/asus-tuf-gaming-f14-2027-could-bring-oled-to-the-14-inch-gaming-lineup/"
+        }
+      ]
+    },
+    {
+      "status": "Active",
+      "first_reported": "2026-12-31",
+      "updated": "2027-01-01",
+      "expected": "Possibly with the Galaxy S27",
+      "id": "one-ui-9-5-spotify-now-brief",
+      "title": "One UI 9.5 adds mood-based Spotify playlist suggestions to Now Brief",
+      "rating": "Likely",
+      "categories": [
+        "samsung",
+        "android",
+        "ai"
+      ],
+      "claim": "One UI 9.5 will add a Spotify card to Now Brief where users pick mood prompts, then play or save the suggested playlists.",
+      "why": "SamMobile found the feature in a One UI 9.5 build and got it working. It requires Spotify 9.2.6 or newer and could appear first on Galaxy S27 phones. The feature exists in pre-release software, but Samsung has not announced it.",
+      "sources": [
+        {
+          "name": "SamMobile (Dec 31)",
+          "url": "https://www.sammobile.com/news/one-ui-9-5-ai-powered-spotify-playlist-suggestions-now-brief/"
+        }
+      ]
+    },
+    {
+      "status": "Active",
+      "first_reported": "2027-01-01",
+      "updated": "2027-01-01",
+      "expected": "Not announced",
+      "id": "amd-rdna-5-192-cu",
+      "title": "AMD RDNA 5 could scale to 192 compute units",
+      "rating": "Shaky",
+      "categories": [
+        "chips",
+        "gaming"
+      ],
+      "claim": "AMD's largest RDNA 5 GPU, known as AT0, could have up to 192 compute units.",
+      "why": "Tomasz Gawroński derived the figure from shader-engine limits in AMD's Adrenalin 26.12.1 driver, as reported by Wccftech. A driver limit is a theoretical maximum and does not establish that any shipping GPU will reach it.",
+      "sources": [
+        {
+          "name": "Wccftech (Jan 1)",
+          "url": "https://wccftech.com/amds-next-gen-rdna-5-gpus-medusa-igpus-spotted-up-to-192-cus/"
+        }
+      ]
+    },
+    {
+      "status": "Active",
+      "first_reported": "2026-12-30",
+      "updated": "2027-01-01",
+      "expected": "First half of 2027 (rumored)",
+      "id": "byd-fang-cheng-bao-ti-6",
+      "title": "BYD's Fang Cheng Bao Ti 6 launches in the first half of 2027 with up to 725km of range",
+      "rating": "Rumor",
+      "categories": [
+        "evs"
+      ],
+      "claim": "BYD will launch the Ti 6 city SUV under Fang Cheng Bao in China in the first half of 2027, with electric versions offering up to 725km of range.",
+      "why": "A camouflaged test vehicle was photographed again in China, according to CarNewsChina. The reported two electric trims, using 76kWh and 92kWh batteries, and the timing are rumors; the photos themselves establish only that a vehicle is being tested.",
+      "sources": [
+        {
+          "name": "CarNewsChina (Dec 30)",
+          "url": "https://carnewschina.com/2026/12/31/byds-ti-6-suv-spotted-in-china-with-possible-725-km-ev-trims-ahead-of-2027-h1-launch/"
         }
       ]
     }

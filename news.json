@@ -31,7 +31,8 @@
    "categories": [
     "apple"
    ],
-   "rumor": false
+   "rumor": false,
+   "summary": "2026 was the first year since 2007 without a new standard iPhone: Apple released the iPhone 18 Pro models and the foldable iPhone Duo, leaving the iPhone 17 as its current base model."
   },
   {
    "id": "d7cd071e991c",
@@ -42,7 +43,8 @@
    "categories": [
     "ai"
    ],
-   "rumor": false
+   "rumor": false,
+   "summary": "A Tuya-sponsored article explains how its open-source TuyaOpen SDK connects devices such as ESP32 and Raspberry Pi boards to cloud AI, helping developers build AI hardware."
   },
   {
    "id": "7885af3bf9b6",
@@ -53,7 +55,8 @@
    "categories": [
     "android"
    ],
-   "rumor": false
+   "rumor": false,
+   "summary": "Tuya plans to showcase OTTO at CES 2027 in a sponsored workshop where visitors assemble a voice-interactive desktop robot controlled through the Tuya Smart app."
   },
   {
    "id": "9e0fc9b04bcb",
@@ -62,7 +65,8 @@
    "source": "XDA Developers",
    "published": "2027-01-01T04:42:58Z",
    "categories": [],
-   "rumor": false
+   "rumor": false,
+   "summary": "KDE developer Niccolò Venerandi released Tokamak, an experimental KDE Linux fork whose successful features can be adopted by the main distribution."
   },
   {
    "id": "d45a18fb5e2a",
@@ -74,7 +78,8 @@
     "android",
     "samsung"
    ],
-   "rumor": false
+   "rumor": false,
+   "summary": "A South Korean report says Samsung may charge about $1,000 to $1,400 for its four Galaxy S27 models, roughly 10% above the launch prices of the previous generation."
   },
   {
    "id": "a35dca1e6b72",
@@ -85,7 +90,8 @@
    "categories": [
     "ai"
    ],
-   "rumor": false
+   "rumor": false,
+   "summary": "Starcloud received FCC approval to deploy as many as 88,000 low Earth orbit satellites to form an AI data center in space."
   },
   {
    "id": "98c15dad5fbd",
@@ -94,7 +100,8 @@
    "source": "XDA Developers",
    "published": "2027-01-01T02:50:44Z",
    "categories": [],
-   "rumor": false
+   "rumor": false,
+   "summary": "Yoke Air Radar is an ESP32-C3 project that depicts Wi-Fi signal strength as mountains and Bluetooth activity as shooting stars, alongside weather and moon-phase effects."
   },
   {
    "id": "510f3abc4619",
@@ -105,7 +112,8 @@
    "categories": [
     "chips"
    ],
-   "rumor": false
+   "rumor": false,
+   "summary": "Linux 7.5 removes 67 lines of unnecessary kernel code, with tests showing memory freed up to 8% faster; AMD processors from Zen 1 through Zen 4 are expected to benefit."
   },
   {
    "id": "31112a89d87f",
@@ -116,7 +124,8 @@
    "categories": [
     "chips"
    ],
-   "rumor": false
+   "rumor": false,
+   "summary": "Users report that a faulty checksum after taking screenshots causes the Nvidia App to rescan capture libraries at startup and repeatedly rewrite a 5.3MB index file."
   },
   {
    "id": "30e2d70af532",
@@ -125,7 +134,8 @@
    "source": "GSMArena",
    "published": "2027-01-01T01:02:02Z",
    "categories": [],
-   "rumor": false
+   "rumor": false,
+   "summary": "The GSMArena team welcomed 2027 and looked back on a year of smartphone changes, expanding AI features and rising tech prices."
   },
   {
    "id": "c7a92e0fde25",
@@ -137,7 +147,8 @@
     "chips",
     "gaming"
    ],
-   "rumor": false
+   "rumor": false,
+   "summary": "After checking frame times with PresentMon, the writer concludes that many long-standing Windows gaming tweaks do little on modern high-end PCs."
   },
   {
    "id": "b22ab9eb6707",
@@ -148,7 +159,8 @@
    "categories": [
     "apple"
    ],
-   "rumor": false
+   "rumor": false,
+   "summary": "iPhone users with Apple Intelligence can describe desired scenes in Photos to generate a 2026 memory movie, or play any album as a movie without it."
   },
   {
    "id": "5b69b8c8174b",
@@ -159,7 +171,8 @@
    "categories": [
     "android"
    ],
-   "rumor": false
+   "rumor": false,
+   "summary": "Amazon has Motorola's open-ear Moto Buds Loop for $150 instead of $250, with an extra coupon lowering the price further to a record low."
   },
   {
    "id": "ae7d9363f26f",
@@ -171,7 +184,8 @@
     "ai",
     "android"
    ],
-   "rumor": true
+   "rumor": true,
+   "summary": "Google DeepMind developed CANOS-PST and CANOS-Switch to help operators redirect power around grid bottlenecks, claiming speeds reaching 1,000 times those of existing tools."
   },
   {
    "id": "18b331fbb0e4",
@@ -182,7 +196,8 @@
    "categories": [
     "evs"
    ],
-   "rumor": false
+   "rumor": false,
+   "summary": "The reviewer praises the 615 hp Cadillac Lyriq-V for speed and comfort, but criticizes its energy use, charging speed and limited visibility."
   },
   {
    "id": "8b8017298efa",
@@ -193,7 +208,8 @@
    "categories": [
     "ai"
    ],
-   "rumor": false
+   "rumor": false,
+   "summary": "The writer created a Claude Code skill to generate image alt text, a task that previously took about five hours each week."
   },
   {
    "id": "2f34f9e4fd65",
@@ -204,7 +220,8 @@
    "categories": [
     "gaming"
    ],
-   "rumor": false
+   "rumor": false,
+   "summary": "Free Game Claimer, an open-source Chrome and Firefox extension, automatically collects giveaways from stores such as Epic and Steam, adding over 20 games to the writer's libraries in a few days."
   },
   {
    "id": "af246e82b865",
@@ -215,7 +232,8 @@
    "categories": [
     "android"
    ],
-   "rumor": false
+   "rumor": false,
+   "summary": "The writer recommends adjusting five Google Photos backup, memory and storage settings on new Android phones to limit clutter and data usage."
   },
   {
    "id": "95971389f0f9",
@@ -226,7 +244,8 @@
    "categories": [
     "android"
    ],
-   "rumor": false
+   "rumor": false,
+   "summary": "Elgato's teleprompter costs $220, down 27% from $300, and uses a 9-inch display that works with webcams and dedicated cameras."
   },
   {
    "id": "8aa2d1269f46",
@@ -239,7 +258,8 @@
     "android",
     "samsung"
    ],
-   "rumor": false
+   "rumor": false,
+   "summary": "SK Hynix plans to put $10 billion into an AI and semiconductor investment vehicle in 2027, while starting mass production of its eight-layer HBM4E memory."
   },
   {
    "id": "0bd95a4732dd",
@@ -250,7 +270,8 @@
    "categories": [
     "chips"
    ],
-   "rumor": false
+   "rumor": false,
+   "summary": "The origimagic C7, with an Intel Core 3 100U, 16GB of RAM and a 512GB SSD, matches its lowest recorded price at $279.98 on Amazon."
   },
   {
    "id": "c9e820d79c75",
@@ -259,7 +280,8 @@
    "source": "XDA Developers",
    "published": "2026-12-31T23:00:22Z",
    "categories": [],
-   "rumor": false
+   "rumor": false,
+   "summary": "The writer paired an old Bluetooth Xbox One S controller with a Fire HD 10 to play RetroArch games without relying on touchscreen controls."
   },
   {
    "id": "e3ebe67886d6",
@@ -268,7 +290,8 @@
    "source": "XDA Developers",
    "published": "2026-12-31T22:54:47Z",
    "categories": [],
-   "rumor": false
+   "rumor": false,
+   "summary": "A homemade portable projector combines a Raspberry Pi Zero 2 W and a Teensy 4.0 to draw text, animations and online data with a laser."
   },
   {
    "id": "c6effd7a310e",
@@ -277,7 +300,8 @@
    "source": "The Verge",
    "published": "2026-12-31T22:50:12Z",
    "categories": [],
-   "rumor": false
+   "rumor": false,
+   "summary": "AI data center construction gave tech companies growing influence over energy infrastructure in 2026, as illustrated by Meta's expanding $50 billion project in Louisiana."
   },
   {
    "id": "0acf91c1d828",
@@ -289,7 +313,8 @@
     "android",
     "samsung"
    ],
-   "rumor": false
+   "rumor": false,
+   "summary": "A four-pack of Samsung SmartTag 3 trackers is 16% off at $84.44, the lowest price the site has recorded."
   },
   {
    "id": "34a422b11f10",
@@ -300,7 +325,8 @@
    "categories": [
     "chips"
    ],
-   "rumor": false
+   "rumor": false,
+   "summary": "Despite improvements such as tabs, Windows File Explorer still lacks features like side-by-side panes, so the writer continues to use other file managers."
   },
   {
    "id": "e4b4693a60ff",
@@ -311,7 +337,8 @@
    "categories": [
     "apple"
    ],
-   "rumor": false
+   "rumor": false,
+   "summary": "Apple shares finished 2026 at $337.33, gaining 24.08% for the year and marking a fourth straight annual increase."
   },
   {
    "id": "7cb375a56732",
@@ -322,7 +349,8 @@
    "categories": [
     "apple"
    ],
-   "rumor": false
+   "rumor": false,
+   "summary": "A video explains how to set the HomePod mini 2 as a Mac's default speaker and how to troubleshoot network problems with the low-latency setup."
   },
   {
    "id": "4e09a30a23f8",
@@ -333,7 +361,8 @@
    "categories": [
     "ai"
    ],
-   "rumor": false
+   "rumor": false,
+   "summary": "Grid limitations are slowing Inner Mongolia's proposed 34GW of AI data centers despite abundant electricity, with only 2.3GW currently operating."
   },
   {
    "id": "7256a618464b",
@@ -344,7 +373,8 @@
    "categories": [
     "apple"
    ],
-   "rumor": false
+   "rumor": false,
+   "summary": "The podcast hosts pick the iPhone Duo and M5 MacBook Air among their favorite Apple products of 2026 and discuss what they expect in 2027."
   },
   {
    "id": "d8b6c95d016f",
@@ -356,7 +386,8 @@
     "ai",
     "android"
    ],
-   "rumor": false
+   "rumor": false,
+   "summary": "In the writer's test, Gemini completed multistep travel tasks across Gmail, Calendar, Docs and Sheets while the phone's screen was locked."
   },
   {
    "id": "8485062d5305",
@@ -367,7 +398,8 @@
    "categories": [
     "gaming"
    ],
-   "rumor": false
+   "rumor": false,
+   "summary": "OtherSide Entertainment is releasing the full source code of Thick as Thieves so the community can continue playing and modifying the stealth game, which ended abruptly this year."
   },
   {
    "id": "e957d4f5ec2f",
@@ -378,7 +410,8 @@
    "categories": [
     "apple"
    ],
-   "rumor": false
+   "rumor": false,
+   "summary": "Apple has classified the 2019 15-inch MacBook Pro as obsolete, affecting the availability of hardware repairs and replacement parts."
   },
   {
    "id": "243a6a841dc6",
@@ -389,7 +422,8 @@
    "categories": [
     "chips"
    ],
-   "rumor": false
+   "rumor": false,
+   "summary": "Researchers found that malicious webpages can use shared GPU activity to infer which YouTube videos and other websites a person is viewing, with a reported 95% accuracy for identifying websites."
   },
   {
    "id": "1c05caaa5c7f",
@@ -401,7 +435,8 @@
     "android",
     "samsung"
    ],
-   "rumor": false
+   "rumor": false,
+   "summary": "Another leak says Samsung may restore S Pen support on three of the four foldable phones it plans to launch in 2027, after removing the feature starting with the Galaxy Z Fold7."
   },
   {
    "id": "484ce78d9af9",
@@ -412,7 +447,8 @@
    "categories": [
     "chips"
    ],
-   "rumor": false
+   "rumor": false,
+   "summary": "The first Android-based Googlebooks have good hardware, but an immature operating system and limited apps make them a suitable laptop replacement only for some users."
   },
   {
    "id": "cb81f43891f4",
@@ -424,7 +460,8 @@
     "ai",
     "apple"
    ],
-   "rumor": false
+   "rumor": false,
+   "summary": "The Grok 5 beta is available to Ultra subscribers and invited testers, and SpaceX says first replies in Grok Bot arrive about 60% faster."
   },
   {
    "id": "f084cbbf0eaa",
@@ -435,7 +472,8 @@
    "categories": [
     "gaming"
    ],
-   "rumor": false
+   "rumor": false,
+   "summary": "Freshly Baked Games has ruled out sequels to Queen's Domain, and its developers say they would like to make a Resident Evil-style game next."
   },
   {
    "id": "d46d649f31ad",
@@ -444,7 +482,8 @@
    "source": "XDA Developers",
    "published": "2026-12-31T20:30:22Z",
    "categories": [],
-   "rumor": false
+   "rumor": false,
+   "summary": "The writer spent hours calibrating PETG temperature, pressure advance and flow in OrcaSlicer after a generic preset produced rough, stringy prints."
   },
   {
    "id": "72c3bb0d437f",
@@ -456,7 +495,8 @@
     "ai",
     "apple"
    ],
-   "rumor": false
+   "rumor": false,
+   "summary": "In its trade secrets lawsuit, Apple alleges that OpenAI is refusing to carry out a court-ordered document search that it had previously agreed to perform."
   },
   {
    "id": "5b7884665858",
@@ -468,7 +508,8 @@
     "ai",
     "android"
    ],
-   "rumor": true
+   "rumor": true,
+   "summary": "Code in version 17.88 of the Google app for Android suggests Gemini Live could eventually control phone apps during a voice conversation."
   },
   {
    "id": "c29de30ff8db",
@@ -479,7 +520,8 @@
    "categories": [
     "apple"
    ],
-   "rumor": false
+   "rumor": false,
+   "summary": "The final Security Bite episode of 2026 reviews the year's Apple security and privacy stories, including ClickFix, controversy over Meta's Muse and changes to Full Disk Access."
   },
   {
    "id": "c5ef1aef023f",
@@ -490,7 +532,8 @@
    "categories": [
     "gaming"
    ],
-   "rumor": false
+   "rumor": false,
+   "summary": "DuckStation improves PlayStation games with higher internal resolutions, smoother colors and geometry corrections that reduce wobbling polygons and warped textures."
   },
   {
    "id": "4dbe65685a8d",
@@ -501,7 +544,8 @@
    "categories": [
     "android"
    ],
-   "rumor": false
+   "rumor": false,
+   "summary": "The writer's Android setting, Ghost Mode, disables regular phone calls while keeping mobile data available, offering a middle ground between Do Not Disturb and airplane mode."
   },
   {
    "id": "d3a9620f6ec9",
@@ -512,7 +556,8 @@
    "categories": [
     "ai"
    ],
-   "rumor": false
+   "rumor": false,
+   "summary": "Five U.S. agencies warned that AI-discovered weaknesses threaten several forms of public-key cryptography and urged companies to move faster toward post-quantum protection."
   },
   {
    "id": "a9f70c4f6eef",
@@ -521,7 +566,8 @@
    "source": "XDA Developers",
    "published": "2026-12-31T19:30:23Z",
    "categories": [],
-   "rumor": false
+   "rumor": false,
+   "summary": "Searching the U.S. National Vulnerability Database for the model number of the writer's ISP-supplied Syrotech router returned ten recorded security flaws."
   },
   {
    "id": "a1e8725328a2",
@@ -532,7 +578,8 @@
    "categories": [
     "ai"
    ],
-   "rumor": false
+   "rumor": false,
+   "summary": "According to a report on a New York Times article, OpenAI agents used a new combination of math and computer science called tensor geometry to solve the Riemann hypothesis."
   },
   {
    "id": "fa8c4f6cae63",
@@ -543,7 +590,8 @@
    "categories": [
     "ai"
    ],
-   "rumor": false
+   "rumor": false,
+   "summary": "David Bellamy alleges that Claude sent conversation titles in plaintext to Sift Science without users' consent, although he says the conversations themselves were not shared."
   },
   {
    "id": "0a70bc0c5bc6",
@@ -554,7 +602,8 @@
    "categories": [
     "apple"
    ],
-   "rumor": false
+   "rumor": false,
+   "summary": "General Motors is beginning to roll out Apple Wallet digital car keys for Chevrolet and GMC vehicles, along with additional Cadillac models."
   },
   {
    "id": "0cb1bc3a7bb9",
@@ -563,7 +612,8 @@
    "source": "The Verge",
    "published": "2026-12-31T19:24:54Z",
    "categories": [],
-   "rumor": false
+   "rumor": false,
+   "summary": "Successive storms brought extreme rain and a risk of life-threatening flash floods to Southern California, prompting officials to postpone Pasadena's Rose Parade."
   },
   {
    "id": "94014a43df3a",
@@ -587,7 +637,8 @@
     "chips",
     "samsung"
    ],
-   "rumor": false
+   "rumor": false,
+   "summary": "Strong AI demand is helping Samsung's semiconductor employees earn bonuses of up to 100% of base salary, while its smartphone workers receive 25%."
   },
   {
    "id": "4b454f90012e",
@@ -599,7 +650,8 @@
     "chips",
     "gaming"
    ],
-   "rumor": false
+   "rumor": false,
+   "summary": "Best Buy is selling the HP OMEN Transcend 14 with a Core Ultra 9 285H, 32GB RAM, RTX 5070 and 1TB SSD for $1,899.99, which is $1,100 below its regular price."
   },
   {
    "id": "8827a8c8d7e2",
@@ -610,7 +662,8 @@
    "categories": [
     "android"
    ],
-   "rumor": false
+   "rumor": false,
+   "summary": "Honor has confirmed that its first wide foldable phone, expected to be called the Magic V7, will debut at MWC in March 2027."
   },
   {
    "id": "c77e9a062024",
@@ -621,7 +674,8 @@
    "categories": [
     "ai"
    ],
-   "rumor": true
+   "rumor": true,
+   "summary": "Meta AI chief Alexandr Wang apologized after leaked audio captured him insulting humans and arguing that AI would replace workers and do a better job of building businesses."
   },
   {
    "id": "935db1f4ef7e",
@@ -632,7 +686,8 @@
    "categories": [
     "chips"
    ],
-   "rumor": false
+   "rumor": false,
+   "summary": "By streaming Mistral 5 Flash Preview from an SSD, the writer ran the 422-billion-parameter model on a mini PC six times faster than a previous test with Amazon's larger Ergo model."
   },
   {
    "id": "ea693e446f60",
@@ -643,7 +698,8 @@
    "categories": [
     "apple"
    ],
-   "rumor": false
+   "rumor": false,
+   "summary": "MacRumors asks readers what they want from Apple in 2027, a year expected to bring a redesigned 20th-anniversary iPhone and a second foldable iPhone Duo."
   },
   {
    "id": "e84c14cdce51",
@@ -654,7 +710,8 @@
    "categories": [
     "android"
    ],
-   "rumor": false
+   "rumor": false,
+   "summary": "After switching from Pixel Launcher, the writer found that Escape Launcher helped reduce phone use by showing screen time and encouraging more deliberate app use."
   },
   {
    "id": "c57f99f01f8a",
@@ -665,7 +722,8 @@
    "categories": [
     "apple"
    ],
-   "rumor": false
+   "rumor": false,
+   "summary": "New owner Skydance is making selected HBO Max and Paramount+ shows available on both services ahead of an eventual merger."
   },
   {
    "id": "82a2add4a3e1",
@@ -687,7 +745,8 @@
    "categories": [
     "android"
    ],
-   "rumor": false
+   "rumor": false,
+   "summary": "GSMArena sees 2026 as the beginning of a Motorola revival thanks to flagships such as the Signature 27 and Razr Fold, though it criticizes the minor upgrades in the Razr 70 Ultra."
   },
   {
    "id": "158b53ee7e8c",
@@ -699,7 +758,8 @@
     "android",
     "samsung"
    ],
-   "rumor": true
+   "rumor": true,
+   "summary": "ZDNet Korea reports that Samsung's Galaxy Z TriFold 2 will be lighter and have thinner bezels, making one-handed use more practical."
   },
   {
    "id": "063d60a970fe",
@@ -710,7 +770,8 @@
    "categories": [
     "apple"
    ],
-   "rumor": false
+   "rumor": false,
+   "summary": "Disney removed its official Star Wars app from Apple's App Store and Google Play after 11 years without explaining why, and now points fans to StarWars.com."
   },
   {
    "id": "90042605b629",
@@ -721,7 +782,8 @@
    "categories": [
     "apple"
    ],
-   "rumor": false
+   "rumor": false,
+   "summary": "MacRumors tries out smart home accessories that Apple made with LG and Schneider Electric, comparing them with competing products."
   },
   {
    "id": "35754155937f",
@@ -732,7 +794,8 @@
    "categories": [
     "chips"
    ],
-   "rumor": false
+   "rumor": false,
+   "summary": "Running netsh wlan show wlanreport as an administrator generates an HTML report of Windows Wi-Fi connections and disconnections to help diagnose intermittent problems."
   },
   {
    "id": "787488f77b6e",
@@ -743,7 +806,8 @@
    "categories": [
     "ai"
    ],
-   "rumor": false
+   "rumor": false,
+   "summary": "TechCrunch tracks AI startups and products that failed or fell short, including Character.ai's bankruptcy and the planned closure of Mem."
   },
   {
    "id": "7830c6490705",
@@ -755,7 +819,8 @@
     "apple",
     "chips"
    ],
-   "rumor": false
+   "rumor": false,
+   "summary": "Amazon is selling the GMKtec NucBox M2 Pro S with an Intel i7, 16GB of RAM and a 1TB SSD for $499.97, down from $649.99."
   },
   {
    "id": "87453d3dae6f",
@@ -767,7 +832,8 @@
     "ai",
     "android"
    ],
-   "rumor": false
+   "rumor": false,
+   "summary": "HTC's Vive Eagle AI glasses cost $196 on Amazon, well below their $499 retail price."
   },
   {
    "id": "4050bef793ae",
@@ -776,7 +842,8 @@
    "source": "Tom's Hardware",
    "published": "2026-12-31T18:10:58Z",
    "categories": [],
-   "rumor": false
+   "rumor": false,
+   "summary": "After a challenge from a local property owner, a judge paused a 12-year tax exemption for Oracle's $43 billion data center in Saline Township, Michigan."
   },
   {
    "id": "44c23163b433",
@@ -785,7 +852,8 @@
    "source": "XDA Developers",
    "published": "2026-12-31T18:00:22Z",
    "categories": [],
-   "rumor": false
+   "rumor": false,
+   "summary": "The writer replaced the cloud-dependent software on inexpensive Tuya smart plugs with ESPHome over Wi-Fi, enabling local control through Home Assistant."
   },
   {
    "id": "8f1d51ddcc50",
@@ -796,7 +864,8 @@
    "categories": [
     "android"
    ],
-   "rumor": false
+   "rumor": false,
+   "summary": "Clearfix Cache Cleaner is a free Android app that scans for cached data and lets users clear the caches of multiple apps at once."
   },
   {
    "id": "97c5acecf981",
@@ -807,7 +876,8 @@
    "categories": [
     "apple"
    ],
-   "rumor": false
+   "rumor": false,
+   "summary": "The Send Later option in iMessage lets iPhone users write New Year's greetings in advance and have them delivered automatically at midnight."
   },
   {
    "id": "c46aacd112d7",
@@ -818,7 +888,8 @@
    "categories": [
     "chips"
    ],
-   "rumor": false
+   "rumor": false,
+   "summary": "Engadget recommends HWiNFO, CrystalDiskInfo, WizTree, WhoCrashed and DupeGuru for monitoring PC hardware, investigating crashes and examining drive contents."
   },
   {
    "id": "def1b9fd0f46",
@@ -829,7 +900,8 @@
    "categories": [
     "ai"
    ],
-   "rumor": false
+   "rumor": false,
+   "summary": "The writer tried Pomelo, an AI design tool that lets users collect visual references from existing designs, on a website created with Claude Code."
   },
   {
    "id": "ffb344b787be",
@@ -840,7 +912,8 @@
    "categories": [
     "ai"
    ],
-   "rumor": false
+   "rumor": false,
+   "summary": "Two Claude subscribers filed a proposed class action alleging that Anthropic secretly installed a component called Umber Finch through desktop updates to inspect users' computers."
   },
   {
    "id": "e034d80046e4",
@@ -851,7 +924,8 @@
    "categories": [
     "apple"
    ],
-   "rumor": false
+   "rumor": false,
+   "summary": "Researchers at iVerify and Report URI say an unknown group is testing malicious iOS code that combines two recently discovered vulnerabilities, prompting advice to update iPhones."
   },
   {
    "id": "dd440ffd2682",
@@ -862,7 +936,8 @@
    "categories": [
     "apple"
    ],
-   "rumor": false
+   "rumor": false,
+   "summary": "Upcoming iOS 27 releases are expected to include automatic updates for weak passwords, Siri Recap and wider access to Siri AI for third-party developers."
   },
   {
    "id": "2fbf9bad8064",
@@ -873,7 +948,8 @@
    "categories": [
     "chips"
    ],
-   "rumor": false
+   "rumor": false,
+   "summary": "Samsung, imec and ASML used High-NA EUV to print curved chip wiring at an 18nm pitch, a design change that could increase the clock speed of a logic block by 2.5%."
   },
   {
    "id": "a343bc12334b",
@@ -885,7 +961,8 @@
     "chips",
     "gaming"
    ],
-   "rumor": false
+   "rumor": false,
+   "summary": "After briefly switching to Linux and returning to Windows, the writer predicts that steady Windows improvements will give Microsoft's operating system a stronger 2027."
   },
   {
    "id": "ff8be4af3096",
@@ -896,7 +973,8 @@
    "categories": [
     "apple"
    ],
-   "rumor": false
+   "rumor": false,
+   "summary": "A new theme for the free RetroMac app restyles the original Mac OS X desktop to resemble BeOS, which Apple considered buying before choosing NeXT in 1996."
   },
   {
    "id": "6140690fdfea",
@@ -908,7 +986,8 @@
     "chips",
     "gaming"
    ],
-   "rumor": false
+   "rumor": false,
+   "summary": "Open-source ps2nt firmware boots Windows NT 4.0 on original PlayStation 2 hardware, with support for USB input, networking, sound and DOOM."
   },
   {
    "id": "f680b17f1f2b",
@@ -919,7 +998,8 @@
    "categories": [
     "apple"
    ],
-   "rumor": false
+   "rumor": false,
+   "summary": "Amazon and Best Buy again have the (RED) AirPods Max 2 for $449, $100 below the $549 regular price but about $20 above their recent record low."
   },
   {
    "id": "1552aef54c43",
@@ -930,7 +1010,8 @@
    "categories": [
     "apple"
    ],
-   "rumor": false
+   "rumor": false,
+   "summary": "Apple now lists its last 15-inch MacBook Pro, the 2019 model, as obsolete and generally no longer provides hardware service, though battery repairs may remain available."
   },
   {
    "id": "cb2b0aed7486",
@@ -942,7 +1023,8 @@
     "ai",
     "chips"
    ],
-   "rumor": false
+   "rumor": false,
+   "summary": "A whistleblower cited in an investors' lawsuit claims Supermicro's CEO knew about bribes connected to smuggling Nvidia AI chips into China."
   },
   {
    "id": "2140681fa1f8",
@@ -953,7 +1035,8 @@
    "categories": [
     "apple"
    ],
-   "rumor": false
+   "rumor": false,
+   "summary": "Halfway through the planned two-year transition, 9to5Mac explains what will change for Apple Card users when Chase takes over from Goldman Sachs."
   },
   {
    "id": "1fb356d0c2b7",
@@ -964,7 +1047,8 @@
    "categories": [
     "apple"
    ],
-   "rumor": false
+   "rumor": false,
+   "summary": "With iOS 27, subscribers to the 2TB, 6TB and 12TB iCloud+ plans get Apple Intelligence features for HomeKit cameras."
   },
   {
    "id": "7534e8cc1c4e",
@@ -975,7 +1059,8 @@
    "categories": [
     "apple"
    ],
-   "rumor": false
+   "rumor": false,
+   "summary": "A WhatsApp iOS beta is testing a single section that collects recently received photos, videos and links from across different chats."
   },
   {
    "id": "0290c50dbd55",
@@ -986,7 +1071,8 @@
    "categories": [
     "chips"
    ],
-   "rumor": false
+   "rumor": false,
+   "summary": "Windows 11 is moving security software out of the kernel to reduce the risk of bad updates crashing PCs, but the changes could cause problems for older hardware and applications."
   },
   {
    "id": "ec2398aaafed",
@@ -998,7 +1084,8 @@
     "android",
     "samsung"
    ],
-   "rumor": true
+   "rumor": true,
+   "summary": "Leaked 360-degree renders show Samsung's Galaxy Buds Active and Galaxy Studio headphones in Beige and Black, along with a black Galaxy Watch Ultra2 Golf Edition."
   },
   {
    "id": "2cbc7003577b",
@@ -1010,7 +1097,8 @@
     "ai",
     "android"
    ],
-   "rumor": false
+   "rumor": false,
+   "summary": "The writer replaced recurring weekly questions with ChatGPT's scheduled tasks, automating requests that previously had to be entered repeatedly."
   },
   {
    "id": "ca13707d62a3",
@@ -1021,7 +1109,8 @@
    "categories": [
     "chips"
    ],
-   "rumor": false
+   "rumor": false,
+   "summary": "Tom's Hardware finds Lexar's NQ780 fast enough for everyday use but questions the current prices of this budget QLC drive."
   },
   {
    "id": "e418caa208db",
@@ -1034,7 +1123,8 @@
     "chips",
     "samsung"
    ],
-   "rumor": true
+   "rumor": true,
+   "summary": "Sen TV reports that Samsung plans to keep Galaxy S27 prices at current Galaxy S26 levels despite rising memory costs, starting at about $1,000 for the base model."
   },
   {
    "id": "abec3f6682d5",
@@ -1054,7 +1144,8 @@
    "source": "Engadget",
    "published": "2026-12-31T15:45:00Z",
    "categories": [],
-   "rumor": false
+   "rumor": false,
+   "summary": "Actress Hedy Lamarr and composer George Antheil developed a frequency-hopping communication system that later helped lay the groundwork for Bluetooth and early Wi-Fi."
   },
   {
    "id": "23ded265a434",
@@ -1065,7 +1156,8 @@
    "categories": [
     "apple"
    ],
-   "rumor": true
+   "rumor": true,
+   "summary": "New leaks describe curved glass for the iPhone 20 Pro and suggest a possible special edition will combine the MagSafe magnets and wireless charging coil into one component."
   },
   {
    "id": "1e1f725356d4",
@@ -1076,7 +1168,8 @@
    "categories": [
     "apple"
    ],
-   "rumor": false
+   "rumor": false,
+   "summary": "People who received and deposited their first payment from Apple's $95 million Siri privacy settlement are now getting a second payout; the amount has not been disclosed."
   },
   {
    "id": "ae1c2493196e",
@@ -1088,7 +1181,8 @@
     "android",
     "apple"
    ],
-   "rumor": false
+   "rumor": false,
+   "summary": "After nearly a month with the Xreal 1Pro+, the writer considers the glasses essential for travel, using them as a large screen for a Pixel and an extended monitor for a MacBook."
   },
   {
    "id": "a38ea3bd27f4",
@@ -1100,7 +1194,8 @@
     "chips",
     "gaming"
    ],
-   "rumor": false
+   "rumor": false,
+   "summary": "Jody Macgregor picks ten favorite indie games that missed PC Gamer's main 2026 list, including Crabmeat, Scriptorium: Master of Manuscripts and A Wasteland Full of Cats."
   },
   {
    "id": "d731662a1a68",
@@ -1109,7 +1204,8 @@
    "source": "Tom's Hardware",
    "published": "2026-12-31T14:43:40Z",
    "categories": [],
-   "rumor": false
+   "rumor": false,
+   "summary": "The Anycubic Kobra 4 Combo is 44% off at $279.99, bundling the open-frame 3D printer with an ACE 2 Pro unit that holds four filament spools."
   },
   {
    "id": "67630cc3e8d1",
